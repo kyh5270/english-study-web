@@ -1,4 +1,4 @@
-import { Component, lazy, Suspense, useState, ViewTransition, type ReactNode } from 'react'
+import { Component, lazy, Suspense, useState, type ReactNode } from 'react'
 import { CalendarCheckIcon, CardsIcon, ChartBarIcon, ChatsCircleIcon, ExamIcon, HeadphonesIcon, HouseIcon, MicrophoneIcon, PencilSimpleLineIcon, TextAaIcon, WaveformIcon, XIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useRegisterSW } from 'virtual:pwa-register/react'
@@ -99,7 +99,7 @@ function Shell() {
         {focus && !inExam && <a className="leave" href={listen ? '#/words' : `#/${words ? `${area}/${rest[0]}` : area}`} aria-label="나가기"><XIcon size={26} weight="bold" aria-hidden="true" /></a>}
         <Boundary key={[area, ...rest].join('/')}>
           <Suspense fallback={<Loading />}>
-            <ViewTransition key={[area, ...rest].join('/')}><div><Page area={area} rest={rest} /></div></ViewTransition>
+            <div className="page"><Page area={area} rest={rest} /></div>
           </Suspense>
         </Boundary>
       </main>

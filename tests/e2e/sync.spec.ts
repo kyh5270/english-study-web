@@ -62,7 +62,7 @@ test('아이폰에서 한 기록이 PC에 이어지고, 지운 표시는 되살�
   await pc.goto('#/records')
   await box.getByRole('button', { name: '지금 맞추기' }).click()
   await expect.poll(() => file.text).toContain('"gone":[{"id":"star|')
-  await phone.reload()
+  await phone.reload({ waitUntil: 'domcontentloaded' })
   await phone.goto('#/words/talk')
   await phone.locator('.entries button').first().click()
   await expect(starOf(phone)).toHaveAttribute('aria-pressed', 'false')
