@@ -7,6 +7,7 @@ import { dayKey } from '../domain/day'
 import { partStats, rawRate, type Attempt } from '../domain/progress'
 import type { Goal } from '../domain/planner'
 import { DeviceCheck } from '../ui/DeviceCheck'
+import { saveFile } from '../ui/hooks/device'
 import { Loading, Meter } from '../ui/kit'
 import { Playback, Segments } from '../ui/parts'
 import { VoiceStrip } from '../ui/VoiceStrip'
@@ -37,14 +38,9 @@ export default function Records() {
   const mocks = mockRows(attempts)
   const size = recordings.reduce((s, r) => s + r.blob.size, 0) / 1_048_576
   const download = async () => {
-    const url = URL.createObjectURL(new Blob([await exportBackup()], { type: 'application/json' }))
-    const a = document.createElement('a')
-    a.href = url
-    a.download = `english-study-${dayKey(new Date())}.json`
-    a.click()
-    URL.revokeObjectURL(url)
+    if (!(await saveFile(`english-study-${dayKey(new Date())}.json`, await exportBackup()))) return
     await setSetting('lastBackup', Date.now())
-    setMessage('백업 파일을 저장했다.')
+    setMessage('백업 파일을 내보냈다. 파일 앱이나 내려받기 폴더에 있는지 확인한다.')
   }
   const restore = async () => {
     if (pending === null) return

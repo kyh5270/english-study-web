@@ -25,6 +25,20 @@ export function useEvery(ms: number, run: () => void) {
     return () => window.clearInterval(timer)
   }, [ms])
 }
+/** 1분마다, 그리고 앱으로 돌아올 때 바뀌는 분 번호. 시간이 지나면 달라지는 조회의 기준이다. */
+export function useMinute(): number {
+  const [minute, setMinute] = useState(() => Math.floor(Date.now() / 60_000))
+  useEffect(() => {
+    const update = () => setMinute(Math.floor(Date.now() / 60_000))
+    const timer = window.setInterval(update, 10_000)
+    document.addEventListener('visibilitychange', update)
+    return () => {
+      window.clearInterval(timer)
+      document.removeEventListener('visibilitychange', update)
+    }
+  }, [])
+  return minute
+}
 /** 화면이 열려 있는 동안만 유효한 AbortSignal을 넘긴다. */
 export function useOnMount(run: (signal: AbortSignal) => void) {
   const start = useEffectEvent(run)

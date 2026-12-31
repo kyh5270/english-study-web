@@ -5940,5 +5940,4069 @@
     "ko": "정당화하다"
    }
   ]
+ },
+ {
+  "id": "r1-b05-01",
+  "part": "R1",
+  "set": 0,
+  "passage": "Many small fish gather at certain spots on a reef and wait to be cleaned. A little fish called a cleaner wrasse picks parasites off their skin, even venturing into the mouths of much larger visitors. The customers often wait their turn, and some return day after day. Those visitors could easily swallow it, yet they usually hold still and let it work. The reason is not hard to see. A live cleaner removes pests again and again, whereas an eaten one makes only a single small meal. For the large fish, then, restraint ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "wears off as soon as the cleaning begins",
+     "is something that only the smallest visitors can afford",
+     "pays better than a quick snack",
+     "leaves them exposed to more parasites"
+    ],
+    "answer": 2,
+    "explain": "살아 있는 청소부는 기생충을 계속 없애 주지만 잡아먹으면 작은 한 끼에 그치므로 참는 편이 이득이라는 흐름이다. 참는 것이 기생충에 더 노출시킨다는 내용은 도움을 계속 받는다는 설명과 반대다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "parasite",
+    "ko": "기생충"
+   },
+   {
+    "en": "venture",
+    "ko": "과감히 들어가다"
+   },
+   {
+    "en": "restraint",
+    "ko": "자제"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-02",
+  "part": "R1",
+  "set": 0,
+  "passage": "A young clownfish settling among the tentacles of a sea anemone has found an unusual home. To most passing fish, those waving arms are something to avoid. The tentacles carry stinging cells that paralyze many other small fish, but the clownfish can live among them, apparently helped by a protective layer of mucus. Predators tend to keep their distance. The anemone gains something too, since its guest may chase away fish that would nibble it and leaves behind nutrients in its waste. The relationship is therefore best described as ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "a one-sided arrangement in which only the fish gains",
+     "an exchange that benefits both sides",
+     "a rivalry over the same source of food",
+     "a trap from which the small fish cannot escape"
+    ],
+    "answer": 1,
+    "explain": "물고기는 보호를 받고 말미잘은 방어와 영양분을 얻으므로 서로 이익이 되는 관계다. 물고기만 이득을 본다는 선택지는 말미잘도 무언가를 얻는다는 문장과 어긋난다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "tentacle",
+    "ko": "촉수"
+   },
+   {
+    "en": "mucus",
+    "ko": "점액"
+   },
+   {
+    "en": "nibble",
+    "ko": "조금씩 뜯어 먹다"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-03",
+  "part": "R1",
+  "set": 0,
+  "passage": "The town of Marlow Cross wanted fewer cars outside its primary school at eight o'clock. Officials first put up signs asking parents not to drive, with little effect. Letters sent home with pupils did no better, although few families lived far away. They then arranged for volunteers to lead groups of children on foot from three meeting points, on a fixed timetable. Within a term, the morning queue of cars had visibly shrunk. Parents, it turned out, had not needed to be persuaded that walking was good. They had needed ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "a way of doing it that they could trust",
+     "much stricter penalties for stopping anywhere near the gate",
+     "more space to park close to the school",
+     "a clearer warning about the dangers of exhaust fumes"
+    ],
+    "answer": 0,
+    "explain": "표지판의 설득은 효과가 없었고 자원봉사자가 정해진 시간에 아이를 인솔하자 차가 줄었다. 따라서 부모에게 필요했던 것은 믿고 맡길 실행 방법이다. 벌칙 강화는 지문에서 시도되지 않았다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "term",
+    "ko": "학기"
+   },
+   {
+    "en": "persuade",
+    "ko": "설득하다"
+   },
+   {
+    "en": "timetable",
+    "ko": "시간표"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-04",
+  "part": "R1",
+  "set": 0,
+  "passage": "Pedestrian signals that show the seconds remaining are popular with people on foot. They let an elderly walker judge whether to set off now or wait for the next green light. Many say that crossing feels calmer when they know how long they have. ____, some planners have noticed an unwelcome side effect: drivers who can see the numbers may speed up to get through before their own light changes. For this reason, a few towns angle the displays so that only those crossing can read them.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "Even so",
+     "In other words",
+     "For example",
+     "Likewise"
+    ],
+    "answer": 0,
+    "explain": "앞은 카운트다운 신호의 장점, 뒤는 원치 않는 부작용이므로 대조를 나타내는 연결어가 필요하다. 예시나 재진술, 첨가 연결어는 장점에서 단점으로 바뀌는 흐름에 맞지 않는다.",
+    "tag": "연결어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "pedestrian",
+    "ko": "보행자"
+   },
+   {
+    "en": "side effect",
+    "ko": "부작용"
+   },
+   {
+    "en": "angle",
+    "ko": "각도를 맞추다"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-05",
+  "part": "R1",
+  "set": 0,
+  "passage": "Before clothing was mass-produced, cloth usually cost far more than the labour of altering it. A length of good wool might represent many weeks of spinning and weaving, or a large share of a family's income. A coat that no longer suited its owner was rarely thrown out. It might be turned inside out to hide the faded side, cut down to fit a child, and finally torn into strips for cleaning or patching. Even the buttons were cut off and saved. Seen this way, an old garment was ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "a sign that its owner could not follow fashion",
+     "a supply of material waiting for its next use",
+     "a burden that families were eager to get rid of",
+     "an object too delicate to be handled often"
+    ],
+    "answer": 1,
+    "explain": "옷감이 비싸서 외투를 뒤집고, 아이 옷으로 줄이고, 마지막에는 조각으로 썼으므로 낡은 옷은 다음 용도를 기다리는 재료였다. 버리고 싶어 한 짐이었다는 내용은 거의 버리지 않았다는 문장과 반대다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "alter",
+    "ko": "(옷을) 고치다"
+   },
+   {
+    "en": "faded",
+    "ko": "색이 바랜"
+   },
+   {
+    "en": "garment",
+    "ko": "의복"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-06",
+  "part": "R1",
+  "set": 0,
+  "passage": "Neckties keep no one warm and hold nothing together. Yet for generations many offices expected men to wear one. On a hot day it could be a real nuisance, and it easily caught drips at lunch. Its usefulness lay elsewhere. People noticed it in the first moments of an interview, a sale, or a visit to the bank. A clean, carefully knotted tie suggested that its wearer did not do work that would soil or snag it, and that he had taken some trouble before meeting others. The tie survived, in short, because it ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "carried a message rather than performed a task",
+     "made physical work safer and more comfortable",
+     "protected the shirt underneath from dirt",
+     "was cheaper to replace than a whole jacket"
+    ],
+    "answer": 0,
+    "explain": "보온이나 고정 기능은 없지만 착용자의 지위와 성의를 보여 주었다는 내용이다. 셔츠를 더러움에서 보호한다는 설명은 지문에 없고 실용성이 다른 데 있었다는 말과도 맞지 않는다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "knot",
+    "ko": "매다, 매듭짓다"
+   },
+   {
+    "en": "soil",
+    "ko": "더럽히다"
+   },
+   {
+    "en": "snag",
+    "ko": "(걸려서) 찢다"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-07",
+  "part": "R1",
+  "set": 0,
+  "passage": "Some teachers ask a question and call on the first hand that goes up, often within a second. The same few pupils then do most of the talking while the rest simply watch. Others count silently to five before choosing anyone. The second habit can feel awkward at first, and the silence seems like wasted time. In such classrooms, however, answers tend to grow longer, and students who rarely speak begin to volunteer. The questions themselves are no easier than before. The pause works because it ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "gives slower thinkers a chance to form an answer",
+     "signals that the question was too hard to attempt",
+     "rewards those who raise their hands most quickly",
+     "allows the teacher to prepare the next activity"
+    ],
+    "answer": 0,
+    "explain": "몇 초 기다리면 답이 길어지고 평소 말이 없던 학생도 나선다고 했으므로 생각할 시간을 주기 때문이다. 가장 빨리 손 든 학생에게 보상한다는 것은 첫 번째 방식의 결과에 가깝다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "call on",
+    "ko": "지명하다"
+   },
+   {
+    "en": "awkward",
+    "ko": "어색한"
+   },
+   {
+    "en": "volunteer",
+    "ko": "자진해서 말하다"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-08",
+  "part": "R1",
+  "set": 0,
+  "passage": "Copying a worked solution line by line rarely teaches much. Many students follow every step with ease and then freeze when facing a fresh problem. They have watched someone else make every decision. One remedy is to remove the last step of an example and ask the learner to supply it, then remove the last two, and so on. Each new gap is small enough to be manageable. By the end, the student is solving whole problems alone. The method succeeds by ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "handing over responsibility a little at a time",
+     "testing students before they have seen any example",
+     "showing as many finished answers as possible",
+     "letting learners avoid the steps they find difficult"
+    ],
+    "answer": 0,
+    "explain": "예제의 마지막 단계부터 하나씩 비워 결국 혼자 전체를 풀게 하므로 책임을 조금씩 넘기는 방식이다. 완성된 답을 많이 보여 주는 것은 효과가 적다고 첫머리에서 말한 방식이다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "worked solution",
+    "ko": "풀이 과정이 제시된 답안"
+   },
+   {
+    "en": "freeze",
+    "ko": "얼어붙다"
+   },
+   {
+    "en": "remedy",
+    "ko": "해결책"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-09",
+  "part": "R1",
+  "set": 0,
+  "passage": "A stall at a weekend market offered twenty-four kinds of jam one Saturday and only six the next. The larger display drew more curious passers-by, who tasted and chatted. Several said how much they enjoyed having such a choice. Yet the owner noticed that a greater share of visitors actually bought a jar when the table was modest. With too many flavours to compare, some people seemed to give up and walk on. She repeated the test on two later weekends and saw much the same pattern. What attracts attention, she concluded, ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "is usually whatever happens to cost the least",
+     "tends to discourage people from stopping",
+     "matters only to customers who already know the product",
+     "does not necessarily close a sale"
+    ],
+    "answer": 3,
+    "explain": "많은 종류는 사람을 더 끌었지만 구매 비율은 종류가 적을 때 높았으므로 관심을 끄는 것이 꼭 판매로 이어지지는 않는다. 사람들이 멈추지 않게 만든다는 선택지는 큰 진열대에 더 많이 모였다는 사실과 반대다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "passer-by",
+    "ko": "행인"
+   },
+   {
+    "en": "modest",
+    "ko": "소박한"
+   },
+   {
+    "en": "close a sale",
+    "ko": "판매를 성사시키다"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-10",
+  "part": "R1",
+  "set": 0,
+  "passage": "A hotel once asked guests to reuse their towels by printing a long appeal about protecting the planet. Few people read to the end, and the baskets of used towels stayed as full as ever. Its new card says something shorter: most people who stay in this room hang their towels up to use again. There is no lecture and no reward. It does not even mention water, energy, or the planet. The wording relies on the fact that, when unsure how to behave, we often ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "ignore any notice that mentions other guests",
+     "wait until someone offers us something in return",
+     "look to what others like us are doing",
+     "deliberately choose whatever requires the most effort"
+    ],
+    "answer": 2,
+    "explain": "새 안내문은 이 방 손님 대부분이 수건을 다시 쓴다는 정보만 제시하므로 타인의 행동을 기준으로 삼는 경향을 이용한다. 보상을 기다린다는 것은 보상이 없다는 문장과 맞지 않는다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "appeal",
+    "ko": "호소문"
+   },
+   {
+    "en": "lecture",
+    "ko": "설교"
+   },
+   {
+    "en": "wording",
+    "ko": "표현"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-11",
+  "part": "R1",
+  "set": 0,
+  "passage": "During an outbreak, health officials sometimes hesitate to announce what they do not yet know. They fear that admitting doubt will make them look weak. Yet silence has a cost, since rumours do not wait for complete information. And when confident early statements later prove wrong, the public may stop listening altogether. Every correction then looks like proof that nothing they say can be relied on. A better course is to say what is known, what is not, and when more will be reported. Openness about uncertainty, in this view, ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "is likely to spread the disease more quickly",
+     "matters less than sounding certain at the start",
+     "helps to preserve trust over the long run",
+     "should be saved until the outbreak has ended"
+    ],
+    "answer": 2,
+    "explain": "확신에 찬 발표가 나중에 틀리면 대중이 귀를 닫으므로 모르는 것을 밝히는 편이 장기적으로 신뢰를 지킨다. 처음에 확신 있게 들리는 것이 더 중요하다는 선택지는 글의 주장과 반대다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "outbreak",
+    "ko": "(질병의) 발생"
+   },
+   {
+    "en": "hesitate",
+    "ko": "주저하다"
+   },
+   {
+    "en": "uncertainty",
+    "ko": "불확실성"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-12",
+  "part": "R1",
+  "set": 0,
+  "passage": "Washing hands with soap is among the cheapest ways to limit the spread of many infections. Most schoolchildren can say why it matters. Knowing this, however, is not the same as doing it. In one village school, lessons about germs changed little until a basin and soap were placed right beside the toilets and filled every morning. Before that, the only water was in a tank across the yard, and soap was kept locked in an office. The experience suggests that a healthy habit depends ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "as much on convenience as on knowledge",
+     "on how much pupils can remember about germs",
+     "mainly on fear of becoming seriously ill",
+     "very little on what is available nearby"
+    ],
+    "answer": 0,
+    "explain": "세균 수업만으로는 변화가 적었고 비누와 세면대를 바로 옆에 두자 달라졌으므로 습관은 지식만큼 편의성에도 달려 있다. 세균에 대한 기억량에 달렸다는 것은 수업 효과가 작았다는 내용과 어긋난다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "germ",
+    "ko": "세균"
+   },
+   {
+    "en": "basin",
+    "ko": "세면대"
+   },
+   {
+    "en": "convenience",
+    "ko": "편리함"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-13",
+  "part": "R1",
+  "set": 0,
+  "passage": "Early portrait photography demanded patience. Because the light-sensitive materials reacted slowly, a sitter might have to stay motionless for many seconds, sometimes with a hidden stand supporting the head. A session that takes an instant today could then be a small test of endurance. Any movement produced a blur. Children and restless pets were especially difficult subjects, and many plates had to be thrown away. This may be one reason why faces in very old portraits often look so solemn: a relaxed, neutral expression ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "could easily be added by the photographer afterwards",
+     "was easier to hold than a broad smile",
+     "required more light than a cheerful one",
+     "was likely to blur more than any other"
+    ],
+    "answer": 1,
+    "explain": "몇 초 동안 움직이지 않아야 했으므로 환한 웃음보다 무표정이 유지하기 쉬웠다. 무표정이 가장 잘 흐려진다면 그런 표정을 택할 이유가 없다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "light-sensitive",
+    "ko": "빛에 민감한"
+   },
+   {
+    "en": "motionless",
+    "ko": "움직이지 않는"
+   },
+   {
+    "en": "solemn",
+    "ko": "엄숙한"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-14",
+  "part": "R1",
+  "set": 0,
+  "passage": "Beginners in photography often blame their camera when a picture disappoints. A more expensive model will certainly focus faster and cope better with dim rooms. It may also record finer detail and survive rougher handling. Reviews often praise these gains as if they would transform anyone's work. ____, it cannot decide where the photographer should stand, what to leave out of the frame, or when to press the button. Those choices, which shape a picture more than any technical figure, remain with the person holding it.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "However",
+     "Similarly",
+     "For instance",
+     "Therefore"
+    ],
+    "answer": 0,
+    "explain": "비싼 카메라의 장점을 인정한 뒤 할 수 없는 일을 말하므로 역접 연결어가 맞다. 결과나 예시, 유사 관계는 성립하지 않는다.",
+    "tag": "연결어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "cope with",
+    "ko": "대처하다"
+   },
+   {
+    "en": "dim",
+    "ko": "어두운"
+   },
+   {
+    "en": "frame",
+    "ko": "화면 구도"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-15",
+  "part": "R1",
+  "set": 0,
+  "passage": "Dear members, the autumn lecture by Dr. Ines Falk was to be held in the Garden Room on Thursday the 8th. Ticket requests have far exceeded the room's sixty seats. Some members have written to say that they were unable to get a place. ____, we have moved the event to the Main Hall, which holds two hundred. The date and starting time are unchanged, and tickets already issued remain valid. A limited number of extra places will be released on Monday.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "Nevertheless",
+     "As a result",
+     "Meanwhile",
+     "In contrast"
+    ],
+    "answer": 1,
+    "explain": "좌석보다 신청이 훨씬 많다는 원인과 더 큰 홀로 옮긴다는 결과를 잇는 연결어가 필요하다. 양보나 대조 연결어는 원인과 결과 관계에 맞지 않는다.",
+    "tag": "연결어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "exceed",
+    "ko": "초과하다"
+   },
+   {
+    "en": "valid",
+    "ko": "유효한"
+   },
+   {
+    "en": "release",
+    "ko": "(표를) 풀다"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-16",
+  "part": "R1",
+  "set": 0,
+  "passage": "To residents of Linwood Court: the lobby floor will be sealed this Friday from 10 a.m. The surface needs six hours to dry, and footprints left during that time cannot be removed without stripping the whole floor. A repeat of the work would close the lobby for another full day and add to the cost. Please therefore ____ until 4 p.m. The side door next to the bicycle store will be unlocked all day, and the lifts can be reached from it without crossing the lobby.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "avoid using the lifts for any purpose",
+     "use the side entrance instead of the lobby",
+     "remain inside your apartment",
+     "leave your bicycles outside the building"
+    ],
+    "answer": 1,
+    "explain": "로비 바닥이 마르는 6시간 동안 발자국이 남으면 안 되며 옆문으로 로비를 거치지 않고 승강기에 갈 수 있다고 했다. 집 안에 머물라거나 승강기를 쓰지 말라는 요청은 옆문 안내와 맞지 않는다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "seal",
+    "ko": "코팅하다"
+   },
+   {
+    "en": "strip",
+    "ko": "벗겨 내다"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-17",
+  "part": "R1",
+  "set": 0,
+  "passage": "We had planned three full days of sightseeing in the old port, and rain fell on all of them. The castle walls were closed and the boat trip was cancelled. Our guidebook had nothing to suggest for such weather. So we sat in a tiny bakery, learned a card game from the owner's father, and were taught how to fold the local pastry. None of this appeared on the list we had made at home. I have since forgotten most of the famous places I have visited, but not that week. A spoiled plan, it seems, can ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "make famous sights seem more impressive",
+     "ruin every memory connected with a place",
+     "teach travellers to check the forecast",
+     "make room for the best part of a journey"
+    ],
+    "answer": 3,
+    "explain": "비로 계획이 무너졌지만 빵집에서의 경험이 가장 오래 기억에 남았으므로 어긋난 계획이 여행 최고의 순간을 만들 여지를 준다. 모든 기억을 망친다는 것은 그 주를 잊지 못한다는 긍정적 서술과 반대다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "sightseeing",
+    "ko": "관광"
+   },
+   {
+    "en": "pastry",
+    "ko": "페이스트리"
+   },
+   {
+    "en": "spoil",
+    "ko": "망치다"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-18",
+  "part": "R1",
+  "set": 0,
+  "passage": "Read a list containing words such as “bed,” “pillow,” “dream,” and “tired,” and many people will later claim that “sleep” was on it, although it never appeared. They are not guessing carelessly; some say they clearly remember hearing it. They may even describe the voice that said it, and feel surprised when shown the written list. The words they did hear were all closely linked to the missing one. The finding suggests that memory does not simply store what arrives. It also ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "improves whenever the listener feels tired",
+     "fills in what would have made sense",
+     "erases any items that are closely related",
+     "keeps the exact order of every word"
+    ],
+    "answer": 1,
+    "explain": "연관 단어들을 듣고 목록에 없던 'sleep'을 기억한다고 하므로 기억은 그럴듯한 내용을 채워 넣는다. 관련 항목을 지운다는 것은 없는 단어를 더하는 현상과 반대다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "claim",
+    "ko": "주장하다"
+   },
+   {
+    "en": "appear",
+    "ko": "나타나다"
+   },
+   {
+    "en": "make sense",
+    "ko": "말이 되다"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-19",
+  "part": "R1",
+  "set": 0,
+  "passage": "Some farmers sow a crop such as clover after the main harvest, with no intention of selling it. To a passer-by this may look like wasted seed and fuel. It brings no money and may never be harvested at all. The plants, however, cover ground that would otherwise lie bare. Their roots hold the soil during heavy rain, and when they are later worked back into the field, they return organic matter to it. Such a crop earns its place by ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "keeping rain from ever reaching the soil",
+     "looking after the land that grows the next one",
+     "removing the need to plant anything in spring",
+     "bringing in a second income before winter"
+    ],
+    "answer": 1,
+    "explain": "팔 목적이 아니며 흙을 붙잡고 유기물을 돌려주므로 다음 작물을 키울 땅을 돌보는 것이 가치다. 겨울 전 추가 수입은 팔 생각이 없다는 문장과 맞지 않는다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "sow",
+    "ko": "씨를 뿌리다"
+   },
+   {
+    "en": "bare",
+    "ko": "맨땅의"
+   },
+   {
+    "en": "organic matter",
+    "ko": "유기물"
+   }
+  ]
+ },
+ {
+  "id": "r1-b05-20",
+  "part": "R1",
+  "set": 0,
+  "passage": "Growing the same crop in one field year after year can be tempting, especially when it sells well. The pests and diseases that feed on that plant, ____, may build up in the soil and crop remains from one season to the next. Yields can then fall even though the farmer has changed nothing else. Changing what is planted interrupts their food supply, which is why many growers follow a rotation even when one crop is clearly the most profitable.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "therefore",
+     "for example",
+     "however",
+     "in addition"
+    ],
+    "answer": 2,
+    "explain": "한 작물을 계속 심고 싶은 유혹과 그에 따른 병해충 축적이라는 단점이 대비되므로 역접 연결어가 맞다. 첨가 연결어는 장점에 이어 또 다른 장점을 더할 때 쓰므로 맞지 않는다.",
+    "tag": "연결어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "tempting",
+    "ko": "솔깃한"
+   },
+   {
+    "en": "pest",
+    "ko": "해충"
+   },
+   {
+    "en": "rotation",
+    "ko": "돌려짓기"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-01",
+  "part": "R3",
+  "set": 0,
+  "passage": "A tide pool looks like a gentle place, a little aquarium left behind on the rocks. For its residents, it is anything but. On a sunny afternoon the water warms quickly and grows saltier as it evaporates. A sudden shower can then dilute it within minutes. Hours later, the returning sea crashes in and brings cold water and hungry visitors with it. The snails, anemones, and small fish that live there cannot choose their conditions. They survive by clamping shut, hiding under weed, or tolerating swings that would kill many creatures from deeper water. What we admire on a seaside walk is in fact a community of specialists in coping with change.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Seaside visitors are damaging the small communities found among the rocks.",
+     "Life in a tide pool demands an unusual ability to withstand changing conditions.",
+     "Rainfall is the greatest of all threats to animals that live along the coast.",
+     "Tide pools offer sea animals a calm and reliable shelter from the many dangers of the open water."
+    ],
+    "answer": 1,
+    "explain": "온도, 염도, 파도가 급변하는 환경을 견디는 생물들이라는 것이 중심 내용이다. 평온한 피난처라는 것은 첫머리에서 부정하는 인상이다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "evaporate",
+    "ko": "증발하다"
+   },
+   {
+    "en": "dilute",
+    "ko": "희석하다"
+   },
+   {
+    "en": "tolerate",
+    "ko": "견디다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-02",
+  "part": "R3",
+  "set": 0,
+  "passage": "When a town announces that a main shopping street will be closed to cars, shopkeepers often predict ruin. Their worry is understandable, since they can see the customers who arrive by car and imagine them disappearing. Harder to see are the people who currently stay away because the pavement is narrow and crossing the road is unpleasant, or those who walk in but leave quickly. Some streets have indeed suffered after closure, especially where no one could easily reach them by other means. Others have grown busier. The outcome seems to hang less on the ban itself than on what surrounds it: bus stops, nearby parking, delivery hours, and reasons to linger.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Shopkeepers are mistaken whenever they worry that banning cars from a street will cost them their customers.",
+     "Pedestrians spend more money than drivers because they stay in shops far longer.",
+     "Whether closing a street to cars helps trade depends largely on the arrangements around it.",
+     "Towns should build more car parks before they consider any change to shopping streets."
+    ],
+    "answer": 2,
+    "explain": "결과는 차량 금지 자체보다 버스, 주차, 배송 시간 같은 주변 조건에 달렸다는 것이 요지다. 상인의 걱정이 언제나 틀렸다는 것은 실제로 타격을 입은 거리도 있다는 문장과 어긋난다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "ruin",
+    "ko": "파산, 몰락"
+   },
+   {
+    "en": "linger",
+    "ko": "머물다"
+   },
+   {
+    "en": "hang on",
+    "ko": "~에 달려 있다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-03",
+  "part": "R3",
+  "set": 0,
+  "passage": "We tend to imagine that people in the past dressed in browns and greys. The impression comes partly from what has come down to us. Many natural dyes fade after long exposure to light, so a fabric that was once a strong green or pink may now look dull. Black-and-white photographs add to the illusion, and so do films that dress ordinary characters in muddy shades to make a scene feel old. Written descriptions and the protected inner folds of surviving clothes often tell a livelier story. Not everyone could afford the brightest colours, of course. Still, the faded garment in a display case should not be mistaken for the one its owner put on.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Our idea of a colourless past owes much to the way evidence of it has changed or been presented.",
+     "Films give a more accurate picture of historical dress than written records do.",
+     "Clothing in earlier times was brighter than modern clothing because natural dyes were superior.",
+     "Museums ought to restore old garments so that visitors can see their original colours."
+    ],
+    "answer": 0,
+    "explain": "염료의 퇴색, 흑백사진, 영화의 색 설정 때문에 과거가 칙칙했다고 여긴다는 내용이다. 천연염료가 더 우수해 현대 옷보다 밝았다는 주장은 없다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "come down to",
+    "ko": "(후대에) 전해지다"
+   },
+   {
+    "en": "fade",
+    "ko": "바래다"
+   },
+   {
+    "en": "illusion",
+    "ko": "착각"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-04",
+  "part": "R3",
+  "set": 0,
+  "passage": "Parents and teachers often praise a child by saying, “You're so clever.” The words are kindly meant, but they may carry a risk. A child who believes that success proves cleverness can also come to believe that failure proves the lack of it, and so avoid tasks that might end badly. Comments on what the child actually did, such as trying a second method or checking an answer, point to things that can be repeated next time. This does not mean cheering every effort, however unproductive. A pupil who works hard in the wrong way needs to hear that too. The most useful praise is specific enough to guide the next attempt.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Calling children clever is the surest way to encourage them to attempt hard tasks.",
+     "Praise is most helpful when it draws attention to actions that a learner can build on.",
+     "Adults can best protect children's confidence by not commenting on their mistakes.",
+     "Children should be praised for the effort they make, regardless of what that effort actually produces."
+    ],
+    "answer": 1,
+    "explain": "다음 시도에 도움이 되도록 아이가 한 구체적 행동을 칭찬하라는 글이다. 결과와 상관없이 노력을 칭찬하라는 것은 비생산적인 노력까지 환호하라는 뜻은 아니라는 문장에 어긋난다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "kindly meant",
+    "ko": "좋은 뜻의"
+   },
+   {
+    "en": "specific",
+    "ko": "구체적인"
+   },
+   {
+    "en": "unproductive",
+    "ko": "성과 없는"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-05",
+  "part": "R3",
+  "set": 0,
+  "passage": "A company selling a kitchen knife can list its hardness, weight, and blade angle. Few shoppers know what to do with such figures. A short film of the knife gliding through a ripe tomato speaks to them at once, because it shows the thing they care about. This does not make technical details worthless. Professional cooks may want them, and a careful buyer can use them to check a claim that a demonstration cannot settle, such as how long the edge will last. The point for sellers is one of order: first help people see what the product will do for them, and then supply the numbers to those who wish to look further.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Sellers should lead with the benefit to the user and keep technical data as support.",
+     "Professional cooks and ordinary shoppers are persuaded by exactly the same evidence.",
+     "Sellers should leave technical figures out because ordinary shoppers cannot make sense of them.",
+     "Video demonstrations can prove every claim that a company makes about a product."
+    ],
+    "answer": 0,
+    "explain": "먼저 사용자에게 주는 효용을 보여 주고 그다음 수치를 제공하라는 순서의 문제다. 수치를 없애라는 주장은 수치가 쓸모없지 않다는 문장과 반대다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "glide",
+    "ko": "미끄러지듯 지나가다"
+   },
+   {
+    "en": "demonstration",
+    "ko": "시연"
+   },
+   {
+    "en": "settle",
+    "ko": "(의문을) 해결하다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-06",
+  "part": "R3",
+  "set": 0,
+  "passage": "Holiday snapshots are often taken with the idea that the camera will remember so that we need not. There is some reason to doubt the bargain. In certain experiments, people who photographed objects in a museum later recalled fewer details of them than people who only looked. Yet the same line of research suggests that zooming in on a particular part can reduce the loss. What seems to matter is not the device but whether using it draws the eye toward the subject or serves as a substitute for looking. Someone who circles a statue in search of the best angle may well remember it better than someone who glances at it once.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Taking any photograph of an object is certain to weaken one's memory of it.",
+     "People who own better cameras tend to remember their holidays in more detail.",
+     "How a camera affects memory depends on the kind of attention that goes with its use.",
+     "Museums should ban cameras so that visitors can learn more from the exhibits."
+    ],
+    "answer": 2,
+    "explain": "카메라 자체보다 촬영이 대상을 보게 하는지 보기를 대신하는지가 중요하다는 요지다. 사진을 찍으면 반드시 기억이 약해진다는 것은 확대 촬영과 각도 탐색 예시에 어긋난다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "snapshot",
+    "ko": "스냅 사진"
+   },
+   {
+    "en": "bargain",
+    "ko": "거래"
+   },
+   {
+    "en": "substitute",
+    "ko": "대체물"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-07",
+  "part": "R3",
+  "set": 0,
+  "passage": "Ask people which is more common, words that begin with a certain letter or words that have it in third place, and many will pick the first group, even for letters where the second is larger. It is simply easier to search our minds by first letter, and we mistake that ease for frequency. The same shortcut operates outside word games. After several news reports of a rare kind of accident, the accident feels likely, while a familiar danger that seldom makes headlines feels remote. The shortcut is not foolish, since things that happen often usually do come to mind readily. It misleads when something other than frequency makes an example easy to recall.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "News reports deliberately exaggerate rare accidents in order to frighten audiences and attract more attention.",
+     "Mental shortcuts produce wrong answers so often that they should never be trusted.",
+     "People are unable to search their memory for words by any letter except the first.",
+     "We judge how common something is by how easily examples come to mind, which can mislead us."
+    ],
+    "answer": 3,
+    "explain": "떠올리기 쉬운 정도로 빈도를 판단하는 지름길과 그 함정을 설명한다. 지름길이 대부분 틀린다는 것은 어리석지 않으며 대개 맞는다는 문장과 반대다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "frequency",
+    "ko": "빈도"
+   },
+   {
+    "en": "remote",
+    "ko": "가능성이 희박한"
+   },
+   {
+    "en": "readily",
+    "ko": "쉽게"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-08",
+  "part": "R3",
+  "set": 0,
+  "passage": "Terraced fields, cut like steps into a hillside, are often photographed for their beauty. Their builders had more practical concerns. Rain running down a bare slope gathers speed and carries soil away with it. A level step slows the water, giving it time to sink in and leaving the earth where it is. The price of this benefit is paid in labour. Walls must be built and then repaired, and narrow steps leave little room for large machines. Where young people move to cities, terraces are sometimes abandoned, and a neglected wall can give way. A landscape that looks timeless is really the result of continual work.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Terraces protect hillside farmland but depend on constant human effort to survive.",
+     "Abandoned terraces recover naturally and soon become stronger than before.",
+     "Terraces were built chiefly to make mountain areas attractive to visitors.",
+     "Large machines have made it easy to maintain terraced fields with very few people."
+    ],
+    "answer": 0,
+    "explain": "계단식 밭은 토양을 지키지만 지속적인 노동이 있어야 유지된다는 내용이다. 관광객을 위해 지었다는 것은 실용적 목적이었다는 문장과 반대다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "terraced",
+    "ko": "계단식의"
+   },
+   {
+    "en": "give way",
+    "ko": "무너지다"
+   },
+   {
+    "en": "continual",
+    "ko": "끊임없는"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-09",
+  "part": "R3",
+  "set": 0,
+  "passage": "The seahorse is a fish, although it hardly looks or behaves like one. It swims upright and moves slowly, driven mainly by a small fin on its back that beats very rapidly. Rather than chasing prey, it often anchors itself to a plant with its curled tail and waits for tiny animals to drift within reach, then sucks them in with a sudden flick of its head. It has no true stomach to store food, so it needs to feed frequently. Its breeding habits are stranger still. The female places her eggs in a pouch on the male's body, and it is the male that carries the developing young until they are born.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true about the seahorse according to the passage?",
+    "options": [
+     "It relies on its curled tail to push itself through the water.",
+     "It can survive long periods between meals by storing the food it catches.",
+     "It commonly holds on to a plant while waiting for food.",
+     "The female carries the young in a pouch until birth."
+    ],
+    "answer": 2,
+    "explain": "꼬리로 식물을 붙잡고 먹이를 기다린다고 했다. 추진력은 등지느러미에서 나오고, 위가 없어 자주 먹어야 하며, 새끼를 품는 것은 수컷이다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "upright",
+    "ko": "똑바로 선"
+   },
+   {
+    "en": "anchor",
+    "ko": "고정하다"
+   },
+   {
+    "en": "pouch",
+    "ko": "주머니"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-10",
+  "part": "R3",
+  "set": 0,
+  "passage": "Dear guests, thank you for accepting the invitation to our company's tenth anniversary dinner. Please note one change. The dinner will still take place on Friday, November 13, at the Harborview Hotel, but it will now begin at 7:00 p.m. instead of 6:30, because the ballroom is being used for a conference until late afternoon. Drinks will be served in the lobby from 6:15. The shuttle from our office will leave at 5:45 rather than 5:15. Anyone who has asked for a vegetarian meal need not contact us again. If the later hour means that you can no longer attend, kindly let Ms. Oyelaran know by Monday, November 9.",
+  "questions": [
+   {
+    "prompt": "Which of the following is correct according to the message?",
+    "options": [
+     "Guests who want a vegetarian meal must send in their request once again.",
+     "The shuttle's departure has been put back by half an hour.",
+     "The dinner has been moved to a different hotel.",
+     "Drinks will be offered only after the dinner begins at 7:00."
+    ],
+    "answer": 1,
+    "explain": "셔틀은 5시 15분에서 5시 45분으로 30분 늦춰졌다. 장소는 그대로이고 음료는 6시 15분부터이며 채식 신청은 다시 할 필요가 없다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "anniversary",
+    "ko": "기념일"
+   },
+   {
+    "en": "put back",
+    "ko": "(시간을) 늦추다"
+   },
+   {
+    "en": "attend",
+    "ko": "참석하다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-11",
+  "part": "R3",
+  "set": 0,
+  "passage": "To all residents of Cresthill Towers: from March 1, large items such as furniture and mattresses will be collected only on the first Saturday of each month. Until now they could be left beside the bins on any day, and they often blocked the path used by emergency vehicles. To have an item taken away, register it at the management office or on the residents' website by the Wednesday before collection. Each household may register up to three items a month at no charge. Refrigerators and washing machines are not included in this service; the shop delivering a new appliance can usually remove the old one. Items should be brought down no earlier than Friday evening.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the notice?",
+    "options": [
+     "A household can have three registered pieces of furniture removed in a month without paying.",
+     "Residents should carry their items downstairs on the Wednesday before collection.",
+     "Old refrigerators will be picked up if they are registered by Wednesday.",
+     "Large items may still be left beside the bins on whatever day residents choose."
+    ],
+    "answer": 0,
+    "explain": "가구당 월 3개까지 무료라고 했다. 냉장고는 대상이 아니고, 물건은 금요일 저녁 이후에 내놓아야 하며 수요일은 등록 마감이다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "household",
+    "ko": "가구"
+   },
+   {
+    "en": "appliance",
+    "ko": "가전제품"
+   },
+   {
+    "en": "at no charge",
+    "ko": "무료로"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-12",
+  "part": "R3",
+  "set": 0,
+  "passage": "I spent four days walking between villages in the Elder Hills, carrying less than I thought I needed. The path was well marked except on the second morning, when fog hid the posts and I followed a stone wall until the air cleared. I had booked beds in advance for the first two nights only. On the third, the guesthouse in Orby was full, and its owner telephoned her cousin, who gave me a room above his workshop and would not accept more than the price of breakfast. The climbing was gentle throughout. What tired me was the last afternoon on a paved road, where my feet complained far more than they had on any hillside.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true about the writer's walk?",
+    "options": [
+     "The writer found the hard road surface more tiring than the hills.",
+     "The cousin in the third village charged the writer the full price of a room.",
+     "Fog made the path difficult to follow on each of the four days.",
+     "The writer had reserved a bed for every night before setting out."
+    ],
+    "answer": 0,
+    "explain": "마지막 날 포장도로가 가장 힘들었고 발이 언덕보다 더 아팠다고 했다. 예약은 처음 이틀뿐이고 안개는 둘째 날 아침이었으며 사촌은 아침값만 받았다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "in advance",
+    "ko": "미리"
+   },
+   {
+    "en": "gentle",
+    "ko": "완만한"
+   },
+   {
+    "en": "paved",
+    "ko": "포장된"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-13",
+  "part": "R3",
+  "set": 0,
+  "passage": "Our evening language school is changing the way it gives feedback on writing. Until this term, teachers corrected every error in red and returned the page with a grade. Many learners told us they looked at the grade and put the page away. From next week, a first draft will come back with no grade and with only two or three kinds of mistake marked. The teacher will underline these but not supply the correct forms. You will then have one week to revise. A grade will be given to the revised version only. Students preparing for an examination may ask for full corrections, but they need to request this when they hand in the draft.",
+  "questions": [
+   {
+    "prompt": "Which of the following is correct about the new system?",
+    "options": [
+     "Exam students can ask for full corrections after the draft has been returned.",
+     "Every error in a first draft will be marked, but no grade will be attached.",
+     "Separate grades will be given to both the first draft and the revised version of it.",
+     "Learners are expected to work out the corrections for the underlined mistakes themselves."
+    ],
+    "answer": 3,
+    "explain": "틀린 곳에 밑줄만 긋고 바른 형태는 주지 않으므로 학습자가 스스로 고친다. 표시되는 오류는 두세 종류이고 성적은 수정본에만 주며 전체 교정은 제출할 때 신청해야 한다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "draft",
+    "ko": "초안"
+   },
+   {
+    "en": "revise",
+    "ko": "수정하다"
+   },
+   {
+    "en": "underline",
+    "ko": "밑줄 긋다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-14",
+  "part": "R3",
+  "set": 0,
+  "passage": "Members of the Fernleaf Garden Centre's reward scheme will notice some differences this spring. Points will still be earned at one point for every pound spent, but they will now last for two years instead of one. The paper vouchers that we used to post each quarter are being discontinued; rewards will be added to your account and can be claimed at any till by giving your phone number. Plants bought with reward points carry the same one-year guarantee as those bought with money. Points cannot be earned on gift cards at the time of purchase, although goods later bought with a gift card do earn them. No action is needed to remain a member.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true about the reward scheme?",
+    "options": [
+     "Rewards will continue to arrive by post every three months.",
+     "The number of points given for each pound has been doubled.",
+     "Members must register again this spring in order to stay in the scheme.",
+     "Spending a gift card on goods adds points to a member's account."
+    ],
+    "answer": 3,
+    "explain": "상품권 구매 시에는 적립이 없지만 상품권으로 산 물건에는 적립된다. 2배가 된 것은 적립률이 아니라 유효기간이고, 우편 쿠폰은 중단되며 별도 조치는 필요 없다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "voucher",
+    "ko": "쿠폰"
+   },
+   {
+    "en": "discontinue",
+    "ko": "중단하다"
+   },
+   {
+    "en": "guarantee",
+    "ko": "보증"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-15",
+  "part": "R3",
+  "set": 0,
+  "passage": "Quarantine is much older than the science of germs. In the fourteenth century, the port of Ragusa, now Dubrovnik, ordered travellers arriving from places struck by plague to wait in isolation for thirty days before entering the city. The period was later lengthened to forty days in some places, and the word “quarantine” comes from a Venetian expression for forty days. Officials at the time did not know that bacteria caused the disease. They had observed, however, that sickness often followed ships and travellers, and that people who stayed healthy after a long enough wait were unlikely to bring it with them. Practical observation ran well ahead of explanation.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "The word “quarantine” is taken from the old name of the city of Dubrovnik.",
+     "Quarantine was introduced after scientists had identified the cause of plague.",
+     "Ragusa required residents who fell ill to leave the city for a month.",
+     "The waiting period first ordered in Ragusa was shorter than forty days."
+    ],
+    "answer": 3,
+    "explain": "라구사의 최초 격리 기간은 30일이었고 나중에 40일로 늘었다. 원인균을 몰랐던 시기이며 단어는 '40일'을 뜻하는 표현에서 왔고, 대상은 역병 지역에서 도착한 여행자였다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "plague",
+    "ko": "역병"
+   },
+   {
+    "en": "isolation",
+    "ko": "격리"
+   },
+   {
+    "en": "observation",
+    "ko": "관찰"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-16",
+  "part": "R3",
+  "set": 0,
+  "passage": "The Kestrel Camera Club invites entries for its annual exhibition. The theme this year is “Thresholds,” and it may be interpreted freely. Each member may submit up to four prints, and non-members up to two on payment of a small fee. Pictures must have been taken within the past three years. Colour and black-and-white work are both welcome, but digital files will not be accepted for judging, since the panel wishes to see each image as it would hang on the wall. Prints should be unframed, with the maker's name written on the back only. Entries close on April 30. The club will frame the thirty selected works at its own expense.",
+  "questions": [
+   {
+    "prompt": "Which of the following is correct according to the announcement?",
+    "options": [
+     "Each picture should show the photographer's name on its front.",
+     "Entrants should send digital files so that the judges can view them.",
+     "Selected photographers must pay to have their own work framed.",
+     "Someone outside the club may enter two prints by paying a fee."
+    ],
+    "answer": 3,
+    "explain": "비회원은 소액의 참가비를 내고 2점까지 낼 수 있다. 액자는 동호회 비용이고 디지털 파일은 받지 않으며 이름은 뒷면에만 쓴다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "threshold",
+    "ko": "문턱"
+   },
+   {
+    "en": "submit",
+    "ko": "제출하다"
+   },
+   {
+    "en": "at one's own expense",
+    "ko": "자비로"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-17",
+  "part": "R3",
+  "set": 0,
+  "passage": "Rice is often grown in flooded fields, but not because the plant needs to stand in water at every stage. Rice has air channels in its stems and roots that let it tolerate flooding, while many competing weeds cannot, so a layer of water helps to keep them down. The practice has drawbacks. Flooded soil is short of oxygen, and microbes living there release methane, a greenhouse gas. Some farmers therefore let their fields dry for a few days at certain points in the season before flooding them again. Done carefully, this can save water and reduce methane without much loss of grain, though it may demand closer attention to weeds.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true about flooding rice fields?",
+    "options": [
+     "Letting a field dry for a while makes weed control less of a concern.",
+     "It supplies the soil with extra oxygen, which microbes turn into methane.",
+     "It is required because rice cannot survive if the soil dries even briefly.",
+     "It gives rice an advantage over many weeds that cannot cope with standing water."
+    ],
+    "answer": 3,
+    "explain": "벼는 침수를 견디지만 많은 잡초는 못 견뎌 물이 잡초를 억제한다. 잠깐 말리는 농법이 쓰이며, 침수 토양은 산소가 부족하고, 말리면 잡초에 더 신경 써야 할 수 있다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "stem",
+    "ko": "줄기"
+   },
+   {
+    "en": "microbe",
+    "ko": "미생물"
+   },
+   {
+    "en": "drawback",
+    "ko": "단점"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-18",
+  "part": "R3",
+  "set": 0,
+  "passage": "The town of Halden will trial a new ticket for its trams and buses from June. Instead of paying for each ride, passengers will tap a bank card or phone when they board, and the system will total the day's journeys overnight. No one will be charged more than the price of a day pass, however many rides they take. A second tap on leaving is not required, because all trips within the town cost the same. Children under twelve continue to travel free. Paper tickets will remain on sale at the station for at least a year, mainly for visitors and those without bank cards, but drivers will no longer sell them.",
+  "questions": [
+   {
+    "prompt": "Which of the following is correct about the trial?",
+    "options": [
+     "Each ride is charged at the moment the passenger steps on board.",
+     "Paper tickets can still be bought from the driver for another year.",
+     "A heavy user will not pay more in a day than the cost of a day pass.",
+     "Passengers need to tap their cards both when boarding and when leaving."
+    ],
+    "answer": 2,
+    "explain": "아무리 많이 타도 하루 요금은 1일권 가격을 넘지 않는다. 내릴 때 태그는 불필요하고, 기사는 종이표를 팔지 않으며, 요금은 밤에 합산된다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "trial",
+    "ko": "시범 운영하다"
+   },
+   {
+    "en": "board",
+    "ko": "탑승하다"
+   },
+   {
+    "en": "day pass",
+    "ko": "1일권"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-19",
+  "part": "R3",
+  "set": 0,
+  "passage": "A wedding dress has not always been white. In many parts of Europe, women of ordinary means married in their best dress, whatever its colour, and expected to wear it again on later occasions. A white gown was hard to keep clean and therefore suggested that its owner could afford to use it sparingly. Queen Victoria's choice of white satin and lace for her wedding in 1840 is widely credited with making the fashion more popular, although white had been worn by some wealthy brides before her. Even then, the custom spread gradually. For many families, a practical dark dress remained the sensible choice for decades afterwards.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "Queen Victoria was the first bride ever to wear a white gown.",
+     "Ordinary brides in Europe usually bought a dress to be worn only once.",
+     "White became the choice of most families immediately after 1840.",
+     "Some rich women had married in white before Queen Victoria did."
+    ],
+    "answer": 3,
+    "explain": "빅토리아 여왕 이전에도 일부 부유한 신부는 흰옷을 입었다. 평범한 신부는 다시 입을 가장 좋은 옷을 입었고, 유행은 서서히 퍼졌다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "of ordinary means",
+    "ko": "평범한 형편의"
+   },
+   {
+    "en": "sparingly",
+    "ko": "아껴서"
+   },
+   {
+    "en": "be credited with",
+    "ko": "~의 공로로 인정받다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-20",
+  "part": "R3",
+  "set": 0,
+  "passage": "Hi all, about next month's volunteer orientation: the date stays as Saturday the 6th, but we have had to rearrange the order of the day. The safety talk, originally after lunch, will now open the morning at 9:30, because the firefighter leading it is on duty from noon. The tour of the food bank moves to the afternoon slot that the talk has left empty. Registration still starts at 9:00, and lunch is still at 12:15. Please wear closed shoes all day, since the warehouse floor is part of the tour. If you attended the safety talk last year, you may arrive at 10:30 instead, but let me know beforehand. Thanks, Dana",
+  "questions": [
+   {
+    "prompt": "Which of the following is correct according to the message?",
+    "options": [
+     "The tour of the food bank will now take place before lunch.",
+     "The orientation has been postponed to a later Saturday.",
+     "The safety talk was moved to suit the speaker's working hours.",
+     "All volunteers who attended last year may skip the whole morning."
+    ],
+    "answer": 2,
+    "explain": "강연을 맡은 소방관이 정오부터 근무라서 아침으로 옮겼다. 날짜는 그대로이고 견학은 오후이며, 작년 강연 참석자는 10시 30분에 오면 된다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "orientation",
+    "ko": "오리엔테이션"
+   },
+   {
+    "en": "on duty",
+    "ko": "근무 중인"
+   },
+   {
+    "en": "warehouse",
+    "ko": "창고"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-21",
+  "part": "R3",
+  "set": 0,
+  "passage": "The dolphins of one bay near our research station have a habit that their neighbours along the coast have not been seen to share. Some of them carry a marine sponge over the tip of the snout while searching the sandy bottom, apparently to protect it from sharp stones. The behaviour is seen mostly in females, and young dolphins that do it usually have mothers that do. Sponges are just as plentiful in areas where no dolphin uses them. Calves stay with their mothers for several years, watching them hunt. Researchers have found no genetic difference that would explain why some animals take up the practice while others in the same waters do not.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "Young males are physically unable to hold a sponge on the snout while they search.",
+     "The dolphins probably acquire the habit by learning from their mothers.",
+     "Every dolphin in the bay will eventually begin to use sponges.",
+     "The habit is limited to one bay because sponges grow nowhere else."
+    ],
+    "answer": 1,
+    "explain": "어미가 하면 새끼도 하고, 새끼는 몇 년간 어미를 지켜보며, 유전적 차이는 없으므로 학습으로 전해진다고 추론할 수 있다. 해면은 다른 곳에도 많고, 수컷은 드물 뿐 불가능한 것은 아니다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "snout",
+    "ko": "주둥이"
+   },
+   {
+    "en": "sponge",
+    "ko": "해면"
+   },
+   {
+    "en": "acquire",
+    "ko": "습득하다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-22",
+  "part": "R3",
+  "set": 0,
+  "passage": "For years, Belmont Street had one lane for general traffic in each direction and a third lane reserved for buses heading into town. Last spring the city opened the bus lane to all vehicles outside the morning peak, hoping to relieve queues in the evening. Evening traffic did move slightly faster at first. By autumn, however, it was as slow as before, and there were more cars on the street than the previous year. Buses leaving town had always shared the general lane, so their times changed little. Inbound buses, which used to run freely all day, now arrive late after nine o'clock about twice as often as they did.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "Inbound buses have become much slower than before during the morning peak.",
+     "Buses heading out of town have suffered most from the change.",
+     "The city's aim of speeding up evening traffic was fully achieved over the year.",
+     "The extra road space likely drew additional drivers to the street in time."
+    ],
+    "answer": 3,
+    "explain": "처음에는 빨라졌다가 차량이 늘며 원래대로 느려졌으므로 늘어난 공간이 운전자를 끌어들였다고 볼 수 있다. 출근 첨두 시간에는 여전히 버스 전용이고, 외곽 방향 버스는 거의 변화가 없다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "reserve",
+    "ko": "전용으로 지정하다"
+   },
+   {
+    "en": "relieve",
+    "ko": "완화하다"
+   },
+   {
+    "en": "inbound",
+    "ko": "시내 방향의"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-23",
+  "part": "R3",
+  "set": 0,
+  "passage": "When our museum opened its textile store to researchers, one of the first things they asked about was a child's jacket made about a century ago. It has unusually deep hems at the wrists and along the bottom, each folded twice and held with long, loose stitches quite unlike the tight sewing elsewhere. The cloth inside the folds is noticeably darker than the rest of the sleeve. A faint line runs around each cuff about three centimetres above the present edge, where the fabric was evidently creased for a long time. The buttons have been replaced once, and both elbows carry neat patches in a similar but not identical cloth.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "The sleeves had been let out at least once as the wearer grew.",
+     "The garment was cut down from an adult's coat shortly before it was donated.",
+     "The person who sewed the jacket lacked the skill to make tight stitches.",
+     "The jacket was stored for years without ever being worn."
+    ],
+    "answer": 0,
+    "explain": "손목의 접단이 헐겁게 꿰매져 있고 현재 끝단 위 3cm에 오래 접혔던 선이 있으므로 아이가 자라며 소매를 늘였다고 추론한다. 팔꿈치 천 조각과 단추 교체는 착용 흔적이고, 다른 부분은 촘촘히 바느질되어 있다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "hem",
+    "ko": "접단"
+   },
+   {
+    "en": "cuff",
+    "ko": "소맷부리"
+   },
+   {
+    "en": "crease",
+    "ko": "접힌 자국을 내다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-24",
+  "part": "R3",
+  "set": 0,
+  "passage": "A secondary school in our district moved its weekly mathematics quiz from Friday to Monday this year. The questions, drawn from the previous week's lessons, are as difficult as before, and the results still do not count toward final grades. Average scores on the quiz have fallen noticeably since the change, which worried some parents. The teachers are less concerned. On the end-of-term examination, which covers material taught many weeks earlier, this year's pupils did better than last year's, although the two groups had entered the school with similar results. Several teachers also report that students now arrive on Monday having glanced back over their notes during the weekend.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "A lower quiz score after a longer gap may go along with better lasting recall.",
+     "The Monday quizzes contain harder questions than the Friday quizzes did.",
+     "Parents' complaints have led the teachers to restore the Friday quiz.",
+     "This year's pupils were stronger in mathematics when they entered the school."
+    ],
+    "answer": 0,
+    "explain": "월요일 퀴즈 점수는 낮아졌지만 오래전 내용까지 보는 기말시험은 좋아졌으므로 간격을 둔 퀴즈의 낮은 점수가 장기 기억 향상과 함께 갈 수 있다. 난도와 입학 성적은 비슷하다고 했다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "draw from",
+    "ko": "~에서 뽑다"
+   },
+   {
+    "en": "count toward",
+    "ko": "~에 반영되다"
+   },
+   {
+    "en": "glance back over",
+    "ko": "다시 훑어보다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-25",
+  "part": "R3",
+  "set": 0,
+  "passage": "Thank you for your enquiry about advertising in Harbour Life magazine. Our December issue, which carries the gift guide, is our most widely read of the year. All full-page positions in it were reserved by early September, mostly by firms that book it again each year. We can still offer a quarter page in December, or a full page in the January issue at a reduced rate, since demand falls sharply after the holidays. You mentioned that your shop sells swimming and sailing equipment and that most of your customers buy between May and August. With that in mind, you may wish to hear about our early summer issue before deciding.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "The December issue still has one full page available for a new client.",
+     "The January issue is read by more people than the December issue.",
+     "The shop has advertised in the magazine's gift guide in previous years.",
+     "The writer thinks a winter issue may not suit this advertiser's sales pattern."
+    ],
+    "answer": 3,
+    "explain": "고객이 5~8월에 산다는 점을 들어 초여름호를 권하므로 겨울호가 판매 시기에 맞지 않을 수 있다고 본다. 12월호 전면은 마감되었고, 1월호는 수요가 적다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "enquiry",
+    "ko": "문의"
+   },
+   {
+    "en": "issue",
+    "ko": "(잡지의) 호"
+   },
+   {
+    "en": "reduced rate",
+    "ko": "할인 요금"
+   }
+  ]
+ },
+ {
+  "id": "r3-b05-26",
+  "part": "R3",
+  "set": 0,
+  "passage": "The wheat on the north side of our farm has always yellowed earlier than the rest. My father blamed the wind off the ridge. This year I had the soil tested in a dozen places and put two rain gauges out. The north side received as much rain as the south. Its topsoil, however, was less than half as deep, with broken rock close beneath, and after a dry fortnight a spade showed it to be dust while the southern ground was still dark and cool. Nutrient levels were much the same in both. A windbreak had already been planted along the ridge eight years ago, and the pattern continued unchanged after the trees grew tall.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "Less rain falls on the north side because the ridge blocks the clouds.",
+     "The early yellowing is likely due to the northern soil's poor ability to hold water.",
+     "The trees along the ridge have made the problem considerably worse.",
+     "The northern field should be given more fertiliser to make up for missing nutrients."
+    ],
+    "answer": 1,
+    "explain": "강수량과 양분은 같고 바람막이 뒤에도 그대로인데, 북쪽은 표토가 얕아 빨리 마르므로 보수력이 원인으로 추론된다. 나무를 심은 뒤에도 양상은 변함없었으므로 악화시켰다고 할 수 없다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "ridge",
+    "ko": "능선"
+   },
+   {
+    "en": "topsoil",
+    "ko": "표토"
+   },
+   {
+    "en": "windbreak",
+    "ko": "바람막이 숲"
+   }
+  ]
+ },
+ {
+  "id": "r4-b05-01",
+  "part": "R4",
+  "set": 0,
+  "passage": "Where the Forest Grows Underwater\n\nAlong some cool, rocky coasts, giant brown algae rise from the seabed toward the light, forming what are known as kelp forests. Though they resemble trees, kelp have no true roots. A tangled base called a holdfast grips the rock, while the plant draws what it needs directly from the surrounding water. Gas-filled floats keep the upper fronds near the surface.\n\nThese forests shelter a crowd of fish, snails, and crabs, and they can also take the force out of incoming waves. Yet they can vanish with surprising speed. One cause is grazing by sea urchins. In a healthy forest, urchins mostly stay in cracks and feed on drifting scraps of weed. When drift food runs short or predators become scarce, they may move out in large numbers and chew through the holdfasts, leaving bare rock behind.\n\nRecovery is not automatic. Urchins can survive for a long time on very little, so a stripped area may remain barren for years, even after the conditions that started the damage have passed. Restoration teams have found that planting young kelp achieves little unless the grazers are dealt with first.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true about kelp according to the passage?",
+    "options": [
+     "Its holdfast draws nutrients out of the rock in the way that roots do.",
+     "It grows mainly on soft, sandy stretches of seabed.",
+     "It takes in what it needs from the water around it.",
+     "Its upper parts are held up by stiff, woody stems."
+    ],
+    "answer": 2,
+    "explain": "뿌리가 없고 필요한 것을 주변 물에서 직접 흡수한다고 했다. 부착기는 바위를 붙잡을 뿐이며 윗부분은 기체 주머니가 떠받친다.",
+    "tag": "세부"
+   },
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "Removing the cause that set off urchin grazing may not by itself bring a forest back.",
+     "Kelp forests are destroyed whenever any sea urchins are present.",
+     "Sea urchins die off soon after they have eaten all the kelp in an area.",
+     "Planting young kelp is the first step that restoration teams should take."
+    ],
+    "answer": 0,
+    "explain": "원인이 사라져도 성게가 버티며 황폐 상태가 몇 년 갈 수 있으므로 원인 제거만으로는 복원이 안 될 수 있다. 건강한 숲에도 성게는 있고, 어린 다시마를 심기 전에 성게부터 처리해야 한다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "holdfast",
+    "ko": "(해조류의) 부착기"
+   },
+   {
+    "en": "frond",
+    "ko": "(해조의) 잎"
+   },
+   {
+    "en": "barren",
+    "ko": "황폐한"
+   },
+   {
+    "en": "graze",
+    "ko": "뜯어 먹다"
+   }
+  ]
+ },
+ {
+  "id": "r4-b05-02",
+  "part": "R4",
+  "set": 0,
+  "passage": "To the Editor:\n\nYour report praised the council's plan to make parking free in the town centre on weekdays, on the grounds that it will bring shoppers back. I run a hardware shop on Mill Lane, so I have every reason to hope you are right. I fear you are not.\n\nAt present, most spaces cost a modest amount and are limited to two hours. They turn over steadily, and a customer collecting a heavy item can usually stop near the door. Under the proposal, both the charge and the time limit disappear. Who will arrive first? Not the shopper, who comes at eleven, but the office worker, who comes at half past eight and stays until six. I count at least a hundred and fifty people employed within a few minutes of the square, which has ninety spaces.\n\nI do not ask the council to raise charges or to abandon the idea of attracting visitors. Make the first half hour free, if it wishes, but keep the time limit and have someone enforce it. An empty space that a customer can find is worth more to us than a free one that was taken before we opened.\n\nOskar Lindgren",
+  "questions": [
+   {
+    "prompt": "What is the letter mainly arguing?",
+    "options": [
+     "Office workers should be banned from driving into the town centre.",
+     "The council should give up its attempts to bring more visitors to the town.",
+     "Free parking without a time limit could leave shoppers with fewer spaces to use.",
+     "Parking charges in the town centre should be raised in order to discourage people from driving."
+    ],
+    "answer": 2,
+    "explain": "시간 제한 없이 무료로 하면 직장인이 자리를 선점해 손님 자리가 없어진다는 주장이다. 글쓴이는 요금 인상이나 방문객 유치 포기를 요구하지 않는다고 밝혔다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "Which of the following would the writer most likely support?",
+    "options": [
+     "Removing the time limit while keeping the present charges",
+     "Thirty free minutes combined with a strictly applied time limit",
+     "Replacing the ninety spaces with a wider pavement",
+     "Free all-day parking reserved for people who work near the square"
+    ],
+    "answer": 1,
+    "explain": "처음 30분 무료는 괜찮으나 시간 제한을 유지하고 단속하라고 했다. 시간 제한 폐지는 반대하는 내용이다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "turn over",
+    "ko": "(자리가) 회전하다"
+   },
+   {
+    "en": "enforce",
+    "ko": "시행하다, 단속하다"
+   },
+   {
+    "en": "hardware shop",
+    "ko": "철물점"
+   },
+   {
+    "en": "on the grounds that",
+    "ko": "~라는 이유로"
+   }
+  ]
+ },
+ {
+  "id": "r4-b05-03",
+  "part": "R4",
+  "set": 0,
+  "passage": "The Sack That Became a Dress\n\nIn the early twentieth century, many American farm families bought flour and animal feed in large cotton sacks. Cloth was too useful to discard, and women had long turned empty sacks into dish towels, underwear, and children's clothing. The plain sacks, however, often bore printed brand names, which had to be soaked and scrubbed out, not always with success.\n\nManufacturers eventually noticed what was happening to their packaging. Some began to print their sacks in flowers, checks, and other cheerful patterns, and to use paper labels or inks that washed away. A practical container thus became a selling point. A customer choosing feed might now pay as much attention to the fabric as to what was inside, and several sacks in the same pattern were needed to make an adult's dress.\n\nThe practice was especially widespread during the hard years of the 1930s and continued into the Second World War and beyond. It declined as cheaper paper bags took over and as ready-made clothing became easier to afford. Surviving feed-sack dresses and quilts are now collected, valued less for their material than for what they reveal about making do.",
+  "questions": [
+   {
+    "prompt": "Why did some manufacturers begin printing patterns on their sacks?",
+    "options": [
+     "Farm families had stopped making clothes from plain sacks.",
+     "Patterned cloth was cheaper to produce than paper bags.",
+     "They saw that buyers were reusing the cloth and hoped to appeal to them.",
+     "They wanted their brand names to remain clearly visible on the finished clothes."
+    ],
+    "answer": 2,
+    "explain": "소비자가 자루 천을 재사용하는 것을 보고 무늬를 넣어 판매 요소로 삼았다. 상표는 오히려 씻겨 나가게 했다.",
+    "tag": "세부"
+   },
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "Sacks were first turned into clothing after patterned versions appeared.",
+     "A single patterned sack was enough to make a dress for an adult.",
+     "The practice came to an end as soon as the Second World War began.",
+     "The reuse of sacks became less common as people could more easily buy finished clothes."
+    ],
+    "answer": 3,
+    "explain": "종이 포대가 늘고 기성복을 사기 쉬워지며 줄었다. 무늬 이전부터 옷을 만들었고, 성인 원피스에는 여러 자루가 필요했으며, 전쟁 중과 이후에도 이어졌다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "discard",
+    "ko": "버리다"
+   },
+   {
+    "en": "make do",
+    "ko": "있는 것으로 때우다"
+   },
+   {
+    "en": "selling point",
+    "ko": "판매 강점"
+   }
+  ]
+ },
+ {
+  "id": "r4-b05-04",
+  "part": "R4",
+  "set": 0,
+  "passage": "Please Do Not Turn to Page Forty\n\nFor twelve years I taught chemistry by the book, beginning each topic with definitions and ending, if time allowed, with something that fizzed. Last autumn I reversed the order, almost by accident. A delivery of textbooks was late, so I handed each group three unlabelled white powders and asked them to find out which was which.\n\nThe lesson was untidy. Two groups tasted nothing but wanted to, which led to a sharp reminder about safety. One proposed a test that could not possibly work, and I had to bite my tongue while they discovered this. Yet when the books finally arrived, something had changed. Students read the section on reactions as though it were an answer to a question, which for once it was.\n\nI have not become a convert to leaving children to work everything out for themselves. My class did not reinvent chemistry, and some left that first session with mistaken ideas that I had to correct the following week. Explanation remains my job. What I have changed is its timing. A short struggle beforehand seems to give an explanation somewhere to land. Without one, even a clear account can slide off.",
+  "questions": [
+   {
+    "prompt": "What is the writer's main point?",
+    "options": [
+     "Letting students wrestle with a problem first can make later explanation more meaningful.",
+     "Students learn science best when teachers stop explaining and leave them to discover everything for themselves.",
+     "Practical work belongs at the end of a topic, after the definitions have been learned.",
+     "Textbooks should be removed from chemistry classes because they discourage curiosity."
+    ],
+    "answer": 0,
+    "explain": "먼저 문제와 씨름하게 하면 설명이 잘 받아들여진다는 것이 요지다. 모든 것을 스스로 알아내게 하자는 입장은 아니라고 했다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "Which of the following is true about the first lesson of the new kind?",
+    "options": [
+     "It took place after the students had read about reactions.",
+     "The writer immediately stopped a group from trying a useless test.",
+     "Some students came away with wrong ideas that were dealt with later.",
+     "The writer had planned it carefully during the previous summer."
+    ],
+    "answer": 2,
+    "explain": "일부 학생이 잘못된 생각을 가졌고 다음 주에 바로잡았다. 우연히 시작했고, 쓸모없는 실험은 참고 지켜봤으며, 교과서 도착 전이었다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "untidy",
+    "ko": "어수선한"
+   },
+   {
+    "en": "bite one's tongue",
+    "ko": "하고 싶은 말을 참다"
+   },
+   {
+    "en": "convert",
+    "ko": "전향자"
+   },
+   {
+    "en": "land",
+    "ko": "자리 잡다"
+   }
+  ]
+ },
+ {
+  "id": "r4-b05-05",
+  "part": "R4",
+  "set": 0,
+  "passage": "Harrow Street Farmers' Market: Change of Date for the Harvest Celebration\n\nDear stallholders and friends,\n\nThe Harvest Celebration, announced for Saturday, September 19, will now take place on Saturday, September 26. The water company has told us that it will be digging up the eastern half of Harrow Street from September 14 to 22, and we cannot fit forty stalls, a band, and the children's corner into what remains.\n\nStallholders who have already paid for a pitch are automatically booked for the new date and need do nothing. If you cannot come on the 26th, tell us by September 8 and your fee will be returned in full. After that day we can only carry it over to the spring fair. The band has confirmed that it can play on the later date. Unfortunately, the cider-pressing demonstration cannot, so we are looking for another activity and would welcome suggestions.\n\nPlease note that the ordinary weekly market will go ahead on September 19 as usual, squeezed into the western half of the street. Regular customers may find some stalls in unfamiliar places. Volunteers in green aprons will be on hand to point the way.\n\nThe Market Committee",
+  "questions": [
+   {
+    "prompt": "Why has the celebration been moved?",
+    "options": [
+     "Too few stallholders had paid for a place at the event.",
+     "The band was unable to play on September 19.",
+     "The weekly market needs the whole street on September 19.",
+     "Road work would leave too little room for the event on the original date."
+    ],
+    "answer": 3,
+    "explain": "수도 공사로 거리 동쪽 절반이 파여 남은 공간에 행사를 넣을 수 없기 때문이다. 주간 장터는 서쪽 절반에서 열린다.",
+    "tag": "세부"
+   },
+   {
+    "prompt": "Which of the following is correct according to the announcement?",
+    "options": [
+     "A stallholder who withdraws on September 5 can get all the money back.",
+     "Stallholders who have already paid must book their pitch again for September 26.",
+     "The cider-pressing demonstration will be held on the new date.",
+     "The weekly market on September 19 has been called off."
+    ],
+    "answer": 0,
+    "explain": "9월 8일까지 알리면 전액 환불이므로 5일 취소는 해당한다. 기존 예약은 자동 이월되고, 주간 장터는 열리며, 사과주 시연은 불가하다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "stallholder",
+    "ko": "노점 상인"
+   },
+   {
+    "en": "pitch",
+    "ko": "(장터의) 자리"
+   },
+   {
+    "en": "carry over",
+    "ko": "이월하다"
+   },
+   {
+    "en": "on hand",
+    "ko": "대기하고 있는"
+   }
+  ]
+ },
+ {
+  "id": "r4-b05-06",
+  "part": "R4",
+  "set": 0,
+  "passage": "Notice from the Management Office, Ashgrove Residences\n\nOver the winter we received twenty-three complaints about damp and mould, most from flats on the north side of Block B. A contractor has inspected the roof, the outer walls, and the pipes in seven of the affected homes. He found one leaking joint, which has been repaired, and no other fault in the building that would account for the problem.\n\nIn the other six flats, the moisture appears to come from indoors. Cooking, showering, and drying laundry all release water into the air. When windows stay shut to keep the heat in, that water settles on the coldest surfaces, typically the corners of outer walls and the space behind large furniture.\n\nWe therefore ask residents to run the bathroom fan for twenty minutes after a shower, to cover pans while cooking, and to open windows wide for a few minutes twice a day, which loses less heat than leaving one slightly open all day. Wardrobes should stand a hand's width away from outer walls.\n\nThis is not to say that the responsibility is entirely yours. Two of the fans we tested barely moved any air. If yours cannot hold a sheet of tissue against its cover, report it and we will replace it free of charge.",
+  "questions": [
+   {
+    "prompt": "What did the contractor's inspection show?",
+    "options": [
+     "Most of the homes checked had no building fault to explain the damp.",
+     "The outer walls on the north side were letting in rainwater.",
+     "The roof of Block B needs to be replaced before next winter.",
+     "Leaking pipes were the cause in all seven flats that were checked."
+    ],
+    "answer": 0,
+    "explain": "7가구 중 누수 이음새 1건 외에는 건물 결함이 없었다. 따라서 대부분은 건물 문제가 아니었다.",
+    "tag": "세부"
+   },
+   {
+    "prompt": "Which of the following are residents advised to do?",
+    "options": [
+     "Push wardrobes flat against outer walls to keep out the cold",
+     "Pay for a new fan if the old one fails the tissue test",
+     "Keep windows shut while drying laundry to save heat",
+     "Open the windows fully for short periods rather than slightly all day"
+    ],
+    "answer": 3,
+    "explain": "하루 두 번 몇 분간 활짝 열라고 했다. 옷장은 벽에서 띄우고, 고장 난 환풍기는 무료 교체다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "damp",
+    "ko": "습기"
+   },
+   {
+    "en": "mould",
+    "ko": "곰팡이"
+   },
+   {
+    "en": "account for",
+    "ko": "원인을 설명하다"
+   },
+   {
+    "en": "contractor",
+    "ko": "시공업자"
+   }
+  ]
+ },
+ {
+  "id": "r4-b05-07",
+  "part": "R4",
+  "set": 0,
+  "passage": "Six Days on the Northern Line\n\nI booked the slow train to Varsund expecting scenery, and for the first two days the scenery was a wall of spruce. Somewhere on the third morning I stopped waiting for the view to improve and began to notice the things inside it: a red cabin with washing out, a man on a logging track who did not look up, the changing height of the snow markers.\n\nThe carriage had its own slow development. On the first evening, the passengers sat with their backs half turned and their bags on the spare seats. By the fourth, a retired surveyor was explaining the gradient to a student, and I was minding a stranger's baby while she queued for tea. None of us exchanged addresses at the end.\n\nFriends ask whether I would recommend it, and I hesitate. There are faster ways to reach Varsund, and the town itself can be seen in an afternoon. The food was dull, the berth was short for anyone my height, and the window on my side did not open. I would go again tomorrow. But I would not send anyone who expects each hour to pay for itself, because most of mine did not, and that was rather the point.",
+  "questions": [
+   {
+    "prompt": "What happened among the passengers as the journey went on?",
+    "options": [
+     "Their early reserve gave way to easy, temporary companionship.",
+     "They formed friendships that they arranged to continue afterwards.",
+     "They grew more irritable because of the poor food and small berths.",
+     "They kept to themselves as they had on the first evening."
+    ],
+    "answer": 0,
+    "explain": "첫날은 등을 돌리고 앉았지만 넷째 날에는 서로 돕고 대화했고, 헤어질 때 주소는 교환하지 않았다.",
+    "tag": "세부"
+   },
+   {
+    "prompt": "What can be inferred about the writer?",
+    "options": [
+     "The writer made the trip mainly in order to explore the town of Varsund.",
+     "The writer regrets not having taken a faster route to Varsund.",
+     "The writer believes that the journey would please most travellers.",
+     "The writer values the trip partly for its unhurried, unproductive time."
+    ],
+    "answer": 3,
+    "explain": "대부분의 시간이 '값을 하지' 않았고 그것이 핵심이라며 다시 가겠다고 했으므로 느긋한 시간 자체를 가치 있게 여긴다. 누구에게나 권하지는 않는다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "spruce",
+    "ko": "가문비나무"
+   },
+   {
+    "en": "gradient",
+    "ko": "경사도"
+   },
+   {
+    "en": "berth",
+    "ko": "침대칸 자리"
+   },
+   {
+    "en": "reserve",
+    "ko": "서먹함, 신중함"
+   }
+  ]
+ },
+ {
+  "id": "r4-b05-08",
+  "part": "R4",
+  "set": 0,
+  "passage": "The Trouble with Knowing the Ending\n\nA small business closes after two years, and at once the explanations arrive. The rent was obviously too high; anyone could see that the neighbourhood was not ready for it. Had the same business flourished, the same observers might have praised its owner for spotting a neighbourhood about to change. Once we know how things turned out, the signs pointing that way seem to stand out, and the signs pointing elsewhere fade.\n\nPsychologists call this hindsight bias. In typical studies, people told the outcome of an unfamiliar event rate that outcome as having been more predictable than do people who were not told. Simply warning participants about the tendency does surprisingly little to remove it.\n\nThe bias matters because it affects how we judge others. A decision that was reasonable on the information available can look careless after a bad result, while a reckless one that happens to succeed passes for foresight. One modest defence is to write down, before the outcome is known, what we expect and why. Another is to ask how the story would be told had it ended differently. Neither restores our former ignorance, but both remind us that it existed.",
+  "questions": [
+   {
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     "Why people who take reckless risks are often successful",
+     "Why most small businesses fail within their first two years",
+     "How knowing an outcome distorts our sense of how foreseeable it was",
+     "How simple warnings can free people from common errors in judging past events"
+    ],
+    "answer": 2,
+    "explain": "결과를 알면 예측 가능했다고 느끼게 되는 사후 확신 편향을 다룬다. 사업 실패는 예시일 뿐이며 경고는 효과가 거의 없다고 했다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "Which of the following would best follow the advice in the passage?",
+    "options": [
+     "A teacher warns a class about the bias and assumes that the problem is solved.",
+     "A manager records her reasons for a choice before learning how it works out.",
+     "A coach reviews a lost match and lists the warning signs that are now clear.",
+     "An investor praises a risky purchase because it later made a large profit."
+    ],
+    "answer": 1,
+    "explain": "결과를 알기 전에 예상과 이유를 적어 두라는 조언에 맞는 것은 선택 전 근거를 기록하는 행동이다. 결과를 보고 징후를 찾거나 평가하는 것은 편향 그 자체다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "flourish",
+    "ko": "번창하다"
+   },
+   {
+    "en": "hindsight",
+    "ko": "뒤늦은 깨달음"
+   },
+   {
+    "en": "foresight",
+    "ko": "선견지명"
+   },
+   {
+    "en": "reckless",
+    "ko": "무모한"
+   }
+  ]
+ },
+ {
+  "id": "r4-b05-09",
+  "part": "R4",
+  "set": 0,
+  "passage": "A Picture Made by the Sun\n\nOne of the oldest ways of making a photographic image needs no camera at all. In 1842 the English scientist John Herschel described a process that produces pictures in a deep blue, now called the cyanotype. Paper is brushed with a solution of iron salts and left to dry in the dark. An object or a negative is laid on top, and the sheet is set out in sunlight. Where light strikes, a chemical change occurs; where it is blocked, the coating remains soluble and washes away in plain water, leaving white shapes on blue.\n\nIts appeal lay in its simplicity. The botanist Anna Atkins soon used it to record algae by placing specimens directly on the paper, and in 1843 began issuing what is often regarded as the first book illustrated with photographs. Long afterwards, engineers and architects relied on the same chemistry to copy their drawings, which is the origin of the word “blueprint.”\n\nCyanotypes are not indestructible. They can fade with long exposure to strong light, though they often recover some depth if stored in darkness, and alkaline materials can damage them.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true about the cyanotype process?",
+    "options": [
+     "A camera is required to project an image onto the paper.",
+     "The paper is coated and then placed in sunlight while still wet.",
+     "The exposed sheet must be fixed with a special acid bath.",
+     "The parts shielded from light turn out white after washing."
+    ],
+    "answer": 3,
+    "explain": "빛이 막힌 부분의 감광액은 물에 씻겨 흰 모양이 된다. 물로만 씻고 카메라는 필요 없으며 어두운 곳에서 말린 뒤 노광한다.",
+    "tag": "세부"
+   },
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "Washing a cyanotype in an alkaline soap would help preserve it.",
+     "Blueprints were made with a method unrelated to the cyanotype.",
+     "A faded cyanotype is not necessarily lost for good.",
+     "Anna Atkins invented the chemistry that Herschel later described."
+    ],
+    "answer": 2,
+    "explain": "강한 빛에 바래도 어두운 곳에 두면 색이 어느 정도 돌아온다고 했으므로 완전히 손상된 것은 아닐 수 있다. 알칼리는 손상시키고 청사진은 같은 화학을 썼다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "soluble",
+    "ko": "녹는"
+   },
+   {
+    "en": "specimen",
+    "ko": "표본"
+   },
+   {
+    "en": "alkaline",
+    "ko": "알칼리성의"
+   },
+   {
+    "en": "indestructible",
+    "ko": "파괴할 수 없는"
+   }
+  ]
+ },
+ {
+  "id": "r4-b05-10",
+  "part": "R4",
+  "set": 0,
+  "passage": "Seed Saving at the Thornby Allotments\n\nLast year our members voted to start a shared seed collection, and many of you have asked what you may contribute. Please read this before bringing in envelopes.\n\nBeans, peas, lettuces, and tomatoes are the easiest to begin with. Most kinds pollinate themselves, so seed from a healthy plant will usually grow into something very like its parent. Squashes and pumpkins are another matter. Insects carry pollen freely between different varieties of the same species, and the seed of a fine squash may produce next year a fruit that resembles neither parent and tastes of nothing much. Unless you have covered the flowers and pollinated them by hand, please keep these at home.\n\nDo not save seed from plants sold as F1 hybrids. They are perfectly good to grow and eat, but their offspring vary widely.\n\nSeed must be thoroughly dry before storage. A bean that dents under your thumbnail needs longer; one that is ready will resist. Label each envelope with the variety, the year, and your plot number. The collection will be kept in the clubhouse in sealed tins, and members may borrow from it from February. In return, we ask only that you bring some seed back in autumn.",
+  "questions": [
+   {
+    "prompt": "Why does the notice advise against bringing most home-grown squash seed?",
+    "options": [
+     "Squash plants pollinate themselves and therefore produce weak seed.",
+     "The plants grown from it may differ greatly from the one that produced it.",
+     "Squash seed cannot be dried well enough to be stored in tins.",
+     "The fruit of saved squash seed is likely to be poisonous to insects."
+    ],
+    "answer": 1,
+    "explain": "곤충이 품종 간 꽃가루를 옮겨 다음 세대가 부모와 다를 수 있기 때문이다. 자가수분은 콩이나 토마토의 특징이다.",
+    "tag": "세부"
+   },
+   {
+    "prompt": "Which of the following would be a suitable contribution?",
+    "options": [
+     "Seed from a tasty F1 hybrid tomato grown on the member's own plot",
+     "Freshly picked peas that still dent easily under a thumbnail",
+     "Pumpkin seed from flowers that bees were free to visit",
+     "Thoroughly dried seed from a self-pollinating bean that is not an F1 hybrid"
+    ],
+    "answer": 3,
+    "explain": "자가수분하고 F1이 아니며 충분히 말린 콩 씨앗이 조건에 맞는다. F1, 자유 수분 호박, 덜 마른 씨는 제외된다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "pollinate",
+    "ko": "수분하다"
+   },
+   {
+    "en": "variety",
+    "ko": "품종"
+   },
+   {
+    "en": "offspring",
+    "ko": "자손"
+   },
+   {
+    "en": "dent",
+    "ko": "눌려 자국이 나다"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-01",
+  "part": "R1",
+  "set": 0,
+  "passage": "At first sight, a seed that sprouts the moment it gets wet may seem to have an advantage, but in places with harsh winters this can be fatal. A warm, rainy week in autumn could tempt it to germinate, only for frost to kill the seedling soon afterward. Many plants in such climates therefore produce seeds that will not grow until they have experienced a long period of cold. The requirement acts as a kind of calendar, helping the seed to ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "tell a passing warm spell from the arrival of spring",
+     "grow its roots while the ground is still frozen solid",
+     "survive being eaten and carried away by hungry animals",
+     "absorb more water than the seeds of rival plants"
+    ],
+    "answer": 0,
+    "explain": "가을의 잠깐 따뜻한 날씨에 싹트면 서리에 죽으므로, 긴 추위를 겪어야만 발아하는 조건은 일시적 온기와 진짜 봄을 구별하게 해 준다. 얼어붙은 땅에서 뿌리를 내린다는 것은 발아를 미룬다는 내용과 맞지 않는다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "germinate",
+    "ko": "싹트다"
+   },
+   {
+    "en": "seedling",
+    "ko": "모종, 어린 식물"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-02",
+  "part": "R1",
+  "set": 0,
+  "passage": "Climbing plants make an unusual bargain. A tree spends many years and a great deal of energy building a thick trunk so that its leaves can reach the light. A vine, by contrast, leans on whatever is already standing and puts the material it saves into growing longer and faster. The arrangement works well in a crowded forest, where light is precious and supports are everywhere for the taking. In an open field with nothing to hold on to, however, the same habit leaves the vine ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "sprawling on the ground, where it is easily shaded",
+     "with a trunk even thicker than that of a tree",
+     "free to collect more light than it ever could before",
+     "towering above every other plant in the area"
+    ],
+    "answer": 0,
+    "explain": "덩굴은 스스로 서는 줄기에 투자하지 않으므로 기댈 것이 없으면 땅에 퍼져 그늘에 가리기 쉽다. 빛을 더 많이 모은다는 것은 높이 오를 수 없다는 상황과 반대다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "vine",
+    "ko": "덩굴 식물"
+   },
+   {
+    "en": "sprawl",
+    "ko": "제멋대로 뻗다"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-03",
+  "part": "R1",
+  "set": 0,
+  "passage": "To a visitor, the broken pottery that covers many ancient sites may look like worthless litter, hardly deserving a second glance. To an archaeologist, however, it is often the most useful thing there. Pots broke constantly, and the broken pieces were rarely worth carrying off, yet fired clay can last for thousands of years. Shapes and decoration also changed from one generation to the next. A handful of fragments can therefore do what a single splendid statue often cannot: ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "show exactly what the undamaged buildings once looked like",
+     "indicate roughly when ordinary people were living on a spot",
+     "reveal the personal name of each potter who worked there",
+     "prove that the inhabitants were wealthier than their neighbors"
+    ],
+    "answer": 1,
+    "explain": "토기 조각은 흔하고 오래 남으며 세대마다 모양과 장식이 바뀌므로 사람들이 그곳에 살던 대략의 시기를 알려 준다. 도공의 이름이나 건물의 정확한 모습은 지문의 근거로는 알 수 없다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "fragment",
+    "ko": "파편"
+   },
+   {
+    "en": "litter",
+    "ko": "쓰레기"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-04",
+  "part": "R1",
+  "set": 0,
+  "passage": "A stone arch looks as though it ought to fall. Its blocks span an opening with nothing beneath them, and in some old bridges that still carry traffic there is little or no mortar between the joints. The secret of their strength lies in the curve. The weight above pushes each wedge-shaped block against its neighbors and passes the load outward and down into the supports. Oddly, then, the very force that threatens to bring the structure down is precisely what ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "presses its parts firmly together",
+     "allows the supports at each end to be removed",
+     "makes the use of heavy stone unnecessary",
+     "gradually pushes the blocks apart"
+    ],
+    "answer": 0,
+    "explain": "위의 무게가 쐐기 모양 돌들을 서로 밀착시키고 하중을 받침대로 보내므로, 무너뜨릴 것 같은 힘이 오히려 부재를 단단히 붙든다. 받침대를 없앨 수 있다는 말은 하중이 받침대로 전달된다는 설명과 어긋난다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "arch",
+    "ko": "아치"
+   },
+   {
+    "en": "mortar",
+    "ko": "모르타르"
+   },
+   {
+    "en": "load",
+    "ko": "하중"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-05",
+  "part": "R1",
+  "set": 0,
+  "passage": "Jokes are among the hardest things to carry from one language into another. A simple pun, for instance, depends on two words that happen to sound alike, and such accidents seldom occur in the same place twice. A careful translator who simply reproduces each word faithfully may hand readers a sentence that is accurate and completely flat. Many experienced translators therefore give up the original wordplay and invent a new one nearby. What they are trying to preserve is ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "the reader's awareness that the book was translated",
+     "the sound of the foreign words as they are pronounced",
+     "the effect on the reader rather than the exact words",
+     "the number of words used in each original sentence"
+    ],
+    "answer": 2,
+    "explain": "그대로 옮기면 정확하지만 재미가 없으므로 원래 말장난을 버리고 새것을 만든다. 따라서 지키려는 것은 단어 자체가 아니라 독자가 받는 효과다. 단어 수나 발음은 지문에서 포기하는 쪽에 속한다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "pun",
+    "ko": "말장난"
+   },
+   {
+    "en": "faithfully",
+    "ko": "충실하게"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-06",
+  "part": "R1",
+  "set": 0,
+  "passage": "Interpreting at a conference is far more tiring than it looks from the audience. For minutes on end, the interpreter must listen to one sentence while still delivering the previous one in another language, and there is no chance to pause or look anything up. Even for a skilled professional, attention tends to slip after a fairly short stretch of such work, and mistakes begin to creep in. ____, interpreters at long meetings usually work in pairs and take turns, often changing over every half hour or so.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "For instance",
+     "For this reason",
+     "Nevertheless",
+     "In contrast"
+    ],
+    "answer": 1,
+    "explain": "집중력이 금방 떨어져 실수가 늘어난다는 원인 뒤에 둘이 번갈아 일한다는 결과가 오므로 For this reason이 맞다. Nevertheless는 앞 내용과 반대되는 행동이 이어질 때 쓴다.",
+    "tag": "연결어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "interpreter",
+    "ko": "통역사"
+   },
+   {
+    "en": "creep in",
+    "ko": "슬며시 생기다"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-07",
+  "part": "R1",
+  "set": 0,
+  "passage": "Some employees are not actually working in the evening, yet they are not quite free either. A technician who must answer the phone within ten minutes and reach the site within half an hour cannot drive into the mountains, share a bottle of wine, or even settle into a long film without worry. Even on nights when no call comes, the duty shapes what that person can do. Any fair discussion of on-call pay should therefore recognize that waiting ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "is more exhausting than any kind of active work",
+     "can be enjoyed in the same way as an ordinary holiday",
+     "costs an employer nothing when the phone is silent",
+     "places real limits on a worker's own time"
+    ],
+    "answer": 3,
+    "explain": "전화가 오지 않아도 대기 의무가 할 수 있는 일을 제한하므로 대기는 근로자 개인 시간에 실질적인 제약을 준다. 모든 실제 업무보다 더 지친다는 것은 지문이 비교하지 않은 과장이다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "on-call",
+    "ko": "대기 근무의"
+   },
+   {
+    "en": "duty",
+    "ko": "의무"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-08",
+  "part": "R1",
+  "set": 0,
+  "passage": "Many firms treat a new employee's first week as a matter of paperwork: forms to sign, passwords to collect, and a pile of manuals to read alone. By Friday, the newcomer has learned the official rules but meets hardly anyone who can explain how things are really done around the office. Some workplaces take a different approach. ____, they assign each arrival an experienced colleague who shares lunch, answers small questions, and points out the customs that no manual mentions.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "Likewise",
+     "As a result",
+     "Otherwise",
+     "Instead"
+    ],
+    "answer": 3,
+    "explain": "서류 처리 위주의 방식과 대비되는 다른 접근을 소개하므로 Instead가 맞다. Likewise는 앞과 비슷한 사례를 덧붙일 때 쓴다.",
+    "tag": "연결어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "newcomer",
+    "ko": "신입"
+   },
+   {
+    "en": "assign",
+    "ko": "배정하다"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-09",
+  "part": "R1",
+  "set": 0,
+  "passage": "A rover exploring the surface of Mars cannot be driven like a remote-controlled toy car. Radio signals take several minutes or more to travel between the two planets, so by the time a driver sitting in a control room on Earth saw a cliff edge on the screen, the vehicle might already have gone over it. Engineers therefore send instructions in batches and give the machine software that can spot obstacles by itself. In effect, distance forces them to ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "keep the vehicle permanently at its landing site",
+     "let the rover make some decisions on its own",
+     "steer every turn of the wheels as it happens",
+     "send stronger signals that arrive without any delay"
+    ],
+    "answer": 1,
+    "explain": "신호 지연 때문에 실시간 조종이 불가능해 장애물을 스스로 찾는 소프트웨어를 넣으므로, 로버가 일부 판단을 직접 하게 해야 한다. 신호를 세게 보내도 지연은 없어지지 않는다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "rover",
+    "ko": "탐사 차량"
+   },
+   {
+    "en": "obstacle",
+    "ko": "장애물"
+   },
+   {
+    "en": "in batches",
+    "ko": "묶음으로"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-10",
+  "part": "R1",
+  "set": 0,
+  "passage": "Space around Earth is large, but its most useful orbits are becoming cluttered. Dead satellites, spent rocket stages, and countless fragments circle the planet at enormous speed, so that even a piece no bigger than a coin can badly damage a working spacecraft. Each collision creates still more pieces that may cause further collisions. For this reason, many experts argue that simply launching with more care is not enough. Some of the large objects already up there will have to be ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "left alone until they stop moving by themselves",
+     "brought down before they break apart",
+     "joined by further satellites in the same paths",
+     "repainted so that they are easier to admire"
+    ],
+    "answer": 1,
+    "explain": "충돌이 파편을 늘리므로 발사를 조심하는 것으로는 부족하고, 이미 궤도에 있는 큰 물체를 부서지기 전에 끌어내려야 한다. 스스로 멈출 때까지 둔다는 말은 조치가 필요하다는 주장과 반대다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "orbit",
+    "ko": "궤도"
+   },
+   {
+    "en": "cluttered",
+    "ko": "어수선하게 들어찬"
+   },
+   {
+    "en": "collision",
+    "ko": "충돌"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-11",
+  "part": "R1",
+  "set": 0,
+  "passage": "Recipes often say to let a roast rest before carving it, and impatient cooks are tempted to skip the step. The reason for waiting is simple. Straight from the oven, the outer layers are much hotter than the center, and the juices are thin and run out freely when the meat is cut. During a short wait on the board, the heat evens out and the liquid thickens slightly as it cools. The pause, though it may look like doing nothing, is really ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "a sign that the oven was too cold",
+     "a way of making the meat hotter than before",
+     "an excuse for serving the dish half raw",
+     "the final stage of the cooking"
+    ],
+    "answer": 3,
+    "explain": "쉬는 동안 열이 고르게 퍼지고 육즙이 걸쭉해지므로 아무것도 안 하는 것 같아도 조리의 마지막 단계다. 고기 전체가 전보다 뜨거워진다는 설명은 없다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "carve",
+    "ko": "(고기를) 썰다"
+   },
+   {
+    "en": "roast",
+    "ko": "구운 고기"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-12",
+  "part": "R1",
+  "set": 0,
+  "passage": "Water boils at a lower temperature high in the mountains, because the air there generally presses down less heavily on its surface. A visitor preparing supper there may be pleased to see the pot bubbling sooner than usual, but the pasta or beans inside will not be ready any faster for all that activity. It is the heat of the water, not the liveliness of the bubbles, that cooks food. At high altitudes, therefore, a vigorous boil can be ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "the result of air pressing harder on the pot",
+     "a misleading guide to how quickly dinner will be ready",
+     "a reliable reason to shorten the time on the stove",
+     "proof that the water is hotter than it is at sea level"
+    ],
+    "answer": 1,
+    "explain": "고지에서는 낮은 온도에서 끓으므로 거품이 활발해도 음식이 빨리 익지 않는다. 따라서 세게 끓는 모습은 완성 속도를 가늠하는 데 오해를 준다. 조리 시간을 줄일 근거가 된다는 것은 반대다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "altitude",
+    "ko": "고도"
+   },
+   {
+    "en": "vigorous",
+    "ko": "왕성한"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-13",
+  "part": "R1",
+  "set": 0,
+  "passage": "To all staff: the shared drive will be reorganized over the weekend of November 7. Over those two days, thousands of files will be moved into new folders arranged by department, and any old shortcuts saved on your computer will stop working. Nothing at all will be deleted. Still, anyone who has a report or presentation due on the following Monday should not count on finding it quickly that morning. If you have such work, we strongly suggest that you ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "create new shortcuts to the old folders this week",
+     "delete your older files before the move takes place",
+     "save a copy of urgent documents to your laptop on Friday",
+     "postpone all of your deadlines until the spring"
+    ],
+    "answer": 2,
+    "explain": "주말 이전 작업 뒤 월요일 아침에는 파일을 빨리 못 찾을 수 있고 기존 바로가기가 끊기므로, 금요일에 급한 문서를 노트북에 복사해 두라는 제안이 맞다. 옛 폴더로 바로가기를 새로 만들어도 이동 후에는 쓸모가 없다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "reorganize",
+    "ko": "재편하다"
+   },
+   {
+    "en": "shortcut",
+    "ko": "바로가기"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-14",
+  "part": "R1",
+  "set": 0,
+  "passage": "Please be informed that the building's north entrance will be closed for two weeks from next Monday while its old doors are replaced. During this period, staff may use either the main lobby or the entrance beside the loading area. ____, the loading area will be available only until 9 a.m., after which delivery trucks need the space. Anyone who arrives later than that should therefore come in through the lobby and have an identity card ready to show at the desk.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "Therefore",
+     "For example",
+     "However",
+     "In other words"
+    ],
+    "answer": 2,
+    "explain": "하역장 옆 출입구를 쓸 수 있다고 한 뒤 9시까지만 가능하다는 제한을 덧붙이므로 However가 맞다. Therefore는 앞 문장의 결과가 이어질 때 쓰는데 시간 제한은 결과가 아니다.",
+    "tag": "연결어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "loading area",
+    "ko": "하역 구역"
+   },
+   {
+    "en": "identity card",
+    "ko": "신분증"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-15",
+  "part": "R1",
+  "set": 0,
+  "passage": "Thank you for enrolling in our evening photography course. If you decide to withdraw at least seven days before the first class, your fee will be returned in full to the account from which it was paid. Within those seven days, we keep a quarter of it, since a place held for you is often very hard to fill at short notice. After the second class, no money is returned. If we cancel the course ourselves, however, you will receive ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "nothing once the first week has passed",
+     "three quarters of the original amount",
+     "every part of the fee you paid",
+     "a refund only if you applied seven days early"
+    ],
+    "answer": 2,
+    "explain": "4분의 1 공제와 환불 불가는 수강생이 취소할 때의 조건이고, however로 주최 측 취소를 대비시키므로 전액을 돌려받는다. 4분의 3은 수강생이 7일 이내에 취소하는 경우다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "enroll",
+    "ko": "등록하다"
+   },
+   {
+    "en": "withdraw",
+    "ko": "철회하다"
+   },
+   {
+    "en": "at short notice",
+    "ko": "촉박하게"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-16",
+  "part": "R1",
+  "set": 0,
+  "passage": "The most memorable moment in last night's dance performance was the one in which nothing moved. After twenty minutes of leaping and spinning to loud drums, the six performers stopped where they were, and the music cut out without any warning. For nearly a full minute we could only watch their chests rise and fall. I had admired their energy until then, but only in that silence did I grasp how much effort it had cost. The stillness worked because it ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "gave the audience a chance to leave their seats",
+     "showed that the dancers had forgotten their steps",
+     "made visible what the constant motion had hidden",
+     "allowed the drummers to play louder than before"
+    ],
+    "answer": 2,
+    "explain": "정지와 침묵 속에서야 그동안의 노력이 얼마나 컸는지 알았으므로, 계속된 움직임이 가리던 것을 드러낸 것이다. 음악이 끊겼으므로 북을 더 크게 친다는 것은 틀리다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "leap",
+    "ko": "뛰어오르다"
+   },
+   {
+    "en": "grasp",
+    "ko": "깨닫다"
+   },
+   {
+    "en": "stillness",
+    "ko": "정적"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-17",
+  "part": "R1",
+  "set": 0,
+  "passage": "The new stage version of the novel keeps nearly every episode of the book, and that is precisely its trouble. A person reading at home can pause over a long journey or a minor cousin and return to the main story later. An audience sitting in a theater has no such freedom. By the third hour, characters were arriving merely to announce what had happened to them elsewhere. A bolder adapter would have understood that being loyal to a novel sometimes means ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "cutting much of what is in it",
+     "asking the audience to read it beforehand",
+     "performing every page of it in exact order",
+     "adding several episodes of one's own to it"
+    ],
+    "answer": 0,
+    "explain": "거의 모든 일화를 남긴 것이 문제라고 했으므로, 원작에 충실하려면 때로 많은 부분을 덜어 내야 한다는 결론이 맞다. 모든 쪽을 순서대로 공연하는 것은 비판받은 방식이다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "adapter",
+    "ko": "각색자"
+   },
+   {
+    "en": "episode",
+    "ko": "일화"
+   },
+   {
+    "en": "loyal",
+    "ko": "충실한"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-18",
+  "part": "R1",
+  "set": 0,
+  "passage": "Philosophers are fond of inventing situations that could never happen: a machine that copies a person exactly, or a life lived entirely in a dream. People new to the subject sometimes object that such cases are too silly to teach us anything about real life. Yet a scientist in a laboratory also creates artificial conditions, removing everything that might otherwise confuse the result. A strange imaginary case serves a similar purpose. Its unreality is useful because it lets us ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "settle questions that only laboratory instruments can answer",
+     "avoid having to give reasons for the opinions that we hold",
+     "examine one idea apart from the things usually mixed with it",
+     "predict which inventions engineers will build in the future"
+    ],
+    "answer": 2,
+    "explain": "실험실에서 혼란 요인을 없애는 것에 비유하므로, 사고 실험은 한 가지 생각을 평소 섞여 있는 요소와 떼어 살피게 해 준다. 미래 발명 예측이나 이유 생략은 지문과 무관하다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "object",
+    "ko": "반대하다"
+   },
+   {
+    "en": "artificial",
+    "ko": "인위적인"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-19",
+  "part": "R1",
+  "set": 0,
+  "passage": "Suppose a friend argues that a custom must be right because people in her town have always followed it. When we hear this, it is tempting either to agree at once or to mock the custom. A philosophy student would be trained to do something else and ask what exactly links the first claim to the second. Many practices lasted for centuries and are now regarded as cruel. ____, the age of a habit cannot by itself show that the habit is good.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "Even so",
+     "Meanwhile",
+     "On the contrary",
+     "Thus"
+    ],
+    "answer": 3,
+    "explain": "오래된 관행이 지금은 잔인하다고 여겨진 사례들을 근거로 결론을 내리므로, 결론을 이끄는 Thus가 맞다. Even so는 앞 내용에도 불구하고라는 뜻이라 근거와 결론 관계에 맞지 않는다.",
+    "tag": "연결어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "custom",
+    "ko": "관습"
+   },
+   {
+    "en": "mock",
+    "ko": "조롱하다"
+   }
+  ]
+ },
+ {
+  "id": "r1-b04-20",
+  "part": "R1",
+  "set": 0,
+  "passage": "When a town adds a gentle ramp beside the steps of a public building, the change is usually made with the needs of wheelchair users in mind. Once it is there, however, many others quickly find it useful as well. Parents with young children push strollers up it, delivery workers roll their carts along it, and an older man with a sore knee chooses it without a second thought. Examples like this suggest that design intended for particular needs can ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "discourage others from entering the building",
+     "end up serving a much wider public",
+     "become useless to the people it was meant for",
+     "make ordinary stairs dangerous to climb"
+    ],
+    "answer": 1,
+    "explain": "휠체어 사용자를 위한 경사로를 부모, 배달원, 노인도 편히 쓰므로 특정 필요를 위한 설계가 훨씬 넓은 사람에게 도움이 된다. 원래 대상에게 쓸모없어진다는 내용은 없다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "ramp",
+    "ko": "경사로"
+   },
+   {
+    "en": "stroller",
+    "ko": "유모차"
+   }
+  ]
+ },
+ {
+  "id": "r2-b04-01",
+  "part": "R2",
+  "set": 0,
+  "passage": "The spines of a cactus are thought to be leaves that have changed greatly over a long span of evolution.",
+  "questions": [
+   {
+    "prompt": "Identify the sentence that does not belong.",
+    "options": [
+     "Being narrow and hard, they lose far less water than broad, flat leaves would.",
+     "They also discourage many animals from biting into the moist stem.",
+     "Cactus gardens have become a popular feature of hotel entrances in many cities.",
+     "With the leaves reduced in this way, the green stem has taken over the work of making food."
+    ],
+    "answer": 2,
+    "explain": "선인장 가시가 잎에서 변한 구조로서 하는 역할을 설명하는 흐름이다. 호텔 입구의 선인장 정원이 인기라는 문장은 가시의 기능과 무관하다.",
+    "tag": "흐름"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "spine",
+    "ko": "가시"
+   },
+   {
+    "en": "moist",
+    "ko": "촉촉한"
+   }
+  ]
+ },
+ {
+  "id": "r2-b04-02",
+  "part": "R2",
+  "set": 0,
+  "passage": "Oil and vinegar do not stay mixed for long when they are simply shaken together.",
+  "questions": [
+   {
+    "prompt": "Identify the sentence that does not belong.",
+    "options": [
+     "The oil soon gathers into larger drops and rises to the top.",
+     "Egg yolk helps prevent this because it contains substances that coat tiny droplets of oil.",
+     "With that coating in place, the droplets cannot easily join up again, which is why mayonnaise stays thick and smooth.",
+     "Olive trees can go on bearing fruit for hundreds of years when they are well tended."
+    ],
+    "answer": 3,
+    "explain": "기름과 식초가 분리되는 이유와 노른자가 이를 막는 원리를 설명한다. 올리브나무의 수명은 유화와 관련이 없다.",
+    "tag": "흐름"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "droplet",
+    "ko": "작은 방울"
+   },
+   {
+    "en": "yolk",
+    "ko": "노른자"
+   }
+  ]
+ },
+ {
+  "id": "r2-b04-03",
+  "part": "R2",
+  "set": 0,
+  "passage": "A spacecraft with a solar sail is pushed along by sunlight itself.",
+  "questions": [
+   {
+    "prompt": "Identify the sentence that does not belong.",
+    "options": [
+     "Solar panels on the roofs of houses have become much cheaper than they once were.",
+     "The push is extremely weak, so the sail must be very large and very light.",
+     "Unlike a rocket engine, however, it never runs out of fuel.",
+     "Over months of steady pressure, the small force can add up to a considerable speed."
+    ],
+    "answer": 0,
+    "explain": "태양 돛이 햇빛의 압력으로 추진되는 원리와 특징을 설명한다. 주택용 태양광 패널 가격은 돛 추진과 무관하다.",
+    "tag": "흐름"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "sail",
+    "ko": "돛"
+   },
+   {
+    "en": "considerable",
+    "ko": "상당한"
+   }
+  ]
+ },
+ {
+  "id": "r2-b04-04",
+  "part": "R2",
+  "set": 0,
+  "passage": "An old puzzle asks whether a ship remains the same ship after all its planks have been replaced one by one.",
+  "questions": [
+   {
+    "prompt": "Identify the sentence that does not belong.",
+    "options": [
+     "Those who say it does point out that there was never a single moment at which one vessel ended and another began.",
+     "Modern shipyards usually build large hulls out of steel sections that are welded together.",
+     "Those who say it does not reply that none of the original material is left.",
+     "The disagreement shows that the word “same” can rest on more than one standard."
+    ],
+    "answer": 1,
+    "explain": "모든 널빤지를 바꾼 배가 같은 배인지에 대한 양측 입장과 함의를 다룬다. 현대 조선소의 강철 선체 용접은 동일성 문제와 무관하다.",
+    "tag": "흐름"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "plank",
+    "ko": "널빤지"
+   },
+   {
+    "en": "vessel",
+    "ko": "선박"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-01",
+  "part": "R3",
+  "set": 0,
+  "passage": "A field of young sunflowers offers a curious sight. In the morning the buds and leaves at the top face east, and over the day they swing westward with the sun. During the night they turn back, ready for dawn. The movement comes from the stem growing faster on one side and then on the other, following an internal daily rhythm as well as the light. It stops as the plant matures. A fully opened flower usually stays facing east, where the early sun warms it. Warm blooms attract more visiting insects. What looks like simple devotion to the sun is thus a changing strategy that serves first growth and later reproduction.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Mature sunflowers lose the ability to benefit from sunlight.",
+     "Insects are the cause of the nightly movement of sunflower stems.",
+     "Sunflowers follow the sun in the same way from the bud stage until they set seed.",
+     "Sunflowers' relation to the sun changes to suit their needs at each stage."
+    ],
+    "answer": 3,
+    "explain": "어린 해바라기는 해를 따라 움직이며 자라고, 다 핀 꽃은 동쪽을 향해 곤충을 끄는 식으로 단계에 따라 전략이 바뀐다는 글이다. 다 핀 꽃도 아침 햇볕의 온기를 이용하므로 햇빛의 이득을 잃는다는 것은 틀리다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "bud",
+    "ko": "꽃봉오리"
+   },
+   {
+    "en": "mature",
+    "ko": "다 자라다"
+   },
+   {
+    "en": "reproduction",
+    "ko": "번식"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-02",
+  "part": "R3",
+  "set": 0,
+  "passage": "The Venus flytrap and its relatives are sometimes pictured as monsters that live on meat. In fact, like other green plants, they make their sugars from sunlight, water, and carbon dioxide. What their prey supplies is mainly nitrogen and other nutrients that are scarce in the wet, acidic ground where many of them grow. Catching insects is costly, since the plant must build traps that are often less efficient at gathering light than ordinary leaves. In rich soil, a plant with no such equipment would usually outgrow them. Gardeners who add strong fertilizer to the pot, hoping to help, frequently harm or even kill these plants.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "Their habit of catching prey costs them almost nothing.",
+     "Their traps tend to gather light less well than leaves do.",
+     "Insects are their main source of the sugars they need.",
+     "They grow fastest when planted in heavily fertilized soil."
+    ],
+    "answer": 1,
+    "explain": "덫이 보통 잎보다 빛을 모으는 효율이 낮은 경우가 많다고 했다. 당은 광합성으로 만들고 곤충에게서는 질소 같은 양분을 얻는다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "prey",
+    "ko": "먹이"
+   },
+   {
+    "en": "acidic",
+    "ko": "산성의"
+   },
+   {
+    "en": "fertilizer",
+    "ko": "비료"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-04",
+  "part": "R3",
+  "set": 0,
+  "passage": "A sunken merchant ship can tell archaeologists things that a ruined town cannot. A town is lived in, repaired, robbed, and rebuilt, so objects from different centuries become jumbled together. A ship that goes down takes with it what was aboard on one particular day. In deep or muddy water where there is little oxygen, even wood, rope, and food remains may survive. Recovery, however, is only half the task. Timber that has soaked for centuries can shrink and crack badly if it is simply left to dry in the air. Conservators often spend years treating large wooden pieces before these can be safely displayed.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "Objects in a sunken ship usually date from many different centuries of use.",
+     "Wood from the sea can be harmed if it is dried untreated.",
+     "Organic remains survive best in shallow water that is rich in oxygen.",
+     "Large wooden finds are normally ready for display within a few days."
+    ],
+    "answer": 1,
+    "explain": "오래 물에 잠긴 목재는 그냥 공기 중에 말리면 수축하고 갈라진다고 했다. 유기물은 산소가 적은 곳에서 남고, 처리에는 수년이 걸린다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "jumble",
+    "ko": "뒤섞다"
+   },
+   {
+    "en": "conservator",
+    "ko": "보존 처리 전문가"
+   },
+   {
+    "en": "shrink",
+    "ko": "수축하다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-05",
+  "part": "R3",
+  "set": 0,
+  "passage": "How long does it take to fell a tree with a stone axe? Reading about old tools will not say. Some researchers therefore make copies of them and put them to work. They cut timber, fire pots in open pits, or build a small house and then watch how it decays over the years. Such trials cannot prove that people in the past did things in the same way, since there may be several methods that give a similar result. What they can do is rule out ideas that simply do not work and suggest what traces a certain activity would leave behind for excavators to recognize.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Trying out ancient techniques usefully tests ideas, though it cannot settle them.",
+     "Copies of stone tools show exactly how every ancient task was performed.",
+     "Ancient builders were more skillful than researchers who imitate them today.",
+     "Excavation has become unnecessary now that old tools can be copied."
+    ],
+    "answer": 0,
+    "explain": "복제 도구 실험은 과거 방식을 증명하지는 못하지만 통하지 않는 가설을 배제하고 남을 흔적을 알려 준다. 모든 작업 방식을 정확히 보여 준다는 것은 지문이 부정한다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "fell",
+    "ko": "(나무를) 베어 넘기다"
+   },
+   {
+    "en": "decay",
+    "ko": "썩다, 쇠퇴하다"
+   },
+   {
+    "en": "rule out",
+    "ko": "배제하다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-06",
+  "part": "R3",
+  "set": 0,
+  "passage": "At an ancient settlement far from any coast, excavators expected to find the bones of sheep, goats, and river fish, and they did. In one large house, however, they also collected bones of a fish that lives only in salt water. There were no head bones among them, only sections of backbone. No other dwelling at the site produced anything similar. The nearest shore was many days' walk away, too far for fresh fish to make the journey in edible condition. The team is now examining storage jars from the same house for traces of salt, hoping to learn how the food might have been prepared before it traveled.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "Every household at the settlement ate sea fish as an ordinary daily food.",
+     "The inhabitants kept live sea fish in the jars until mealtime.",
+     "The fish was caught in the river that flowed past the settlement.",
+     "The sea fish was probably preserved and brought in from elsewhere."
+    ],
+    "answer": 3,
+    "explain": "바닷물에만 사는 생선의 뼈가 해안에서 먼 곳에서 머리뼈 없이 나왔고 신선한 상태로는 올 수 없으므로, 손질·보존한 것을 들여왔다고 볼 수 있다. 한 집에서만 나와 모든 가구가 먹었다고 볼 수 없다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "dwelling",
+    "ko": "주거지"
+   },
+   {
+    "en": "edible",
+    "ko": "먹을 수 있는"
+   },
+   {
+    "en": "backbone",
+    "ko": "등뼈"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-07",
+  "part": "R3",
+  "set": 0,
+  "passage": "Very tall towers sway in strong winds. The movement is rarely a danger to the structure, but people on the upper floors can feel it, and some become unwell. One remedy is to hang or mount a heavy block near the top of the building and connect it to devices that absorb energy. When the tower leans one way, the block lags behind and pulls in the opposite direction, reducing the swing. The idea is not to stop the building from moving altogether, which would require an enormously stiff and costly frame, but to make the motion small and slow enough that occupants barely notice it.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "The block works by moving together with the tower at exactly the same time.",
+     "The heavy block counters the sway instead of eliminating all movement.",
+     "A stiffer frame would be the cheapest way to keep a tower perfectly still.",
+     "Swaying in wind usually puts tall towers at risk of collapse."
+    ],
+    "answer": 1,
+    "explain": "블록은 건물과 반대 방향으로 당겨 흔들림을 줄이며, 완전히 멈추는 것이 목적이 아니다. 흔들림은 구조에 위험한 경우가 드물고 뻣뻣한 골조는 비싸다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "sway",
+    "ko": "흔들리다"
+   },
+   {
+    "en": "lag behind",
+    "ko": "뒤처지다"
+   },
+   {
+    "en": "occupant",
+    "ko": "거주자, 사용자"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-08",
+  "part": "R3",
+  "set": 0,
+  "passage": "A building is often designed around the precise wishes of its first users. Offices are cut to fit a particular team, and pipes and cables are buried inside concrete where no one can reach them. Yet structures frequently outlast the organizations that ordered them. A school may become a clinic, and a warehouse may become apartments. Buildings with generous ceiling heights, regular columns, and services that can be reached without breaking walls tend to survive such changes. Those tailored too tightly are more likely to be torn down. Architects cannot know what the future will need, but they can avoid making it needlessly hard to find out.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Warehouses are the only buildings that can be turned into homes.",
+     "Designs that leave room for new uses help buildings last.",
+     "Architects should predict the exact future use of every room.",
+     "First users should have no say in how a building is planned."
+    ],
+    "answer": 1,
+    "explain": "첫 사용자에게 딱 맞춘 건물은 철거되기 쉽고, 여유 있게 설계한 건물은 용도가 바뀌어도 살아남는다는 것이 요지다. 미래 용도는 알 수 없다고 했으므로 정확히 예측하라는 말은 틀리다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "outlast",
+    "ko": "~보다 오래가다"
+   },
+   {
+    "en": "tailor",
+    "ko": "맞추다"
+   },
+   {
+    "en": "needlessly",
+    "ko": "불필요하게"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-09",
+  "part": "R3",
+  "set": 0,
+  "passage": "The new town hall was praised at its opening for its glass walls, which were meant to show that local government had nothing to hide. Two summers later, a visitor will find the blinds down on the south side from morning to evening. Sheets of paper have been taped over parts of the meeting rooms, and portable fans stand beside many desks. Staff are too polite to complain to reporters. One of them merely remarked that she now knew precisely where the sun would be at three o'clock. The architect's drawings, still displayed in the lobby, show people working happily in a soft, even light.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "The staff are delighted that members of the public can watch them at work.",
+     "Reporters have been banned from entering the town hall since it opened.",
+     "The blinds are kept down mainly to hide illegal decisions from voters.",
+     "The building has proved far less comfortable to work in than was intended."
+    ],
+    "answer": 3,
+    "explain": "블라인드를 종일 내리고 종이를 붙이고 선풍기를 놓은 것, 해의 위치를 정확히 알게 됐다는 말에서 눈부심과 더위로 불편함을 추론할 수 있다. 불법 결정을 숨긴다는 근거는 없다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "blind",
+    "ko": "블라인드"
+   },
+   {
+    "en": "remark",
+    "ko": "한마디 하다"
+   },
+   {
+    "en": "portable",
+    "ko": "휴대용의"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-10",
+  "part": "R3",
+  "set": 0,
+  "passage": "Readers often praise a translation by saying that it does not read like one. The compliment is understandable, since clumsy sentences pull us out of a story. But smoothness can be purchased at a price. A translator may replace an unfamiliar dish with a local one, turn a formal way of addressing a grandmother into a casual one, or trim a long, winding sentence into three neat ones. Each change is small, yet together they can make a distant world look just like our own. A little strangeness is sometimes not a failure of skill. It may be the reason for reading a foreign book at all.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Foreign novels are best read by people who cook foreign dishes.",
+     "Clumsy wording is the surest sign that a translation is accurate.",
+     "Good translators should keep each sentence exactly as long as in the original.",
+     "A translation that is too smooth may erase what makes a work foreign."
+    ],
+    "answer": 3,
+    "explain": "매끄러움을 얻느라 낯선 세계의 특징이 지워질 수 있고, 약간의 낯섦이 외국 책을 읽는 이유일 수 있다는 글이다. 어색한 문장이 정확성의 증거라고는 하지 않았다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "clumsy",
+    "ko": "어색한"
+   },
+   {
+    "en": "trim",
+    "ko": "다듬다"
+   },
+   {
+    "en": "compliment",
+    "ko": "칭찬"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-11",
+  "part": "R3",
+  "set": 0,
+  "passage": "Learners of a second language are often warned about “false friends,” words that look alike in two languages but differ in meaning. The Spanish word “embarazada,” for instance, means pregnant, not embarrassed. The German “Gift” means poison, which is an alarming thing to misread on a label. Such pairs arise in more than one way. Sometimes two words share an ancestor and have drifted apart over centuries. Sometimes the resemblance is pure chance. Either way, the danger is greatest between closely related languages, where so many look-alike words really do match that readers stop checking the ones that do not.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "The German word “Gift” refers to a present given on a birthday.",
+     "The risk is smallest when the two languages are closely related.",
+     "All false friends come from a single ancient word that has changed.",
+     "Frequent genuine matches can make readers less careful about false ones."
+    ],
+    "answer": 3,
+    "explain": "비슷해 보이는 단어가 실제로 맞는 경우가 많아 확인을 멈추게 된다고 했다. 우연히 닮은 경우도 있으며 가까운 언어 사이에서 위험이 가장 크다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "resemblance",
+    "ko": "닮음"
+   },
+   {
+    "en": "drift apart",
+    "ko": "점점 멀어지다"
+   },
+   {
+    "en": "alarming",
+    "ko": "놀라운, 걱정스러운"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-12",
+  "part": "R3",
+  "set": 0,
+  "passage": "A clinic in a port town began using a translation app at its front desk last spring. For booking visits and giving directions, staff report that it works well and has shortened the lines. During consultations, however, the doctors still telephone a human interpreter. One physician described a patient who used a regional expression that the app rendered as a complaint about the weather. The interpreter recognized it at once as a way of saying that he had been feeling hopeless. The clinic has since added a note beside each screen asking staff to call for help whenever an answer seems oddly unrelated to the question.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "The patient had come to the clinic to discuss a change in the weather.",
+     "The clinic has decided to stop using the translation app at its front desk.",
+     "The app's usefulness depends on what kind of conversation it handles.",
+     "The doctors telephone interpreters because the app is too slow to run."
+    ],
+    "answer": 2,
+    "explain": "예약과 길 안내에는 잘 작동하지만 진료 대화에서는 지역 표현을 오역해 통역사를 쓰므로, 대화 종류에 따라 유용성이 다르다. 접수대에서는 계속 쓰고 있다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "render",
+    "ko": "옮기다, 번역하다"
+   },
+   {
+    "en": "physician",
+    "ko": "의사"
+   },
+   {
+    "en": "consultation",
+    "ko": "진료"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-13",
+  "part": "R3",
+  "set": 0,
+  "passage": "In workplaces that run around the clock, the few minutes when one shift replaces another deserve more attention than they get. The departing workers are tired and eager to leave, and the arriving ones have not yet seen what is going on. A fault noticed at two in the morning can easily disappear between them. At one packaging plant, supervisors introduced a short written list covering unfinished repairs, unusual readings, and safety concerns. Outgoing staff complete it, then walk the line with their replacements. The two shifts are paid for a ten-minute overlap, which managers initially resisted as an unnecessary expense.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "Workers from both shifts receive pay for the time they overlap.",
+     "The arriving staff fill in the list before the others have left the line.",
+     "The written list replaces any face-to-face exchange between the shifts.",
+     "Managers proposed the paid overlap because it would save money at once."
+    ],
+    "answer": 0,
+    "explain": "두 교대조는 10분 겹치는 시간에 대해 급여를 받는다. 관리자는 처음에 반대했고, 목록은 퇴근조가 작성한 뒤 함께 라인을 돈다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "shift",
+    "ko": "교대 근무(조)"
+   },
+   {
+    "en": "overlap",
+    "ko": "겹치는 시간"
+   },
+   {
+    "en": "resist",
+    "ko": "반대하다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-14",
+  "part": "R3",
+  "set": 0,
+  "passage": "Should a job advertisement state the salary? Employers who leave it out often say that they want room to reward an unusually strong candidate. Applicants see it differently. Without a figure, they may spend hours preparing for interviews only to discover that the pay would not cover their rent. Those who bargain boldly may then be offered more than equally able colleagues who were reluctant to ask. Printing an honest range does not remove all judgment, since a firm can still place people at different points within it. It does, however, let both sides begin the conversation knowing whether it is worth having.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Stating a pay range saves wasted effort and makes bargaining fairer.",
+     "Every worker in the same job should receive exactly the same salary.",
+     "Applicants should refuse to attend interviews that last several hours.",
+     "Employers can no longer judge between candidates once a range is published."
+    ],
+    "answer": 0,
+    "explain": "급여 범위를 밝히면 지원자가 헛수고를 덜고 협상 성향에 따른 격차가 줄어든다는 주장이다. 범위 안에서 차등을 둘 수 있으므로 판단 능력을 잃는다는 말은 틀리다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "candidate",
+    "ko": "지원자"
+   },
+   {
+    "en": "reluctant",
+    "ko": "꺼리는"
+   },
+   {
+    "en": "range",
+    "ko": "범위"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-15",
+  "part": "R3",
+  "set": 0,
+  "passage": "Harbor Joinery is opening applications for its two-year apprenticeship in furniture making. No previous experience of woodworking is required, though applicants must be at least eighteen by the starting date in September. Apprentices are paid from the first day and spend four days a week in the workshop and one at the regional technical college, whose fees the company covers. Those who complete the program are invited to interview for permanent posts, but a position is not guaranteed. To apply, send a short letter explaining why the trade interests you. A portfolio is welcome but will not count against those who lack one.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "Only applicants who have worked with wood before are considered.",
+     "The company pays the fees for the apprentices' college study.",
+     "Applications without a portfolio are rejected.",
+     "Every apprentice who finishes is given a permanent job."
+    ],
+    "answer": 1,
+    "explain": "대학 수업료는 회사가 부담한다. 경험은 필요 없고, 수료자에게는 면접 기회만 주며, 포트폴리오가 없어도 불리하지 않다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "apprenticeship",
+    "ko": "수습 과정"
+   },
+   {
+    "en": "portfolio",
+    "ko": "작품집"
+   },
+   {
+    "en": "trade",
+    "ko": "(기술) 직종"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-16",
+  "part": "R3",
+  "set": 0,
+  "passage": "In 1977, two spacecraft named Voyager left Earth to take advantage of a rare alignment of the outer planets. Both flew past Jupiter and Saturn, and the second went on to visit Uranus and Neptune, using the pull of each planet to speed toward the next. Their main tour ended in 1989, yet they did not fall silent. Decades later, both had passed beyond the region dominated by the solar wind into interstellar space and were still sending data. Their power sources weaken a little every year, so engineers have been switching off instruments one at a time to keep the remaining ones working as long as possible.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "Only one of the two craft visited Uranus and Neptune.",
+     "Each was launched on a separate mission to a single planet.",
+     "Their power supply has grown stronger since they left the planets behind.",
+     "Both craft stopped sending data when the planetary tour ended."
+    ],
+    "answer": 0,
+    "explain": "두 번째 탐사선만 천왕성과 해왕성을 방문했다. 행성 탐사 이후에도 자료를 보냈고 전력은 해마다 약해진다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "alignment",
+    "ko": "정렬"
+   },
+   {
+    "en": "interstellar",
+    "ko": "성간의"
+   },
+   {
+    "en": "instrument",
+    "ko": "관측 장비"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-17",
+  "part": "R3",
+  "set": 0,
+  "passage": "On Earth, simply standing up is a form of exercise. Bones and muscles work constantly against our own weight, and the body maintains them because they are used. Aboard an orbiting station, that demand largely disappears. Astronauts who did nothing about it would lose strength quickly, and certain bones, especially in the hips and spine, would become less dense. Crews therefore spend around two hours a day running while held down by straps, cycling, and pushing against resistance machines. The routine reduces the loss without preventing it entirely. Any plan for much longer voyages must reckon with a body that adapts all too readily to having nothing to carry.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "A daily exercise routine has removed every health risk of living in orbit.",
+     "Weightlessness weakens the body, a problem exercise only partly solves.",
+     "The human body cannot change in response to new surroundings.",
+     "Astronauts exercise mainly to fill the empty hours of long flights."
+    ],
+    "answer": 1,
+    "explain": "무중력에서 뼈와 근육이 약해지고 운동은 손실을 줄일 뿐 완전히 막지 못한다는 것이 요지다. 모든 위험이 없어졌다는 말은 지문과 반대다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "dense",
+    "ko": "밀도가 높은"
+   },
+   {
+    "en": "strap",
+    "ko": "끈"
+   },
+   {
+    "en": "reckon with",
+    "ko": "감안하다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-18",
+  "part": "R3",
+  "set": 0,
+  "passage": "Bread that has turned hard is commonly described as dried out, but loss of water is only part of the story. During baking, the starch in flour absorbs water and its tightly ordered structure loosens into a soft one. As the loaf cools and sits, the starch molecules gradually line up again, and the crumb grows firm. This happens even in a sealed bag, and it proceeds faster at refrigerator temperatures than on the kitchen counter. Warming a stale slice loosens the starch once more, which explains why toast can seem almost fresh inside. The improvement is brief, and freezing is a better way to keep bread for later.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "Bread firms up more quickly in a refrigerator than on a counter.",
+     "A sealed bag stops the starch from changing after baking.",
+     "Loss of water is the sole reason that a loaf becomes hard.",
+     "Warming stale bread restores its softness for several days."
+    ],
+    "answer": 0,
+    "explain": "전분이 다시 정렬하는 현상은 냉장 온도에서 더 빨리 진행된다. 밀봉해도 일어나며, 데운 효과는 잠깐이고, 수분 손실은 일부 원인일 뿐이다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "starch",
+    "ko": "전분"
+   },
+   {
+    "en": "stale",
+    "ko": "오래되어 굳은"
+   },
+   {
+    "en": "crumb",
+    "ko": "빵 속살"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-19",
+  "part": "R3",
+  "set": 0,
+  "passage": "Cooks have long been told that browning a steak in a very hot pan seals in its juices. The advice is easy to test: weigh pieces of meat before and after cooking them by different methods. A seared crust turns out to be no barrier to moisture, as the hissing from the pan might already suggest. How juicy the meat is depends far more on how hot its interior becomes. Yet there is no reason to stop searing. The high heat produces a brown surface full of savory flavors that gentler cooking cannot create. The habit is a good one that has simply been defended with the wrong argument.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Searing should be given up because it causes meat to lose nearly all its juice.",
+     "Searing is worthwhile for flavor, not because it locks in moisture.",
+     "The crust on a steak is what keeps its interior from drying.",
+     "The temperature inside meat has little effect on how juicy it is."
+    ],
+    "answer": 1,
+    "explain": "겉을 지져도 수분을 가두지는 못하지만 풍미를 만들기에 할 가치가 있다는 글이다. 지지기를 그만두라는 것은 지문이 부정한다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "sear",
+    "ko": "겉을 센 불에 지지다"
+   },
+   {
+    "en": "savory",
+    "ko": "감칠맛 나는"
+   },
+   {
+    "en": "barrier",
+    "ko": "장벽"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-20",
+  "part": "R3",
+  "set": 0,
+  "passage": "From: Office Services\nTo: All employees\n\nStarting January 5, meeting rooms must be reserved through the calendar system rather than by writing your name on the sheet beside each door. You may book up to two weeks ahead. A reservation will be released automatically if nobody confirms it on the panel outside the room within ten minutes of the start time. Rooms for eight or more people should not be booked for groups smaller than four unless no other space is free. Client visits already written on the paper sheets for January have been copied into the system by our team, so hosts need not enter them again.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "Rooms can be reserved as far in advance as employees wish.",
+     "Hosts must re-enter their January client visits by themselves.",
+     "Large rooms may never be used by fewer than four people.",
+     "An unconfirmed booking is cancelled shortly after the meeting is due to start."
+    ],
+    "answer": 3,
+    "explain": "시작 후 10분 안에 확인하지 않으면 예약이 자동 해제된다. 큰 방은 다른 공간이 없으면 소규모도 쓸 수 있고, 고객 방문은 이미 옮겨졌으며, 예약은 2주 전까지다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "release",
+    "ko": "해제하다"
+   },
+   {
+    "en": "confirm",
+    "ko": "확인하다"
+   },
+   {
+    "en": "host",
+    "ko": "주최자"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-21",
+  "part": "R3",
+  "set": 0,
+  "passage": "Orchard Lane Home Goods wants you to be satisfied with your purchase. Unused items may be returned within thirty days with a receipt for a refund to the original method of payment. Without a receipt, we can offer only store credit at the current selling price. Curtains cut to your measurements and mixed paint cannot be returned unless we made an error in preparing them. Sale items may be exchanged but not refunded. If something arrives damaged, please photograph it and contact us within three days of delivery; we will collect it at no charge and send a replacement or return your money, whichever you prefer.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "A customer with no receipt receives cash at the price originally paid.",
+     "Sale items may be returned for a refund within thirty days.",
+     "Custom-cut curtains cannot be returned even if the store cut them wrongly.",
+     "A damaged delivery can be refunded if the customer prefers."
+    ],
+    "answer": 3,
+    "explain": "배송 파손 시 고객이 교체와 환불 중 선택한다. 영수증이 없으면 현재 판매가의 적립금만 가능하고, 할인품은 교환만 되며, 매장 실수라면 맞춤품도 반품된다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "receipt",
+    "ko": "영수증"
+   },
+   {
+    "en": "store credit",
+    "ko": "매장 적립금"
+   },
+   {
+    "en": "exchange",
+    "ko": "교환하다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-22",
+  "part": "R3",
+  "set": 0,
+  "passage": "Dear Mr. Lindgren,\n\nThank you for sending photographs of your tent. You are right that our five-year guarantee covers seams and zippers, and we would be glad to replace a zipper that had failed in normal use. The pictures show, however, that the fabric around it has melted into a round hole with hard edges, and the zipper teeth inside that circle are fused together. We are unable to treat this under the guarantee. Our workshop can fit a new door panel for a fee, which would cost considerably less than a new tent. Please let us know before the end of the month if you would like a written estimate.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "The guarantee on the tent expired before the customer wrote to the company.",
+     "The zipper will be replaced free because it is covered for five years.",
+     "The company believes that heat, not a fault in the product, caused the damage.",
+     "The company suspects that the tent in the photographs was made by a rival firm."
+    ],
+    "answer": 2,
+    "explain": "천이 둥글게 녹고 지퍼 이가 눌어붙었다는 설명에서 열에 의한 손상이라 보증에서 제외했음을 알 수 있다. 기간 만료나 타사 제품이라는 언급은 없다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "seam",
+    "ko": "솔기"
+   },
+   {
+    "en": "fuse",
+    "ko": "녹아 붙다"
+   },
+   {
+    "en": "estimate",
+    "ko": "견적"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-23",
+  "part": "R3",
+  "set": 0,
+  "passage": "The Quarry Players have staged their new drama with four wooden chairs and nothing else. I confess that I expected to miss the usual walls, lamps, and painted windows. Instead, the chairs became a train carriage, a courtroom, and the sickbed of the heroine's father, and each change took no longer than a turn of an actor's shoulders. Because nothing on stage told us where we were, we listened closely to find out. The company's limited budget may well have forced this choice on them. If so, they have been fortunate in their poverty, for a richer production would have asked far less of its audience and given less back.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "The bare staging enriched the play by engaging the audience's imagination.",
+     "The company should raise money for realistic scenery before its next show.",
+     "The frequent changes of place made the story impossible to follow.",
+     "The acting was too weak to make up for the company's lack of a proper set."
+    ],
+    "answer": 0,
+    "explain": "의자 네 개만으로 관객이 귀 기울여 상상하게 만들어 작품이 풍성해졌다는 호평이다. 장면 전환은 순식간이었고 이해하기 어렵다는 말은 없다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "stage",
+    "ko": "상연하다"
+   },
+   {
+    "en": "confess",
+    "ko": "고백하다"
+   },
+   {
+    "en": "scenery",
+    "ko": "무대 장치"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-24",
+  "part": "R3",
+  "set": 0,
+  "passage": "Choreographer Mina Castell's latest work is performed by two dancers, one trained in classical ballet and the other in street styles. The opening section keeps them apart, each moving in a familiar manner to the same slow piano piece, and it is pleasant but predictable. The evening comes alive when they begin to borrow from each other. The ballet dancer drops to the floor with evident caution, while her partner attempts a turn on the balls of his feet and laughs as he loses balance. Castell wisely leaves such moments unpolished. By the end, neither performer has mastered the other's art, but each moves differently from before.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "Both dancers began their careers with the same kind of training.",
+     "The reviewer found the first section less exciting than what followed.",
+     "By the final scene each dancer has fully mastered the other's style.",
+     "The choreographer removed every sign of difficulty from the exchange."
+    ],
+    "answer": 1,
+    "explain": "첫 부분은 좋지만 뻔했고 서로 배우기 시작하면서 살아났다고 평했다. 훈련 배경은 다르고, 어설픈 순간을 남겼으며, 끝에도 상대의 기술을 완전히 익히지는 못했다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "choreographer",
+    "ko": "안무가"
+   },
+   {
+    "en": "predictable",
+    "ko": "뻔한"
+   },
+   {
+    "en": "unpolished",
+    "ko": "다듬지 않은"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-25",
+  "part": "R3",
+  "set": 0,
+  "passage": "Imagine that you glance at a clock in a station and see that it reads a quarter past two. You form the belief that it is a quarter past two, and you happen to be right. Unknown to you, however, the clock stopped exactly twelve hours earlier. Your belief is true, and you had a perfectly ordinary reason for holding it, since station clocks are usually dependable. Still, most people hesitate to say that you knew the time. Had you looked a few minutes later, the same method would have misled you completely. Cases of this sort have led many philosophers to ask what, besides truth and a good reason, knowledge requires.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "A justified belief that is true only by luck may fall short of knowledge.",
+     "Philosophers agree that truth and a good reason are all that knowledge needs.",
+     "A belief cannot be true if the evidence for it is in some way faulty.",
+     "Looking at any clock in a station is an unreasonable way to find out the time."
+    ],
+    "answer": 0,
+    "explain": "우연히 맞은 정당한 믿음은 안다고 하기 주저되므로, 지식에는 참과 근거 이상이 필요할 수 있음을 시사한다. 믿음은 참이었고, 역 시계를 보는 것은 평범한 이유라고 했다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "glance",
+    "ko": "흘끗 보다"
+   },
+   {
+    "en": "dependable",
+    "ko": "믿을 만한"
+   },
+   {
+    "en": "mislead",
+    "ko": "오도하다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b04-26",
+  "part": "R3",
+  "set": 0,
+  "passage": "Students of argument are often taught the principle of charity. Before attacking a position, one should state it in its most reasonable form, so that its holder might say, “Yes, that is what I meant.” This is not the same as agreeing, nor is it merely good manners. A criticism aimed at a weak or distorted version of a view leaves the stronger version standing, and the critic has learned nothing about whether it is true. The principle has limits. It does not ask us to rewrite what someone said until it becomes a different claim altogether, for then we would again be arguing with a person who is not there.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "The principle is chiefly a rule about speaking politely to opponents.",
+     "A critic should improve a claim even if it becomes a different one.",
+     "Applying the principle still leaves a person free to reject the view.",
+     "Defeating a weak version of a view shows that the view is false."
+    ],
+    "answer": 2,
+    "explain": "선의의 해석은 동의와 다르므로 여전히 반대할 수 있다. 단순한 예절이 아니며, 다른 주장이 될 만큼 고쳐 쓰면 안 되고, 약한 형태를 깨도 거짓이 증명되지 않는다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "charity",
+    "ko": "관용, 선의"
+   },
+   {
+    "en": "distort",
+    "ko": "왜곡하다"
+   },
+   {
+    "en": "chiefly",
+    "ko": "주로"
+   }
+  ]
+ },
+ {
+  "id": "r4-b04-01",
+  "part": "R4",
+  "set": 0,
+  "passage": "Saving Seeds for a Bad Year\n\nA seed bank is a simple idea carried out with great care. Seeds are collected from crops and wild plants, cleaned, dried until they hold very little moisture, and stored in the cold. Under such conditions, many kinds remain able to sprout for decades. If a disease, a flood, or a war destroys a local variety, a sample can be brought out and grown again.\n\nThe word “bank” may suggest that deposits simply sit in a vault, but that picture is misleading. Stored seeds slowly die. Staff must test small batches at intervals to see how many still germinate, and when the proportion falls too far, they sow some and harvest fresh seed. Nor can every plant be preserved this way. The seeds of many tropical trees are killed by drying, so these species have to be kept as living collections or as frozen tissue.\n\nA seed bank is also no substitute for farmers who go on growing old varieties. Plants in a field continue to adapt to new pests and changing weather. Those in a freezer are held exactly as they were on the day they arrived.",
+  "questions": [
+   {
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     "Why many farmers have given up growing their traditional crop varieties",
+     "What seed banks can do and where their usefulness ends",
+     "Which wars and floods have destroyed the most plant species",
+     "How tropical trees came to produce seeds that resist drying"
+    ],
+    "answer": 1,
+    "explain": "종자 은행의 방식과 함께 지속 관리의 필요, 보존 불가한 식물, 밭 재배를 대신할 수 없다는 한계를 설명한다. 농부가 재배를 중단한 이유는 다루지 않는다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "Some stored seeds must periodically be grown to produce new ones.",
+     "The seeds of tropical trees benefit from being dried thoroughly.",
+     "Seeds held in a freezer go on adapting to new kinds of crop pests.",
+     "Seeds kept cold and dry can be relied on to live forever."
+    ],
+    "answer": 0,
+    "explain": "발아율이 떨어지면 일부를 심어 새 종자를 수확한다. 종자는 서서히 죽고, 열대 나무 종자 상당수는 건조에 죽으며, 냉동 상태에서는 적응이 멈춘다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "vault",
+    "ko": "저장고"
+   },
+   {
+    "en": "germinate",
+    "ko": "싹트다"
+   },
+   {
+    "en": "substitute",
+    "ko": "대체물"
+   }
+  ]
+ },
+ {
+  "id": "r4-b04-02",
+  "part": "R4",
+  "set": 0,
+  "passage": "Digging Before the Bulldozers\n\nMuch excavation today is not planned by universities. It happens because someone wants to build a road, a car park, or a block of flats, and the law in many places requires the ground to be examined first. Archaeologists working under these conditions rarely choose where to dig. They investigate the strip that will be destroyed and often have only weeks in which to do it.\n\nCritics say that such work is hurried and that its results are buried in technical reports that few people read. There is truth in both complaints. Yet the alternative is seldom a leisurely research project at the same spot. It is usually no record at all. Because construction cuts across landscapes without regard to where scholars expected to find anything, these surveys have also turned up farms, workshops, and burial grounds in areas once thought to have been empty.\n\nThe weak point lies after the fieldwork. Boxes of finds accumulate in storerooms faster than specialists can study them, and money for analysis is often the first item to be trimmed. A requirement to excavate means little if no one is also required to make sense of what comes out of the ground.",
+  "questions": [
+   {
+    "prompt": "What is the writer's main point?",
+    "options": [
+     "Excavation ahead of building is valuable but needs support for later study.",
+     "Construction should be halted for good wherever any ancient object is suspected to lie.",
+     "Hurried surveys do so much harm that they would be better abandoned.",
+     "Universities ought to take over all digging from other archaeologists."
+    ],
+    "answer": 0,
+    "explain": "건설 전 발굴은 비판에도 기록을 남기는 가치가 있지만, 발굴 후 분석 지원이 약점이라는 주장이다. 조사를 버리자는 것은 기록이 아예 없게 된다는 반론과 어긋난다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "Building projects can lead to finds that researchers would not have sought.",
+     "Storerooms fill up because specialists refuse to examine ordinary finds.",
+     "Archaeologists working for builders usually pick the richest sites.",
+     "The technical reports on these digs are widely read by members of the public."
+    ],
+    "answer": 0,
+    "explain": "학자들이 예상한 곳과 무관하게 공사가 지나가며 비어 있다고 여긴 곳에서 유적이 나왔으므로, 연구자라면 찾지 않았을 발견이 가능함을 알 수 있다. 장소는 고르지 못한다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "leisurely",
+    "ko": "여유로운"
+   },
+   {
+    "en": "accumulate",
+    "ko": "쌓이다"
+   },
+   {
+    "en": "turn up",
+    "ko": "찾아내다"
+   }
+  ]
+ },
+ {
+  "id": "r4-b04-03",
+  "part": "R4",
+  "set": 0,
+  "passage": "To the Editor:\n\nYour report on the plan to demolish the old Carver Street primary school and put up a “green” replacement left out a question that deserves an answer. The new building, we are told, will use much less energy for heating. I do not doubt it. But making steel, cement, and glass releases large amounts of carbon before a single child walks through the door, and knocking down a sound brick structure throws away what was spent in building it.\n\nThe council's own engineer reported last year that the walls and foundations are in good condition. The problems lie in the windows, the roof, and a boiler that should have been retired long ago. All three can be replaced. A renovated school might never match the new design in yearly fuel use, yet it could take many years for the savings of a new one to repay the carbon released in constructing it.\n\nThere may be good reasons to rebuild. The classrooms are small, and there is no lift. If those are decisive, the council should say so openly. What it should not do is present demolition as the obviously greener choice without publishing a comparison of both options.\n\nRuth Abernathy",
+  "questions": [
+   {
+    "prompt": "Why did the writer send the letter?",
+    "options": [
+     "To deny that a new school would use less energy for heating",
+     "To ask that the environmental case for demolition be properly shown",
+     "To propose that the engineer's report on the walls be rejected",
+     "To argue that the old school has no defects that need attention"
+    ],
+    "answer": 1,
+    "explain": "철거가 더 친환경적이라는 주장에 대해 두 방안의 비교를 공개하라고 요구한다. 새 건물의 난방 에너지 절감은 의심하지 않으며 결함도 인정한다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "Which of the following is true according to the letter?",
+    "options": [
+     "The writer accepts that rebuilding could be justified.",
+     "A renovated building would surely use less fuel than a new one.",
+     "The foundations of the school were found to be badly damaged.",
+     "The council has already published a comparison of the two options."
+    ],
+    "answer": 0,
+    "explain": "좁은 교실과 승강기 부재 등 재건축의 타당한 이유가 있을 수 있다고 인정한다. 기초는 양호하고, 개보수 건물의 연간 연료 사용은 새 건물에 못 미칠 수 있으며, 비교는 공개되지 않았다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "demolish",
+    "ko": "철거하다"
+   },
+   {
+    "en": "renovate",
+    "ko": "개보수하다"
+   },
+   {
+    "en": "decisive",
+    "ko": "결정적인"
+   }
+  ]
+ },
+ {
+  "id": "r4-b04-04",
+  "part": "R4",
+  "set": 0,
+  "passage": "Notes from a Translator\n\nPeople imagine that the hardest part of my work is finding words for things that exist in one country and not in another. In practice, a festival cake or a type of floor cushion seldom troubles me for long. I can describe it, borrow its name, or let the context explain. What keeps me awake is something much smaller: the word “you.”\n\nThe novel I have just finished comes from a language with several ways of addressing another person, each marking a different degree of closeness and respect. English offers one. Halfway through the book, two colleagues who have been formal with each other for years slip into the familiar form during an argument. Neither remarks on it, and no reader of the original could miss it.\n\nI tried adding a sentence in which one of them notices the change. It sounded like a lecture. In the end, I let them call each other by surnames until that scene and by first names from then on. The device is not equivalent. Surnames and first names carry their own associations, and my solution is louder in some places and fainter in others. Still, it lets an English reader feel that a door has opened.",
+  "questions": [
+   {
+    "prompt": "What does the writer mainly describe?",
+    "options": [
+     "The challenge of conveying a shift in closeness that English pronouns cannot show",
+     "The difficulty of naming foods and furniture unknown to English readers",
+     "The reasons why English should adopt several different words for “you”",
+     "A long disagreement with the author about how two of the characters ought to argue"
+    ],
+    "answer": 0,
+    "explain": "원어의 호칭 변화가 영어 you 하나로는 드러나지 않아 이름 부르는 방식으로 옮긴 고민을 말한다. 음식과 가구는 큰 문제가 아니라고 했다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "What did the translator finally do?",
+    "options": [
+     "Changed how the characters name each other",
+     "Removed the argument so that the change would not be needed",
+     "Added a line in which a character comments on the new form",
+     "Borrowed the original words for “you” and explained them in a note"
+    ],
+    "answer": 0,
+    "explain": "그 장면 전까지는 성으로, 이후에는 이름으로 부르게 했다. 인물이 알아차리는 문장을 넣는 방법은 시도했다가 버렸다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "address",
+    "ko": "부르다, 호칭하다"
+   },
+   {
+    "en": "equivalent",
+    "ko": "동등한"
+   },
+   {
+    "en": "association",
+    "ko": "연상 의미"
+   }
+  ]
+ },
+ {
+  "id": "r4-b04-05",
+  "part": "R4",
+  "set": 0,
+  "passage": "Water on a space station is precious, because every liter sent up from the ground must be lifted by rocket at great expense. Crews therefore recover as much as they can. Moisture that people breathe out and sweat into the air is condensed, much as droplets form on a cold window. Urine is processed separately and distilled. The collected water then passes through filters and chemical treatment before anyone drinks it, and it is checked regularly. Astronauts sometimes joke about the source, but the result can be cleaner than what comes out of many household taps.\n\nOn the International Space Station, this system has come to reclaim the great majority of the water that enters it. The remainder still has to be delivered, and parts such as filters wear out and must be replaced. For a station a few hundred kilometers overhead, these shipments are a nuisance that can be managed. For a crew traveling to Mars, they would be impossible to arrange once the journey had begun. Spare parts would have to be carried from the start, and a broken machine could not simply wait for the next delivery. Reliability, as much as efficiency, is what such a voyage would demand.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "Moisture from sweat and breath is thrown away as too dirty to reuse.",
+     "The station now produces all of its water without any supplies from Earth.",
+     "Recovered water is treated and tested before use.",
+     "Recycled water is always less clean than ordinary household tap water."
+    ],
+    "answer": 2,
+    "explain": "회수한 물은 여과와 화학 처리를 거치고 정기 검사를 받는다. 나머지 물은 여전히 지상에서 보내고, 땀과 호흡의 수분도 재활용한다.",
+    "tag": "세부"
+   },
+   {
+    "prompt": "What can be inferred about a mission to Mars?",
+    "options": [
+     "Its crew could safely stop testing the water once the voyage was under way.",
+     "It could count on regular deliveries from Earth to replace filters during the trip.",
+     "It would have no need for spare parts if its recycling were efficient.",
+     "Its water system would need to be highly dependable and repairable on board."
+    ],
+    "answer": 3,
+    "explain": "출발 후에는 보급이 불가능해 부품을 처음부터 싣고 고장에 대처해야 하므로 신뢰성과 자체 수리가 필요하다. 효율만 높다고 예비 부품이 불필요한 것은 아니다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "condense",
+    "ko": "응결시키다"
+   },
+   {
+    "en": "distill",
+    "ko": "증류하다"
+   },
+   {
+    "en": "reclaim",
+    "ko": "회수하다"
+   }
+  ]
+ },
+ {
+  "id": "r4-b04-06",
+  "part": "R4",
+  "set": 0,
+  "passage": "Larchfield Summer Concerts: Ticket Terms\n\nPlease read these terms before you buy. Tickets cannot be exchanged or refunded simply because your plans have changed. You may, however, pass your ticket to another person at no charge by entering that person's name in your online account up to six hours before the performance. Reselling a ticket for more than you paid will make it invalid.\n\nConcerts take place outdoors and go ahead in light rain. If the organizers cancel a concert before it begins, the price of the ticket is returned automatically to the card used for payment within fourteen days; you do not need to apply. The booking fee is also returned. If a concert is stopped after it has started, a refund of half the ticket price is offered only when less than forty-five minutes of music has been played, and it must be requested online within one week.\n\nShould a concert be moved to a different date, your ticket remains valid. Holders who cannot attend the new date may claim a full refund until ten days after the change is announced. A change of performer does not by itself entitle anyone to a refund unless the main act is the one withdrawn.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the terms?",
+    "options": [
+     "The booking fee is kept when the organizers cancel a concert.",
+     "A ticket holder whose plans change can get half the price back.",
+     "Cancelled-concert money is returned without a request.",
+     "Tickets may be transferred only after paying an extra charge."
+    ],
+    "answer": 2,
+    "explain": "시작 전 취소는 신청 없이 카드로 자동 환불된다. 개인 사정은 환불 불가, 양도는 무료, 예약 수수료도 돌려준다.",
+    "tag": "세부"
+   },
+   {
+    "prompt": "Which ticket holder is entitled to get money back?",
+    "options": [
+     "One who stays at home because light rain is expected",
+     "One who cannot make a new date and applies four days after it is announced",
+     "One whose concert was stopped by a storm after an hour of music",
+     "One who learns that a supporting singer has been replaced"
+    ],
+    "answer": 1,
+    "explain": "날짜 변경 시 발표 후 10일 안에 신청하면 전액 환불이므로 4일 뒤 신청은 해당한다. 한 시간 연주 후 중단은 45분을 넘었고, 주 출연자가 아닌 교체와 약한 비는 환불 사유가 아니다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "invalid",
+    "ko": "무효의"
+   },
+   {
+    "en": "entitle",
+    "ko": "자격을 주다"
+   },
+   {
+    "en": "withdraw",
+    "ko": "(출연을) 빼다"
+   }
+  ]
+ },
+ {
+  "id": "r4-b04-08",
+  "part": "R4",
+  "set": 0,
+  "passage": "Two drivers leave the same party, having drunk the same amount, and take similar roads home. The first arrives without incident. A child runs in front of the second, who is too slow to stop. We judge the second far more harshly. So does the law in many countries, and so, very likely, does the driver, who may carry the guilt for life. Yet the only difference between the two lay in something neither could control: whether a child happened to be there.\n\nPhilosophers call this the problem of moral luck. One response is to insist that the two are equally to blame, since each took the same risk, and that our harsher reaction to the second is a confusion produced by strong feeling. The position is tidy, but it is hard to live by. A person who caused a death and felt only as sorry as someone who merely might have would strike most of us as cold.\n\nAnother response holds that what we are responsible for includes what we actually bring about, luck and all. This fits our reactions better, but it gives up the comforting thought that our moral standing is entirely in our own hands. I doubt that either answer can be accepted without losing something we care about.",
+  "questions": [
+   {
+    "prompt": "What is the passage mainly concerned with?",
+    "options": [
+     "How children can be taught to be more careful near roads",
+     "Why drivers who cause accidents usually refuse to feel guilty",
+     "Whether outcomes beyond our control should affect how we are judged",
+     "Whether the law should punish people who drive after a party"
+    ],
+    "answer": 2,
+    "explain": "통제할 수 없는 결과가 도덕적 평가에 영향을 주어야 하는가를 다룬다. 음주 운전 사례는 도덕적 운 문제를 보여 주는 예일 뿐이다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "Which of the following best describes the writer's position?",
+    "options": [
+     "The two drivers are plainly equally to blame for the death.",
+     "The problem disappears once strong feelings are set aside.",
+     "Both of the answers discussed involve a real cost.",
+     "Only the results of an act should count in judging a person."
+    ],
+    "answer": 2,
+    "explain": "마지막 문장에서 어느 답도 소중한 것을 잃지 않고는 받아들이기 어렵다고 했다. 두 운전자가 똑같이 책임 있다는 것은 검토한 한 입장일 뿐이다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "blame",
+    "ko": "비난, 책임"
+   },
+   {
+    "en": "tidy",
+    "ko": "깔끔한"
+   },
+   {
+    "en": "responsible",
+    "ko": "책임이 있는"
+   }
+  ]
+ },
+ {
+  "id": "r4-b04-09",
+  "part": "R4",
+  "set": 0,
+  "passage": "To: All staff, Fenwick Design\nFrom: Operations\nSubject: Our move to Dock Road\n\nAs announced in the spring, we will move to the fourth floor of 80 Dock Road over the weekend of October 17. The movers arrive at 2 p.m. on Friday the 16th, so please finish packing by noon that day. Each of you will receive two crates and a set of labels showing your new desk number. Put personal items you cannot afford to lose in your own bag and take them home.\n\nDesktop computers will be disconnected and transported by the IT team; do not unplug them yourself. If you use a laptop, take it with you on Friday, because you will be working from home on Monday the 19th while the network is tested. The new office opens to everyone on Tuesday the 20th. Desktop users who have no laptop may borrow one for Monday by writing to IT before October 9.\n\nThe new building has no staff car park. There is a tram stop directly outside and covered bicycle storage at the rear. Those who need to drive for medical or caring reasons should speak to me privately, and we will try to arrange a space nearby.",
+  "questions": [
+   {
+    "prompt": "What should employees do with their desktop computers?",
+    "options": [
+     "Leave them connected for the IT team to deal with",
+     "Unplug them and carry them home on Friday",
+     "Deliver them to Dock Road on Monday morning",
+     "Pack them into one of the two crates before noon"
+    ],
+    "answer": 0,
+    "explain": "데스크톱은 IT 팀이 분리해 옮기므로 직접 뽑지 말라고 했다. 집에 가져갈 것은 노트북이다.",
+    "tag": "세부"
+   },
+   {
+    "prompt": "What can be inferred from the message?",
+    "options": [
+     "Desktop users may wait until the day of the move to ask for a loan laptop.",
+     "The network at Dock Road has already been fully checked.",
+     "Employees who drive to work will each be given a parking space.",
+     "Most employees will not be working in an office on October 19."
+    ],
+    "answer": 3,
+    "explain": "10월 19일은 네트워크 시험 중이라 재택근무를 하고 새 사무실은 20일에 열며 이전 사무실은 옮긴 뒤이므로 그날 출근하지 않는다. 노트북 대여는 10월 9일 전에 신청해야 한다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "crate",
+    "ko": "상자"
+   },
+   {
+    "en": "disconnect",
+    "ko": "연결을 끊다"
+   },
+   {
+    "en": "at the rear",
+    "ko": "뒤편에"
+   }
+  ]
+ },
+ {
+  "id": "r4-b04-10",
+  "part": "R4",
+  "set": 0,
+  "passage": "The Skill Nobody Lists\n\nWhen a small bakery, a repair shop, or an accounts office loses a long-serving employee, the manager usually advertises for the tasks in the job description. Weeks later, things begin to go wrong that no description mentioned. A supplier who always delivered early now delivers late. A nervous customer stops coming. A machine that used to be coaxed through cold mornings now simply fails.\n\nThe departed worker had been doing all of this without calling it work. Such knowledge is hard to record, partly because those who possess it do not notice that they do. Asked to write down her duties before leaving, an experienced clerk will list the monthly reports and omit the fact that she checks one client's figures twice, since that client's staff often transpose digits.\n\nExit interviews held in the final week recover little of this. A better method is to have the successor work beside the veteran through at least one full cycle of the business, including its worst week, and to ask questions as events arise. The arrangement costs two salaries for a time. Managers who balk at that expense should remember that they will pay for the knowledge either way, either by passing it on or by rediscovering it through mistakes.",
+  "questions": [
+   {
+    "prompt": "What is the best summary of the writer's argument?",
+    "options": [
+     "Unwritten know-how is best passed on by working together before someone leaves.",
+     "Small businesses should pay veterans two salaries to stop them leaving.",
+     "Managers should rewrite every job description from scratch after a worker departs.",
+     "Exit interviews in the final week are the surest way to keep knowledge."
+    ],
+    "answer": 0,
+    "explain": "문서화하기 어려운 노하우는 후임이 선임과 함께 일하며 배워야 한다는 주장이다. 마지막 주 퇴직 면담은 효과가 적다고 했고, 두 명분 급여는 겹치는 기간의 비용이다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "Why would the clerk probably omit the double check from her list?",
+    "options": [
+     "She has been told that client matters must be kept secret.",
+     "She considers the monthly reports too minor to mention.",
+     "She may not think of it as a distinct part of her job.",
+     "She wants the person who replaces her to make mistakes after she has gone."
+    ],
+    "answer": 2,
+    "explain": "지식을 가진 사람은 자신이 그것을 가진 줄 모른다는 설명의 예이므로, 업무의 한 항목으로 인식하지 못했다고 볼 수 있다. 월간 보고서는 목록에 적는다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "coax",
+    "ko": "달래듯 다루다"
+   },
+   {
+    "en": "successor",
+    "ko": "후임자"
+   },
+   {
+    "en": "balk at",
+    "ko": "~을 꺼리다"
+   }
+  ]
  }
 ]

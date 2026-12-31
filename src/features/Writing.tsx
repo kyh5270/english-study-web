@@ -30,10 +30,19 @@ export default function Writing({ path }: { path: string[] }) {
 
 function Task({ first: initial, saved }: { first: WritingTask; saved: Draft | undefined }) {
   const [task] = useState(initial)
-  const [draft, setDraft] = useState<Draft>(saved && !saved.done ? saved : { taskId: task.id, first: '', revised: '', done: false, at: 0 })
-  const [stage, setStage] = useState<'draft' | 'revise' | 'done'>(draft.revised ? 'revise' : 'draft')
+  const [draft, setDraft] = useState<Draft>(saved ?? { taskId: task.id, first: '', revised: '', done: false, at: 0 })
+  const [stage, setStage] = useState<'draft' | 'revise' | 'done'>(draft.done ? 'done' : draft.revised ? 'revise' : 'draft')
   const [met, setMet] = useState<ReadonlySet<number>>(new Set())
-  const [startedAt] = useState(() => Date.now())
+  const [startedAt, setStartedAt] = useState(() => Date.now())
+  const [past, setPast] = useState(Boolean(saved?.done))
+  const again = async () => {
+    await db.drafts.put({ ...draft, taskId: `${task.id}@${draft.at}` })
+    setDraft({ taskId: task.id, first: '', revised: '', done: false, at: 0 })
+    setMet(new Set())
+    setStartedAt(Date.now())
+    setPast(false)
+    setStage('draft')
+  }
   const save = (d: Draft) => {
     const next = { ...d, at: Date.now() }
     setDraft(next)
@@ -70,9 +79,9 @@ function Task({ first: initial, saved }: { first: WritingTask; saved: Draft | un
           )}
           {stage === 'done' && (
             <section className="stack" role="status">
-              <h2>무엇이 달라졌나</h2>
+              <h2>{past ? `${new Date(draft.at).toLocaleDateString('ko-KR')}에 고친 글` : '무엇이 달라졌나'}</h2>
               <p className="panel en sheet" lang="en">{wordDiff(draft.first, draft.revised).map((p, i) => p.kind === 'same' ? <span key={i}>{p.text} </span> : p.kind === 'add' ? <ins key={i}>{p.text} </ins> : <del key={i}>{p.text} </del>)}</p>
-              <div className="row"><a className="btn main" href="#/">오늘 계획으로</a><a className="btn" href="#/writing">다른 과제</a></div>
+              <div className="row">{past ? <button type="button" className="btn main" onClick={() => void again()}>예시 가리고 다시 쓰기</button> : <a className="btn main" href="#/">오늘 계획으로</a>}<a className="btn" href="#/writing">다른 과제</a></div>
             </section>
           )}
         </div>

@@ -23,11 +23,14 @@ class Mic {
   startedAt = 0
   context: AudioContext | null = null
   analyser: AnalyserNode | null = null
+  allowed = false
   async open(): Promise<boolean> {
     if (this.stream?.active) return true
+    void this.context?.close()
     try {
       this.stream = await navigator.mediaDevices.getUserMedia({ audio: true })
       this.listen(this.stream)
+      this.allowed = true
       return true
     } catch {
       return false
@@ -66,9 +69,10 @@ class Mic {
   stop(): Promise<Blob | null> {
     const recorder = this.recorder
     this.recorder = null
-    if (!recorder || recorder.state === 'inactive') return Promise.resolve(null)
+    const collect = () => (recorder && this.chunks.length ? new Blob(this.chunks, { type: recorder.mimeType }) : null)
+    if (!recorder || recorder.state === 'inactive') return Promise.resolve(collect())
     return new Promise((resolve) => {
-      recorder.onstop = () => resolve(this.chunks.length ? new Blob(this.chunks, { type: recorder.mimeType }) : null)
+      recorder.onstop = () => resolve(collect())
       recorder.stop()
     })
   }
@@ -92,9 +96,14 @@ export function useRecorder() {
     setState(ok ? 'ready' : 'blocked')
     return ok
   }
+  /** 전화나 이어폰 분리로 끊긴 마이크를 다음 문항 전에 다시 연다. */
+  const revive = async () => {
+    if (mic.allowed && !mic.stream?.active) await open()
+  }
   const start = () => {
     const ok = mic.start()
     setRecording(ok)
+    if (!ok) setState('blocked')
     return ok
   }
   const stop = async (): Promise<Take | null> => {
@@ -105,5 +114,5 @@ export function useRecorder() {
   }
   const close = () => mic.close()
   const level = () => mic.level()
-  return { level, state, recording, open, start, stop, close }
+  return { level, state, recording, open, revive, start, stop, close }
 }

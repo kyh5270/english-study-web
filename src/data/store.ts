@@ -29,10 +29,10 @@ export async function gradeCard(card: ReviewCard, grade: Grade, now = new Date()
   await db.cards.put(review(card, grade, now))
 }
 export async function saveRecording(input: { unitId: string; question: number; seconds: number; blob: Blob; peaks: number[] }, now = new Date()): Promise<void> {
-  const { peaks, ...recording } = input
+  const { peaks } = input
   const day = dayKey(now)
   await db.transaction('rw', db.recordings, db.voices, async () => {
-    await db.recordings.add({ ...recording, at: now.getTime() })
+    await db.recordings.add({ ...input, at: now.getTime() })
     const before = await db.voices.get(day)
     await db.voices.put({ day, peaks: peaks.length ? peaks : (before?.peaks ?? []), seconds: (before?.seconds ?? 0) + input.seconds })
   })

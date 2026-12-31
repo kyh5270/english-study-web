@@ -90,3 +90,24 @@ for (const seed of [7, 19, 42]) {
     }
   })
 }
+
+test('끝낸 작문을 다시 열어도 글이 남고, 다시 쓰면 옛 글을 따로 보관한다', async ({ page }) => {
+  await page.goto('#/writing/daily-01')
+  await page.getByLabel('초안').fill('one two three four five six seven eight nine ten eleven')
+  await page.getByRole('button', { name: '초안 끝내고 예시 보기' }).click()
+  await page.getByRole('button', { name: '수정 끝내기' }).click()
+  await page.goto('#/writing')
+  await page.goto('#/writing/daily-01')
+  await expect(page.getByRole('heading', { name: /에 고친 글/ })).toBeVisible()
+  await page.getByRole('button', { name: '예시 가리고 다시 쓰기' }).click()
+  await page.getByLabel('초안').fill('new')
+  await expect(page.getByRole('heading', { name: '예시' })).toHaveCount(0)
+  const kept = await page.evaluate(() => new Promise<string[]>((resolve) => {
+    const open = indexedDB.open('english-study')
+    open.onsuccess = () => {
+      const all = open.result.transaction('drafts').objectStore('drafts').getAll()
+      all.onsuccess = () => resolve((all.result as { first: string }[]).map((d) => d.first).sort())
+    }
+  }))
+  expect(kept).toEqual(['new', 'one two three four five six seven eight nine ten eleven'])
+})

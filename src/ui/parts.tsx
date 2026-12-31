@@ -13,7 +13,7 @@ export function Listen({ lines, label = '듣기' }: { lines: readonly Line[]; la
   if (state === 'unavailable') return <span className="muted small">이 기기에 영어 음성이 없다</span>
   return (
     <button type="button" className="btn quiet" onClick={() => (state === 'playing' ? stop() : void play(lines))}>
-      {state === 'playing' ? <StopIcon size={20} weight="fill" aria-hidden="true" /> : <SpeakerHighIcon size={20} weight="fill" aria-hidden="true" />}{state === 'playing' ? '멈추기' : label}
+      {state === 'playing' ? <StopIcon size={20} weight="fill" aria-hidden="true" /> : <SpeakerHighIcon size={20} weight="fill" aria-hidden="true" />}{state === 'playing' ? '멈추기' : state === 'cut' ? '끊겼다. 다시 듣기' : label}
     </button>
   )
 }

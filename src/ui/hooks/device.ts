@@ -48,3 +48,34 @@ export async function checkDevice(): Promise<Check[]> {
     { name: '홈 화면 설치', ok: standalone(), help: '아이폰과 아이패드는 공유 단추에서 "홈 화면에 추가", PC는 주소창의 설치 단추를 쓴다.' },
   ]
 }
+
+/** 손으로 만지는 기기는 공유 창으로, PC는 내려받기로 파일을 넘긴다. 사용자가 취소하면 false. */
+export async function saveFile(name: string, text: string): Promise<boolean> {
+  const file = new File([text], name, { type: 'application/json' })
+  if (window.matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) {
+    try {
+      await navigator.share({ files: [file] })
+      return true
+    } catch (e) {
+      if (e instanceof DOMException && e.name === 'AbortError') return false
+    }
+  }
+  const url = URL.createObjectURL(file)
+  const a = document.createElement('a')
+  a.href = url
+  a.download = name
+  a.click()
+  window.setTimeout(() => URL.revokeObjectURL(url), 60_000)
+  return true
+}
+
+/** 저장이 조용히 실패하지 않게, 처리되지 않은 오류를 화면에 알린다. */
+export function useSaveFailure(): boolean {
+  const [failed, setFailed] = useState(false)
+  useEffect(() => {
+    const onFail = () => setFailed(true)
+    window.addEventListener('unhandledrejection', onFail)
+    return () => window.removeEventListener('unhandledrejection', onFail)
+  }, [])
+  return failed
+}

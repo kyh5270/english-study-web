@@ -17,14 +17,16 @@ export function useSpeakingRun(steps: readonly Step[], recorder: ReturnType<type
   const [life] = useState(() => new Life())
   const [position, setPosition] = useState<Position>({ index: 0, stage: 'starting', deadline: null, heard: true })
   const [takes, setTakes] = useState<Map<string, Take>>(new Map())
+  const [unsaved, setUnsaved] = useState(false)
 
   const enter = async (index: number) => {
     const step = steps[index]!
     let heard = true
+    if (step.kind !== 'answer') void recorder.revive()
     if (step.kind === 'prep' && SPOKEN.has(step.unit.part)) {
       setPosition({ index, stage: 'hearing', deadline: null, heard })
       const line = [{ who: 'W' as const, text: questionText(step.unit, step.question) }]
-      heard = await say(step.unit.part === 'info' && step.question === 2 ? [...line, ...line] : line, life.signal)
+      heard = (await say(step.unit.part === 'info' && step.question === 2 ? [...line, ...line] : line, life.signal)) === 'done'
       if (!heard) {
         setPosition({ index, stage: 'hearing', deadline: null, heard })
         await pause(4000, life.signal)
@@ -48,7 +50,11 @@ export function useSpeakingRun(steps: readonly Step[], recorder: ReturnType<type
       if (take) {
         all = new Map(takes).set(`${step.unit.id}:${step.question}`, take)
         setTakes(all)
-        await saveRecording({ unitId: step.unit.id, question: step.question, ...take })
+        try {
+          await saveRecording({ unitId: step.unit.id, question: step.question, ...take })
+        } catch {
+          setUnsaved(true)
+        }
       }
     }
     life.free()
@@ -64,5 +70,5 @@ export function useSpeakingRun(steps: readonly Step[], recorder: ReturnType<type
     void enter(0)
   })
   const remaining = useCountdown(position.deadline, steps[position.index]!.seconds * 1000, () => void next())
-  return { step: steps[position.index]!, stage: position.stage, heard: position.heard, remaining, next }
+  return { step: steps[position.index]!, stage: position.stage, heard: position.heard, remaining, unsaved, next }
 }

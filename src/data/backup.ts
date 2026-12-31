@@ -32,7 +32,7 @@ export async function exportBackup(now = Date.now()): Promise<string> {
   return JSON.stringify({ app: 'english-study-web', version: 1, exportedAt: now, attempts, cards, voices, drafts, settings, extra })
 }
 
-/** 전부 검사한 뒤 한 번에 바꾼다. 중간에 실패하면 원래 기록이 남는다. */
+/** 전부 검사한 뒤 한 번에 바꾼다. 중간에 실패하면 원래 기록이 남는다. 풀던 모의시험은 이 기기 것을 둔다. */
 export async function importBackup(raw: string): Promise<{ ok: true; attempts: number; cards: number } | { ok: false }> {
   let data: unknown
   try {
@@ -43,14 +43,18 @@ export async function importBackup(raw: string): Promise<{ ok: true; attempts: n
   const parsed = backupSchema.safeParse(data)
   if (!parsed.success) return { ok: false }
   const b = parsed.data
-  await db.transaction('rw', [db.attempts, db.cards, db.voices, db.drafts, db.settings, db.sessions, db.extra], async () => {
-    await Promise.all([db.attempts.clear(), db.cards.clear(), db.voices.clear(), db.drafts.clear(), db.settings.clear(), db.sessions.clear(), db.extra.clear()])
-    await db.attempts.bulkAdd(b.attempts)
-    await db.cards.bulkAdd(b.cards)
-    await db.voices.bulkAdd(b.voices)
-    await db.drafts.bulkAdd(b.drafts)
-    await db.settings.bulkAdd(b.settings)
-    await db.extra.bulkAdd(b.extra)
-  })
+  try {
+    await db.transaction('rw', [db.attempts, db.cards, db.voices, db.drafts, db.settings, db.extra], async () => {
+      await Promise.all([db.attempts.clear(), db.cards.clear(), db.voices.clear(), db.drafts.clear(), db.settings.clear(), db.extra.clear()])
+      await db.attempts.bulkAdd(b.attempts)
+      await db.cards.bulkAdd(b.cards)
+      await db.voices.bulkAdd(b.voices)
+      await db.drafts.bulkAdd(b.drafts)
+      await db.settings.bulkAdd(b.settings)
+      await db.extra.bulkAdd(b.extra)
+    })
+  } catch {
+    return { ok: false }
+  }
   return { ok: true, attempts: b.attempts.length, cards: b.cards.length }
 }

@@ -69,6 +69,7 @@ function Listening({ item, revealed }: { item: TepsItem; revealed: boolean }) {
   return (
     <div className="stack">
       <div className="row"><button type="button" className="btn" onClick={() => (state === 'playing' ? stop() : void play(lines(item, true)))}>{state === 'playing' ? '멈추기' : '다시 듣기'}</button>{!show && <button type="button" className="btn quiet" onClick={() => setScript(true)}>대본 보기</button>}</div>
+      {state === 'cut' && <p className="note">음성이 중간에 끊겼다. 다시 듣는다.</p>}
       {state === 'unavailable' && <p className="note">이 기기에 영어 음성이 없어 대본으로 푼다.</p>}
       {show && <div className="panel stack tight en" lang="en">{(item.unit.script ?? []).map((l, i) => <p key={i}>{l.who === 'N' ? '' : <strong>{l.who}: </strong>}{l.text}</p>)}</div>}
     </div>
@@ -188,6 +189,7 @@ function Mock({ set }: { set: number }) {
   const [state, setState] = useState<Saved | null>(null)
   const [stage, setStage] = useState<'ready' | 'run' | 'done'>('ready')
   const [result, setResult] = useState<{ item: TepsItem; answer: number | undefined }[]>([])
+  const [resetting, setResetting] = useState(false)
   const left = useExamScreen(stage === 'run')
   if (!saved) return <Loading />
   const current = state ?? saved.value ?? fresh()
@@ -208,7 +210,8 @@ function Mock({ set }: { set: number }) {
         <h1>TEPS 모의 {set}: {TEPS_SECTIONS[section].label}</h1>
         <p>{TEPS_SECTIONS[section].questions}문항, 남은 시간 {Math.ceil(current.remaining / 60_000)}분.{section === 'listening' ? ' 질문과 보기는 음성으로만 나온다.' : ''}</p>
         <div className="dock"><button type="button" className="btn main" onClick={() => { unlockAudio(); setState(current); setStage('run') }}>{saved.value ? '이어 풀기' : '시작'}</button>
-          {saved.value && <button type="button" className="btn" onClick={() => { void db.sessions.delete(id); setState(fresh()) }}>처음부터</button>}</div>
+          {saved.value && !resetting && <button type="button" className="btn quiet" onClick={() => setResetting(true)}>처음부터</button>}</div>
+        {resetting && saved.value && <div className="note stack tight" role="alert"><p>지금까지 고른 답과 남은 시간을 지운다.</p><div className="row"><button type="button" className="btn" onClick={() => { void db.sessions.delete(id); setState(fresh()); setResetting(false) }}>지우고 처음부터</button><button type="button" className="btn quiet" onClick={() => setResetting(false)}>취소</button></div></div>}
       </div>
     )
   return (
@@ -290,7 +293,8 @@ function ExamAudio({ item, chosen, onPick }: { item: TepsItem; chosen: number | 
   const text = state === 'unavailable'
   return (
     <div className="stack">
-      <h1 style={{ fontSize: '1.15rem' }}>{text ? <span className="en" lang="en">{q.prompt}</span> : state === 'playing' ? '음성이 나오고 있다' : '답을 고른다'}</h1>
+      <h1 style={{ fontSize: '1.15rem' }}>{text ? <span className="en" lang="en">{q.prompt}</span> : state === 'playing' ? '음성이 나오고 있다' : state === 'cut' ? '음성이 끊겼다' : '답을 고른다'}</h1>
+      {state === 'cut' && <div className="row"><button type="button" className="btn" onClick={() => void play(lines(item, true))}>끊긴 음성 다시 듣기</button></div>}
       {!text && <div className="panel" style={{ height: '7rem', color: state === 'playing' ? 'var(--f-text)' : 'var(--line)' }}><Bars /></div>}
       {text && <div className="panel stack tight en" lang="en">{(item.unit.script ?? []).map((l, i) => <p key={i}>{l.who === 'N' ? '' : <strong>{l.who}: </strong>}{l.text}</p>)}</div>}
       <Options item={item} chosen={chosen} revealed={false} hideText={!text} onPick={onPick} />

@@ -17,7 +17,7 @@ function loadVoices(): Promise<SpeechSynthesisVoice[]> {
       s.removeEventListener('voiceschanged', done)
       resolve(english())
     }
-    const timer = window.setTimeout(done, 700)
+    const timer = window.setTimeout(done, 2000)
     s.addEventListener('voiceschanged', done)
   })
 }
@@ -54,16 +54,17 @@ function utter(line: Line, list: SpeechSynthesisVoice[], rate: number, signal: A
   })
 }
 
-/** 영어 음성으로 끝까지 읽었으면 true. 음성이 없거나 끊기면 false. */
-export async function say(lines: readonly Line[], signal: AbortSignal, rate = 1): Promise<boolean> {
+export type Said = 'done' | 'missing' | 'cut'
+/** 영어 음성이 없는 것과 읽다가 끊긴 것을 나눠 알린다. */
+export async function say(lines: readonly Line[], signal: AbortSignal, rate = 1): Promise<Said> {
   const list = await voices()
-  if (!list.length || signal.aborted) return false
+  if (signal.aborted) return 'cut'
+  if (!list.length) return 'missing'
   synth()!.cancel()
   for (const line of lines) {
-    if (!(await utter(line, list, rate, signal))) return false
-    if (signal.aborted) return false
+    if (!(await utter(line, list, rate, signal)) || signal.aborted) return 'cut'
   }
-  return true
+  return 'done'
 }
 export const pause = (ms: number, signal: AbortSignal) =>
   new Promise<void>((resolve) => {
@@ -72,9 +73,11 @@ export const pause = (ms: number, signal: AbortSignal) =>
   })
 
 class Player {
+  static speaking: Player | null = null
   control: AbortController | null = null
   begin(): AbortSignal {
-    this.stop()
+    Player.speaking?.stop()
+    Player.speaking = this
     this.control = new AbortController()
     return this.control.signal
   }
@@ -96,17 +99,16 @@ export function unlockAudio() {
 }
 
 export function useSay() {
-  const [state, setState] = useState<'idle' | 'playing' | 'unavailable'>('idle')
+  const [state, setState] = useState<'idle' | 'playing' | 'unavailable' | 'cut'>('idle')
   const [player] = useState(() => new Player())
   useEffect(() => () => player.stop(), [player])
   const stop = () => player.stop()
-  const play = async (lines: readonly Line[], rate = 1): Promise<boolean> => {
+  const play = async (lines: readonly Line[], rate = 1): Promise<void> => {
     const signal = player.begin()
     setState('playing')
     unlockAudio()
-    const ok = await say(lines, signal, rate)
-    if (player.owns(signal)) setState(ok || signal.aborted ? 'idle' : 'unavailable')
-    return ok
+    const said = await say(lines, signal, rate)
+    if (player.owns(signal)) setState(said === 'done' || signal.aborted ? 'idle' : said === 'missing' ? 'unavailable' : 'cut')
   }
   return { state, play, stop }
 }
@@ -122,6 +124,7 @@ function context(): AudioContext | null {
 export function beep(high = true) {
   const out = context()
   if (!out) return
+  if (out.state !== 'running') void out.resume()
   const osc = out.createOscillator()
   const gain = out.createGain()
   osc.frequency.value = high ? 880 : 520

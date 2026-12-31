@@ -1,4 +1,4 @@
-import { Component, lazy, Suspense, ViewTransition, type ReactNode } from 'react'
+import { Component, lazy, Suspense, useState, ViewTransition, type ReactNode } from 'react'
 import { CardsIcon, ChartBarIcon, ChatsCircleIcon, ExamIcon, HouseIcon, MicrophoneIcon, PencilSimpleLineIcon, WaveformIcon, XIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useRegisterSW } from 'virtual:pwa-register/react'
@@ -6,6 +6,8 @@ import { db } from './data/db'
 import { Today } from './features/Today'
 import { useRoute } from './ui/hooks/route'
 import { Loading } from './ui/kit'
+import { useSaveFailure } from './ui/hooks/device'
+import { useMinute } from './ui/hooks/timing'
 import { useTheme } from './ui/hooks/theme'
 
 const Speaking = lazy(() => import('./features/Speaking'))
@@ -26,7 +28,7 @@ class Boundary extends Component<{ children: ReactNode }, { failed: boolean }> {
     return (
       <div className="stack reader" role="alert">
         <h1>화면을 열지 못했다</h1>
-        <p>저장된 학습 기록은 그대로다. 다시 불러와도 같으면 기록 화면에서 백업을 받아 둔다.</p>
+        <p>저장된 학습 기록은 지우지 않았다. 다시 불러와도 같으면 비공개 창인지, 브라우저 설정에서 이 사이트의 저장을 막았는지 확인한다.</p>
         <div className="row"><button type="button" className="btn main" onClick={() => window.location.reload()}>다시 불러오기</button></div>
       </div>
     )
@@ -43,17 +45,23 @@ function Page({ area, rest }: { area: string; rest: string[] }) {
   return <Today />
 }
 
-export function App() {
+export const App = () => <Boundary><Shell /></Boundary>
+
+function Shell() {
   const [area = '', ...rest] = useRoute()
   const inExam = rest[0] === 'mock' && rest.length > 1
-  const due = useLiveQuery(() => db.cards.where('due').belowOrEqual(Date.now()).count(), []) ?? 0
-  const { needRefresh: [stale], updateServiceWorker } = useRegisterSW()
+  const focus = rest.length > 0
+  const minute = useMinute()
+  const due = useLiveQuery(() => db.cards.where('due').belowOrEqual(Date.now()).count(), [minute]) ?? 0
+  const failed = useSaveFailure()
+  const [replaced, setReplaced] = useState(false)
+  const { needRefresh: [stale], updateServiceWorker } = useRegisterSW({ onNeedReload: () => setReplaced(true) })
+  const reopen = () => { if (replaced) window.location.reload(); else void updateServiceWorker(true) }
   useTheme()
   const link = ([path, label, Icon]: (typeof AREAS)[number] | (typeof TOOLS)[number]) => {
     const here = area === path
     return <a key={path} href={`#/${path}`} aria-current={here ? 'page' : undefined}><Icon size={26} weight={here ? 'fill' : 'regular'} aria-hidden="true" /><span className="label">{label}</span>{path === 'review' && due > 0 ? <span className="due">{due > 99 ? '99+' : due}</span> : null}</a>
   }
-  const focus = rest.length > 0
   return (
     <div className={`app${inExam ? '' : ' shell'}${focus && !inExam ? ' focus' : ''}`} data-track={area || undefined}>
       {!inExam && (
@@ -64,7 +72,8 @@ export function App() {
         </header>
       )}
       <main>
-        {stale && !inExam && <p className="note row between">새 버전이 준비됐다.<button type="button" className="btn" onClick={() => void updateServiceWorker(true)}>새 버전 열기</button></p>}
+        {failed && <p className="note" role="alert">방금 한 일을 저장하지 못했을 수 있다. 기기의 남은 공간을 확인하고, 기록 화면에서 백업을 받아 둔다.</p>}
+        {(stale || replaced) && !focus && <p className="note row between">새 버전이 준비됐다.<button type="button" className="btn" onClick={reopen}>새 버전 열기</button></p>}
         {focus && !inExam && <a className="leave" href={`#/${area}`} aria-label="나가기"><XIcon size={26} weight="bold" aria-hidden="true" /></a>}
         <Boundary key={[area, ...rest].join('/')}>
           <Suspense fallback={<Loading />}>

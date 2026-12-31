@@ -4,7 +4,7 @@ import { Rating, type Grade } from 'ts-fsrs'
 import { db } from '../data/db'
 import { gradeCard } from '../data/store'
 import { intervalLabel, type CardSource } from '../domain/srs'
-import { useKeys } from '../ui/hooks/timing'
+import { useKeys, useMinute } from '../ui/hooks/timing'
 import { Bars, Loading } from '../ui/kit'
 import { Listen } from '../ui/parts'
 
@@ -14,11 +14,12 @@ const SOURCE: Record<CardSource, string> = { teps: 'TEPS', talk: '회화', writi
 export default function Review() {
   const [openId, setOpenId] = useState<string | null>(null)
   const [done, setDone] = useState(0)
+  const minute = useMinute()
   const data = useLiveQuery(async () => ({
     due: await db.cards.where('due').belowOrEqual(Date.now()).sortBy('due'),
     total: await db.cards.count(),
     next: await db.cards.orderBy('due').first(),
-  }), [done])
+  }), [done, minute])
   const card = data?.due[0]
   const open = card !== undefined && openId === card.id
   const grade = async (g: Grade) => {

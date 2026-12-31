@@ -53,3 +53,35 @@ test('마이크가 막혀도 훈련을 끝까지 하고 다시 도전할 수 있
   await page.goto('#/review')
   await expect(page.getByRole('button', { name: '말해 본 뒤 답 보기' })).toBeVisible()
 })
+
+test('마이크가 중간에 끊겨도 앞 녹음이 남고, 채점 전에 나가도 이어서 채점한다', async ({ page }) => {
+  await page.addInitScript(() => {
+    const real = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices)
+    navigator.mediaDevices.getUserMedia = async (c) => {
+      const stream = await real(c)
+      Object.assign(window, { cut: () => stream.getTracks().forEach((t) => t.stop()) })
+      return stream
+    }
+  })
+  await page.goto('#/speaking/drill/respond')
+  await page.getByRole('button', { name: '시작' }).click()
+  for (const cut of [true, false, false]) {
+    await expect(page.getByText('녹음 중')).toBeVisible({ timeout: 20_000 })
+    await page.waitForTimeout(700)
+    if (cut) await page.evaluate(() => (window as unknown as { cut: () => void }).cut())
+    await page.waitForTimeout(200)
+    await page.getByRole('button', { name: '답변 끝내기' }).click()
+  }
+  await expect(page.getByRole('heading', { name: /채점/ })).toBeVisible()
+  await expect(page.locator('audio')).toHaveCount(3)
+  await page.getByRole('button', { name: '내용이 맞고 매끄러움' }).first().click()
+  await page.reload()
+  await page.getByRole('button', { name: '이어서 채점' }).click()
+  await expect(page.locator('audio')).toHaveCount(3)
+  await expect(page.getByRole('button', { name: '2문항 더 채점하기' })).toBeVisible()
+  await page.getByRole('group', { name: '내 답변은' }).nth(1).getByRole('button').nth(2).click()
+  await page.getByRole('group', { name: '내 답변은' }).nth(2).getByRole('button').nth(2).click()
+  await page.getByRole('button', { name: '채점 저장' }).click()
+  await page.getByRole('button', { name: '바로 한 번 더' }).click()
+  await expect(page.getByRole('button', { name: '시작', exact: true })).toBeVisible()
+})
