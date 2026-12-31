@@ -29,10 +29,13 @@ export function shuffled<T>(list: readonly T[], random: () => number = Math.rand
   }
   return out
 }
-/** round는 이번 바퀴에 나온 단어, known은 오늘 답을 본 단어다. 한 바퀴를 다 돌아도 known은 남는다. */
-export interface Seen { day: string; round: string[]; known: string[] }
-export const seenOn = (day: string, saved: Partial<Seen> | undefined): Seen => (saved?.day === day ? { day, round: saved.round ?? [], known: saved.known ?? [] } : { day, round: [], known: [] })
-export const addSeen = (seen: Seen, ids: readonly string[]): Seen => ({ ...seen, round: [...new Set([...seen.round, ...ids])], known: [...new Set([...seen.known, ...ids])] })
+/** round는 이번 바퀴에 나온 단어, known은 오늘 답을 본 단어, missed는 오늘 틀린 것으로 남긴 단어다. 한 바퀴를 다 돌아도 known과 missed는 남는다. */
+export interface Seen { day: string; round: string[]; known: string[]; missed: string[] }
+export const seenOn = (day: string, saved: Partial<Seen> | undefined): Seen => (saved?.day === day ? { day, round: saved.round ?? [], known: saved.known ?? [], missed: saved.missed ?? [] } : { day, round: [], known: [], missed: [] })
+const join = (a: readonly string[], b: readonly string[]) => [...new Set([...a, ...b])]
+export const addSeen = (seen: Seen, ids: readonly string[], missed: readonly string[] = []): Seen => ({ ...seen, round: join(seen.round, ids), known: join(seen.known, ids), missed: join(seen.missed, missed) })
+/** 하루에 맞음은 답을 보기 전에만, 틀림은 한 번만 남긴다. */
+export const counts = (seen: Seen, id: string, right: boolean) => !(right ? seen.known : seen.missed).includes(id)
 /** 이번 바퀴에 나온 단어는 뺀다. 목록을 모두 돌았으면 그 목록만 새 바퀴를 시작한다. */
 export function nextRound(list: readonly CoverWord[], seen: Seen): { rest: CoverWord[]; seen: Seen } {
   const out = new Set(seen.round)

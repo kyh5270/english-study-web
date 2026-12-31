@@ -69,7 +69,7 @@ export async function addMyWord(track: Track, en: string, ko: string, now = Date
   await db.myWords.put({ id: wordId(en), track, en: en.trim(), ko: ko.trim(), at: now })
   return 'saved'
 }
-/** 다른 영역에서 같은 단어를 외우고 있을 수 있어 복습 이력과 별표는 남긴다. */
+/** 다른 영역에서 같은 단어를 외우고 있을 수 있어 여기서는 복습 이력과 별표를 남긴다. 어느 단어장에도 없는 카드는 settleWords가 지운다. */
 export const removeMyWord = (track: Track, id: string, now = Date.now()) => db.transaction('rw', db.myWords, db.gone, async () => {
   await db.myWords.delete([track, id])
   await db.gone.put({ id: goneId.myWords({ track, id }), at: now })

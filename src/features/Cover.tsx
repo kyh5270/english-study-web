@@ -4,7 +4,7 @@ import { Rating } from 'ts-fsrs'
 import { db } from '../data/db'
 import { changeSetting, gradeWord, setSetting } from '../data/store'
 import { loadWords } from '../data/words'
-import { addSeen, answerRight, byNeed, inFilter, nextRound, ROUND, seenOn, shuffled, wrongWords, type CoverWord, type Filter, type Seen } from '../domain/cover'
+import { addSeen, answerRight, byNeed, counts, inFilter, nextRound, ROUND, seenOn, shuffled, wrongWords, type CoverWord, type Filter, type Seen } from '../domain/cover'
 import { WORD_TOPIC, type WordTopic } from '../domain/content'
 import { dayKey } from '../domain/day'
 import type { Track } from '../domain/progress'
@@ -24,8 +24,8 @@ export interface Picked { filter: Filter; topic: WordTopic | null }
 
 const today = () => dayKey(new Date())
 /** 답을 본 순간 바로 남긴다. 나갔다 들어와도 방금 본 답을 외운 것으로 세지 않는다. */
-const markSeen = (ids: readonly string[]) => changeSetting<Seen>('coverSeen', (saved) => addSeen(seenOn(today(), saved), ids))
-async function deal(from: Choice['from'], order: Choice['order'], picked: Picked): Promise<{ round: CoverWord[]; known: string[] }> {
+const markSeen = (ids: readonly string[], missed: readonly string[]) => changeSetting<Seen>('coverSeen', (saved) => addSeen(seenOn(today(), saved), ids, missed))
+async function deal(from: Choice['from'], order: Choice['order'], picked: Picked): Promise<{ round: CoverWord[]; seen: Seen }> {
   const tracks = from === 'all' ? TRACKS : [from]
   const [lists, mine, cardRows, starRows, saved] = await Promise.all([Promise.all(tracks.map(loadWords)), db.myWords.toArray(), db.cards.where('id').startsWith('word:').toArray(), db.stars.toArray(), db.settings.get('coverSeen')])
   const cards = new Map(cardRows.map((c) => [c.id, c]))
@@ -35,7 +35,7 @@ async function deal(from: Choice['from'], order: Choice['order'], picked: Picked
   const before = seenOn(today(), saved?.value as Partial<Seen> | undefined)
   const { rest, seen } = nextRound(list, before)
   if (seen !== before) await setSetting('coverSeen', seen)
-  return { round: (order === 'random' ? shuffled(rest) : byNeed(rest, cards, stars, Date.now())).slice(0, ROUND), known: seen.known }
+  return { round: (order === 'random' ? shuffled(rest) : byNeed(rest, cards, stars, Date.now())).slice(0, ROUND), seen }
 }
 
 interface RoundProps { round: readonly CoverWord[]; side: Choice['side']; more: () => void }
@@ -151,21 +151,19 @@ function Table({ choice, picked, set }: { choice: Choice; picked: Picked; set: (
   const [round, setRound] = useState<CoverWord[] | null>(null)
   const [failed, setFailed] = useState(false)
   const [turn, setTurn] = useState(0)
-  /** 오늘 이미 답을 본 단어. 바로 다시 맞힌 것을 외운 것으로 세지 않는다. */
-  const known = useRef(new Set<string>())
-  const missed = useRef(new Set<string>())
-  const load = (signal?: AbortSignal) => deal(choice.from, choice.order, picked).then((r) => { if (!signal?.aborted) { r.known.forEach((id) => known.current.add(id)); setRound(r.round); setTurn((n) => n + 1) } }, () => { if (!signal?.aborted) setFailed(true) })
+  /** 오늘 이미 답을 본 단어. 바로 다시 맞힌 것을 외운 것으로 세지 않는다. 날이 바뀌면 새로 센다. */
+  const seen = useRef(seenOn('', undefined))
+  const load = (signal?: AbortSignal) => deal(choice.from, choice.order, picked).then((r) => { if (!signal?.aborted) { seen.current = r.seen; setRound(r.round); setTurn((n) => n + 1) } }, () => { if (!signal?.aborted) setFailed(true) })
   useOnMount((signal) => void load(signal))
   const more = async () => {
     await load()
     window.scrollTo(0, 0)
   }
-  const see = (ids: string[]) => { ids.forEach((id) => known.current.add(id)); void markSeen(ids) }
+  const see = (ids: string[], missed: string[] = []) => { seen.current = addSeen(seenOn(today(), seen.current), ids, missed); void markSeen(ids, missed) }
   const done = ({ word, track }: CoverWord, right: boolean, seconds: number) => {
-    const counted = right ? known.current.has(word.id) : missed.current.has(word.id)
-    see([word.id])
-    if (!right) missed.current.add(word.id)
-    if (counted) return
+    const fresh = counts(seenOn(today(), seen.current), word.id, right)
+    see([word.id], right ? [] : [word.id])
+    if (!fresh) return
     void gradeWord(track, word, right ? Rating.Good : Rating.Again, seconds)
   }
   const list = [FILTERS.find(([f]) => f === picked.filter && f !== 'all')?.[1], picked.topic && WORD_TOPIC[picked.topic]].filter(Boolean).join(', ')
@@ -183,7 +181,7 @@ function Table({ choice, picked, set }: { choice: Choice; picked: Picked; set: (
       {failed && <p className="note" role="alert">단어를 불러오지 못했다. 인터넷 연결을 확인하고 다시 들어온다.</p>}
       {!round ? !failed && <Loading /> : round.length === 0 ? <p className="note">이 목록에는 단어가 없다. 다른 과목을 고른다.</p>
         : choice.way === 'mind'
-          ? <Mind key={`${turn}${choice.side}`} round={round} side={choice.side} more={() => void more()} onOpen={see} />
+          ? <Mind key={`${turn}${choice.side}`} round={round} side={choice.side} more={() => void more()} onOpen={(ids) => see(ids)} />
           : <Write key={`${turn}${choice.side}`} round={round} side={choice.side} more={() => void more()} onDone={done} />}
     </>
   )

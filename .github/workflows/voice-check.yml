@@ -1,0 +1,46 @@
+name: 음성 받아쓰기 대조
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: { group: voice-check, cancel-in-progress: true }
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  lines:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: VOICE_LIST=$PWD/lines.json npx vitest run tests/voice.test.ts -t '^us: ' || test -s lines.json
+      - uses: actions/upload-artifact@v5
+        with: { name: lines, path: lines.json, retention-days: 2 }
+  hear:
+    needs: lines
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix: { part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17] }
+    steps:
+      - uses: actions/checkout@v7
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.13', cache: pip, cache-dependency-path: tools/voice/requirements*.txt }
+      - run: pip install -q -r tools/voice/requirements.txt -r tools/voice/requirements-hear.txt
+      - run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - name: 발음 사전
+        run: |
+          curl -sSfL -o en_core_web_sm-3.7.1-py3-none-any.whl https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
+          echo '86cc141f63942d4b2c5fcee06630fd6f904788d2f0ab005cce45aadb8fb73889  en_core_web_sm-3.7.1-py3-none-any.whl' | sha256sum -c
+          pip install -q --no-deps ./en_core_web_sm-3.7.1-py3-none-any.whl
+          python -c "import espeakng_loader as e; print(f'PHONEMIZER_ESPEAK_LIBRARY={e.get_library_path()}\nESPEAK_DATA_PATH={e.get_data_path()}')" >> "$GITHUB_ENV"
+      - uses: actions/download-artifact@v6
+        with: { name: lines, path: . }
+      - run: python -W ignore tools/voice/hear.py lines.json ${{ matrix.part }} 18 heard-${{ matrix.part }}.json
+      - uses: actions/upload-artifact@v5
+        with: { name: 'heard-${{ matrix.part }}', path: 'heard-${{ matrix.part }}.json', retention-days: 7 }

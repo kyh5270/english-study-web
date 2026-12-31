@@ -22,7 +22,7 @@ export default function Writing({ path }: { path: string[] }) {
   const seen = (t: WritingTask) => { const d = drafts.get(t.id); return !d ? 1 : d.done ? 1 + d.at : 0 }
   const next = path[0] === 'next' ? tasks.filter((t) => t.category === path[1]).sort((a, b) => seen(a) - seen(b))[0] : undefined
   const task = next ?? tasks.find((t) => t.id === path[0])
-  if (task) return <Task key={path.join('/')} first={task} saved={drafts.get(task.id)} blank={next !== undefined} />
+  if (task) return <Task key={path.join('/')} first={task} drafts={drafts} blank={next !== undefined} />
   return (
     <div className="stack wide">
       <Head title="작문">초안을 쓰고, 예시와 견준 뒤, 내 글을 직접 고친다.</Head>
@@ -32,8 +32,10 @@ export default function Writing({ path }: { path: string[] }) {
 }
 
 const BLANK = { first: '', revised: '', done: false, at: 0 }
-function Task({ first: initial, saved, blank }: { first: WritingTask; saved: Draft | undefined; blank: boolean }) {
+function Task({ first: initial, drafts, blank }: { first: WritingTask; drafts: ReadonlyMap<string, Draft>; blank: boolean }) {
+  /** 계획이 고른 다음 과제는 초안이 바뀔 때마다 달라진다. 글은 늘 처음 연 과제의 것만 받는다. */
   const [task] = useState(initial)
+  const saved = drafts.get(task.id)
   /** 계획에서 다시 만난 과제는 지난 글과 예시를 가리고 새로 쓴다. 지난 글은 따로 남긴다. */
   const [old] = useState(blank && saved?.done ? saved : null)
   const [draft, setDraft] = useState<Draft>(saved && !old ? saved : { ...BLANK, taskId: task.id })

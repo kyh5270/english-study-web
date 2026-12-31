@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { answerRight, addSeen, byNeed, meaningRight, nextRound, seenOn, shuffled, wrongWords, type CoverWord } from '../src/domain/cover'
+import { answerRight, addSeen, byNeed, counts, meaningRight, nextRound, seenOn, shuffled, wrongWords, type CoverWord } from '../src/domain/cover'
 import { newCard, type ReviewCard } from '../src/domain/srs'
 import type { Word } from '../src/domain/words'
 
@@ -26,7 +26,9 @@ describe('가리고 맞히기 단어 고르기', () => {
     expect(names(nextRound(list, one).rest)).toEqual(['b'])
     const again = nextRound(list, addSeen(one, ['word:b']))
     expect(names(again.rest)).toEqual(['a', 'b'])
-    expect(again.seen).toEqual({ day: '2027-01-01', round: ['word:z'], known: ['word:a', 'word:z', 'word:b'] })
+    expect(again.seen).toEqual({ day: '2027-01-01', round: ['word:z'], known: ['word:a', 'word:z', 'word:b'], missed: [] })
+    const wrong = addSeen(one, ['word:b'], ['word:b'])
+    expect([counts(wrong, 'word:a', true), counts(wrong, 'word:a', false), counts(wrong, 'word:b', false), counts(wrong, 'word:c', true)]).toEqual([false, true, false, true])
     expect(seenOn('2027-01-02', again.seen).known, '날이 바뀌면 다시 센다').toEqual([])
   })
 })

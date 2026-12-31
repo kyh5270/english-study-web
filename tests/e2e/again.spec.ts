@@ -163,3 +163,32 @@ test('다른 창에서 고친 작문을 초안으로 덮어쓰지 않는다', as
   await other.getByLabel('고쳐 쓰기').fill('REVISED WORK here')
   await expect(page.getByLabel('고쳐 쓰기')).toHaveValue('REVISED WORK here')
 })
+
+test('계획에서 연 작문에 다른 과제의 글이 들어오지 않는다', async ({ page, context }) => {
+  await page.goto('#/writing/next/email')
+  const title = await page.getByRole('heading', { level: 1 }).innerText()
+  const other = await context.newPage()
+  await other.goto('#/writing/email-05')
+  await expect(other.getByRole('heading', { level: 1 })).not.toHaveText(title)
+  await other.getByLabel('초안').fill('this belongs to another task')
+  await expect.poll(() => rows(other, 'drafts')).toBe(1)
+  await page.getByLabel('초안').pressSequentially('mine')
+  await expect(page.getByLabel('초안')).toHaveValue('mine')
+  await expect.poll(() => rows(page, 'drafts')).toBe(2)
+})
+
+test('가리고 맞히기를 켜 둔 채 날이 바뀌면 새로 센다', async ({ page }) => {
+  await page.clock.install({ time: new Date(2027, 0, 4, 22) })
+  await page.goto('#/words/teps/cover')
+  await page.getByRole('button', { name: '직접 쓰기' }).click()
+  const fail = async () => { await page.getByRole('button', { name: '모르겠다' }).click(); await page.getByRole('button', { name: '다음', exact: true }).click() }
+  await fail()
+  await expect(page.locator('.cover .miss')).toHaveCount(1)
+  await page.reload()
+  for (let i = 0; i < 10; i++) await fail()
+  await expect.poll(() => rows(page, 'attempts')).toBe(11)
+  await page.clock.setFixedTime(new Date(2027, 0, 5, 9))
+  await page.getByRole('button', { name: '틀린 10개만 다시' }).click()
+  await fail()
+  await expect.poll(() => rows(page, 'attempts'), '다음 날은 다시 남긴다').toBe(12)
+})
