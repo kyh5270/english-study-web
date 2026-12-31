@@ -24,7 +24,7 @@ function Goals({ goal, today }: { goal: Goal; today: string }) {
           return <div key={name} className="row between"><dt><strong>{name}</strong><br /><span className="muted small">{left >= 0 ? `시험까지 ${left}일` : '시험일 미정'}</span></dt><dd className="big-num">{score}</dd></div>
         })}
       </dl>
-      {!goal.speakingDate && !goal.tepsDate && <p className="small"><a href="#/records">시험일을 넣으면</a> 남은 날에 맞춰 비중이 바뀐다.</p>}
+      {!goal.speakingDate && !goal.tepsDate && <p className="small"><a href="#/calendar">달력에서 시험일을 고르면</a> 남은 날에 맞춰 비중이 바뀐다.</p>}
     </section>
   )
 }

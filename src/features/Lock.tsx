@@ -17,7 +17,7 @@ export function Lock() {
   return (
     <main className="gate">
       <form className="panel stack" onSubmit={(e) => { e.preventDefault(); void submit() }}>
-        <p className="brand"><i className="logo"><WaveformIcon size={22} weight="bold" aria-hidden="true" /></i>English Study</p>
+        <p className="brand"><i className="logo"><WaveformIcon size={22} weight="bold" aria-hidden="true" /></i>English Study <small className="num">v{import.meta.env.VITE_APP_VERSION}</small></p>
         <h1>비밀번호</h1>
         <input className="sr" type="text" name="username" autoComplete="username" value="english-study" readOnly tabIndex={-1} aria-hidden="true" />
         <label className="field">비밀번호 입력<input type={shown ? 'text' : 'password'} name="password" autoComplete="current-password" autoCapitalize="off" autoCorrect="off" spellCheck={false} value={password} onChange={(e) => { setPassword(e.target.value); setState('idle') }} /></label>

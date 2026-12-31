@@ -79,7 +79,7 @@ function Shell() {
     <div className={`app${inExam ? '' : ' shell'}${focus && !inExam ? ' focus' : ''}`} data-track={(words ? rest[0] : area) || undefined}>
       {!inExam && (
         <header className="side">
-          <a className="brand" href="#/" aria-label="English Study"><i className="logo"><WaveformIcon size={22} weight="bold" aria-hidden="true" /></i><span>English Study</span></a>
+          <a className="brand" href="#/" aria-label={`English Study 버전 ${import.meta.env.VITE_APP_VERSION}`}><i className="logo"><WaveformIcon size={22} weight="bold" aria-hidden="true" /></i><span>English Study</span><small className="num">v{import.meta.env.VITE_APP_VERSION}</small></a>
           <nav className="nav areas" aria-label="학습 영역">{AREAS.map(link)}<a className="phone" href="#/words" aria-current={words ? 'page' : undefined}><TextAaIcon size={26} weight={words ? 'fill' : 'regular'} aria-hidden="true" /><span className="label">단어</span></a></nav>
           <nav className="nav vocab" aria-label="단어 영역 메뉴"><p>단어</p>{WORD_AREAS.map(({ track, label, short, Icon }) => { const here = words && rest[0] === track; return <a key={track} href={`#/words/${track}`} aria-label={label} aria-current={here ? 'page' : undefined}><Icon size={26} weight={here ? 'fill' : 'regular'} aria-hidden="true" /><span className="label">{short}<span className="full"> 단어</span></span></a> })}</nav>
           <nav className="nav tools" aria-label="내 학습">{TOOLS.map(link)}</nav>

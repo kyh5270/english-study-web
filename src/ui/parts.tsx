@@ -1,15 +1,23 @@
-import { useRef, useState } from 'react'
+import { useRef, useState, type ReactNode } from 'react'
 import { BookmarkSimpleIcon, PauseIcon, PlayIcon, SpeakerHighIcon, StopIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../data/db'
 import { addCards } from '../data/store'
+import type { Spot } from '../domain/readalong'
 import type { CardSource } from '../domain/srs'
 import { useObjectUrl } from './hooks/timing'
 import { useSay, type Line } from './hooks/speech'
 import { Bars, VOICE } from './kit'
 
 export function Listen({ lines, label = '듣기' }: { lines: readonly Line[]; label?: string }) {
-  const { state, play, stop } = useSay()
+  return <ListenButton say={useSay()} lines={lines} label={label} />
+}
+/** 읽는 낱말에 형광 표시를 할 글과 듣기 버튼을 원하는 자리에 놓는다. */
+export function ReadAlong({ line, label = '듣기', children }: { line: Line; label?: string; children: (lit: Spot | null, button: ReactNode) => ReactNode }) {
+  const say = useSay(true)
+  return children(say.spot, <ListenButton say={say} lines={[line]} label={label} />)
+}
+function ListenButton({ say: { state, play, stop }, lines, label }: { say: ReturnType<typeof useSay>; lines: readonly Line[]; label: string }) {
   return (
     <button type="button" className="btn quiet" onClick={() => (state === 'playing' ? stop() : void play(lines))}>
       {state === 'playing' ? <StopIcon size={20} weight="fill" aria-hidden="true" /> : <SpeakerHighIcon size={20} weight="fill" aria-hidden="true" />}{state === 'playing' ? '멈추기' : state === 'cut' ? '끊겼다. 다시 듣기' : state === 'unavailable' ? '소리가 안 난다. 다시 듣기' : label}

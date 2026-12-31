@@ -69,3 +69,23 @@ test('끊어 읽기 표시를 끄면 다시 열어도 꺼져 있다', async ({ p
   await expect(card.getByRole('button', { name: '끊어 읽기' })).toHaveAttribute('aria-pressed', 'false')
   await expect(card.locator('.slash')).toHaveCount(0)
 })
+
+test('예문을 읽는 동안 읽는 낱말에 형광 표시가 따라가고 끝나면 사라진다', async ({ page }) => {
+  await page.route('**/voice/**', (route) => route.fulfill({ path: 'public/voice/silent.mp3', contentType: 'audio/mpeg' }))
+  await page.addInitScript(() => {
+    Object.defineProperty(HTMLMediaElement.prototype, 'duration', { get: () => 1.24 })
+    let from = 0
+    Object.defineProperty(HTMLMediaElement.prototype, 'currentTime', { get: () => (performance.now() - from) / 1000 })
+    HTMLMediaElement.prototype.play = function () { from = performance.now(); setTimeout(() => this.dispatchEvent(new Event('playing')), 0); setTimeout(() => this.dispatchEvent(new Event('ended')), 1300); return Promise.resolve() }
+    Object.assign(window, { seen: [] })
+    new MutationObserver(() => { const now = document.querySelector('.lit')?.textContent; const seen = (window as unknown as { seen: string[] }).seen; if (now && seen.at(-1) !== now) seen.push(now) }).observe(document, { subtree: true, childList: true, characterData: true })
+  })
+  await page.goto('#/words/talk')
+  const card = page.getByRole('complementary', { name: '고른 단어' })
+  await card.getByRole('button', { name: '예문 듣기' }).click()
+  await expect(card.locator('.lit')).toBeVisible()
+  await expect(card.locator('.lit')).toHaveCount(0)
+  const seen = await page.evaluate(() => (window as unknown as { seen: string[] }).seen)
+  expect(seen.length).toBeGreaterThan(3)
+  expect(new Set(seen).size).toBeGreaterThan(3)
+})

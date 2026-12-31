@@ -8,7 +8,8 @@ import { useRecorder, type Take } from '../ui/hooks/recorder'
 import { Browse } from '../ui/Browse'
 import { useLevelBars } from '../ui/hooks/timing'
 import { Back, Bars, Head, Loading } from '../ui/kit'
-import { Choice, Listen, Phrases, Playback } from '../ui/parts'
+import { Choice, ReadAlong, Phrases, Playback } from '../ui/parts'
+import { Slashed } from '../ui/Slashed'
 import { VoiceBar } from '../ui/VoiceBar'
 
 const CATEGORY = { daily: '일상', travel: '여행', work: '회사' } as const
@@ -80,15 +81,15 @@ function Scene({ first }: { first: TalkScene }) {
         {turn && (
           <li key={at} className={turn.who === 'me' ? 'turn now me stack' : 'turn now stack'}>
             {turn.who === 'partner' ? (
-              <>
-                <p className="en sheet" lang="en">{turn.en}</p>
+              <ReadAlong key={at} line={{ who: 'M', text: turn.en }}>{(lit, button) => <>
+                <p className="en sheet" lang="en"><Slashed text={turn.en} lit={lit} /></p>
                 {shown ? <p className="muted">{turn.ko}</p> : null}
                 <div className="row">
-                  <Listen lines={[{ who: 'M', text: turn.en }]} />
+                  {button}
                   {!shown && <button type="button" className="btn quiet" onClick={() => setShown(true)}>뜻 보기</button>}
                   <button type="button" className="btn main" onClick={() => { setShown(false); setStartedAt(Date.now()); setAt(at + 1) }}>내 차례</button>
                 </div>
-              </>
+              </>}</ReadAlong>
             ) : (
               <>
                 <p className="sheet"><strong>{turn.cue}</strong></p>
@@ -97,8 +98,10 @@ function Scene({ first }: { first: TalkScene }) {
                 {take && <Playback blob={take.blob} peaks={take.peaks} seconds={take.seconds} label="내 답변" />}
                 {shown ? (
                   <>
-                    <div><p className="en sheet" lang="en">{turn.sample}</p><p className="en muted" lang="en">{turn.simpler}</p></div>
-                    <Listen lines={[{ who: 'W', text: turn.sample }]} label="예시 듣고 따라 말하기" />
+                    <ReadAlong key={at} line={{ who: 'W', text: turn.sample }} label="예시 듣고 따라 말하기">{(lit, button) => <>
+                      <div><p className="en sheet" lang="en"><Slashed text={turn.sample} lit={lit} /></p><p className="en muted" lang="en">{turn.simpler}</p></div>
+                      {button}
+                    </>}</ReadAlong>
                     <Choice label="방금 내 말은" value={undefined as number | undefined} options={[[0, '막혔다'], [0.5, '더듬었다'], [1, '바로 나왔다']]} onChange={(v) => void rate(v)} />
                   </>
                 ) : (

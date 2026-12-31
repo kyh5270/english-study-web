@@ -1,4 +1,5 @@
 import type { Accent } from '../domain/voice'
+import type { Exam } from '../domain/exams'
 import { readPauses } from '../domain/words'
 import type { SpeakingUnit, TalkScene, TepsUnit, WordEntry, WritingTask } from '../domain/content'
 import type { TepsSectionId } from '../domain/exam-spec'
@@ -21,6 +22,7 @@ export const loadWordEntries = {
   talk: once<WordEntry>(() => Promise.all([import('../../content/words/talk.json')])),
   writing: once<WordEntry>(() => Promise.all([import('../../content/words/writing.json')])),
 }
+export const loadExams = once<Exam>(() => Promise.all([import('../../content/exams.json')]))
 const table = (load: () => Promise<{ default: Record<string, string> }>) => {
   let cache: Promise<Record<string, string>> | null = null
   return () => (cache ??= load().then((f) => f.default))

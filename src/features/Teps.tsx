@@ -56,8 +56,7 @@ function Listening({ item, revealed }: { item: TepsItem; revealed: boolean }) {
   const show = revealed || script || state === 'unavailable'
   return (
     <div className="stack">
-      <div className="row"><button type="button" className="btn" onClick={() => (state === 'playing' ? stop() : void play(listeningLines(item, true)))}>{state === 'playing' ? '멈추기' : '다시 듣기'}</button>{!show && <button type="button" className="btn quiet" onClick={() => setScript(true)}>대본 보기</button>}</div>
-      <VoiceBar />
+      <VoiceBar><button type="button" className="btn" onClick={() => (state === 'playing' ? stop() : void play(listeningLines(item, true)))}>{state === 'playing' ? '멈추기' : '다시 듣기'}</button>{!show && <button type="button" className="btn quiet" onClick={() => setScript(true)}>대본 보기</button>}</VoiceBar>
       {state === 'cut' && <p className="note">음성이 중간에 끊겼다. 다시 듣는다.</p>}
       {state === 'unavailable' && <p className="note">소리를 내지 못해 대본으로 푼다. 인터넷 연결을 확인한다.</p>}
       {show && <div className="panel stack tight en" lang="en">{(item.unit.script ?? []).map((l, i) => <p key={i}>{l.who === 'N' ? '' : <strong>{l.who}: </strong>}{l.text}</p>)}</div>}

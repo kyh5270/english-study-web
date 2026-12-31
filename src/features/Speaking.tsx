@@ -14,7 +14,8 @@ import { useRecorder, type Take } from '../ui/hooks/recorder'
 import { unlockAudio } from '../ui/hooks/speech'
 import { Back, Bars, Head, Loading, Meter, PartIcon } from '../ui/kit'
 import { useLevelBars } from '../ui/hooks/timing'
-import { Choice, Clock, Listen, Phrases, Playback } from '../ui/parts'
+import { Choice, Clock, ReadAlong, Phrases, Playback } from '../ui/parts'
+import { Slashed } from '../ui/Slashed'
 import { VoiceBar } from '../ui/VoiceBar'
 
 const loadScene = () => import('../ui/Scene')
@@ -207,9 +208,10 @@ function Answer({ step, take, score, numbered, onScore }: { step: Step; take: Ta
       {score !== undefined && (
         <div className="stack">
           <h3>예시 답변</h3>
-          <p className="en" lang="en">{sampleText(unit, question)}</p>
-          <Listen lines={[{ who: 'W', text: sampleText(unit, question) }]} label="예시 듣기" />
-          <VoiceBar />
+          <ReadAlong line={{ who: 'W', text: sampleText(unit, question) }} label="예시 듣기">{(lit, button) => <>
+            <p className="en" lang="en"><Slashed text={sampleText(unit, question)} lit={lit} /></p>
+            <VoiceBar>{button}</VoiceBar>
+          </>}</ReadAlong>
           {unit.part === 'read' && <ul className="stack tight">{unit.focus.map((f) => <li key={f}>{f}</li>)}</ul>}
           {unit.part === 'picture' && <ol className="stack tight">{unit.points.map((f) => <li key={f}>{f}</li>)}</ol>}
           {unit.part === 'opinion' && <ol className="stack tight">{unit.outline.map((f) => <li key={f}>{f}</li>)}</ol>}

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { liveQuery } from 'dexie'
 import { loadVoiceNames } from '../../data/content'
 import { db } from '../../data/db'
+import { spotAt, spotOfChar, wordTimes, type Spot } from '../../domain/readalong'
 import { spoken, voiceName, voicePath, type Accent, type Line } from '../../domain/voice'
 
 export type { Line }
@@ -48,11 +49,13 @@ function pickVoice(line: Line): SpeechSynthesisVoice | null {
   return pool.find((v) => match.test(v.name)) ?? pool.find((v) => v.default) ?? pool[0] ?? null
 }
 
+type OnSpot = (spot: Spot | null) => void
+
 type Heard = 'done' | 'silent' | 'cut'
 const START_LIMIT = 3000
 let held: SpeechSynthesisUtterance | null = null
 /** 시작 신호가 없거나 말도 안 되게 빨리 끝나면 소리가 나지 않은 것으로 본다. */
-function utter(line: Line, voice: SpeechSynthesisVoice | null, rate: number, signal: AbortSignal): Promise<Heard> {
+function utter(line: Line, voice: SpeechSynthesisVoice | null, rate: number, signal: AbortSignal, onSpot?: OnSpot): Promise<Heard> {
   return new Promise((resolve) => {
     const s = synth()!
     const u = new SpeechSynthesisUtterance(spoken(line.text))
@@ -73,6 +76,10 @@ function utter(line: Line, voice: SpeechSynthesisVoice | null, rate: number, sig
     const late = window.setTimeout(() => { s.cancel(); finish('silent') }, START_LIMIT)
     const guard = window.setTimeout(stop, START_LIMIT + 4000 + (line.text.length * 130) / rate)
     u.onstart = () => { startedAt = performance.now(); window.clearTimeout(late) }
+    if (onSpot) {
+      const words = wordTimes(line.text)
+      u.onboundary = (e) => { if (e.name !== 'sentence') onSpot(spotOfChar(words, u.text, e.charIndex)) }
+    }
     u.onend = () => finish(startedAt > 0 && performance.now() - startedAt > 60 ? 'done' : 'silent')
     u.onerror = () => finish(startedAt > 0 ? 'cut' : 'silent')
     signal.addEventListener('abort', stop)
@@ -90,13 +97,20 @@ const hasFile = (line: Line) => navigator.onLine && (recorded?.[accent].has(voic
 const LOAD_LIMIT = 5000
 const file = (path: string) => `${import.meta.env.BASE_URL}${path}`
 /** 미리 만들어 둔 음성 파일을 읽는다. 파일이 없거나 연결이 끊겨 소리가 시작되지 않으면 silent다. */
-function playFile(line: Line, rate: number, signal: AbortSignal): Promise<Heard> {
+function playFile(line: Line, rate: number, signal: AbortSignal, onSpot?: OnSpot): Promise<Heard> {
   const el = (track ??= new Audio())
   return new Promise((resolve) => {
     const life = new AbortController()
     let started = false
+    const words = onSpot ? wordTimes(line.text) : []
+    let frame = 0
+    const follow = () => {
+      onSpot?.(spotAt(words, el.currentTime, el.duration))
+      frame = window.requestAnimationFrame(follow)
+    }
     const finish = (heard: Heard) => {
       if (life.signal.aborted) return
+      window.cancelAnimationFrame(frame)
       life.abort()
       window.clearTimeout(late)
       if (heard !== 'done') el.pause()
@@ -105,7 +119,7 @@ function playFile(line: Line, rate: number, signal: AbortSignal): Promise<Heard>
     const failed = () => finish(signal.aborted || started ? 'cut' : 'silent')
     const late = window.setTimeout(failed, LOAD_LIMIT)
     const on = { signal: life.signal }
-    el.addEventListener('playing', () => { started = true; window.clearTimeout(late) }, on)
+    el.addEventListener('playing', () => { started = true; window.clearTimeout(late); if (onSpot && !frame) follow() }, on)
     el.addEventListener('ended', () => finish('done'), on)
     el.addEventListener('error', failed, on)
     el.addEventListener('pause', () => { if (!el.ended) failed() }, on)
@@ -127,23 +141,23 @@ async function clear(signal: AbortSignal): Promise<void> {
   await pause(300, signal)
 }
 /** 고른 음성이 조용하면 기기의 기본 영어 음성으로 다시 읽는다. 영어 음성이 없는 것과 읽다가 끊긴 것을 나눠 알린다. */
-export async function say(lines: readonly Line[], signal: AbortSignal, rate = 1): Promise<Said> {
+export async function say(lines: readonly Line[], signal: AbortSignal, rate = 1, onSpot?: OnSpot): Promise<Said> {
   if (synth()?.speaking || synth()?.pending) await clear(signal)
   for (const [i, line] of lines.entries()) {
     if (signal.aborted) return 'cut'
     if (i > 0) await pause(350, signal)
     if (hasFile(line)) {
-      const played = await playFile(line, rate, signal)
+      const played = await playFile(line, rate, signal, onSpot)
       if (played === 'done') continue
       if (played === 'cut' || signal.aborted) return 'cut'
     }
     if (!synth() || dead) return 'missing'
     const voice = pickVoice(line)
-    let heard = await utter(line, voice, rate, signal)
+    let heard = await utter(line, voice, rate, signal, onSpot)
     if (heard === 'silent' && (voice || (await loadVoices()).length > 0)) {
       synth()!.cancel()
       await pause(300, signal)
-      if (!signal.aborted) heard = await utter(line, null, rate, signal)
+      if (!signal.aborted) heard = await utter(line, null, rate, signal, onSpot)
     }
     if (heard === 'silent') {
       dead = english().length === 0
@@ -190,19 +204,22 @@ export function unlockAudio() {
   void context()?.resume()
 }
 
-export function useSay() {
+/** follow를 켜면 지금 읽는 낱말의 자리를 spot으로 알려 준다. */
+export function useSay(follow = false) {
   const [state, setState] = useState<'idle' | 'playing' | 'unavailable' | 'cut'>('idle')
   const [player] = useState(() => new Player())
+  const [spot, setSpot] = useState<Spot | null>(null)
   useEffect(() => () => player.stop(), [player])
   const stop = () => player.stop()
   const play = async (lines: readonly Line[], rate = speed): Promise<void> => {
     const signal = player.begin()
     setState('playing')
     dead = false
-    const said = await say(lines, signal, rate)
+    const said = await say(lines, signal, rate, follow ? (next) => { if (player.owns(signal)) setSpot((now) => (now?.start === next?.start ? now : next)) } : undefined)
+    if (player.owns(signal)) setSpot(null)
     if (player.owns(signal)) setState(said === 'done' || signal.aborted ? 'idle' : said === 'missing' ? 'unavailable' : 'cut')
   }
-  return { state, play, stop }
+  return { state, spot, play, stop }
 }
 
 let audio: AudioContext | null = null

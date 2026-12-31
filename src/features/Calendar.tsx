@@ -1,12 +1,17 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { CaretLeftIcon, CaretRightIcon, CheckIcon } from '@phosphor-icons/react'
+import { Dexie } from 'dexie'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { db } from '../data/db'
+import { DEFAULT_GOAL, db } from '../data/db'
+import { loadExams } from '../data/content'
 import { toggleMark } from '../data/store'
 import { ACTIVITIES, ACTIVITY_NAME, byDay, monthCells, shiftMonth, streak, type Activity, type Done } from '../domain/activity'
 import { dayKey } from '../domain/day'
+import { EXAM_NAME, type Exam } from '../domain/exams'
+import type { Goal } from '../domain/planner'
 import { useMinute } from '../ui/hooks/timing'
 import { Loading } from '../ui/kit'
+import { DayExams, ExamTags, mineOf, NextExams } from './Exams'
 
 const trackOf = (a: Activity) => a.replace('word-', '')
 const linkOf = (a: Activity) => (a.startsWith('word-') ? `#/words/${trackOf(a)}` : `#/${a}`)
@@ -25,7 +30,7 @@ function DayList({ day, today, done }: { day: string; today: string; done: Reado
   return (
     <section className="panel stack" aria-label="고른 날">
       <div className="row between"><h2>{dayName(day)}</h2><p className="muted">{done ? `${done.size}가지, ${minutes}분` : day > today ? '아직 오지 않은 날' : '기록 없음'}</p></div>
-      <ul className="acts">
+      {day <= today && <ul className="acts">
         {ACTIVITIES.map((a) => {
           const d = done?.get(a)
           const auto = d !== undefined && d.count > 0
@@ -38,7 +43,7 @@ function DayList({ day, today, done }: { day: string; today: string; done: Reado
             </li>
           )
         })}
-      </ul>
+      </ul>}
       {day <= today && <p className="muted small">앱에서 한 것은 저절로 남는다. 책이나 강의로 따로 한 날은 "했음"을 눌러 채운다.</p>}
     </section>
   )
@@ -46,12 +51,20 @@ function DayList({ day, today, done }: { day: string; today: string; done: Reado
 
 export default function Calendar() {
   useMinute()
-  const today = dayKey(new Date())
+  const at = new Date()
+  const today = dayKey(at)
+  const now = `${today} ${at.toTimeString().slice(0, 5)}`
   const [month, setMonth] = useState(today.slice(0, 7))
   const [day, setDay] = useState(today)
+  const top = useRef<HTMLElement>(null)
   const [only, setOnly] = useState<Activity | null>(null)
-  const data = useLiveQuery(async () => byDay(await db.attempts.toArray(), await db.marks.toArray()), [])
-  if (!data) return <Loading />
+  const loaded = useLiveQuery(async () => {
+    const [attempts, marks, goal, exams] = await Promise.all([db.attempts.toArray(), db.marks.toArray(), db.settings.get('goal'), Dexie.waitFor(loadExams())])
+    return { days: byDay(attempts, marks), goal: (goal?.value as Goal | undefined) ?? DEFAULT_GOAL, exams: Map.groupBy(exams, (e) => e.day), all: exams }
+  }, [])
+  if (!loaded) return <Loading />
+  const { days: data, goal, exams, all } = loaded
+  const examsOn = (c: string): readonly Exam[] => exams.get(c) ?? []
   const cells = monthCells(month)
   const inMonth = cells.filter((c): c is string => c !== null && data.has(c))
   const move = (by: number) => { const next = shiftMonth(month, by); setMonth(next); setDay(next === today.slice(0, 7) ? today : `${next}-01`) }
@@ -61,7 +74,7 @@ export default function Calendar() {
     <div className="stack">
       <div className="row between"><h1>달력</h1><p className="muted">{run > 0 ? `${run}일째 이어서 하는 중` : '오늘 하나만 해도 이어지기 시작한다'}</p></div>
       <div className="cal-page">
-        <section className="panel stack" aria-label="한 달">
+        <section ref={top} className="panel stack" aria-label="한 달">
           <div className="row between">
             <button type="button" className="btn quiet" aria-label="이전 달" onClick={() => move(-1)}><CaretLeftIcon size={20} weight="bold" aria-hidden="true" /></button>
             <h2 aria-live="polite">{y}년 {m}월 <span className="muted small">{inMonth.length}일 공부</span></h2>
@@ -73,20 +86,24 @@ export default function Calendar() {
               if (!c) return <span key={`blank-${i}`} />
               const done = data.get(c)
               const names = done ? ACTIVITIES.filter((a) => done.has(a)).map((a) => ACTIVITY_NAME[a]).join(', ') : ''
+              const tests = examsOn(c).map((e) => `, ${EXAM_NAME[e.kind]} ${mineOf(goal, e.kind) === c ? '내 시험' : '시험'}`).join('')
               return (
-                <button type="button" key={c} className={c === today ? 'now' : ''} aria-pressed={c === day} aria-current={c === today ? 'date' : undefined} aria-label={`${dayName(c)}, ${names ? `${names} 했음` : '기록 없음'}`} onClick={() => setDay(c)}>
+                <button type="button" key={c} className={c === today ? 'now' : ''} aria-pressed={c === day} aria-current={c === today ? 'date' : undefined} aria-label={`${dayName(c)}, ${names ? `${names} 했음` : '기록 없음'}${tests}`} onClick={() => setDay(c)}>
                   <span className="num">{Number(c.slice(8))}</span>
                   {only ? <span className={done?.has(only) ? 'tick on' : 'tick'} data-track={trackOf(only)} aria-hidden="true">{done?.has(only) && <CheckIcon size={16} weight="bold" />}</span> : <Stamp done={done} />}
+                  <ExamTags exams={examsOn(c)} goal={goal} />
                 </button>
               )
             })}
           </div>
+          <DayExams exams={examsOn(day)} goal={goal} now={now} />
           <div className="stack tight">
             <p className="muted small">{only ? `${ACTIVITY_NAME[only]}만 보는 중. 다시 누르면 전체를 본다.` : '하나를 누르면 그 학습만 달력에 표시한다. 숫자는 이번 달에 한 날 수다.'}</p>
             <div className="legend" role="group" aria-label="학습별로 보기">{ACTIVITIES.map((a) => <button type="button" key={a} data-track={trackOf(a)} aria-pressed={only === a} onClick={() => setOnly(only === a ? null : a)}><i className={a.startsWith('word-') ? 'round-dot' : ''} aria-hidden="true" />{ACTIVITY_NAME[a]} <span className="num">{inMonth.filter((c) => data.get(c)?.has(a)).length}</span></button>)}</div>
           </div>
         </section>
         <DayList day={day} today={today} done={data.get(day)} />
+        <NextExams exams={all} goal={goal} now={now} onPick={(d) => { setMonth(d.slice(0, 7)); setDay(d); top.current?.scrollIntoView({ block: 'start' }) }} />
       </div>
     </div>
   )

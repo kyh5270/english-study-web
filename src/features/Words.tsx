@@ -11,7 +11,7 @@ import type { ReviewCard } from '../domain/srs'
 import { withMine, wordKey, type Word } from '../domain/words'
 import { useMinute, useOnMount } from '../ui/hooks/timing'
 import { Back, Loading, WORD_AREAS } from '../ui/kit'
-import { Listen, Segments } from '../ui/parts'
+import { Listen, ReadAlong, Segments } from '../ui/parts'
 import { VoiceBar } from '../ui/VoiceBar'
 import { Slashed, SlashToggle, useSlashes } from '../ui/Slashed'
 import { WordStudy } from './WordStudy'
@@ -43,9 +43,8 @@ export function WordBody({ word, starred }: { word: Word; starred: boolean }) {
       <p className={word.en.length > 18 ? 'term long en' : 'term en'} lang="en"><Slashed text={word.en} cuts={cuts} /></p>
       {word.ipa && <p className="ipa"><span className="small">미국식</span> <span lang="en-fonipa">[{word.ipa}]</span></p>}
       <p className="mean">{word.ko}</p>
-      <div className="row"><Listen key={word.id} lines={[{ text: word.en }]} label="발음 듣기" /><button type="button" className="btn quiet" aria-pressed={starred} onClick={() => void toggleStar(word.id)}><StarIcon size={20} weight={starred ? 'fill' : 'bold'} aria-hidden="true" />별표</button></div>
-      <VoiceBar />
-      {word.example && <div className="stack tight"><p className="small muted">예문</p><p className="en" lang="en"><Slashed text={word.example.before} cuts={marks} /><mark><Slashed text={word.example.hit} cuts={marks} from={word.example.before.length} /></mark><Slashed text={word.example.after} cuts={marks} from={word.example.before.length + word.example.hit.length} /></p>{word.exampleKo && <p className="muted">{word.exampleKo}</p>}<div><Listen key={`${word.id}-s`} lines={[{ text: word.example.before + word.example.hit + word.example.after }]} label="예문 듣기" /></div></div>}
+      <VoiceBar><Listen key={word.id} lines={[{ text: word.en }]} label="발음 듣기" /><button type="button" className="btn quiet icon" aria-label="별표" aria-pressed={starred} onClick={() => void toggleStar(word.id)}><StarIcon size={20} weight={starred ? 'fill' : 'bold'} aria-hidden="true" /></button></VoiceBar>
+      {word.example && <ReadAlong key={`${word.id}-s`} line={{ text: word.example.before + word.example.hit + word.example.after }} label="예문 듣기">{(lit, button) => word.example && <div className="stack tight"><p className="small muted">예문</p><p className="en" lang="en"><Slashed text={word.example.before} cuts={marks} lit={lit} /><mark><Slashed text={word.example.hit} cuts={marks} from={word.example.before.length} lit={lit} /></mark><Slashed text={word.example.after} cuts={marks} from={word.example.before.length + word.example.hit.length} lit={lit} /></p>{word.exampleKo && <p className="muted">{word.exampleKo}</p>}<div>{button}</div></div>}</ReadAlong>}
       {word.entry && <Extra title="함께 쓰는 말" items={word.entry.with} />}
       {word.entry?.mix && <Extra title="헷갈리는 말" items={[word.entry.mix]} />}
     </>
