@@ -51,6 +51,8 @@ function Task({ first: initial, saved, blank }: { first: WritingTask; saved: Dra
     if (saved.at > draft.at) {
       setDraft(saved)
       setTaken(true)
+      setPast(saved.done)
+      setStage(saved.done ? 'done' : saved.revised ? 'revise' : 'draft')
     }
   }
   const again = async () => {
@@ -83,7 +85,7 @@ function Task({ first: initial, saved, blank }: { first: WritingTask; saved: Dra
           {stage === 'draft' && (
             <>
               <label className="field">초안<textarea lang="en" spellCheck={false} value={draft.first} onChange={(e) => save({ ...draft, first: e.target.value })} /></label>
-              <div className="row between"><p className="muted"><span className="num">{words}</span> / {task.minWords}단어</p><button type="button" className="btn main" disabled={words < 10} onClick={() => { save({ ...draft, revised: draft.first }); setStage('revise') }}>초안 끝내고 예시 보기</button></div>
+              <div className="row between"><p className="muted"><span className="num">{words}</span> / {task.minWords}단어</p><button type="button" className="btn main" disabled={words < 10} onClick={() => { save({ ...draft, revised: draft.revised || draft.first }); setStage('revise') }}>초안 끝내고 예시 보기</button></div>
               {words < 10 && <p className="muted small">열 단어 이상 쓰면 예시가 열린다.</p>}
             </>
           )}

@@ -150,3 +150,16 @@ test('계획에서 다시 만난 작문 과제는 지난 글과 예시를 가리
   await expect(page.getByLabel('초안')).toHaveValue('')
   await expect(page.getByRole('heading', { name: '예시' })).toHaveCount(0)
 })
+
+test('다른 창에서 고친 작문을 초안으로 덮어쓰지 않는다', async ({ page, context }) => {
+  await page.goto('#/writing')
+  const href = await page.locator('a[href^="#/writing/"]').first().getAttribute('href')
+  await page.goto(href!)
+  await page.getByLabel('초안').fill('one two three four five six seven eight nine ten eleven')
+  const other = await context.newPage()
+  await other.goto(href!)
+  await expect(other.getByLabel('초안')).toHaveValue(/eleven/)
+  await other.getByRole('button', { name: '초안 끝내고 예시 보기' }).click()
+  await other.getByLabel('고쳐 쓰기').fill('REVISED WORK here')
+  await expect(page.getByLabel('고쳐 쓰기')).toHaveValue('REVISED WORK here')
+})

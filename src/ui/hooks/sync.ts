@@ -17,8 +17,8 @@ export function useSync(): void {
       const changed = dirty
       dirty = false
       last = Date.now()
-      /** 인터넷이 끊겨 이 기능의 파일을 못 받으면 다음 기회에 다시 한다. */
-      void import('../../data/sync').then((m) => m.sync(Date.now(), changed), () => { dirty = true })
+      /** 인터넷이 끊겨 이 기능의 파일을 못 받거나 올리지 못했으면 다음 기회에 다시 올린다. */
+      void import('../../data/sync').then((m) => m.sync(Date.now(), changed)).then((sent) => { if (!sent) dirty = true }, () => { dirty = true })
     }
     const onChange = (parts: object) => {
       if (!Object.keys(parts).some((k) => WATCHED.test(k))) return

@@ -2,6 +2,7 @@ import { z } from 'zod'
 import { ACTIVITIES } from '../domain/activity'
 import { tepsUnit } from '../domain/content'
 import { db } from './db'
+import { settleWords } from './words'
 
 const date = z.coerce.date()
 const fsrsState = z.object({
@@ -67,5 +68,6 @@ export async function importBackup(raw: string): Promise<{ ok: true; attempts: n
   } catch {
     return { ok: false }
   }
+  await settleWords().catch(() => undefined)
   return { ok: true, attempts: b.attempts.length, cards: b.cards.length }
 }

@@ -1,6 +1,7 @@
 import { isGone, toTake } from '../domain/merge'
 import { backupSchema, exportBackup, type Backup } from './backup'
 import { db, goneId, type Problem } from './db'
+import { settleWords } from './words'
 import { checkPrivate, readRecords, SyncError, whoOwns, writeRecords } from './github'
 
 type Row<K extends keyof Backup> = Backup[K] extends (infer T)[] ? T : never
@@ -64,15 +65,17 @@ export async function mergeIn(text: string | null): Promise<string> {
       await db.marks.filter(isGone(gone, (r) => goneId.marks(r), (r) => r.at ?? 0)).delete()
     }
   })
+  /** 다른 기기에 남아 있던 옛 이름의 단어가 되살아나지 않게, 올리기 전에 정리한다. 단어장을 못 불러왔으면 다음에 한다. */
+  await settleWords().catch(() => undefined)
   return JSON.stringify(await snapshot())
 }
 
 let lastSha: string | null = null
 /** 이 기기에서 바뀐 것이 없고(changed) 저장소도 그대로면 받거나 합치지 않는다. */
 async function exchange(account: { token: string; owner: string }, changed: boolean): Promise<void> {
-  await checkPrivate(account)
   const known = changed ? null : lastSha
   lastSha = null
+  await checkPrivate(account)
   for (let i = 0; i < TRIES; i += 1) {
     const remote = await readRecords(account, known)
     if (remote === 'same') { lastSha = known; return }
@@ -86,15 +89,17 @@ const problemOf = (e: unknown): Problem => {
   if (e instanceof SyncError) return e.problem
   throw e
 }
-/** 여러 창이 한꺼번에 올리지 않게 하나씩 한다. 연결하지 않았으면 아무 데도 보내지 않는다. */
-export const sync = (now = Date.now(), changed = true): Promise<void> => navigator.locks.request('english-study-sync', async () => {
+/** 여러 창이 한꺼번에 올리지 않게 하나씩 한다. 연결하지 않았으면 아무 데도 보내지 않는다. 올리지 못했으면 false를 돌려준다. */
+export const sync = (now = Date.now(), changed = true): Promise<boolean> => navigator.locks.request('english-study-sync', async () => {
   const link = await db.link.get('main')
-  if (!link) return
+  if (!link) return true
   try {
     await exchange(link, changed)
     await db.link.update('main', { syncedAt: now, problem: null })
+    return true
   } catch (e) {
     await db.link.update('main', { problem: problemOf(e) })
+    return false
   }
 })
 export async function connect(raw: string, now = Date.now()): Promise<Problem | null> {

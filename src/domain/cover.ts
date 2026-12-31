@@ -29,10 +29,17 @@ export function shuffled<T>(list: readonly T[], random: () => number = Math.rand
   }
   return out
 }
-/** 오늘 이미 본 단어는 뺀다. 모두 봤으면 처음부터 다시 돈다. */
-export function unseen(list: readonly CoverWord[], seen: ReadonlySet<string>): CoverWord[] {
-  const rest = list.filter(({ word }) => !seen.has(word.id))
-  return rest.length > 0 ? rest : [...list]
+/** round는 이번 바퀴에 나온 단어, known은 오늘 답을 본 단어다. 한 바퀴를 다 돌아도 known은 남는다. */
+export interface Seen { day: string; round: string[]; known: string[] }
+export const seenOn = (day: string, saved: Partial<Seen> | undefined): Seen => (saved?.day === day ? { day, round: saved.round ?? [], known: saved.known ?? [] } : { day, round: [], known: [] })
+export const addSeen = (seen: Seen, ids: readonly string[]): Seen => ({ ...seen, round: [...new Set([...seen.round, ...ids])], known: [...new Set([...seen.known, ...ids])] })
+/** 이번 바퀴에 나온 단어는 뺀다. 목록을 모두 돌았으면 그 목록만 새 바퀴를 시작한다. */
+export function nextRound(list: readonly CoverWord[], seen: Seen): { rest: CoverWord[]; seen: Seen } {
+  const out = new Set(seen.round)
+  const rest = list.filter(({ word }) => !out.has(word.id))
+  if (rest.length > 0 || list.length === 0) return { rest, seen }
+  const all = new Set(list.map(({ word }) => word.id))
+  return { rest: [...list], seen: { ...seen, round: seen.round.filter((id) => !all.has(id)) } }
 }
 
 /** 자리 표시(~)와 그 뒤 조사, 괄호 속 설명, 띄어쓰기와 문장 부호는 달라도 같은 뜻이다. */

@@ -1,4 +1,5 @@
 import type { Track } from '../domain/progress'
+import type { ReviewCard } from '../domain/srs'
 import { byUse, collectWords, fromSpeaking, fromTalk, fromTeps, fromWriting, isWordCard, movedWords, withEdits, withEntries, withHelp, wordId, wordKey, type Word } from '../domain/words'
 import { loadBands, loadExampleKo, loadIpa, loadPauses, loadSpeaking, loadTalk, loadTepsAll, loadWordEdits, loadWordEntries, loadWriting } from './content'
 import { db, goneId } from './db'
@@ -19,20 +20,38 @@ export function loadWords(track: Track): Promise<Word[]> {
   found.catch(() => cache.delete(track))
   return found
 }
-/** 단어장 검수로 이름이 바뀐 단어는 복습 이력을 옮기고, 빠진 단어의 카드는 지운다. 그대로 두면 단어장에 없는 단어가 계속 밀린 것으로 보인다. */
+const lastSeen = (c: ReviewCard) => c.state.last_review?.getTime() ?? 0
+/** 단어장 검수로 이름이 바뀐 단어는 복습 이력과 별표를 옮기고, 빠진 단어의 카드는 지운다. 그대로 두면 단어장에 없는 단어가 계속 밀린 것으로 보인다. */
 export async function settleWords(): Promise<void> {
-  if (!(await db.cards.filter(isWordCard).count())) return
+  if (!(await db.cards.filter(isWordCard).count()) && !(await db.stars.count())) return
   const tracks = ['talk', 'writing', 'speaking', 'teps'] as const
   const [edits, lists] = await Promise.all([loadWordEdits(), Promise.all(tracks.map(loadWords))])
   const now = new Map(lists.flat().map((w) => [w.id, w]))
+  const inTrack = new Map(tracks.map((t, i) => [t, new Set(lists[i]!.map((w) => w.id))]))
   const moved = movedWords(tracks.map((t) => edits[t]), new Set(now.keys()))
-  await db.transaction('rw', db.cards, db.myWords, db.stars, async () => {
-    const mine = new Set((await db.myWords.toArray()).map((w) => w.id))
-    for (const card of await db.cards.where('id').anyOf([...moved.keys()].filter((id) => !mine.has(id))).toArray()) {
+  await db.transaction('rw', db.cards, db.myWords, db.stars, db.gone, async () => {
+    const own = await db.myWords.toArray()
+    const mine = new Set(own.map((w) => w.id))
+    const gone = new Map((await db.gone.toArray()).map((g) => [g.id, g.at]))
+    const old = [...moved.keys()].filter((id) => !mine.has(id))
+    for (const card of await db.cards.where('id').anyOf(old).toArray()) {
       const word = now.get(moved.get(card.id) ?? '')
-      if (word && !(await db.cards.get(word.id))) await db.cards.add({ ...card, id: word.id, front: word.ko, back: word.en })
-      if (word && (await db.stars.get(card.id))) await db.stars.put({ id: word.id, at: Date.now() })
+      const there = word && (await db.cards.get(word.id))
+      if (word && (!there || lastSeen(there) < lastSeen(card))) await db.cards.put({ ...card, id: word.id, front: word.ko, back: word.en })
       await db.cards.delete(card.id)
+    }
+    for (const star of await db.stars.where('id').anyOf(old).toArray()) {
+      const to = moved.get(star.id)
+      if (to && !(await db.stars.get(to)) && (gone.get(goneId.stars({ id: to })) ?? -1) < star.at) await db.stars.put({ id: to, at: star.at })
+      await db.stars.delete(star.id)
+      await db.gone.put({ id: goneId.stars(star), at: Math.max(star.at, gone.get(goneId.stars(star)) ?? 0) })
+    }
+    for (const card of await db.cards.filter(isWordCard).toArray()) {
+      const { id, source } = card
+      if (source === 'feedback' || inTrack.get(source)?.has(id) || own.some((w) => w.id === id && w.track === source)) continue
+      const home = tracks.find((t) => inTrack.get(t)!.has(id)) ?? own.find((w) => w.id === id)?.track
+      if (home) await db.cards.put({ ...card, source: home })
+      else if (gone.has(goneId.myWords({ track: source, id }))) await db.cards.delete(id)
     }
   })
 }

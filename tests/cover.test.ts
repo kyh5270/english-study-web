@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { answerRight, byNeed, meaningRight, shuffled, unseen, wrongWords, type CoverWord } from '../src/domain/cover'
+import { answerRight, addSeen, byNeed, meaningRight, nextRound, seenOn, shuffled, wrongWords, type CoverWord } from '../src/domain/cover'
 import { newCard, type ReviewCard } from '../src/domain/srs'
 import type { Word } from '../src/domain/words'
 
@@ -22,8 +22,12 @@ describe('가리고 맞히기 단어 고르기', () => {
   })
   it('오늘 본 것은 빼고, 모두 봤으면 처음부터 다시 낸다', () => {
     const list = [row('a'), row('b')]
-    expect(names(unseen(list, new Set(['word:a'])))).toEqual(['b'])
-    expect(names(unseen(list, new Set(['word:a', 'word:b'])))).toEqual(['a', 'b'])
+    const one = addSeen(seenOn('2027-01-01', undefined), ['word:a', 'word:z'])
+    expect(names(nextRound(list, one).rest)).toEqual(['b'])
+    const again = nextRound(list, addSeen(one, ['word:b']))
+    expect(names(again.rest)).toEqual(['a', 'b'])
+    expect(again.seen).toEqual({ day: '2027-01-01', round: ['word:z'], known: ['word:a', 'word:z', 'word:b'] })
+    expect(seenOn('2027-01-02', again.seen).known, '날이 바뀌면 다시 센다').toEqual([])
   })
 })
 

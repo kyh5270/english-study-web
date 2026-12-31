@@ -2,10 +2,13 @@ import 'fake-indexeddb/auto'
 import { readFileSync } from 'node:fs'
 import { beforeEach, expect, it, vi } from 'vitest'
 import { Rating } from 'ts-fsrs'
-import { exportBackup } from '../src/data/backup'
+import { exportBackup, importBackup } from '../src/data/backup'
 import { db } from '../src/data/db'
 import { addCards, gradeCard, saveAttempts, setSetting, toggleMark } from '../src/data/store'
 import { connect, sync } from '../src/data/sync'
+import { loadWordEdits } from '../src/data/content'
+import { newCard } from '../src/domain/srs'
+import { wordId } from '../src/domain/words'
 import { addMyWord, removeMyWord, toggleStar } from '../src/data/words'
 
 const TOKEN = 'github_pat_test123'
@@ -234,4 +237,34 @@ it('연결 키는 백업에도 저장소에도 들어가지 않고, 연결하지
 })
 it('화면은 이 사이트와 GitHub 주소로만 요청할 수 있다', () => {
   expect(/connect-src ([^;]*);/.exec(readFileSync('vite.config.ts', 'utf8'))?.[1]).toBe("'self' https://api.github.com")
+})
+it('인터넷이 끊겨 못 올린 기록은 다시 이어졌을 때 올린다', async () => {
+  await connect(TOKEN)
+  await sync(1, true)
+  await saveAttempts([{ track: 'teps', part: 'G1', unitId: 'subway', question: 0, score: 1, seconds: 1, tag: '', mode: 'drill' }])
+  github.online = false
+  expect(await sync(2, true)).toBe(false)
+  github.online = true
+  expect(await sync(3, false)).toBe(true)
+  expect(github.file).toContain('subway')
+})
+it('단어장에서 이름이 바뀌거나 빠진 단어는 동기화해도 되살아나지 않고, 끈 별표도 다시 켜지지 않는다', async () => {
+  const { drop, fix } = (await loadWordEdits()).teps
+  const [old, next] = Object.entries(fix).find(([, f]) => f.en)!
+  const gone = Object.keys(drop).find((en) => drop[en] === 'rare')!
+  const card = (en: string) => newCard({ id: wordId(en), source: 'teps', front: '뜻', back: en, note: '' }, new Date(0))
+  await db.cards.bulkPut([card(old), card(gone)])
+  await db.stars.put({ id: wordId(old), at: 1 })
+  const before = await exportBackup(0)
+  await connect(TOKEN)
+  expect((await db.cards.toArray()).map((c) => c.id)).toEqual([wordId(next.en!)])
+  expect((await db.stars.toArray()).map((s) => s.id)).toEqual([wordId(next.en!)])
+  await toggleStar(wordId(next.en!), 5)
+  github.file = before
+  github.sha += 1
+  await sync(6, true)
+  expect((await db.cards.toArray()).map((c) => c.id)).toEqual([wordId(next.en!)])
+  expect(await db.stars.count()).toBe(0)
+  expect(await importBackup(before)).toMatchObject({ ok: true })
+  expect((await db.cards.toArray()).map((c) => c.id), '예전 백업을 넣어도 정리한다').toEqual([wordId(next.en!)])
 })

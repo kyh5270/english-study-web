@@ -4,7 +4,7 @@ import { Rating } from 'ts-fsrs'
 import { exportBackup, importBackup } from '../src/data/backup'
 import { db } from '../src/data/db'
 import { loadWordEdits } from '../src/data/content'
-import { addMyWord, removeMyWord, settleWords } from '../src/data/words'
+import { addMyWord, loadWords, removeMyWord, settleWords } from '../src/data/words'
 import { newCard } from '../src/domain/srs'
 import { wordId } from '../src/domain/words'
 import { addCards, changeSetting, gradeCard, gradeWord, planDayOf, saveAttempts, saveRecording, startDay, waitingCards } from '../src/data/store'
@@ -97,4 +97,15 @@ it('단어장에서 이름이 바뀐 단어는 복습 이력과 별표를 옮기
   expect(await db.cards.get(wordId(dropped))).toBeUndefined()
   expect(await db.cards.get(wordId(gone)), '검수 목록에 없는 카드는 건드리지 않는다').toBeDefined()
   expect(await db.stars.get(wordId(next.en!))).toBeDefined()
+})
+it('단어가 다른 과목 단어장에만 남아 있으면 복습도 그 과목으로 옮기고, 카드 없이 별표만 있어도 옮긴다', async () => {
+  const lists = Object.fromEntries(await Promise.all((['talk', 'writing', 'speaking', 'teps'] as const).map(async (t) => [t, new Set((await loadWords(t)).map((w) => w.id))] as const)))
+  const { drop, fix } = (await loadWordEdits()).teps
+  const elsewhere = Object.keys(drop).map(wordId).find((id) => !lists['teps']!.has(id) && lists['speaking']!.has(id) && !lists['talk']!.has(id) && !lists['writing']!.has(id))!
+  await db.cards.put(newCard({ id: elsewhere, source: 'teps', front: '뜻', back: 'x', note: '' }, new Date(0)))
+  const [old, next] = Object.entries(fix).find(([, f]) => f.en)!
+  await db.stars.put({ id: wordId(old), at: 1 })
+  await settleWords()
+  expect((await db.cards.get(elsewhere))?.source).toBe('speaking')
+  expect((await db.stars.toArray()).map((s) => s.id)).toEqual([wordId(next.en!)])
 })

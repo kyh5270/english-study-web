@@ -98,3 +98,27 @@ test('아이폰 메뉴의 학습은 마지막에 본 과목을 연다', async ({
   await page.getByRole('navigation', { name: '기록과 달력' }).getByRole('link', { name: '달력' }).click()
   await expect(page).toHaveURL(/calendar/)
 })
+
+test('답을 본 단어는 새로고침해도 다시 채점하지 않고, 겹쳐 눌린 Enter는 다음 단어를 틀린 것으로 만들지 않는다', async ({ page }) => {
+  await page.goto('#/words/teps/cover')
+  await page.getByRole('button', { name: '직접 쓰기' }).click()
+  const box = page.getByRole('textbox', { name: /^뜻 쓰기/ })
+  await expect(page.locator('.cover li')).toHaveCount(10)
+  const first = await page.locator('.cover .now .en').innerText()
+  await page.getByRole('button', { name: '모르겠다' }).click()
+  await expect(page.getByRole('status').filter({ hasText: '정답은' })).toContainText(first)
+  await page.getByRole('button', { name: '다음', exact: true }).click()
+  await expect(page.locator('.cover .miss')).toHaveCount(1)
+  await box.press('Enter')
+  await expect(page.getByRole('button', { name: '모르겠다' })).toBeVisible()
+  expect(await cards(page)).toBe(1)
+  await page.reload()
+  await expect(page.locator('.cover li')).toHaveCount(10)
+  expect(await page.locator('.cover .en').allInnerTexts()).not.toContain(first)
+})
+
+test('뚜껑을 열면 초점이 열린 글자로 간다', async ({ page }) => {
+  await page.goto('#/words/teps/cover')
+  await page.locator('.cover .lid').nth(2).press('Enter')
+  await expect(page.locator('.cover li').nth(2).locator('span').last()).toBeFocused()
+})
