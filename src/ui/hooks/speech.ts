@@ -1,9 +1,17 @@
 import { useEffect, useState } from 'react'
-import { spoken, voicePath, type Line } from '../../domain/voice'
+import { liveQuery } from 'dexie'
+import { db } from '../../data/db'
+import { spoken, voicePath, type Accent, type Line } from '../../domain/voice'
 
 export type { Line }
-const MALE = /\b(guy|david|mark|daniel|alex|aaron|arthur|male|tom|ryan|andrew|brian|evan|nathan)\b/i
-const FEMALE = /\b(jenny|aria|zira|samantha|karen|moira|female|google us english|victoria|susan|emma|ava|allison|zoe|joelle)\b/i
+/** 누른 순간에 바로 소리를 내야 하므로 고른 발음을 미리 들고 있는다. */
+let accent: Accent = 'us'
+let speed = 1
+liveQuery(() => db.settings.get('accent')).subscribe((s) => { accent = s?.value === 'gb' ? 'gb' : 'us' })
+liveQuery(() => db.settings.get('speed')).subscribe((s) => { speed = Number(s?.value ?? 1) })
+
+const MALE = /\b(guy|david|mark|daniel|alex|aaron|arthur|male|oliver|tom|ryan|andrew|brian|evan|nathan)\b/i
+const FEMALE = /\b(jenny|aria|zira|samantha|kate|serena|stephanie|martha|karen|moira|female|google us english|victoria|susan|emma|ava|allison|zoe|joelle)\b/i
 /** 애플 기기에 섞여 있는 장난감 소리와 기계음 */
 const NOVELTY = /\b(albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|junior|kathy|ralph|fred)\b/i
 
@@ -33,8 +41,8 @@ void loadVoices()
 
 function pickVoice(line: Line): SpeechSynthesisVoice | null {
   const list = english()
-  const us = list.filter((v) => v.lang.includes('US'))
-  const pool = us.length ? us : list
+  const near = accent === 'gb' ? ['GB', 'AU'] : ['US']
+  const pool = near.map((r) => list.filter((v) => v.lang.includes(r))).find((l) => l.length > 0) ?? list
   const match = line.who === 'M' ? MALE : FEMALE
   return pool.find((v) => match.test(v.name)) ?? pool.find((v) => v.default) ?? pool[0] ?? null
 }
@@ -49,7 +57,7 @@ function utter(line: Line, voice: SpeechSynthesisVoice | null, rate: number, sig
     const u = new SpeechSynthesisUtterance(spoken(line.text))
     held = u
     if (voice) u.voice = voice
-    u.lang = voice?.lang ?? 'en-US'
+    u.lang = voice?.lang ?? (accent === 'gb' ? 'en-GB' : 'en-US')
     u.rate = rate
     if (line.who === 'M' && !(voice && MALE.test(voice.name))) u.pitch = 0.7
     let startedAt = 0
@@ -97,7 +105,8 @@ function playFile(line: Line, rate: number, signal: AbortSignal): Promise<Heard>
     el.addEventListener('error', failed, on)
     el.addEventListener('pause', () => { if (!el.ended) failed() }, on)
     signal.addEventListener('abort', failed, on)
-    el.src = file(voicePath(line))
+    el.src = file(voicePath(line, accent))
+    el.defaultPlaybackRate = rate
     el.playbackRate = rate
     el.play().catch(failed)
   })
@@ -179,7 +188,7 @@ export function useSay() {
   const [player] = useState(() => new Player())
   useEffect(() => () => player.stop(), [player])
   const stop = () => player.stop()
-  const play = async (lines: readonly Line[], rate = 1): Promise<void> => {
+  const play = async (lines: readonly Line[], rate = speed): Promise<void> => {
     const signal = player.begin()
     setState('playing')
     dead = false

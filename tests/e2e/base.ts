@@ -18,7 +18,7 @@ export async function openLock(page: Page) {
 export const test = base.extend<{ voice: boolean; watch: null }>({
   voice: [false, { option: true }],
   watch: [async ({ page, voice }, use) => {
-    if (!voice) await page.route('**/voice/**', (route) => route.abort('internetdisconnected'))
+    if (!voice) await page.route(/\/voice(-gb)?\//, (route) => route.abort('internetdisconnected'))
     const outside: string[] = []
     const errors: string[] = []
     page.on('request', (r) => { if (!/^(blob:|data:|http:\/\/localhost:4173\/)/.test(r.url())) outside.push(r.url()) })

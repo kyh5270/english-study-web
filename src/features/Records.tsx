@@ -9,6 +9,7 @@ import type { Goal } from '../domain/planner'
 import { DeviceCheck } from '../ui/DeviceCheck'
 import { saveFile } from '../ui/hooks/device'
 import { Loading, Meter } from '../ui/kit'
+import { VoiceBar } from '../ui/VoiceBar'
 import { Playback, Segments } from '../ui/parts'
 import { VoiceStrip } from '../ui/VoiceStrip'
 
@@ -82,6 +83,7 @@ export default function Records() {
             {message && <p role="status">{message}</p>}
           </section>
           <section className="panel stack">
+            <h2>영어 발음과 속도</h2><VoiceBar />
             <h2>화면 밝기</h2><Segments label="화면 밝기" value={theme} options={[['auto', '기기 설정'], ['light', '밝게'], ['dark', '어둡게']]} onChange={(v) => void setSetting('theme', v)} />
           </section>
           <section className="panel stack">

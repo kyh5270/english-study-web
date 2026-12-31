@@ -13,6 +13,7 @@ import { useCountdown, useEvery, useKeys, useOnMount } from '../ui/hooks/timing'
 import { Clock, Phrases } from '../ui/parts'
 import { Back, Bars, Head, Loading, Meter, PartIcon, Ring } from '../ui/kit'
 import { MoreTeps } from './MoreTeps'
+import { VoiceBar } from '../ui/VoiceBar'
 
 const SECTIONS = Object.keys(TEPS_SECTIONS) as TepsSectionId[]
 const LETTERS = ['A', 'B', 'C', 'D'] as const
@@ -56,6 +57,7 @@ function Listening({ item, revealed }: { item: TepsItem; revealed: boolean }) {
   return (
     <div className="stack">
       <div className="row"><button type="button" className="btn" onClick={() => (state === 'playing' ? stop() : void play(listeningLines(item, true)))}>{state === 'playing' ? '멈추기' : '다시 듣기'}</button>{!show && <button type="button" className="btn quiet" onClick={() => setScript(true)}>대본 보기</button>}</div>
+      <VoiceBar />
       {state === 'cut' && <p className="note">음성이 중간에 끊겼다. 다시 듣는다.</p>}
       {state === 'unavailable' && <p className="note">소리를 내지 못해 대본으로 푼다. 인터넷 연결을 확인한다.</p>}
       {show && <div className="panel stack tight en" lang="en">{(item.unit.script ?? []).map((l, i) => <p key={i}>{l.who === 'N' ? '' : <strong>{l.who}: </strong>}{l.text}</p>)}</div>}
@@ -275,13 +277,13 @@ function Section({ set, items, section, initial, onSave, onEnd }: { set: number;
 /** 실전처럼 한 번만 들려준다. 음성이 없는 기기에서는 글로 보여 준다. */
 function ExamAudio({ item, chosen, onPick }: { item: TepsItem; chosen: number | undefined; onPick: (n: number) => void }) {
   const { state, play } = useSay()
-  useOnMount(() => { void play(listeningLines(item, true)) })
+  useOnMount(() => { void play(listeningLines(item, true), 1) })
   const q = item.unit.questions[item.question]!
   const text = state === 'unavailable'
   return (
     <div className="stack">
       <h1 style={{ fontSize: '1.15rem' }}>{text ? <span className="en" lang="en">{q.prompt}</span> : state === 'playing' ? '음성이 나오고 있다' : state === 'cut' ? '음성이 끊겼다' : '답을 고른다'}</h1>
-      {state === 'cut' && <div className="row"><button type="button" className="btn" onClick={() => void play(listeningLines(item, true))}>끊긴 음성 다시 듣기</button></div>}
+      {state === 'cut' && <div className="row"><button type="button" className="btn" onClick={() => void play(listeningLines(item, true), 1)}>끊긴 음성 다시 듣기</button></div>}
       {!text && <div className="panel" style={{ height: '7rem', color: state === 'playing' ? 'var(--f-text)' : 'var(--line)' }}><Bars /></div>}
       {text && <div className="panel stack tight en" lang="en">{(item.unit.script ?? []).map((l, i) => <p key={i}>{l.who === 'N' ? '' : <strong>{l.who}: </strong>}{l.text}</p>)}</div>}
       <Options item={item} chosen={chosen} revealed={false} hideText={!text} onPick={onPick} />

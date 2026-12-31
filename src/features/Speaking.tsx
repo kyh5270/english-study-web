@@ -15,6 +15,7 @@ import { unlockAudio } from '../ui/hooks/speech'
 import { Back, Bars, Head, Loading, Meter, PartIcon } from '../ui/kit'
 import { useLevelBars } from '../ui/hooks/timing'
 import { Choice, Clock, Listen, Phrases, Playback } from '../ui/parts'
+import { VoiceBar } from '../ui/VoiceBar'
 
 const loadScene = () => import('../ui/Scene')
 const Scene = lazy(loadScene)
@@ -208,6 +209,7 @@ function Answer({ step, take, score, numbered, onScore }: { step: Step; take: Ta
           <h3>예시 답변</h3>
           <p className="en" lang="en">{sampleText(unit, question)}</p>
           <Listen lines={[{ who: 'W', text: sampleText(unit, question) }]} label="예시 듣기" />
+          <VoiceBar />
           {unit.part === 'read' && <ul className="stack tight">{unit.focus.map((f) => <li key={f}>{f}</li>)}</ul>}
           {unit.part === 'picture' && <ol className="stack tight">{unit.points.map((f) => <li key={f}>{f}</li>)}</ol>}
           {unit.part === 'opinion' && <ol className="stack tight">{unit.outline.map((f) => <li key={f}>{f}</li>)}</ol>}

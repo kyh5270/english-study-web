@@ -9,6 +9,7 @@ import { Browse } from '../ui/Browse'
 import { useLevelBars } from '../ui/hooks/timing'
 import { Back, Bars, Head, Loading } from '../ui/kit'
 import { Choice, Listen, Phrases, Playback } from '../ui/parts'
+import { VoiceBar } from '../ui/VoiceBar'
 
 const CATEGORY = { daily: '일상', travel: '여행', work: '회사' } as const
 
@@ -73,6 +74,7 @@ function Scene({ first }: { first: TalkScene }) {
       <h1>{scene.title}</h1>
       <p>{scene.situation}</p>
       <p className="muted">익힐 것: {scene.goal}</p>
+      <VoiceBar />
       <ol className="stack">
         {scene.turns.slice(0, at).map((t, i) => <li key={i} className={t.who === 'me' ? 'turn me' : 'turn'}><p className="en" lang="en">{t.who === 'me' ? t.sample : t.en}</p></li>)}
         {turn && (

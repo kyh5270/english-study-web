@@ -1,4 +1,7 @@
 export type Speaker = 'M' | 'W' | 'N'
+/** us는 미국, gb는 영국 발음이다. */
+export type Accent = 'us' | 'gb'
+export const SPEEDS = [0.7, 0.8, 0.9, 1, 1.1, 1.2] as const
 export interface Line { who?: Speaker; text: string }
 
 /** 화면 표기를 읽을 말로 바꾼다. 물결표와 줄임표 자리는 읽지 않는다. */
@@ -15,4 +18,4 @@ export function voiceName({ who = 'W', text }: Line): string {
   const hex = (n: number) => (n >>> 0).toString(16).padStart(8, '0')
   return hex(a) + hex(b)
 }
-export const voicePath = (line: Line): string => { const n = voiceName(line); return `voice/${n.slice(0, 2)}/${n.slice(2)}.mp3` }
+export const voicePath = (line: Line, accent: Accent): string => { const n = voiceName(line); return `${accent === 'gb' ? 'voice-gb' : 'voice'}/${n.slice(0, 2)}/${n.slice(2)}.mp3` }
