@@ -1,5 +1,5 @@
 import type { CSSProperties } from 'react'
-import { ArrowRightIcon, HeadphonesIcon, CheckIcon } from '@phosphor-icons/react'
+import { ArrowRightIcon, CheckIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db, DEFAULT_GOAL } from '../data/db'
 import { dueCards, setSetting } from '../data/store'
@@ -54,8 +54,7 @@ export function Today() {
         <h1>{m}월 {d}일 {new Date(`${today}T00:00`).toLocaleDateString('ko-KR', { weekday: 'long' })}</h1>
         <Segments label="하루 학습 시간" value={goal.minutes} options={[[20, '20분'], [40, '40분'], [60, '60분']]} onChange={(v) => void setSetting('goal', { ...goal, minutes: v })} />
       </div>
-      <nav className="switch solid" aria-label="단어">{WORD_AREAS.map((a) => <a key={a.track} data-track={a.track} href={`#/words/${a.track}`}><span>{a.short}</span> <span>단어</span></a>)}</nav>
-      <a className="listen-link" href="#/listen"><HeadphonesIcon size={24} weight="fill" aria-hidden="true" /><span><strong>랜덤 듣기</strong><span className="small muted">단어, 숙어, 예문을 쉬지 않고 들려준다</span></span><ArrowRightIcon size={20} weight="bold" aria-hidden="true" /></a>
+      <nav className="switch solid" aria-label="단어">{WORD_AREAS.map((a) => <a key={a.track} data-track={a.track} href={`#/words/${a.track}`}><span>{a.short}</span> <span>단어</span></a>)}<a className="random" href="#/listen">랜덤 듣기</a></nav>
       <div className="home">
         <section className="hero" data-track={now.track}>
           <span className="art"><Bars values={voice?.length ? voice : undefined} /></span>

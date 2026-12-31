@@ -6,7 +6,7 @@ import { addCards } from '../data/store'
 import type { Spot } from '../domain/readalong'
 import type { CardSource } from '../domain/srs'
 import { useObjectUrl } from './hooks/timing'
-import { useSay, type Line } from './hooks/speech'
+import { useDeviceVoice, useSay, type Line } from './hooks/speech'
 import { Bars, VOICE } from './kit'
 
 export function Listen({ lines, label = '듣기' }: { lines: readonly Line[]; label?: string }) {
@@ -17,10 +17,14 @@ export function ReadAlong({ line, label = '듣기', children }: { line: Line; la
   const say = useSay(true)
   return children(say.spot, <ListenButton say={say} lines={[line]} label={label} />)
 }
+/** 녹음이 아직 없는 말에만 붙는 표시. */
+export function DeviceVoice({ lines }: { lines: readonly Line[] }) {
+  return useDeviceVoice(lines) ? <span className="device-voice">기기 음성</span> : null
+}
 function ListenButton({ say: { state, play, stop }, lines, label }: { say: ReturnType<typeof useSay>; lines: readonly Line[]; label: string }) {
   return (
     <button type="button" className="btn quiet" onClick={() => (state === 'playing' ? stop() : void play(lines))}>
-      {state === 'playing' ? <StopIcon size={20} weight="fill" aria-hidden="true" /> : <SpeakerHighIcon size={20} weight="fill" aria-hidden="true" />}{state === 'playing' ? '멈추기' : state === 'cut' ? '끊겼다. 다시 듣기' : state === 'unavailable' ? '소리가 안 난다. 다시 듣기' : label}
+      {state === 'playing' ? <StopIcon size={20} weight="fill" aria-hidden="true" /> : <SpeakerHighIcon size={20} weight="fill" aria-hidden="true" />}{state === 'playing' ? '멈추기' : state === 'cut' ? '끊겼다. 다시 듣기' : state === 'unavailable' ? '소리가 안 난다. 다시 듣기' : label}<DeviceVoice lines={lines} />
     </button>
   )
 }

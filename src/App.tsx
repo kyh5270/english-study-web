@@ -1,5 +1,5 @@
 import { Component, lazy, Suspense, useState, ViewTransition, type ReactNode } from 'react'
-import { CalendarCheckIcon, CardsIcon, ChartBarIcon, ChatsCircleIcon, ExamIcon, HouseIcon, MicrophoneIcon, PencilSimpleLineIcon, TextAaIcon, WaveformIcon, XIcon } from '@phosphor-icons/react'
+import { CalendarCheckIcon, CardsIcon, ChartBarIcon, ChatsCircleIcon, ExamIcon, HeadphonesIcon, HouseIcon, MicrophoneIcon, PencilSimpleLineIcon, TextAaIcon, WaveformIcon, XIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useRegisterSW } from 'virtual:pwa-register/react'
 import { isUnlocked } from './data/lock'
@@ -66,7 +66,8 @@ function Shell() {
   const [area = '', ...rest] = useRoute()
   const inExam = rest[0] === 'mock' && rest.length > 1
   const words = area === 'words'
-  const focus = rest.length > (words ? 1 : 0)
+  const listen = area === 'listen'
+  const focus = listen || rest.length > (words ? 1 : 0)
   const minute = useMinute()
   const due = useLiveQuery(() => dueCards().count(), [minute]) ?? 0
   const failed = useSaveFailure()
@@ -83,14 +84,14 @@ function Shell() {
         <header className="side">
           <a className="brand" href="#/" aria-label={`English Study 버전 ${import.meta.env.VITE_APP_VERSION}`}><i className="logo"><WaveformIcon size={22} weight="bold" aria-hidden="true" /></i><span>English Study</span><small className="num">v{import.meta.env.VITE_APP_VERSION}</small></a>
           <nav className="nav areas" aria-label="학습 영역">{AREAS.map(link)}<a className="phone" href="#/words" aria-current={words ? 'page' : undefined}><TextAaIcon size={26} weight={words ? 'fill' : 'regular'} aria-hidden="true" /><span className="label">단어</span></a></nav>
-          <nav className="nav vocab" aria-label="단어 영역 메뉴"><p>단어</p>{WORD_AREAS.map(({ track, label, short, Icon }) => { const here = words && rest[0] === track; return <a key={track} href={`#/words/${track}`} aria-label={label} aria-current={here ? 'page' : undefined}><Icon size={26} weight={here ? 'fill' : 'regular'} aria-hidden="true" /><span className="label">{short}<span className="full"> 단어</span></span></a> })}</nav>
+          <nav className="nav vocab" aria-label="단어 영역 메뉴"><p>단어</p>{WORD_AREAS.map(({ track, label, short, Icon }) => { const here = words && rest[0] === track; return <a key={track} href={`#/words/${track}`} aria-label={label} aria-current={here ? 'page' : undefined}><Icon size={26} weight={here ? 'fill' : 'regular'} aria-hidden="true" /><span className="label">{short}<span className="full"> 단어</span></span></a> })}<a href="#/listen" aria-current={listen ? 'page' : undefined}><HeadphonesIcon size={26} weight={listen ? 'fill' : 'regular'} aria-hidden="true" /><span className="label">랜덤 듣기</span></a></nav>
           <nav className="nav tools" aria-label="내 학습">{TOOLS.map(link)}</nav>
         </header>
       )}
       <main>
         {failed && <p className="note" role="alert">방금 한 일을 저장하지 못했을 수 있다. 기기의 남은 공간을 확인하고, 기록 화면에서 백업을 받아 둔다.</p>}
         {(stale || replaced) && !focus && <p className="note row between">새 버전이 준비됐다.<button type="button" className="btn" onClick={reopen}>새 버전 열기</button></p>}
-        {focus && !inExam && <a className="leave" href={`#/${words ? `${area}/${rest[0]}` : area}`} aria-label="나가기"><XIcon size={26} weight="bold" aria-hidden="true" /></a>}
+        {focus && !inExam && <a className="leave" href={listen ? '#/words' : `#/${words ? `${area}/${rest[0]}` : area}`} aria-label="나가기"><XIcon size={26} weight="bold" aria-hidden="true" /></a>}
         <Boundary key={[area, ...rest].join('/')}>
           <Suspense fallback={<Loading />}>
             <ViewTransition key={[area, ...rest].join('/')}><div><Page area={area} rest={rest} /></div></ViewTransition>

@@ -9369,5 +9369,2422 @@
     "ko": "끊기다"
    }
   ]
+ },
+ {
+  "id": "read-b05-01",
+  "part": "read",
+  "mock": null,
+  "title": "마트 무인 계산대 설치 안내",
+  "text": "Attention, shoppers. Starting this week, six self-checkout machines are available near the main exit. They accept credit cards, mobile payments, and gift certificates, but not cash. If you are buying more than fifteen items, please use a regular counter. Our staff members will be happy to help you try the new system.",
+  "focus": [
+   "'credit cards, mobile payments, and gift certificates'는 앞 두 항목에서 올리고 마지막 항목에서 내린다.",
+   "'but not cash'는 앞에서 잠깐 끊고 not cash를 힘주어 읽는다.",
+   "fifteen은 -TEEN에 강세를 두어 fifty와 구별한다."
+  ],
+  "expressions": [
+   {
+    "en": "self-checkout",
+    "ko": "셀프 계산"
+   },
+   {
+    "en": "gift certificate",
+    "ko": "상품권"
+   }
+  ]
+ },
+ {
+  "id": "read-b05-02",
+  "part": "read",
+  "mock": null,
+  "title": "무더위 쉼터 운영 소식",
+  "text": "In local news, the city will open thirty cooling centers this summer. Libraries, community halls, and several banks will stay open late on extremely hot days. Each center offers cold water, comfortable seats, and free phone charging. Officials encourage older residents and people who live alone to visit whenever the heat becomes difficult.",
+  "focus": [
+   "'Libraries, community halls, and several banks'는 항목마다 끊고 마지막에서 억양을 내린다.",
+   "extremely는 -TREME-, comfortable은 COMF-에 강세를 두고 comfortable은 세 음절로 읽는다.",
+   "thirty의 th는 혀끝을 윗니에 대고 첫 음절에 강세를 둔다."
+  ],
+  "expressions": [
+   {
+    "en": "cooling center",
+    "ko": "무더위 쉼터"
+   },
+   {
+    "en": "live alone",
+    "ko": "혼자 살다"
+   }
+  ]
+ },
+ {
+  "id": "read-b05-03",
+  "part": "read",
+  "mock": null,
+  "title": "다회용기 배달 시범 사업",
+  "text": "Are you tired of throwing away plastic boxes after every delivery meal? Beginning in March, restaurants in the Riverside district will offer reusable containers. Just choose the option in your delivery app, enjoy your food, and leave the empty dishes outside your door. A driver will collect them, wash them, and send them back.",
+  "focus": [
+   "첫 문장은 Yes/No 의문문이므로 끝을 올려 읽는다.",
+   "'choose the option, enjoy your food, and leave the empty dishes'는 동작마다 끊어 순서가 들리게 읽는다.",
+   "reusable은 -U-, containers는 -TAIN-에 강세를 둔다."
+  ],
+  "expressions": [
+   {
+    "en": "throw away",
+    "ko": "버리다"
+   },
+   {
+    "en": "reusable container",
+    "ko": "다회용기"
+   }
+  ]
+ },
+ {
+  "id": "read-b05-04",
+  "part": "read",
+  "mock": null,
+  "title": "공유 전동 킥보드 주차 안내",
+  "text": "Thank you for riding with GreenWheel. Before you end your trip, please park your scooter in one of the marked zones. Do not leave it near bus stops, building entrances, or wheelchair ramps. After parking, take a clear photo through the app. Riders who skip this step may be charged an extra fee.",
+  "focus": [
+   "'bus stops, building entrances, or wheelchair ramps'는 앞 두 항목에서 올리고 or 뒤에서 내린다.",
+   "Do not은 줄이지 않고 not에 힘을 주어 금지 사항임을 드러낸다.",
+   "'Riders who skip this step' 뒤에서 잠깐 끊고, step과 skip의 자음 연속에 모음을 넣지 않는다."
+  ],
+  "expressions": [
+   {
+    "en": "marked zone",
+    "ko": "지정 구역"
+   },
+   {
+    "en": "extra fee",
+    "ko": "추가 요금"
+   }
+  ]
+ },
+ {
+  "id": "read-b05-05",
+  "part": "read",
+  "mock": null,
+  "title": "온라인 강의 서비스 광고",
+  "text": "Want to learn a new skill without leaving home? BrightPath offers hundreds of short lessons in cooking, photography, and personal finance. Watch them on your phone, your tablet, or your computer, at any time you like. Sign up before the end of the month, and your first two weeks are completely free.",
+  "focus": [
+   "첫 문장은 끝을 올려 읽는다.",
+   "'on your phone, your tablet, or your computer'는 세 항목을 끊고 마지막에서 내린다.",
+   "photography는 -TOG-, finance는 FI-, completely는 -PLETE-에 강세를 둔다."
+  ],
+  "expressions": [
+   {
+    "en": "sign up",
+    "ko": "가입하다"
+   },
+   {
+    "en": "personal finance",
+    "ko": "개인 재무 관리"
+   }
+  ]
+ },
+ {
+  "id": "read-b05-06",
+  "part": "read",
+  "mock": null,
+  "title": "1인 가구 반찬 정기 배송 광고",
+  "text": "Cooking for one can be harder than it sounds. Vegetables spoil, sauces pile up, and the same soup lasts all week. That is why Little Table delivers small portions of fresh side dishes twice a week. You can pause, change, or cancel your plan at any time. Order today and enjoy dinner again.",
+  "focus": [
+   "'Vegetables spoil, sauces pile up, and the same soup lasts all week'는 절 단위로 끊는다.",
+   "'That is why'는 앞의 문제를 해결책으로 잇는 말이므로 why를 살짝 강조한다.",
+   "vegetables는 VEG-에 강세를 두고 보통 세 음절로 읽는다."
+  ],
+  "expressions": [
+   {
+    "en": "side dish",
+    "ko": "반찬"
+   },
+   {
+    "en": "pile up",
+    "ko": "쌓이다"
+   }
+  ]
+ },
+ {
+  "id": "read-b05-07",
+  "part": "read",
+  "mock": null,
+  "title": "퀴즈의 밤 진행 안내",
+  "text": "Good evening, everyone, and welcome to our monthly quiz night. Tonight's topics are world geography, popular music, and everyday science. Each team may have up to five players. Please put your phones away until the final round is over. The winning team will take home a basket of snacks and a voucher for dinner.",
+  "focus": [
+   "'world geography, popular music, and everyday science'는 항목마다 끊고 마지막에서 내린다.",
+   "geography는 -OG-에, voucher는 VOUCH-에 강세를 둔다.",
+   "'up to five players'는 to를 약하게 이어 읽고 five를 또렷하게 낸다."
+  ],
+  "expressions": [
+   {
+    "en": "put away",
+    "ko": "치워 두다"
+   },
+   {
+    "en": "up to",
+    "ko": "최대 ~까지"
+   }
+  ]
+ },
+ {
+  "id": "read-b05-08",
+  "part": "read",
+  "mock": null,
+  "title": "고속버스 휴게소 정차 안내",
+  "text": "Ladies and gentlemen, we will be stopping at the next rest area for fifteen minutes. You may buy snacks, stretch your legs, or use the restroom. Please remember that our bus is blue, with the number seven on the front window. We will leave at exactly three twenty, so kindly return on time.",
+  "focus": [
+   "'buy snacks, stretch your legs, or use the restroom'은 앞 두 항목에서 올리고 마지막에서 내린다.",
+   "'blue'와 'number seven'은 버스를 찾는 정보이므로 힘주어 읽는다.",
+   "'three twenty'는 두 수를 끊어 분명히 읽고 exactly는 -ACT-에 강세를 둔다."
+  ],
+  "expressions": [
+   {
+    "en": "rest area",
+    "ko": "휴게소"
+   },
+   {
+    "en": "stretch one's legs",
+    "ko": "다리를 펴며 잠깐 걷다"
+   }
+  ]
+ },
+ {
+  "id": "read-b05-09",
+  "part": "read",
+  "mock": null,
+  "title": "무인 택배함 교체 안내",
+  "text": "Dear residents, the parcel lockers in the lobby will be replaced on Wednesday. Please pick up any packages by Tuesday evening. While the work is going on, deliveries will be held at the security desk. The new lockers are larger, faster, and able to keep groceries cold, which many of you requested last year.",
+  "focus": [
+   "'larger, faster, and able to keep groceries cold'는 항목마다 끊고 cold에서 내린다.",
+   "'by Tuesday evening'은 기한이므로 Tuesday를 강조해 Wednesday와 구별한다.",
+   "', which' 앞에서 짧게 쉬고 덧붙이는 말은 조금 낮은 억양으로 읽는다."
+  ],
+  "expressions": [
+   {
+    "en": "pick up",
+    "ko": "찾아가다"
+   },
+   {
+    "en": "parcel locker",
+    "ko": "택배 보관함"
+   }
+  ]
+ },
+ {
+  "id": "read-b05-10",
+  "part": "read",
+  "mock": null,
+  "title": "좌석 예약 앱 도입 안내",
+  "text": "Before we finish, I have one update about our office. From next month, employees will reserve desks through a mobile app. You can choose a quiet area, a standing desk, or a shared table near your team. Reservations open every Friday afternoon. If your plans change, please cancel so that a coworker can use the seat.",
+  "focus": [
+   "'a quiet area, a standing desk, or a shared table'은 선택 항목이므로 마지막에서만 억양을 내린다.",
+   "reserve는 -SERVE, reservations는 -VA-에 강세가 온다.",
+   "'If your plans change,'는 끝을 살짝 올리고 끊은 뒤 요청 부분을 읽는다."
+  ],
+  "expressions": [
+   {
+    "en": "reserve a desk",
+    "ko": "자리를 예약하다"
+   },
+   {
+    "en": "standing desk",
+    "ko": "서서 쓰는 책상"
+   }
+  ]
+ },
+ {
+  "id": "respond-b05-01",
+  "part": "respond",
+  "mock": null,
+  "title": "중고 거래 앱",
+  "intro": "Imagine that an online marketplace company is doing a telephone survey in your area. You have agreed to answer some questions about buying and selling used items.",
+  "questions": [
+   {
+    "question": "When was the last time you bought or sold something used, and what was it?",
+    "sample": "The last time was about two weeks ago. I sold an old desk chair through a neighborhood app, and a student picked it up the same evening."
+   },
+   {
+    "question": "What is one thing you would never buy secondhand? Why?",
+    "sample": "I'd never buy used headphones. They go right on my ears, and it's hard to tell how clean they are, so I'd rather pay more for a new pair."
+   },
+   {
+    "question": "Do you think buying used items will become more popular in the future? Why or why not?",
+    "sample": "Yes, I think it will. First, prices keep going up, so people want to save money wherever they can. A used appliance often costs half as much as a new one. Second, the apps have become really convenient. You can check a seller's reviews and meet just around the corner. Also, many people feel better when they throw less away."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "secondhand",
+    "ko": "중고로"
+   },
+   {
+    "en": "pick up",
+    "ko": "가져가다"
+   },
+   {
+    "en": "just around the corner",
+    "ko": "바로 근처에"
+   }
+  ]
+ },
+ {
+  "id": "respond-b05-02",
+  "part": "respond",
+  "mock": null,
+  "title": "무인 매장",
+  "intro": "Imagine that a retail research firm is doing a telephone survey in your area. You have agreed to answer some questions about unstaffed stores.",
+  "questions": [
+   {
+    "question": "How often do you visit a store with no staff, and what do you usually buy there?",
+    "sample": "I go about twice a week. There's an unstaffed ice cream shop near my apartment, and I usually grab a few bars on my way home at night."
+   },
+   {
+    "question": "What is the most inconvenient thing about shopping at a store without any staff?",
+    "sample": "The most inconvenient thing is getting help. Once the payment machine froze, and I had to call a number on the wall and wait for almost ten minutes."
+   },
+   {
+    "question": "Would you like to see more unstaffed stores in your neighborhood? Why or why not?",
+    "sample": "Not really. I can see why owners like them, but I'd prefer to have at least a few staffed shops. For one thing, older people often struggle with the payment screens. My grandmother gives up and goes home. Also, I feel safer late at night when there's someone behind the counter. A friendly greeting makes the whole street feel more alive."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "on one's way home",
+    "ko": "집에 가는 길에"
+   },
+   {
+    "en": "struggle with",
+    "ko": "~에 애를 먹다"
+   },
+   {
+    "en": "give up",
+    "ko": "포기하다"
+   }
+  ]
+ },
+ {
+  "id": "respond-b05-03",
+  "part": "respond",
+  "mock": null,
+  "title": "더운 날 보내기",
+  "intro": "Imagine that a city planning office is doing a telephone survey in your area. You have agreed to answer some questions about hot summer days.",
+  "questions": [
+   {
+    "question": "Where do you usually go when it is very hot, and how long do you stay there?",
+    "sample": "I usually go to a large bookstore downtown. It's nice and cool inside, so I often stay for two or three hours and flip through magazines."
+   },
+   {
+    "question": "What do you usually do at home to stay cool during a heat wave?",
+    "sample": "I close the curtains during the day and run the air conditioner with a small fan. I also take a lukewarm shower before going to bed."
+   },
+   {
+    "question": "What could your city do to help people during very hot weather? Why?",
+    "sample": "I think the city should plant more trees along busy streets. The main reason is that shade makes a huge difference. When I walk from the station to my office, there's almost nowhere to hide from the sun. Trees would also make the sidewalks look nicer. Cooling shelters help too, but people need relief while they're moving around."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "flip through",
+    "ko": "훑어보다"
+   },
+   {
+    "en": "heat wave",
+    "ko": "폭염"
+   },
+   {
+    "en": "make a difference",
+    "ko": "차이를 만들다"
+   }
+  ]
+ },
+ {
+  "id": "respond-b05-04",
+  "part": "respond",
+  "mock": null,
+  "title": "길 찾기 앱",
+  "intro": "Imagine that a software company is doing a telephone survey in your area. You have agreed to answer some questions about map applications.",
+  "questions": [
+   {
+    "question": "How often do you use a map app, and when did you last use one?",
+    "sample": "I use one almost every day. The last time was this morning, when I checked whether my usual bus was running late before leaving the house."
+   },
+   {
+    "question": "Which feature of a map app do you find the most useful? Why?",
+    "sample": "I find real-time traffic the most useful. It tells me whether to take the bus or the subway, so I don't get stuck on the road before an important meeting."
+   },
+   {
+    "question": "Has a map app ever caused you a problem? Please describe what happened.",
+    "sample": "Yes, it has. Last spring, I was looking for a small restaurant to meet some friends. The app showed it on the second floor of a building, but it had moved months earlier. I walked up and down the street for twenty minutes in the rain. Since then, I always check recent reviews before I go somewhere new."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "run late",
+    "ko": "늦어지다"
+   },
+   {
+    "en": "get stuck",
+    "ko": "꼼짝 못 하다"
+   },
+   {
+    "en": "since then",
+    "ko": "그 이후로"
+   }
+  ]
+ },
+ {
+  "id": "respond-b05-05",
+  "part": "respond",
+  "mock": null,
+  "title": "인공지능 챗봇 사용",
+  "intro": "Imagine that a technology magazine is doing a telephone survey in your area. You have agreed to answer some questions about chat programs that use artificial intelligence.",
+  "questions": [
+   {
+    "question": "How often do you use an AI chat program, and what do you mainly use it for?",
+    "sample": "I use one a few times a week. Mainly, I ask it to polish my English emails or to explain something at work that I don't quite understand."
+   },
+   {
+    "question": "Where are you usually when you use it, and which device do you use?",
+    "sample": "I'm usually at my desk at work, using my laptop. Sometimes at home I use my phone to get recipe ideas from whatever is left in the fridge."
+   },
+   {
+    "question": "Do you trust the answers you get from an AI chat program? Why or why not?",
+    "sample": "Only partly. It's great for getting started, but I don't take everything at face value. Once it gave me a very confident answer about a train schedule, and it turned out to be wrong. So for dates, prices, or anything important, I check the official website. For brainstorming or fixing grammar, though, I find it really reliable."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "polish",
+    "ko": "다듬다"
+   },
+   {
+    "en": "take at face value",
+    "ko": "곧이곧대로 믿다"
+   },
+   {
+    "en": "turn out",
+    "ko": "~로 드러나다"
+   }
+  ]
+ },
+ {
+  "id": "respond-b05-06",
+  "part": "respond",
+  "mock": null,
+  "title": "스포츠 경기 관람",
+  "intro": "Imagine that a sports marketing agency is doing a telephone survey in your area. You have agreed to answer some questions about watching sports.",
+  "questions": [
+   {
+    "question": "What sport do you enjoy watching, and how often do you watch it?",
+    "sample": "I enjoy watching baseball. During the season, I watch two or three games a week, usually on my phone while I'm having dinner."
+   },
+   {
+    "question": "Who did you last watch a game with, and where did you watch it?",
+    "sample": "I last watched a game with my cousin at a small restaurant near the stadium. Tickets were sold out, so we cheered in front of a big screen."
+   },
+   {
+    "question": "Do you prefer watching a game at the stadium or at home? Why?",
+    "sample": "I prefer watching at the stadium. The biggest reason is the atmosphere. When thousands of people sing the same song, you can't help joining in. The food is also part of the fun. At home, I can see the replays better, but I often end up doing other things and miss the most exciting moments."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "sold out",
+    "ko": "매진된"
+   },
+   {
+    "en": "can't help -ing",
+    "ko": "~하지 않을 수 없다"
+   },
+   {
+    "en": "end up -ing",
+    "ko": "결국 ~하게 되다"
+   }
+  ]
+ },
+ {
+  "id": "respond-b05-07",
+  "part": "respond",
+  "mock": null,
+  "title": "식당 예약",
+  "intro": "Imagine that a restaurant booking service is doing a telephone survey in your area. You have agreed to answer some questions about restaurant reservations.",
+  "questions": [
+   {
+    "question": "How often do you reserve a table at a restaurant, and for what occasions?",
+    "sample": "Maybe once or twice a month. I usually book for birthdays or team dinners, when there are several people and we can't afford to wait outside."
+   },
+   {
+    "question": "How do you usually make a reservation, by phone or online? Why?",
+    "sample": "I usually do it online. I can see the open times at a glance, and I don't have to call during the restaurant's busiest hours."
+   },
+   {
+    "question": "Should restaurants charge customers who do not show up? Why or why not?",
+    "sample": "Yes, I think they should, as long as the amount is reasonable. Small restaurants buy ingredients and turn away other customers to hold that table. If someone simply doesn't come, the owner loses money. A small deposit makes people think twice before booking. Of course, there should be an exception for emergencies, and the rule should be clearly explained."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "at a glance",
+    "ko": "한눈에"
+   },
+   {
+    "en": "show up",
+    "ko": "나타나다"
+   },
+   {
+    "en": "think twice",
+    "ko": "다시 한번 생각하다"
+   }
+  ]
+ },
+ {
+  "id": "respond-b05-08",
+  "part": "respond",
+  "mock": null,
+  "title": "이어폰과 헤드폰",
+  "intro": "Imagine that an electronics maker is doing a telephone survey in your area. You have agreed to answer some questions about earphones and headphones.",
+  "questions": [
+   {
+    "question": "How long do you wear earphones on a typical day, and when?",
+    "sample": "I wear them for about two hours a day, mostly on the train and while I'm exercising at the gym after work."
+   },
+   {
+    "question": "What do you consider first when you buy a new pair of earphones?",
+    "sample": "I consider comfort first. If they start hurting my ears after half an hour, it doesn't matter how good they sound, because I'll just leave them in my bag."
+   },
+   {
+    "question": "Do you think noise-canceling earphones are worth the higher price? Why or why not?",
+    "sample": "Yes, I think they're worth it, especially for commuters. My train is extremely loud, and I used to turn the volume way up to hear anything. With noise canceling, I can listen at a much lower level, which is better for my ears. I can also concentrate on English lessons. I just take them off when I cross the street."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "typical day",
+    "ko": "평소의 하루"
+   },
+   {
+    "en": "turn up",
+    "ko": "소리를 키우다"
+   },
+   {
+    "en": "take off",
+    "ko": "빼다, 벗다"
+   }
+  ]
+ },
+ {
+  "id": "respond-b05-09",
+  "part": "respond",
+  "mock": null,
+  "title": "낮잠",
+  "intro": "Imagine that a health research center is doing a telephone survey in your area. You have agreed to answer some questions about naps.",
+  "questions": [
+   {
+    "question": "How often do you take a nap, and how long does it usually last?",
+    "sample": "I take a nap mostly on weekends. It usually lasts about thirty minutes. If I sleep longer than that, I feel even more tired afterward."
+   },
+   {
+    "question": "Where is your favorite place to take a nap? Why?",
+    "sample": "My favorite place is the sofa in my living room. The sun comes in softly in the afternoon, and I can doze off without even getting into bed."
+   },
+   {
+    "question": "What do you do when you feel sleepy but cannot take a nap?",
+    "sample": "I usually get up and move around. At work, for example, I walk to the kitchen and drink a glass of cold water. If that doesn't help, I switch to a simple task, like sorting my email, until I feel more alert. Coffee works too, but I try not to drink it late in the afternoon because it ruins my sleep."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "doze off",
+    "ko": "깜빡 잠이 들다"
+   },
+   {
+    "en": "switch to",
+    "ko": "~로 바꾸다"
+   },
+   {
+    "en": "alert",
+    "ko": "정신이 맑은"
+   }
+  ]
+ },
+ {
+  "id": "respond-b05-10",
+  "part": "respond",
+  "mock": null,
+  "title": "외국 음식",
+  "intro": "Imagine that a food company is doing a telephone survey in your area. You have agreed to answer some questions about food from other countries.",
+  "questions": [
+   {
+    "question": "How often do you eat food from another country, and what did you have most recently?",
+    "sample": "I eat it about once a week. Most recently, I had a bowl of Vietnamese noodle soup near my office, and the broth was wonderful."
+   },
+   {
+    "question": "Who do you usually go with when you try a new kind of food?",
+    "sample": "I usually go with my friend Minji. She's traveled a lot and isn't afraid of strong flavors, so she always knows what to order for both of us."
+   },
+   {
+    "question": "Is there a foreign dish you would like to learn to cook? Why?",
+    "sample": "Yes, I'd love to learn to make a good tomato pasta. The main reason is that it looks simple, but mine never tastes like the one in a restaurant. It's also a dish I could serve when friends come over. The ingredients are easy to find at any market, so I could practice on weekends without spending too much."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "broth",
+    "ko": "국물"
+   },
+   {
+    "en": "come over",
+    "ko": "집에 놀러 오다"
+   },
+   {
+    "en": "be afraid of",
+    "ko": "~을 꺼리다"
+   }
+  ]
+ },
+ {
+  "id": "respond-b05-11",
+  "part": "respond",
+  "mock": null,
+  "title": "책상 정리",
+  "intro": "Imagine that an office furniture company is doing a telephone survey in your area. You have agreed to answer some questions about your desk.",
+  "questions": [
+   {
+    "question": "How often do you clean or organize your desk, and when do you usually do it?",
+    "sample": "I organize it once a week, usually on Friday afternoon. That way, I can start Monday with a clear space and a short list of tasks."
+   },
+   {
+    "question": "What items do you always keep on your desk?",
+    "sample": "I always keep a water bottle, a small notepad, and a phone stand on my desk. I also have a tiny plant that a coworker gave me."
+   },
+   {
+    "question": "Do you think a messy desk affects how well people work? Why or why not?",
+    "sample": "Yes, I think it does, at least for me. When papers are piled up, I waste time looking for things, and I get distracted easily. Last month I spent fifteen minutes searching for a receipt that was right under a folder. Some people seem to work well in a mess, but I feel calmer and faster when everything has its place."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "that way",
+    "ko": "그렇게 하면"
+   },
+   {
+    "en": "get distracted",
+    "ko": "주의가 흐트러지다"
+   },
+   {
+    "en": "pile up",
+    "ko": "쌓이다"
+   }
+  ]
+ },
+ {
+  "id": "respond-b05-12",
+  "part": "respond",
+  "mock": null,
+  "title": "저축 습관",
+  "intro": "Imagine that a bank is doing a telephone survey in your area. You have agreed to answer some questions about saving money.",
+  "questions": [
+   {
+    "question": "How often do you check how much money you have spent, and how do you check it?",
+    "sample": "I check it every Sunday night. My banking app groups my spending by category, so it only takes about five minutes to see where the money went."
+   },
+   {
+    "question": "What are you currently saving money for, or what would you like to save for?",
+    "sample": "I'm saving for a trip to Europe next fall. I'd like to stay for two weeks, so I put aside a fixed amount on every payday."
+   },
+   {
+    "question": "What is the best way for young people to build a habit of saving? Why?",
+    "sample": "I think the best way is to save automatically. As soon as the salary arrives, part of it should move to a separate account. The reason is that people rarely save what's left at the end of the month. I tried that, and there was never anything left. Once it became automatic, I barely noticed the difference."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "put aside",
+    "ko": "따로 떼어 두다"
+   },
+   {
+    "en": "payday",
+    "ko": "월급날"
+   },
+   {
+    "en": "barely",
+    "ko": "거의 ~않는"
+   }
+  ]
+ },
+ {
+  "id": "respond-b05-13",
+  "part": "respond",
+  "mock": null,
+  "title": "결제 방법",
+  "intro": "Imagine that a credit card company is doing a telephone survey in your area. You have agreed to answer some questions about how you pay for things.",
+  "questions": [
+   {
+    "question": "Which payment method do you use most often, and where did you last use it?",
+    "sample": "I use my phone to pay most often. I last used it at a convenience store this morning, when I bought a sandwich and a coffee."
+   },
+   {
+    "question": "Do you usually carry any cash with you? Why or why not?",
+    "sample": "Not much. I keep one small bill behind my phone case just in case, but almost every place I go accepts cards, so I rarely need it."
+   },
+   {
+    "question": "What is one disadvantage of paying with your phone?",
+    "sample": "The biggest disadvantage is that it's too easy to spend money. When I pay with cash, I can see my wallet getting thinner, so I think before I buy. With my phone, one quick tap doesn't feel like spending at all. There's also the battery problem. If my phone dies, I can't even pay for the bus home."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "just in case",
+    "ko": "만일을 대비해"
+   },
+   {
+    "en": "tap",
+    "ko": "가볍게 갖다 대기"
+   },
+   {
+    "en": "die",
+    "ko": "(전원이) 나가다"
+   }
+  ]
+ },
+ {
+  "id": "respond-b05-14",
+  "part": "respond",
+  "mock": null,
+  "title": "이사 경험",
+  "intro": "Imagine that a moving service company is doing a telephone survey in your area. You have agreed to answer some questions about moving to a new home.",
+  "questions": [
+   {
+    "question": "When did you last move, and how did you move your things?",
+    "sample": "I moved about a year and a half ago. I hired a small moving company, and two workers carried everything in one truck in a single morning."
+   },
+   {
+    "question": "What was the most difficult part of moving? Why?",
+    "sample": "The most difficult part was packing. I didn't realize how much stuff I had until I started, and deciding what to throw away took me several evenings."
+   },
+   {
+    "question": "What advice would you give to someone who is planning to move?",
+    "sample": "I'd tell them to start getting rid of things early. If you wait until the last week, you'll just pack everything, including things you never use. I'd also suggest labeling each box with the room it belongs to. It takes a few extra seconds, but it saves hours when you're unpacking. Finally, keep your phone charger and toiletries in a separate bag."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "get rid of",
+    "ko": "처분하다"
+   },
+   {
+    "en": "label",
+    "ko": "표시를 붙이다"
+   },
+   {
+    "en": "belong to",
+    "ko": "~에 속하다"
+   }
+  ]
+ },
+ {
+  "id": "info-b05-01",
+  "part": "info",
+  "mock": null,
+  "title": "공유 주방 예약 현황",
+  "intro": "Hi, I run a small cookie business and I'm thinking of using your shared kitchen. Could I ask you about next week's bookings?",
+  "table": {
+   "heading": "Maple Street Shared Kitchen: Bookings",
+   "details": [
+    "Monday, April 12",
+    "Rate: $18 per hour"
+   ],
+   "columns": [
+    "Time",
+    "Station",
+    "Status"
+   ],
+   "rows": [
+    [
+     "8:00 - 11:00 a.m.",
+     "A",
+     "Booked"
+    ],
+    [
+     "8:00 - 11:00 a.m.",
+     "B",
+     "Open"
+    ],
+    [
+     "11:00 a.m. - 2:00 p.m.",
+     "A",
+     "Open"
+    ],
+    [
+     "11:00 a.m. - 2:00 p.m.",
+     "B",
+     "Booked"
+    ],
+    [
+     "2:00 - 5:00 p.m.",
+     "A",
+     "Booked"
+    ],
+    [
+     "2:00 - 5:00 p.m.",
+     "B",
+     "Booked"
+    ],
+    [
+     "5:00 - 8:00 p.m.",
+     "A",
+     "Booked"
+    ],
+    [
+     "5:00 - 8:00 p.m.",
+     "B",
+     "Open"
+    ]
+   ],
+   "notes": [
+    "Only Station B has a large oven.",
+    "First-time users must attend a 30-minute safety briefing."
+   ]
+  },
+  "questions": [
+   {
+    "question": "What day is this schedule for, and how much does it cost to use the kitchen?",
+    "sample": "It's for Monday, April twelfth, and using the kitchen costs eighteen dollars per hour."
+   },
+   {
+    "question": "Both stations have a large oven, don't they?",
+    "sample": "Actually, no. Only Station B has a large oven, so you should book that one if you need it for your cookies."
+   },
+   {
+    "question": "Can you tell me all the time slots that are still open?",
+    "sample": "Sure. There are three open slots. Station B is free from eight to eleven in the morning, Station A from eleven to two, and Station B again from five to eight in the evening."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "shared kitchen",
+    "ko": "공유 주방"
+   },
+   {
+    "en": "time slot",
+    "ko": "시간대"
+   },
+   {
+    "en": "safety briefing",
+    "ko": "안전 교육"
+   }
+  ]
+ },
+ {
+  "id": "info-b05-02",
+  "part": "info",
+  "mock": null,
+  "title": "실시간 온라인 강좌 일정",
+  "intro": "Hello, I signed up for your online classes, but the schedule won't open on my phone. Can you help me?",
+  "table": {
+   "heading": "Live Online Classes: May",
+   "details": [
+    "All classes are on Saturdays",
+    "Each class: 50 minutes"
+   ],
+   "columns": [
+    "Date",
+    "Time",
+    "Class",
+    "Instructor"
+   ],
+   "rows": [
+    [
+     "May 1",
+     "10:00 a.m.",
+     "Phone Photography",
+     "Ms. Rivera"
+    ],
+    [
+     "May 8",
+     "10:00 a.m.",
+     "Home Budgeting",
+     "Mr. Chen"
+    ],
+    [
+     "May 15",
+     "2:00 p.m.",
+     "Phone Photography: Editing",
+     "Ms. Rivera"
+    ],
+    [
+     "May 22",
+     "10:00 a.m.",
+     "Simple Indoor Gardening",
+     "Ms. Novak"
+    ],
+    [
+     "May 29",
+     "2:00 p.m.",
+     "Public Speaking",
+     "Mr. Grant"
+    ]
+   ],
+   "notes": [
+    "Recordings are available for one week after each class.",
+    "A link is emailed one day before class."
+   ]
+  },
+  "questions": [
+   {
+    "question": "When is the first class, and who teaches it?",
+    "sample": "The first class is on Saturday, May first, at ten in the morning, and Ms. Rivera teaches it."
+   },
+   {
+    "question": "If I miss a class, I can watch the recording anytime this year, right?",
+    "sample": "I'm afraid not. Each recording is only available for one week after the class, so you should watch it soon."
+   },
+   {
+    "question": "Could you give me the details of all the afternoon classes?",
+    "sample": "Of course. There are two. On May fifteenth, Ms. Rivera teaches photo editing at two o'clock. Then on May twenty-ninth, Mr. Grant teaches public speaking, also at two."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "sign up for",
+    "ko": "~을 신청하다"
+   },
+   {
+    "en": "recording",
+    "ko": "녹화본"
+   },
+   {
+    "en": "budgeting",
+    "ko": "예산 짜기"
+   }
+  ]
+ },
+ {
+  "id": "info-b05-03",
+  "part": "info",
+  "mock": null,
+  "title": "자전거 무상 점검의 날",
+  "intro": "Hi, I heard there's a free bike check event, and I'd like to bring my family's bikes. Can I ask a few questions?",
+  "table": {
+   "heading": "Free Bicycle Check-Up Day",
+   "details": [
+    "Sunday, September 19",
+    "Lakeside Park, North Gate"
+   ],
+   "columns": [
+    "Time",
+    "Activity",
+    "Cost"
+   ],
+   "rows": [
+    [
+     "10:00 - 12:00",
+     "Brake and tire inspection",
+     "Free"
+    ],
+    [
+     "10:30 - 11:00",
+     "Safety class for children",
+     "Free"
+    ],
+    [
+     "1:00 - 3:00",
+     "Chain cleaning",
+     "Free"
+    ],
+    [
+     "1:30 - 2:30",
+     "Flat tire repair lesson",
+     "$5"
+    ],
+    [
+     "3:00 - 4:00",
+     "Bicycle registration",
+     "Free"
+    ]
+   ],
+   "notes": [
+    "Replacement parts are not free.",
+    "In case of rain, the event moves to September 26."
+   ]
+  },
+  "questions": [
+   {
+    "question": "Where is the event being held, and when does it start?",
+    "sample": "It's being held at the north gate of Lakeside Park on Sunday, September nineteenth, and it starts at ten o'clock."
+   },
+   {
+    "question": "So if my bike needs new brake pads, I can get them for nothing, right?",
+    "sample": "No, I'm sorry. The inspection is free, but replacement parts aren't, so you'd have to pay for new brake pads."
+   },
+   {
+    "question": "What can I do there in the afternoon?",
+    "sample": "There are three things. From one to three, you can have your chain cleaned. There's a flat tire lesson from one thirty to two thirty for five dollars, and registration is from three to four."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "check-up",
+    "ko": "점검"
+   },
+   {
+    "en": "replacement parts",
+    "ko": "교체 부품"
+   },
+   {
+    "en": "for nothing",
+    "ko": "공짜로"
+   }
+  ]
+ },
+ {
+  "id": "info-b05-04",
+  "part": "info",
+  "mock": null,
+  "title": "반찬 정기 배송표",
+  "intro": "Hello, I ordered the weekly side dish service, but I deleted the message with the details. Could you check my plan?",
+  "table": {
+   "heading": "Daily Spoon: Delivery Plan",
+   "details": [
+    "Customer: Ms. Han",
+    "Deliveries: Tuesdays and Fridays, before 7:00 a.m.",
+    "Monthly fee: $96"
+   ],
+   "columns": [
+    "Date",
+    "Main dish",
+    "Side dishes"
+   ],
+   "rows": [
+    [
+     "Tue., June 1",
+     "Beef stew",
+     "Spinach, fried tofu"
+    ],
+    [
+     "Fri., June 4",
+     "Grilled fish",
+     "Kimchi, bean sprouts"
+    ],
+    [
+     "Tue., June 8",
+     "Chicken soup",
+     "Potato salad, cucumber"
+    ],
+    [
+     "Fri., June 11",
+     "Pork and vegetables",
+     "Spinach, seaweed"
+    ],
+    [
+     "Tue., June 15",
+     "Tofu stew",
+     "Kimchi, fried anchovies"
+    ]
+   ],
+   "notes": [
+    "To skip a delivery, tell us two days in advance."
+   ]
+  },
+  "questions": [
+   {
+    "question": "On which days is the food delivered, and by what time?",
+    "sample": "It's delivered on Tuesdays and Fridays, and it arrives before seven o'clock in the morning."
+   },
+   {
+    "question": "I can cancel a delivery on the same morning, can't I?",
+    "sample": "I'm afraid you can't. To skip a delivery, you need to let the company know two days in advance."
+   },
+   {
+    "question": "Which deliveries include spinach? Please give me all the details.",
+    "sample": "Two of them do. On Tuesday, June first, you'll get beef stew with spinach and fried tofu. On Friday, June eleventh, it's pork and vegetables with spinach and seaweed."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "in advance",
+    "ko": "미리"
+   },
+   {
+    "en": "skip",
+    "ko": "건너뛰다"
+   },
+   {
+    "en": "monthly fee",
+    "ko": "월 요금"
+   }
+  ]
+ },
+ {
+  "id": "info-b05-05",
+  "part": "info",
+  "mock": null,
+  "title": "기차 승차권 예매 내역",
+  "intro": "Hi, it's me. I'm at the station and my phone battery is almost dead. Can you check the train tickets you booked for us?",
+  "table": {
+   "heading": "Booking Confirmation: Rail Tickets",
+   "details": [
+    "Passengers: 2 adults",
+    "Thursday, March 18, to Saturday, March 20"
+   ],
+   "columns": [
+    "Date",
+    "Departure",
+    "Route",
+    "Seats"
+   ],
+   "rows": [
+    [
+     "Mar. 18",
+     "7:40 a.m.",
+     "Seoul to Daejeon",
+     "Car 4, 7A-7B"
+    ],
+    [
+     "Mar. 18",
+     "5:15 p.m.",
+     "Daejeon to Daegu",
+     "Car 2, 11C-11D"
+    ],
+    [
+     "Mar. 19",
+     "6:30 p.m.",
+     "Daegu to Busan",
+     "Car 6, 3A-3B"
+    ],
+    [
+     "Mar. 20",
+     "4:00 p.m.",
+     "Busan to Seoul",
+     "Car 8, 9A-9B"
+    ]
+   ],
+   "notes": [
+    "Total paid: $210",
+    "Tickets can be refunded in full up to one day before departure."
+   ]
+  },
+  "questions": [
+   {
+    "question": "What time does our first train leave, and where are our seats?",
+    "sample": "It leaves at seven forty in the morning on March eighteenth, and our seats are seven A and B in car four."
+   },
+   {
+    "question": "We go straight from Seoul to Busan, don't we?",
+    "sample": "No, we don't. We stop in Daejeon and Daegu first, and we arrive in Busan on the evening of the nineteenth."
+   },
+   {
+    "question": "Can you tell me about all the trains we take on the first day?",
+    "sample": "Sure. There are two. First, we leave Seoul for Daejeon at seven forty a.m. in car four. Then, at five fifteen p.m., we go from Daejeon to Daegu in car two."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "confirmation",
+    "ko": "확인서"
+   },
+   {
+    "en": "refund in full",
+    "ko": "전액 환불하다"
+   },
+   {
+    "en": "departure",
+    "ko": "출발"
+   }
+  ]
+ },
+ {
+  "id": "info-b05-06",
+  "part": "info",
+  "mock": null,
+  "title": "그래픽 디자이너 이력서",
+  "intro": "Hello, I'm on the hiring committee. I left the applicant's resume at the office. Could you answer a few questions about it?",
+  "table": {
+   "heading": "Resume: Daniel Moore",
+   "details": [
+    "Position applied for: Senior Graphic Designer",
+    "Available from: August 2"
+   ],
+   "columns": [
+    "Period",
+    "Organization",
+    "Role or Degree"
+   ],
+   "rows": [
+    [
+     "2012 - 2016",
+     "Hillview University",
+     "B.A. in Visual Design"
+    ],
+    [
+     "2016 - 2019",
+     "Pine & Co. Advertising",
+     "Junior Designer"
+    ],
+    [
+     "2019 - 2022",
+     "Freelance",
+     "Illustrator"
+    ],
+    [
+     "2022 - present",
+     "Northwind Media",
+     "Lead Designer"
+    ],
+    [
+     "2023 - 2024",
+     "City Arts Center",
+     "Evening class teacher"
+    ]
+   ],
+   "notes": [
+    "Skills: photo editing, animation",
+    "Languages: English, Spanish",
+    "Award: Best Package Design, 2018"
+   ]
+  },
+  "questions": [
+   {
+    "question": "What did he study, and where did he study it?",
+    "sample": "He studied visual design at Hillview University, where he earned a bachelor's degree in 2016."
+   },
+   {
+    "question": "He has never worked on his own, has he?",
+    "sample": "Actually, he has. He worked as a freelance illustrator for about three years, from 2019 to 2022."
+   },
+   {
+    "question": "Could you tell me what he has been doing since 2022?",
+    "sample": "Sure. Since 2022, he's been working as a lead designer at Northwind Media. He also taught an evening class at the City Arts Center from 2023 to 2024."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "apply for",
+    "ko": "~에 지원하다"
+   },
+   {
+    "en": "earn a degree",
+    "ko": "학위를 받다"
+   },
+   {
+    "en": "freelance",
+    "ko": "프리랜서의"
+   }
+  ]
+ },
+ {
+  "id": "info-b05-07",
+  "part": "info",
+  "mock": null,
+  "title": "시립 체육관 대관 현황",
+  "intro": "Good morning. Our company club would like to rent a court at your sports center. Can you tell me about Saturday?",
+  "table": {
+   "heading": "Riverside Sports Center: Court Schedule",
+   "details": [
+    "Saturday, July 10",
+    "Courts open 9:00 a.m. to 9:00 p.m."
+   ],
+   "columns": [
+    "Time",
+    "Court 1",
+    "Court 2"
+   ],
+   "rows": [
+    [
+     "9:00 - 12:00",
+     "Youth basketball",
+     "Available"
+    ],
+    [
+     "12:00 - 3:00",
+     "Available",
+     "Badminton club"
+    ],
+    [
+     "3:00 - 6:00",
+     "Volleyball tournament",
+     "Volleyball tournament"
+    ],
+    [
+     "6:00 - 9:00",
+     "Available",
+     "Available"
+    ]
+   ],
+   "notes": [
+    "Daytime rate: $30 per hour; after 6:00 p.m.: $40 per hour",
+    "Indoor shoes are required."
+   ]
+  },
+  "questions": [
+   {
+    "question": "What are the opening hours of the courts on that day?",
+    "sample": "The courts are open from nine in the morning until nine at night on Saturday, July tenth."
+   },
+   {
+    "question": "The price is thirty dollars an hour all day, isn't it?",
+    "sample": "Not exactly. It's thirty dollars during the day, but after six p.m. it goes up to forty dollars an hour."
+   },
+   {
+    "question": "Could you tell me all the times when a court is free?",
+    "sample": "Sure. Court two is free from nine to twelve, and Court one is free from twelve to three. After six o'clock, both courts are available until nine."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "court",
+    "ko": "경기장, 코트"
+   },
+   {
+    "en": "available",
+    "ko": "이용 가능한"
+   },
+   {
+    "en": "rate",
+    "ko": "요금"
+   }
+  ]
+ },
+ {
+  "id": "info-b05-08",
+  "part": "info",
+  "mock": null,
+  "title": "축제 자원봉사 근무표",
+  "intro": "Hi, I'm volunteering at the lantern festival, and I lost my copy of the schedule. Could you check it for me?",
+  "table": {
+   "heading": "Lantern Festival: Volunteer Shifts",
+   "details": [
+    "Saturday, October 16",
+    "Meet at the Information Tent 20 minutes before your shift"
+   ],
+   "columns": [
+    "Shift",
+    "Location",
+    "Duty",
+    "Leader"
+   ],
+   "rows": [
+    [
+     "10 a.m. - 1 p.m.",
+     "Main Gate",
+     "Handing out maps",
+     "Sora"
+    ],
+    [
+     "10 a.m. - 1 p.m.",
+     "Craft Zone",
+     "Helping children",
+     "Ben"
+    ],
+    [
+     "1 - 4 p.m.",
+     "Food Court",
+     "Sorting waste",
+     "Maria"
+    ],
+    [
+     "4 - 7 p.m.",
+     "Main Stage",
+     "Guiding visitors",
+     "Ben"
+    ],
+    [
+     "6 - 9 p.m.",
+     "River Path",
+     "Lighting lanterns",
+     "Sora"
+    ]
+   ],
+   "notes": [
+    "Volunteers receive a T-shirt and one meal voucher."
+   ]
+  },
+  "questions": [
+   {
+    "question": "Where should volunteers meet, and how early?",
+    "sample": "They should meet at the Information Tent, and they need to be there twenty minutes before their shift starts."
+   },
+   {
+    "question": "Volunteers have to buy their own meals, right?",
+    "sample": "No, they don't. Each volunteer gets one meal voucher, along with a festival T-shirt."
+   },
+   {
+    "question": "Can you tell me about all the shifts that Ben leads?",
+    "sample": "Of course. Ben leads two shifts. From ten to one, his team helps children in the Craft Zone. Then from four to seven, they guide visitors at the Main Stage."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "shift",
+    "ko": "근무 시간대"
+   },
+   {
+    "en": "hand out",
+    "ko": "나눠 주다"
+   },
+   {
+    "en": "meal voucher",
+    "ko": "식권"
+   }
+  ]
+ },
+ {
+  "id": "info-b05-09",
+  "part": "info",
+  "mock": null,
+  "title": "사내 점심 특강 일정",
+  "intro": "Hi, I've just come back from leave, and I'd like to join the lunchtime talks. Can you tell me about the schedule?",
+  "table": {
+   "heading": "Lunch and Learn: November",
+   "details": [
+    "Wednesdays, 12:10 - 12:50",
+    "Room 302"
+   ],
+   "columns": [
+    "Date",
+    "Topic",
+    "Speaker",
+    "Department"
+   ],
+   "rows": [
+    [
+     "Nov. 3",
+     "Protecting Customer Data",
+     "Irene Yoo",
+     "Legal"
+    ],
+    [
+     "Nov. 10",
+     "Writing Clear Emails",
+     "Paul Adams",
+     "Marketing"
+    ],
+    [
+     "Nov. 17",
+     "Using AI Tools Safely",
+     "Kenji Mori",
+     "IT"
+    ],
+    [
+     "Nov. 24",
+     "Stretching at Your Desk",
+     "Lucy Shaw (guest)",
+     "-"
+    ],
+    [
+     "Dec. 1",
+     "Reading Sales Reports",
+     "Omar Ali",
+     "Finance"
+    ]
+   ],
+   "notes": [
+    "Sandwiches are provided to the first 30 people.",
+    "Sign up by the Monday before each talk."
+   ]
+  },
+  "questions": [
+   {
+    "question": "Where are the talks held, and what time do they start?",
+    "sample": "They're held in Room 302, and they start at ten minutes past twelve on Wednesdays."
+   },
+   {
+    "question": "Everyone who attends gets a free sandwich, right?",
+    "sample": "I'm afraid not. Sandwiches are only provided to the first thirty people, so it's a good idea to arrive early."
+   },
+   {
+    "question": "Could you tell me about any talks on technology or customer information?",
+    "sample": "Sure. There are two. On November third, Irene Yoo from Legal talks about protecting customer data. On the seventeenth, Kenji Mori from IT explains how to use AI tools safely."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "on leave",
+    "ko": "휴가 중인"
+   },
+   {
+    "en": "provide",
+    "ko": "제공하다"
+   },
+   {
+    "en": "sign up",
+    "ko": "신청하다"
+   }
+  ]
+ },
+ {
+  "id": "info-b05-10",
+  "part": "info",
+  "mock": null,
+  "title": "대형 폐기물 수거 예약",
+  "intro": "Hello, I live in Building 103, and I'm calling about the large item pickup. I have some furniture to throw out.",
+  "table": {
+   "heading": "Large Item Pickup: February",
+   "details": [
+    "Pickup days: Mondays, from 9:00 a.m.",
+    "Apply at the management office by the previous Thursday"
+   ],
+   "columns": [
+    "Item",
+    "Fee",
+    "Pickup Date"
+   ],
+   "rows": [
+    [
+     "Chair",
+     "$3",
+     "Every Monday"
+    ],
+    [
+     "Desk",
+     "$7",
+     "Every Monday"
+    ],
+    [
+     "Sofa",
+     "$15",
+     "Feb. 8 and 22"
+    ],
+    [
+     "Mattress",
+     "$12",
+     "Feb. 8 and 22"
+    ],
+    [
+     "Bookshelf",
+     "$6",
+     "Every Monday"
+    ]
+   ],
+   "notes": [
+    "Attach the fee sticker to each item.",
+    "No pickup on February 15 (holiday)."
+   ]
+  },
+  "questions": [
+   {
+    "question": "What time does the pickup start, and where do I apply?",
+    "sample": "The pickup starts at nine in the morning on Mondays, and you need to apply at the management office."
+   },
+   {
+    "question": "I'd like to get rid of my sofa on February first. That's possible, right?",
+    "sample": "I'm sorry, it isn't. Sofas are only collected on February eighth and twenty-second, so please choose one of those days."
+   },
+   {
+    "question": "Which items can be picked up any Monday, and how much are they?",
+    "sample": "There are three. A chair costs three dollars, a desk costs seven dollars, and a bookshelf costs six dollars. Just remember there's no pickup on February fifteenth."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "throw out",
+    "ko": "내다 버리다"
+   },
+   {
+    "en": "attach",
+    "ko": "붙이다"
+   },
+   {
+    "en": "previous",
+    "ko": "이전의"
+   }
+  ]
+ },
+ {
+  "id": "info-b05-11",
+  "part": "info",
+  "mock": null,
+  "title": "결혼식 진행 순서",
+  "intro": "Hi, I'm one of the guests who was asked to help at the wedding. I left the program at home. Can I check some details?",
+  "table": {
+   "heading": "Wedding Program: Emma and Lucas",
+   "details": [
+    "Sunday, May 16",
+    "Rose Hill Garden"
+   ],
+   "columns": [
+    "Time",
+    "Event",
+    "Person in Charge"
+   ],
+   "rows": [
+    [
+     "1:30",
+     "Guest reception",
+     "Nora"
+    ],
+    [
+     "2:00",
+     "Ceremony",
+     "Pastor Kim"
+    ],
+    [
+     "2:40",
+     "Group photos",
+     "David (photographer)"
+    ],
+    [
+     "3:10",
+     "Lunch buffet",
+     "Garden staff"
+    ],
+    [
+     "4:00",
+     "Speech by the bride's father",
+     "Mr. Carter"
+    ],
+    [
+     "4:20",
+     "Song by college friends",
+     "Nora"
+    ]
+   ],
+   "notes": [
+    "In case of rain, everything moves to the Glass Hall.",
+    "Parking is free for three hours."
+   ]
+  },
+  "questions": [
+   {
+    "question": "When and where is the wedding?",
+    "sample": "The wedding is on Sunday, May sixteenth, at Rose Hill Garden, and the ceremony begins at two o'clock."
+   },
+   {
+    "question": "If it rains, the wedding will be canceled, right?",
+    "sample": "No, it won't be canceled. If it rains, everything will simply move to the Glass Hall."
+   },
+   {
+    "question": "Can you tell me everything that happens after lunch?",
+    "sample": "Sure. At four o'clock, the bride's father, Mr. Carter, gives a speech. Then at four twenty, some college friends sing a song, and Nora is in charge of that."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "in charge of",
+    "ko": "~을 담당하는"
+   },
+   {
+    "en": "reception",
+    "ko": "손님 맞이"
+   },
+   {
+    "en": "ceremony",
+    "ko": "예식"
+   }
+  ]
+ },
+ {
+  "id": "info-b05-12",
+  "part": "info",
+  "mock": null,
+  "title": "출장 경비 정산 내역",
+  "intro": "Hi, this is your team manager. I'm in the car, so could you check my expense report before I submit it?",
+  "table": {
+   "heading": "Expense Report: Client Visit",
+   "details": [
+    "Employee: Rachel Ward",
+    "Trip: January 11 - 13",
+    "Daily meal limit: $50"
+   ],
+   "columns": [
+    "Date",
+    "Item",
+    "Amount",
+    "Receipt"
+   ],
+   "rows": [
+    [
+     "Jan. 11",
+     "Airfare (round trip)",
+     "$240",
+     "Attached"
+    ],
+    [
+     "Jan. 11",
+     "Taxi",
+     "$32",
+     "Missing"
+    ],
+    [
+     "Jan. 11",
+     "Hotel (2 nights)",
+     "$260",
+     "Attached"
+    ],
+    [
+     "Jan. 12",
+     "Meals",
+     "$46",
+     "Attached"
+    ],
+    [
+     "Jan. 12",
+     "Client dinner",
+     "$118",
+     "Attached"
+    ],
+    [
+     "Jan. 13",
+     "Parking",
+     "$24",
+     "Missing"
+    ]
+   ],
+   "notes": [
+    "Client dinners are not included in the meal limit.",
+    "Submit by January 20."
+   ]
+  },
+  "questions": [
+   {
+    "question": "How much was the hotel, and for how many nights?",
+    "sample": "The hotel was two hundred and sixty dollars in total, and that was for two nights."
+   },
+   {
+    "question": "The client dinner is over the daily meal limit, so it can't be claimed, right?",
+    "sample": "Actually, it can. Client dinners aren't included in the meal limit, so you can claim the full one hundred and eighteen dollars."
+   },
+   {
+    "question": "Which items are still missing a receipt?",
+    "sample": "There are two. The taxi on January eleventh, which cost thirty-two dollars, and the parking on January thirteenth, which cost twenty-four dollars."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "expense report",
+    "ko": "경비 보고서"
+   },
+   {
+    "en": "claim",
+    "ko": "청구하다"
+   },
+   {
+    "en": "receipt",
+    "ko": "영수증"
+   }
+  ]
+ },
+ {
+  "id": "info-b05-13",
+  "part": "info",
+  "mock": null,
+  "title": "동물병원 예약표",
+  "intro": "Hello, I'm filling in at the front desk next week, and the vet asked me to confirm Monday's appointments with you.",
+  "table": {
+   "heading": "Oak Tree Animal Clinic: Appointments",
+   "details": [
+    "Monday, August 23",
+    "Dr. Ellis (lunch 12:30 - 1:30)"
+   ],
+   "columns": [
+    "Time",
+    "Pet",
+    "Owner",
+    "Reason"
+   ],
+   "rows": [
+    [
+     "9:30",
+     "Coco (dog)",
+     "Mr. Baker",
+     "Vaccination"
+    ],
+    [
+     "10:15",
+     "Miso (cat)",
+     "Ms. Song",
+     "Dental check"
+    ],
+    [
+     "11:00",
+     "Pepper (rabbit)",
+     "Ms. Diaz",
+     "Nail trim"
+    ],
+    [
+     "2:00",
+     "Bori (dog)",
+     "Mr. Jung",
+     "Skin problem"
+    ],
+    [
+     "3:30",
+     "Luna (cat)",
+     "Ms. Novak",
+     "Vaccination"
+    ]
+   ],
+   "notes": [
+    "New patients should arrive 10 minutes early.",
+    "No surgery on Mondays."
+   ]
+  },
+  "questions": [
+   {
+    "question": "Who is the first patient, and why is it coming in?",
+    "sample": "The first patient is Coco, Mr. Baker's dog, and it's coming in for a vaccination at nine thirty."
+   },
+   {
+    "question": "Miso is having an operation that morning, isn't she?",
+    "sample": "No, she isn't. Miso is only coming for a dental check, and the clinic doesn't do any surgery on Mondays."
+   },
+   {
+    "question": "Could you give me the details of all the vaccination appointments?",
+    "sample": "Sure. There are two. Coco comes in with Mr. Baker at nine thirty, and Luna, Ms. Novak's cat, comes in at three thirty in the afternoon."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "fill in",
+    "ko": "대신 일하다"
+   },
+   {
+    "en": "vaccination",
+    "ko": "예방 접종"
+   },
+   {
+    "en": "surgery",
+    "ko": "수술"
+   }
+  ]
+ },
+ {
+  "id": "info-b05-14",
+  "part": "info",
+  "mock": null,
+  "title": "학부모 상담 일정",
+  "intro": "Hi, I'm Mrs. Turner, and my son is in Ms. Park's class. I can't find the conference notice. Could you help me?",
+  "table": {
+   "heading": "Parent-Teacher Conferences: Grade 4",
+   "details": [
+    "Thursday, April 8",
+    "Teacher: Ms. Park, Room 12"
+   ],
+   "columns": [
+    "Time",
+    "Student",
+    "Meeting Type"
+   ],
+   "rows": [
+    [
+     "2:00 - 2:20",
+     "Liam Foster",
+     "In person"
+    ],
+    [
+     "2:20 - 2:40",
+     "Ava Brooks",
+     "Video call"
+    ],
+    [
+     "2:40 - 3:00",
+     "Noah Turner",
+     "In person"
+    ],
+    [
+     "3:30 - 3:50",
+     "Mia Gomez",
+     "Phone"
+    ],
+    [
+     "3:50 - 4:10",
+     "Ethan Cole",
+     "Video call"
+    ],
+    [
+     "4:10 - 4:30",
+     "Zoe Kim",
+     "In person"
+    ]
+   ],
+   "notes": [
+    "Please bring the reading log to in-person meetings.",
+    "The school parking lot is closed; use the public lot on Elm Street."
+   ]
+  },
+  "questions": [
+   {
+    "question": "What time is my son Noah's conference, and where is it?",
+    "sample": "Noah's conference is from two forty to three o'clock on Thursday, April eighth, in Room 12."
+   },
+   {
+    "question": "I can just park at the school, right?",
+    "sample": "I'm afraid not. The school parking lot is closed, so you should use the public lot on Elm Street."
+   },
+   {
+    "question": "Which students' meetings are by video call?",
+    "sample": "There are two. Ava Brooks has a video call from two twenty to two forty, and Ethan Cole has one from three fifty to four ten."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "conference",
+    "ko": "상담, 면담"
+   },
+   {
+    "en": "in person",
+    "ko": "직접 만나서"
+   },
+   {
+    "en": "reading log",
+    "ko": "독서 기록장"
+   }
+  ]
+ },
+ {
+  "id": "info-b05-15",
+  "part": "info",
+  "mock": null,
+  "title": "야시장 푸드트럭 안내",
+  "intro": "Hi, I'm planning to visit the night market with some friends. Can you tell me about the food trucks?",
+  "table": {
+   "heading": "Harbor Night Market: Food Trucks",
+   "details": [
+    "Fridays and Saturdays, 6:00 - 11:00 p.m.",
+    "June 4 - August 28"
+   ],
+   "columns": [
+    "Truck",
+    "Menu",
+    "Price",
+    "Zone"
+   ],
+   "rows": [
+    [
+     "Fire Wagon",
+     "Spicy chicken skewers",
+     "$6",
+     "East"
+    ],
+    [
+     "Green Bowl",
+     "Vegetable rice bowl",
+     "$8",
+     "West"
+    ],
+    [
+     "Sea Breeze",
+     "Grilled shrimp",
+     "$10",
+     "East"
+    ],
+    [
+     "Sweet Corner",
+     "Mango shaved ice",
+     "$5",
+     "South"
+    ],
+    [
+     "Little Napoli",
+     "Mushroom pizza (vegetarian)",
+     "$9",
+     "West"
+    ]
+   ],
+   "notes": [
+    "Green Bowl is open on Saturdays only.",
+    "Bring your own cup and get $1 off any drink."
+   ]
+  },
+  "questions": [
+   {
+    "question": "On which days is the market open, and what are the hours?",
+    "sample": "The market is open on Fridays and Saturdays, from six to eleven p.m., between June fourth and August twenty-eighth."
+   },
+   {
+    "question": "We can try the vegetable rice bowl on Friday, right?",
+    "sample": "I'm sorry, you can't. Green Bowl is only open on Saturdays, so you'd have to come that day."
+   },
+   {
+    "question": "What is there to eat in the East zone?",
+    "sample": "There are two trucks there. Fire Wagon sells spicy chicken skewers for six dollars, and Sea Breeze sells grilled shrimp for ten dollars."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "skewer",
+    "ko": "꼬치"
+   },
+   {
+    "en": "shaved ice",
+    "ko": "빙수"
+   },
+   {
+    "en": "vegetarian",
+    "ko": "채식의"
+   }
+  ]
+ },
+ {
+  "id": "info-b05-16",
+  "part": "info",
+  "mock": null,
+  "title": "신제품 출시 준비 일정",
+  "intro": "Hi, I missed this morning's meeting about the new water bottle. Can you fill me in on the launch schedule?",
+  "table": {
+   "heading": "Product Launch Plan: Smart Water Bottle",
+   "details": [
+    "Launch date: Monday, September 13",
+    "Project leader: Grace Liu"
+   ],
+   "columns": [
+    "Deadline",
+    "Task",
+    "Team"
+   ],
+   "rows": [
+    [
+     "Aug. 6",
+     "Final product test",
+     "Engineering"
+    ],
+    [
+     "Aug. 13",
+     "Package design",
+     "Design"
+    ],
+    [
+     "Aug. 20",
+     "Product photos",
+     "Design"
+    ],
+    [
+     "Aug. 27",
+     "Website update",
+     "Marketing"
+    ],
+    [
+     "Sep. 3",
+     "Staff training",
+     "Sales"
+    ],
+    [
+     "Sep. 8",
+     "Press release",
+     "Marketing"
+    ]
+   ],
+   "notes": [
+    "The budget meeting has moved from August 9 to August 11."
+   ]
+  },
+  "questions": [
+   {
+    "question": "When is the launch, and who is leading the project?",
+    "sample": "The launch is on Monday, September thirteenth, and Grace Liu is leading the project."
+   },
+   {
+    "question": "The budget meeting is still on August ninth, isn't it?",
+    "sample": "No, it isn't. It's been moved to August eleventh, so please update your calendar."
+   },
+   {
+    "question": "What is the Marketing team responsible for?",
+    "sample": "The Marketing team has two tasks. They need to update the website by August twenty-seventh, and they need to send out the press release by September eighth."
+   }
+  ],
+  "expressions": [
+   {
+    "en": "fill someone in",
+    "ko": "~에게 상황을 알려 주다"
+   },
+   {
+    "en": "deadline",
+    "ko": "마감일"
+   },
+   {
+    "en": "press release",
+    "ko": "보도 자료"
+   }
+  ]
+ },
+ {
+  "id": "opinion-b05-01",
+  "part": "opinion",
+  "mock": null,
+  "title": "인공지능 면접",
+  "question": "Do you agree or disagree with the following statement? Companies should use artificial intelligence to interview job applicants. Give reasons and examples to support your opinion.",
+  "outline": [
+   "주장: 최종 판단을 인공지능에 맡기는 데는 반대한다",
+   "이유: 지원자의 성품을 제대로 읽기 어렵고 판단 근거를 알 수 없다",
+   "예: 친구가 화면 앞에서 긴장해 실력을 보여 주지 못했다",
+   "마무리: 서류 정리 같은 보조 역할까지만 쓴다"
+  ],
+  "sample": "I disagree with this statement. First, a computer program may miss what really matters about a person. Good employees are patient, honest, and willing to help others, and it's hard to see those qualities in a recorded answer. A friend of mine did an AI interview last year. He was so nervous talking to a blank screen that he couldn't show who he was, although he's great with people. Second, when a program makes the decision, applicants often have no idea why they were rejected. If a human interviewer decides, the company can at least explain the reason and take responsibility. Of course, AI can save time by organizing applications or scheduling meetings. But the final judgment about hiring someone should be made by people who will actually work with that person.",
+  "expressions": [
+   {
+    "en": "job applicant",
+    "ko": "입사 지원자"
+   },
+   {
+    "en": "take responsibility",
+    "ko": "책임을 지다"
+   },
+   {
+    "en": "be great with people",
+    "ko": "사람을 잘 대하다"
+   }
+  ]
+ },
+ {
+  "id": "opinion-b05-02",
+  "part": "opinion",
+  "mock": null,
+  "title": "대학 과제와 인공지능 도구",
+  "question": "Should universities allow students to use artificial intelligence tools for their assignments? Give reasons and examples to support your opinion.",
+  "outline": [
+   "주장: 규칙을 정하고 허용해야 한다",
+   "이유: 직장에서 쓸 도구를 배워야 하고 전면 금지는 지키기 어렵다",
+   "예: 초안 피드백을 받고 고치며 글쓰기가 늘었다",
+   "마무리: 어디에 썼는지 밝히고 구술 확인을 더한다"
+  ],
+  "sample": "Yes, I think universities should allow it, but with clear rules. First, students will almost certainly use these tools at work, so they need to learn how to use them wisely. That includes checking facts and noticing when an answer sounds right but isn't. Second, a complete ban is very hard to enforce. Honest students would follow it, while others would simply hide what they did. I've found these tools helpful myself. When I was preparing a report, I asked one to point out weak parts in my draft. It didn't write the report for me, but it helped me see where my argument was unclear. After I revised those parts, my writing was much better. To keep things fair, students should explain how they used the tool, and professors could ask a few questions in person. That way, students still have to understand their own work.",
+  "expressions": [
+   {
+    "en": "enforce a ban",
+    "ko": "금지를 시행하다"
+   },
+   {
+    "en": "point out",
+    "ko": "지적하다"
+   },
+   {
+    "en": "in person",
+    "ko": "직접 대면하여"
+   }
+  ]
+ },
+ {
+  "id": "opinion-b05-03",
+  "part": "opinion",
+  "mock": null,
+  "title": "폭염 때 야외 작업 중단",
+  "question": "Should the government require outdoor work to stop when the temperature is extremely high? Give reasons and examples to support your opinion.",
+  "outline": [
+   "주장: 의무적으로 중단해야 한다",
+   "이유: 생명이 걸린 문제이고 개인은 거절하기 어렵다",
+   "예: 건설 현장에서 일한 삼촌이 마감 때문에 쉬지 못했다",
+   "마무리: 임금 보전과 작업 시간 이동을 함께 마련한다"
+  ],
+  "sample": "Yes, I strongly believe it should. The first reason is safety. Heat can make a person dizzy or even unconscious within a short time, and on a construction site, that can be deadly. The second reason is that workers often can't say no. My uncle used to work in construction, and he told me that no one wanted to be the first to take a break when the project was behind schedule. A clear legal rule would protect people from that pressure. Some might argue that stopping work costs too much money. That's a fair concern, but the work can often be moved to early morning or evening, and the government could help cover lost wages. A delayed building is a much smaller problem than a lost life.",
+  "expressions": [
+   {
+    "en": "behind schedule",
+    "ko": "일정보다 늦은"
+   },
+   {
+    "en": "fair concern",
+    "ko": "일리 있는 우려"
+   },
+   {
+    "en": "cover lost wages",
+    "ko": "줄어든 임금을 보전하다"
+   }
+  ]
+ },
+ {
+  "id": "opinion-b05-04",
+  "part": "opinion",
+  "mock": null,
+  "title": "공유 전동 킥보드 제한",
+  "question": "Do you think cities should limit the use of shared electric scooters? Give reasons and examples to support your opinion.",
+  "outline": [
+   "주장: 없애지 말고 제한해야 한다",
+   "이유: 보행자 안전과 방치 문제",
+   "예: 인도를 막은 킥보드 때문에 유모차가 차도로 돌아갔다",
+   "마무리: 속도 제한과 지정 주차 구역을 두면 편리함은 유지된다"
+  ],
+  "sample": "Yes, I think cities should set some limits, although I wouldn't ban scooters completely. My first reason is pedestrian safety. Many riders go fast on sidewalks, and it's difficult to hear them coming from behind. I was almost hit by one outside a subway station. My second reason is that scooters are often left anywhere. Last week, I saw a mother with a stroller who had to go out into the road because two scooters were blocking the way. However, scooters are really useful for short trips, especially where buses don't run often. So instead of removing them, cities could lower the speed limit in crowded areas and require riders to return them to marked zones. With rules like these, people could enjoy the convenience without putting others at risk.",
+  "expressions": [
+   {
+    "en": "set limits",
+    "ko": "제한을 두다"
+   },
+   {
+    "en": "block the way",
+    "ko": "길을 막다"
+   },
+   {
+    "en": "put at risk",
+    "ko": "위험에 빠뜨리다"
+   }
+  ]
+ },
+ {
+  "id": "opinion-b05-05",
+  "part": "opinion",
+  "mock": null,
+  "title": "배달 일회용품 추가 요금",
+  "question": "Should customers pay an extra fee for disposable containers when they order food delivery? Give reasons and examples to support your opinion.",
+  "outline": [
+   "주장: 다회용기 선택지가 있다면 요금을 내야 한다",
+   "이유: 작은 비용도 습관을 바꾸고 낭비를 의식하게 한다",
+   "예: 일회용 수저 선택제 이후 서랍에 쌓이던 수저가 사라졌다",
+   "마무리: 대안 없이 요금만 물리면 안 된다"
+  ],
+  "sample": "I think they should, as long as customers have another choice, such as reusable containers. First, even a small fee can change people's habits. When something is free, we rarely think about whether we need it. For example, I used to have a drawer full of plastic spoons from delivery orders. Once my app started asking whether I wanted them, I almost always said no. The pile in my drawer soon disappeared, and I didn't miss it at all. A fee would probably have an even stronger effect. Second, it makes the real cost of packaging visible. All that plastic has to be collected and processed, and someone pays for it in the end. But charging money without offering an alternative would just feel like a price increase. So restaurants and delivery companies should provide reusable options first.",
+  "expressions": [
+   {
+    "en": "as long as",
+    "ko": "~하기만 하면"
+   },
+   {
+    "en": "disposable",
+    "ko": "일회용의"
+   },
+   {
+    "en": "price increase",
+    "ko": "가격 인상"
+   }
+  ]
+ },
+ {
+  "id": "opinion-b05-06",
+  "part": "opinion",
+  "mock": null,
+  "title": "혼자 사는 삶의 장단점",
+  "question": "What are the advantages or disadvantages of living alone? Give reasons and examples to support your opinion.",
+  "outline": [
+   "주장: 장점이 크지만 분명한 단점도 있다",
+   "장점: 생활 방식을 스스로 정하고 살림을 배운다",
+   "단점: 비용 부담과 아플 때의 외로움",
+   "마무리: 이웃과 친구를 챙기면 단점을 줄일 수 있다"
+  ],
+  "sample": "Living alone has clear advantages and disadvantages. The biggest advantage is freedom. You can decide when to eat, when to sleep, and how to arrange your home. You also learn practical skills. Before I moved out, I didn't even know how to separate laundry, but now I cook, clean, and manage my bills on my own. On the other hand, it can be expensive. One person has to pay all the rent and utility bills, and food often goes bad before it's eaten. Another problem is feeling lonely, especially when you're sick. I once had a high fever at night, and there was nobody to bring me medicine. Overall, I still think living alone is worthwhile, but it's important to stay in touch with friends and get to know your neighbors.",
+  "expressions": [
+   {
+    "en": "move out",
+    "ko": "독립해 나가 살다"
+   },
+   {
+    "en": "utility bill",
+    "ko": "공과금"
+   },
+   {
+    "en": "go bad",
+    "ko": "상하다"
+   }
+  ]
+ },
+ {
+  "id": "opinion-b05-07",
+  "part": "opinion",
+  "mock": null,
+  "title": "프리랜서로 일하기",
+  "question": "What are the advantages or disadvantages of working as a freelancer? Give reasons and examples to support your opinion.",
+  "outline": [
+   "주장: 자유롭지만 불안정하다",
+   "장점: 시간과 장소, 일감을 고를 수 있다",
+   "단점: 수입이 들쭉날쭉하고 일과 휴식의 경계가 흐리다",
+   "마무리: 저축과 근무 시간 규칙이 있는 사람에게 맞다"
+  ],
+  "sample": "Freelancing has both good and bad sides. The main advantage is flexibility. Freelancers can choose their working hours and often their projects, too. My cousin designs websites, and she works from a café in the morning, takes her dog for a long walk at noon, and finishes in the evening. The main disadvantage is that income isn't steady. She had three projects in spring but almost nothing in August, so she had to live on her savings. Another difficulty is separating work from rest. When your home is your office, clients may send messages late at night, and it's tempting to answer right away. For these reasons, I think freelancing suits people who are good at planning. If you save regularly and stick to regular working hours, it can be very rewarding.",
+  "expressions": [
+   {
+    "en": "live on savings",
+    "ko": "모아 둔 돈으로 생활하다"
+   },
+   {
+    "en": "steady income",
+    "ko": "고정 수입"
+   },
+   {
+    "en": "rewarding",
+    "ko": "보람 있는"
+   }
+  ]
+ },
+ {
+  "id": "opinion-b05-08",
+  "part": "opinion",
+  "mock": null,
+  "title": "지역 축제의 장단점",
+  "question": "What are the advantages or disadvantages of holding a local festival? Give reasons and examples to support your opinion.",
+  "outline": [
+   "주장: 잘 운영하면 장점이 크다",
+   "장점: 상권에 활기가 돌고 주민이 어울린다",
+   "단점: 소음, 교통 혼잡, 쓰레기",
+   "마무리: 주민 의견을 듣고 셔틀과 다회용기를 준비한다"
+  ],
+  "sample": "A local festival brings both benefits and problems. The first benefit is that it helps local businesses. Visitors eat at nearby restaurants, buy souvenirs, and sometimes stay overnight. The second is that neighbors get a chance to spend time together. At our town's spring flower festival, I met people from my own building for the first time. However, there are drawbacks. The streets get crowded, parking becomes almost impossible, and loud music can bother residents late into the evening. There's also a huge amount of trash, especially cups and food containers. In my opinion, the benefits are greater if the festival is carefully planned. The organizers should listen to residents, run shuttle buses, and use reusable dishes. Then the town can enjoy the event without paying too high a price.",
+  "expressions": [
+   {
+    "en": "drawback",
+    "ko": "단점"
+   },
+   {
+    "en": "late into the evening",
+    "ko": "저녁 늦게까지"
+   },
+   {
+    "en": "organizer",
+    "ko": "주최 측"
+   }
+  ]
+ },
+ {
+  "id": "opinion-b05-09",
+  "part": "opinion",
+  "mock": null,
+  "title": "긴 휴가 한 번과 짧은 휴가 여러 번",
+  "question": "Would you rather take one long vacation a year or several short ones? Give reasons and examples to support your opinion.",
+  "outline": [
+   "주장: 짧은 휴가를 여러 번 가는 편이 낫다",
+   "이유: 지칠 때마다 회복할 수 있고 업무 부담이 적다",
+   "예: 2주 휴가 뒤에는 메일이 쌓였지만 사흘 여행은 가뿐했다",
+   "마무리: 먼 여행은 예외지만 평소에는 짧게 자주"
+  ],
+  "sample": "I'd rather take several short vacations. First, they help me recover before I get completely worn out. If I only had one break a year, I would spend months just waiting for it. With a few days off every season, I always have something to look forward to. Second, short breaks are easier to manage at work. Two years ago, I took two full weeks off. It was wonderful, but I came back to hundreds of emails and felt stressed for days. When I took a three-day trip last fall, my coworker covered for me easily, and I caught up in one morning. A long vacation is certainly better for visiting a faraway country. Still, for my everyday life, frequent short breaks keep my energy much more stable.",
+  "expressions": [
+   {
+    "en": "worn out",
+    "ko": "녹초가 된"
+   },
+   {
+    "en": "look forward to",
+    "ko": "~을 고대하다"
+   },
+   {
+    "en": "cover for",
+    "ko": "대신 일해 주다"
+   }
+  ]
+ },
+ {
+  "id": "opinion-b05-10",
+  "part": "opinion",
+  "mock": null,
+  "title": "글로 받는 피드백과 대면 피드백",
+  "question": "Do you prefer to receive feedback on your work in writing or in person? Give reasons and examples to support your opinion.",
+  "outline": [
+   "주장: 글로 받는 편이 낫다",
+   "이유: 차분히 읽을 수 있고 다시 확인할 수 있다",
+   "예: 말로 들은 지적은 일부를 잊었지만 메모는 항목별로 고쳤다",
+   "마무리: 민감한 내용은 대화를 덧붙이면 좋다"
+  ],
+  "sample": "I prefer to receive feedback in writing. The first reason is that I can take it in calmly. When someone criticizes my work face to face, I tend to get defensive and start explaining myself before I've really listened. If it's written, I can read it, take a short walk, and then think about whether the point is fair. The second reason is that written comments stay with me. My former manager once gave me a lot of advice in a quick conversation, and by the afternoon I had forgotten half of it. Later, she started adding notes directly to my documents, and I could fix each point one by one. That said, if the problem is serious or sensitive, a short meeting afterward would help, because a written message can sound colder than intended.",
+  "expressions": [
+   {
+    "en": "take something in",
+    "ko": "받아들여 이해하다"
+   },
+   {
+    "en": "get defensive",
+    "ko": "방어적이 되다"
+   },
+   {
+    "en": "that said",
+    "ko": "그렇긴 해도"
+   }
+  ]
+ },
+ {
+  "id": "opinion-b05-11",
+  "part": "opinion",
+  "mock": null,
+  "title": "가까운 직장과 높은 급여",
+  "question": "Would you rather have a job close to home with lower pay, or a higher-paying job with a long commute? Give reasons and examples to support your opinion.",
+  "outline": [
+   "주장: 급여가 조금 낮아도 가까운 직장",
+   "이유: 시간을 되찾고 체력과 지출이 덜 든다",
+   "예: 왕복 세 시간 통근 때 운동도 저녁 약속도 포기했다",
+   "마무리: 급여 차이가 아주 크면 잠시 고려할 수 있다"
+  ],
+  "sample": "I would choose the job close to home, even with lower pay. The main reason is time. If I save two hours a day on commuting, that's about ten hours a week I can spend on sleep, exercise, or family. I learned this the hard way. My first job paid fairly well, but the trip took an hour and a half each way. By the time I got home, I was too tired to exercise or meet friends, and I often ordered expensive delivery food because I didn't want to cook. After I moved to a company twenty minutes away, I started swimming again and actually spent less money. Of course, if the salary difference were huge, I might accept a long commute for a year or two. In the long run, though, I value my daily life more.",
+  "expressions": [
+   {
+    "en": "learn the hard way",
+    "ko": "고생하며 깨닫다"
+   },
+   {
+    "en": "each way",
+    "ko": "편도로"
+   },
+   {
+    "en": "in the long run",
+    "ko": "장기적으로"
+   }
+  ]
+ },
+ {
+  "id": "opinion-b05-12",
+  "part": "opinion",
+  "mock": null,
+  "title": "좋은 선생님의 자질",
+  "question": "What do you think is the most important quality of a good teacher? Give reasons and examples to support your opinion.",
+  "outline": [
+   "주장: 인내심이 가장 중요하다",
+   "이유: 학생이 마음 놓고 질문하게 되고 배우는 속도가 다르다",
+   "예: 수학 선생님이 세 번째 질문에도 다른 방식으로 설명해 주었다",
+   "마무리: 지식도 필요하지만 인내심이 있어야 전달된다"
+  ],
+  "sample": "I think the most important quality of a good teacher is patience. First, patient teachers make students feel safe enough to ask questions. If a teacher sighs or looks annoyed, students will pretend to understand and fall further behind. Second, everyone learns at a different speed. A good teacher doesn't give up on the slower ones. I was very weak at math in middle school, but my math teacher never made me feel stupid. Even when I asked about the same problem a third time, he drew a new picture and tried another way. Eventually it clicked, and math stopped scaring me. Knowledge is certainly necessary, but knowing a subject well isn't the same as helping someone else learn it. Without patience, even a brilliant teacher may not reach many students.",
+  "expressions": [
+   {
+    "en": "fall behind",
+    "ko": "뒤처지다"
+   },
+   {
+    "en": "give up on",
+    "ko": "~을 포기하다"
+   },
+   {
+    "en": "it clicked",
+    "ko": "이해가 확 됐다"
+   }
+  ]
+ },
+ {
+  "id": "opinion-b05-13",
+  "part": "opinion",
+  "mock": null,
+  "title": "좋은 고객 응대 직원의 자질",
+  "question": "What are some qualities of a good customer service representative? Give reasons and examples to support your opinion.",
+  "outline": [
+   "주장: 경청과 책임감이 핵심이다",
+   "이유: 문제를 정확히 알아야 하고 끝까지 처리해야 신뢰가 생긴다",
+   "예: 인터넷 고장 때 상담원이 끝까지 듣고 다음 날 다시 전화했다",
+   "마무리: 친절한 말투만으로는 부족하다"
+  ],
+  "sample": "In my view, a good customer service representative needs two main qualities. The first is the ability to listen carefully. Customers are often upset, and they may not explain the problem clearly. Someone who listens to the end and asks a few good questions can find the real cause much faster. The second quality is a sense of responsibility. It's frustrating when you're passed from one person to another and have to repeat the same story. When my internet stopped working, one representative listened patiently, arranged a visit, and called me the next day to make sure everything was fine. That follow-up call was short, but it completely changed how I felt about the company. A friendly voice is nice, of course, but what customers really want is someone who will solve their problem.",
+  "expressions": [
+   {
+    "en": "representative",
+    "ko": "담당 직원"
+   },
+   {
+    "en": "follow-up call",
+    "ko": "확인 전화"
+   },
+   {
+    "en": "make sure",
+    "ko": "확실히 하다"
+   }
+  ]
+ },
+ {
+  "id": "opinion-b05-14",
+  "part": "opinion",
+  "mock": null,
+  "title": "좋은 이웃의 자질",
+  "question": "What do you think makes someone a good neighbor? Give reasons and examples to support your opinion.",
+  "outline": [
+   "주장: 배려가 가장 중요하다",
+   "이유: 생활 소음을 줄이고 적당한 거리를 지키며 필요할 때 돕는다",
+   "예: 위층 이웃이 공사 전에 쪽지를 붙였고 택배를 맡아 주었다",
+   "마무리: 친한 친구일 필요는 없다"
+  ],
+  "sample": "I think consideration is what makes someone a good neighbor. First, considerate people remember that others live close by. They avoid running the washing machine at midnight, and they let people know before doing anything noisy. My upstairs neighbor once left a polite note on our door a week before some repair work, so I arranged to study at a library that day. I didn't feel annoyed at all. Second, a good neighbor offers help without interfering too much. When I was away on a business trip, the same neighbor kept a package safe for me, but she never asked personal questions about where I'd been. I don't think neighbors need to be close friends. A friendly greeting, some care about noise, and a little help in an emergency are enough to make a building a comfortable place.",
+  "expressions": [
+   {
+    "en": "consideration",
+    "ko": "배려"
+   },
+   {
+    "en": "interfere",
+    "ko": "간섭하다"
+   },
+   {
+    "en": "let someone know",
+    "ko": "~에게 알려 주다"
+   }
+  ]
  }
 ]

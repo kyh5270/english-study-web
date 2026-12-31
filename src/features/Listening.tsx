@@ -1,15 +1,15 @@
 import { useState } from 'react'
-import { PauseIcon, PlayIcon, SkipBackIcon, SkipForwardIcon, XIcon } from '@phosphor-icons/react'
+import { PauseIcon, PlayIcon, RepeatOnceIcon, SkipBackIcon, SkipForwardIcon, SlidersHorizontalIcon, XIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../data/db'
 import { setSetting } from '../data/store'
 import { loadWords } from '../data/words'
 import type { Track } from '../domain/progress'
-import type { Word } from '../domain/words'
+import { sentenceOf, type Word } from '../domain/words'
 import { useExamScreen } from '../ui/hooks/device'
 import { useListen } from '../ui/hooks/listen'
 import { Back, Loading, WORD_AREAS } from '../ui/kit'
-import { Segments } from '../ui/parts'
+import { DeviceVoice, Segments } from '../ui/parts'
 import { Slashed, useSlashes } from '../ui/Slashed'
 import { VoiceSettings } from '../ui/VoiceBar'
 
@@ -19,7 +19,7 @@ const START: Choice = { tracks: TRACKS, kind: 'all', example: true, meaning: fal
 
 /** 차량 모드는 화면을 가득 채워 큰 글자와 큰 단추만 남긴다. 모드를 바꿔도 듣던 것이 이어진다. */
 function Deck({ pool, choice, car, onCar }: { pool: readonly Word[]; choice: Choice; car: boolean; onCar: (car: boolean) => void }) {
-  const { word, state, spot, toggle, step, first } = useListen(pool, choice)
+  const { word, state, spot, toggle, step, loop, looping, first } = useListen(pool, choice)
   const slashes = useSlashes()
   const playing = state === 'playing'
   useExamScreen(playing)
@@ -27,14 +27,16 @@ function Deck({ pool, choice, car, onCar }: { pool: readonly Word[]; choice: Cho
   const cuts = slashes ? word.exampleCuts : undefined
   const at = word.example ? word.example.before.length : 0
   return (
-    <div className={car ? 'car' : 'stack'}>
+    <div className={car ? 'car' : 'deck'}>
       {car ? <button type="button" className="btn quiet leave-car" onClick={() => onCar(false)}><XIcon size={26} weight="bold" aria-hidden="true" />차량 모드 끝내기</button> : <Segments label="듣는 방식" value="look" options={[['look', '보면서 듣기'], ['car', '차량 모드']]} onChange={(v) => onCar(v === 'car')} />}
-      <section className="panel stack listening" aria-label="지금 듣는 말">
+      <section className={`panel stack listening${word.en.length > 22 ? ' long' : ''}${!car && choice.example && word.example && sentenceOf(word.example).length > 85 ? ' wordy' : ''}`} aria-label="지금 듣는 말" tabIndex={0}>
         <h2 className="en" lang="en">{word.en}</h2>
         {!car && word.ipa && <p className="ipa" lang="en-fonipa">[{word.ipa}]</p>}
         <p className="mean">{word.ko}</p>
+        <DeviceVoice key={word.id} lines={choice.example && word.example ? [{ text: word.en }, { text: sentenceOf(word.example) }] : [{ text: word.en }]} />
         {!car && choice.example && word.example && <div className="stack tight"><p className="en say" lang="en"><Slashed text={word.example.before} cuts={cuts} lit={spot} /><mark><Slashed text={word.example.hit} cuts={cuts} from={at} lit={spot} /></mark><Slashed text={word.example.after} cuts={cuts} from={at + word.example.hit.length} lit={spot} /></p>{word.exampleKo && <p className="muted">{word.exampleKo}</p>}</div>}
       </section>
+      <button type="button" className="btn again" aria-pressed={looping} onClick={loop}><RepeatOnceIcon size={22} weight="bold" aria-hidden="true" />이것만 반복</button>
       <div className="player-bar">
         <button type="button" aria-label="이전" disabled={first} onClick={() => step(-1)}><SkipBackIcon size={30} weight="fill" aria-hidden="true" /></button>
         <button type="button" className="go" aria-label={playing ? '멈추기' : '듣기 시작'} onClick={toggle}>{playing ? <PauseIcon size={42} weight="fill" aria-hidden="true" /> : <PlayIcon size={42} weight="fill" aria-hidden="true" />}</button>
@@ -59,22 +61,20 @@ export default function Listening() {
   const set = (next: Partial<Choice>) => void setSetting('listen', { ...choice, ...next })
   const flip = (t: Track) => { const tracks = TRACKS.filter((x) => (x === t ? !choice.tracks.includes(x) : choice.tracks.includes(x))); if (tracks.length > 0) set({ tracks }) }
   return (
-    <div className="stack reader center">
+    <div className="stack reader center listen-page">
       <Back to="#/words">단어장</Back>
-      <h1>랜덤 듣기</h1>
-      <Deck key={JSON.stringify(choice)} pool={pool} choice={choice} car={car} onCar={setCar} />
-      <button type="button" className="btn quiet" aria-expanded={open} onClick={() => setOpen(!open)}>들을 내용과 소리 고르기</button>
+      <div className="row between listen-head"><h1>랜덤 듣기</h1><button type="button" className="btn quiet" aria-label="듣기 설정" aria-expanded={open} onClick={() => setOpen(!open)}><SlidersHorizontalIcon size={22} weight="bold" aria-hidden="true" />설정</button></div>
       {open && (
-        <section className="panel stack" aria-label="듣기 설정">
+        <section className="panel stack" aria-label="들을 내용">
           <div className="chips" role="group" aria-label="들을 영역">{WORD_AREAS.map((a) => <button type="button" key={a.track} aria-pressed={choice.tracks.includes(a.track)} onClick={() => flip(a.track)}>{a.short}</button>)}</div>
           <Segments label="단어와 숙어" value={choice.kind} options={[['all', '모두'], ['word', '단어'], ['idiom', '숙어']]} onChange={(kind) => set({ kind })} />
           <Segments label="예문" value={choice.example ? 1 : 0} options={[[1, '예문까지'], [0, '예문 없이']]} onChange={(v) => set({ example: v === 1 })} />
           <Segments label="한국어 뜻" value={choice.meaning ? 1 : 0} options={[[0, '영어만'], [1, '한국어 뜻도 읽기']]} onChange={(v) => set({ meaning: v === 1 })} />
           <VoiceSettings />
-          <p className="small muted">모두 {pool.length}개다. 한국어 뜻은 기기 음성으로 읽어서, 화면을 끄면 안 들릴 수 있다.</p>
+          <p className="small muted">모두 {pool.length}개다. 한국어 뜻은 기기 음성으로 읽어서, 화면을 끄면 안 들릴 수 있다. 차의 재생, 이전, 다음 단추와 잠금 화면에서도 조작한다. 운전 중에는 화면을 보지 않는다.</p>
         </section>
       )}
-      <p className="small muted">차의 재생, 이전, 다음 단추와 잠금 화면에서도 조작한다. 운전 중에는 화면을 보지 않는다.</p>
+      <Deck key={JSON.stringify(choice)} pool={pool} choice={choice} car={car} onCar={setCar} />
     </div>
   )
 }

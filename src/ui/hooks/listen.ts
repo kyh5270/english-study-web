@@ -17,13 +17,14 @@ export function useListen(pool: readonly Word[], how: ListenHow) {
   const [state, setState] = useState<State>('idle')
   const [spot, setSpot] = useState<Spot | null>(null)
   useEffect(() => () => player.stop(), [player])
+  const [looping, setLooping] = useState(false)
   const run = async (from: number) => {
     const signal = player.begin()
     const mine = () => player.owns(signal) && !signal.aborted
     setState('playing')
     let order = list
     let missed = 0
-    for (let i = Math.max(0, from); mine(); i++) {
+    for (let i = Math.max(0, from); mine(); i += player.looping ? 0 : 1) {
       if (i >= order.length) {
         order = [...order, ...shuffled(pool, order.at(-1), Math.random)]
         setList(order)
@@ -48,7 +49,10 @@ export function useListen(pool: readonly Word[], how: ListenHow) {
     if (player.owns(signal)) { setState('idle'); setSpot(null) }
   }
   const toggle = () => { if (state === 'playing') player.stop(); else void run(at) }
-  const step = (by: number) => { setSpot(null); void run(at + by) }
+  const repeat = (on: boolean) => { player.loop(on); setLooping(on) }
+  /** 켜면 지금 단어를 바로 다시 들려주고 되풀이한다. 끄거나 다음으로 가면 이어서 넘어간다. */
+  const loop = () => { repeat(!looping); if (!looping) { setSpot(null); void run(at) } }
+  const step = (by: number) => { repeat(false); setSpot(null); void run(at + by) }
   const press = useEffectEvent((what: 'play' | 'pause' | 'next' | 'back') => { if (what === 'next') step(1); else if (what === 'back') step(-1); else if ((what === 'play') !== (state === 'playing')) toggle() })
   useEffect(() => {
     if (!('mediaSession' in navigator)) return
@@ -60,7 +64,7 @@ export function useListen(pool: readonly Word[], how: ListenHow) {
     }
   }, [])
   useEffect(() => { if ('mediaSession' in navigator) navigator.mediaSession.playbackState = state === 'playing' ? 'playing' : 'paused' }, [state])
-  return { word: list[at], state, spot, toggle, step, first: at === 0 }
+  return { word: list[at], state, spot, toggle, step, loop, looping, first: at === 0 }
 }
 function show(word: Word) {
   if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: word.en, artist: word.ko, album: 'English Study' })

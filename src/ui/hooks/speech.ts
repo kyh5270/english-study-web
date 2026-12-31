@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, useSyncExternalStore } from 'react'
 import { liveQuery } from 'dexie'
 import { loadVoiceNames } from '../../data/content'
 import { db } from '../../data/db'
@@ -7,12 +7,14 @@ import { cast, spoken, voiceName, voicePath, type Accent, type Line, type Voice 
 
 export type { Line }
 /** 누른 순간에 바로 소리를 내야 하므로 고른 발음을 미리 들고 있는다. */
+const watchers = new Set<() => void>()
+const changed = () => { for (const tell of watchers) tell() }
 let accent: Accent = 'us'
 let speed = 1
 let mine: Voice = 'W'
-liveQuery(() => db.settings.get('accent')).subscribe((s) => { accent = s?.value === 'gb' ? 'gb' : 'us' })
+liveQuery(() => db.settings.get('accent')).subscribe((s) => { accent = s?.value === 'gb' ? 'gb' : 'us'; changed() })
 liveQuery(() => db.settings.get('speed')).subscribe((s) => { speed = Number(s?.value ?? 1) })
-liveQuery(() => db.settings.get('voice')).subscribe((s) => { mine = s?.value === 'M' ? 'M' : 'W' })
+liveQuery(() => db.settings.get('voice')).subscribe((s) => { mine = s?.value === 'M' ? 'M' : 'W'; changed() })
 
 const MALE = /\b(guy|david|mark|daniel|alex|aaron|arthur|male|oliver|tom|ryan|andrew|brian|evan|nathan)\b/i
 const FEMALE = /\b(jenny|aria|zira|samantha|kate|serena|stephanie|martha|karen|moira|female|google us english|victoria|susan|emma|ava|allison|zoe|joelle)\b/i
@@ -93,7 +95,7 @@ function utter(line: Line, voice: SpeechSynthesisVoice | null, rate: number, sig
 /** 요소 하나를 계속 쓴다. iOS는 손으로 한 번 재생한 요소만 이어서 소리를 내게 한다. */
 let track: HTMLAudioElement | null = null
 let recorded: Awaited<ReturnType<typeof loadVoiceNames>> | null = null
-void loadVoiceNames().then((names) => { recorded = names }, () => undefined)
+void loadVoiceNames().then((names) => { recorded = names; changed() }, () => undefined)
 /** 파일이 없는 말은 누른 순간에 바로 기기 음성으로 읽는다. 파일을 기다린 뒤에는 iOS가 소리를 막는다. */
 const hasFile = (line: Line) => navigator.onLine && (recorded?.[accent].has(voiceName(line).slice(0, 8)) ?? false)
 /** 고른 목소리의 파일이 아직 없으면 다른 성별의 녹음으로, 그것도 없으면 기기 음성으로 읽는다. */
@@ -102,6 +104,12 @@ function pickLine(raw: Line): Line {
   const swap = cast(raw, mine === 'W' ? 'M' : 'W')
   return hasFile(line) || !hasFile(swap) ? line : swap
 }
+const watch = (tell: () => void) => {
+  watchers.add(tell)
+  return () => { watchers.delete(tell) }
+}
+/** 아직 녹음이 없어서 기기 음성으로 읽을 말이 있는가. */
+export const useDeviceVoice = (lines: readonly Line[]) => useSyncExternalStore(watch, () => recorded !== null && navigator.onLine && lines.some((l) => !hasFile(pickLine(l))))
 const LOAD_LIMIT = 5000
 const file = (path: string) => `${import.meta.env.BASE_URL}${path}`
 /** 미리 만들어 둔 음성 파일을 읽는다. 파일이 없거나 연결이 끊겨 소리가 시작되지 않으면 silent다. */
@@ -216,6 +224,7 @@ export const speedNow = () => speed
 export class Player {
   static speaking: Player | null = null
   control: AbortController | null = null
+  looping = false
   begin(): AbortSignal {
     Player.speaking?.stop()
     Player.speaking = this
@@ -223,6 +232,7 @@ export class Player {
     return this.control.signal
   }
   stop() { this.control?.abort() }
+  loop(on: boolean) { this.looping = on }
   owns(signal: AbortSignal) { return this.control?.signal === signal }
 }
 
