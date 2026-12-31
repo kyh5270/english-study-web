@@ -1,0 +1,62 @@
+import { useState } from 'react'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { Rating, type Grade } from 'ts-fsrs'
+import { db } from '../data/db'
+import { gradeCard } from '../data/store'
+import { intervalLabel, type CardSource } from '../domain/srs'
+import { useKeys } from '../ui/hooks/timing'
+import { Bars, Loading } from '../ui/kit'
+import { Listen } from '../ui/parts'
+
+const GRADES: readonly (readonly [Grade, string])[] = [[Rating.Again, '모름'], [Rating.Hard, '어려움'], [Rating.Good, '맞음'], [Rating.Easy, '쉬움']]
+const SOURCE: Record<CardSource, string> = { teps: 'TEPS', talk: '회화', writing: '작문', speaking: '토익 스피킹', feedback: 'AI 피드백' }
+
+export default function Review() {
+  const [openId, setOpenId] = useState<string | null>(null)
+  const [done, setDone] = useState(0)
+  const data = useLiveQuery(async () => ({
+    due: await db.cards.where('due').belowOrEqual(Date.now()).sortBy('due'),
+    total: await db.cards.count(),
+    next: await db.cards.orderBy('due').first(),
+  }), [done])
+  const card = data?.due[0]
+  const open = card !== undefined && openId === card.id
+  const grade = async (g: Grade) => {
+    if (!card) return
+    await gradeCard(card, g)
+    setOpenId(null)
+    setDone((n) => n + 1)
+  }
+  useKeys((key) => {
+    if (!card) return false
+    if (!open && (key === ' ' || key === 'Enter')) { setOpenId(card.id); return true }
+    const g = GRADES[Number(key) - 1]
+    if (open && g) { void grade(g[0]); return true }
+    return false
+  })
+  if (!data) return <Loading />
+  if (!card)
+    return (
+      <div className="stack reader">
+        <div className="panel" style={{ height: '9rem', color: 'var(--f)' }}><Bars /></div>
+        <h1>{done ? `${done}장을 복습했다` : '지금 복습할 카드가 없다'}</h1>
+        <p className="muted">{data.next ? `다음 카드는 ${new Date(data.next.due).toLocaleString('ko-KR', { month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' })}에 나온다. 전체 ${data.total}장.` : '틀린 문항과 담아 둔 표현이 여기에 모인다.'}</p>
+        <div className="row"><a className="btn main" href="#/">오늘 계획으로</a></div>
+      </div>
+    )
+  const now = new Date()
+  const back = <p className="en pre" lang="en"><strong>{card.back}</strong></p>
+  return (
+    <div className="stack reader center">
+      <div className="row between"><h1>복습</h1><p className="muted"><span className="num">{data.due.length}</span>장 남음</p></div>
+      <div className="panel flash">
+        <p className="small muted">{SOURCE[card.source]}</p>
+        <p className="pre">{card.front}</p>
+        {open && <>{back}{card.note && <p className="muted small pre">{card.note}</p>}</>}
+      </div>
+      {open
+        ? <><div className="grades">{GRADES.map(([g, label], i) => <button type="button" key={label} className="btn" onClick={() => void grade(g)}><span>{i + 1}. {label}</span><span className="small muted">{intervalLabel(card, g, now)}</span></button>)}</div>{card.source !== 'teps' && <Listen lines={[{ text: card.back }]} />}</>
+        : <button type="button" className="btn main big" onClick={() => setOpenId(card.id)}>{card.source === 'teps' ? '답 보기' : '말해 본 뒤 답 보기'}</button>}
+    </div>
+  )
+}

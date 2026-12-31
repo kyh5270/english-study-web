@@ -1,0 +1,798 @@
+[
+ {
+  "id": "v1-1-01",
+  "part": "V1",
+  "set": 1,
+  "passage": "A: I thought you were going to repaint the fence this weekend.\nB: I was, but I keep ____ it ____. There's always something else to do.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "putting / out",
+     "putting / off",
+     "calling / up",
+     "taking / over"
+    ],
+    "answer": 1,
+    "explain": "할 일이 계속 생겨 페인트칠을 미루고 있으므로 '미루다'인 put off가 맞다. put out은 '불을 끄다, 내놓다'라는 뜻이라 일정을 미룬다는 의미가 없다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "put off",
+    "ko": "미루다"
+   }
+  ]
+ },
+ {
+  "id": "v1-1-02",
+  "part": "V1",
+  "set": 1,
+  "passage": "A: You look exhausted. Rough night?\nB: Yeah, the baby was up every hour, so I barely got a ____ of sleep.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "wink",
+     "nap",
+     "dot",
+     "blink"
+    ],
+    "answer": 0,
+    "explain": "not get a wink of sleep는 '한숨도 못 자다'는 관용 표현이다. blink는 눈을 깜박이는 동작이라 이 표현에 쓰지 않는다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "not get a wink of sleep",
+    "ko": "한숨도 못 자다"
+   }
+  ]
+ },
+ {
+  "id": "v1-1-03",
+  "part": "V1",
+  "set": 1,
+  "passage": "A: Should we ask Minho to organize the farewell dinner?\nB: I wouldn't. He already has a lot on his ____.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "table",
+     "dish",
+     "tray",
+     "plate"
+    ],
+    "answer": 3,
+    "explain": "have a lot on one's plate는 '할 일이 많다'는 뜻이다. table이나 dish는 뜻이 비슷해 보여도 이 관용 표현을 이루지 않는다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "have a lot on one's plate",
+    "ko": "할 일이 산더미이다"
+   }
+  ]
+ },
+ {
+  "id": "v1-1-04",
+  "part": "V1",
+  "set": 1,
+  "passage": "A: The printer on the third floor is jammed again.\nB: Don't worry. I'll have someone from maintenance ____ it.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "look after",
+     "look up",
+     "look out",
+     "look into"
+    ],
+    "answer": 3,
+    "explain": "고장 원인을 살펴보게 하겠다는 말이므로 '조사하다, 알아보다'인 look into가 맞다. look after는 돌보고 관리한다는 뜻이라 고장 해결에는 맞지 않는다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "look into",
+    "ko": "살펴보다, 조사하다"
+   }
+  ]
+ },
+ {
+  "id": "v1-1-05",
+  "part": "V1",
+  "set": 1,
+  "passage": "A: I'm so nervous about my driving test tomorrow.\nB: You've practiced for weeks. I'm sure you'll pass with flying ____.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "flags",
+     "marks",
+     "wings",
+     "colors"
+    ],
+    "answer": 3,
+    "explain": "with flying colors는 '우수한 성적으로'라는 관용 표현이다. flags는 colors와 뜻이 통하지만 이 표현에서는 바꿔 쓸 수 없다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "with flying colors",
+    "ko": "아주 우수한 성적으로"
+   }
+  ]
+ },
+ {
+  "id": "v1-1-06",
+  "part": "V1",
+  "set": 1,
+  "passage": "A: Did the landlord agree to lower the rent?\nB: No, he wouldn't ____. He said the price was final.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "stumble",
+     "shrink",
+     "budge",
+     "dodge"
+    ],
+    "answer": 2,
+    "explain": "가격이 최종이라고 했으므로 '입장을 조금도 바꾸지 않다'는 wouldn't budge가 맞다. dodge는 '피하다'라 협상에서 버틴다는 뜻이 없다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "budge",
+    "ko": "조금 움직이다, 양보하다"
+   }
+  ]
+ },
+ {
+  "id": "v1-1-07",
+  "part": "V1",
+  "set": 1,
+  "passage": "A: I can't believe Sujin quit without another job lined up.\nB: Well, she'd been ____ with her boss for months.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "at large",
+     "at ease",
+     "at odds",
+     "at length"
+    ],
+    "answer": 2,
+    "explain": "상사와 오래 갈등했기 때문에 그만둔 것이므로 '사이가 틀어진'인 at odds with가 맞다. at ease는 '편안한'이라 퇴사 이유와 반대된다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "be at odds with",
+    "ko": "~와 갈등하다"
+   }
+  ]
+ },
+ {
+  "id": "v1-1-08",
+  "part": "V1",
+  "set": 1,
+  "passage": "A: This restaurant is fully booked. What now?\nB: Let's just wait by the door. Someone might not ____.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "drop out",
+     "call for",
+     "turn down",
+     "show up"
+    ],
+    "answer": 3,
+    "explain": "예약 손님이 안 올 수도 있으니 기다리자는 말이므로 '나타나다'인 show up이 맞다. drop out은 참가 중인 활동에서 중도에 빠진다는 뜻이라 예약 손님이 오지 않는 상황과 다르다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "show up",
+    "ko": "나타나다"
+   }
+  ]
+ },
+ {
+  "id": "v1-1-09",
+  "part": "V1",
+  "set": 1,
+  "passage": "A: How did the meeting with the new client go?\nB: Great. We really ____ it off and talked well past lunch.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "kicked",
+     "struck",
+     "hit",
+     "set"
+    ],
+    "answer": 2,
+    "explain": "hit it off는 '처음부터 죽이 잘 맞다'는 뜻이다. strike는 strike up a conversation처럼 쓰며 it off와는 결합하지 않는다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "hit it off",
+    "ko": "금세 친해지다"
+   }
+  ]
+ },
+ {
+  "id": "v1-1-10",
+  "part": "V1",
+  "set": 1,
+  "passage": "A: Would you mind if I borrowed your tent next week?\nB: Not at all. Help ____.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "it",
+     "out",
+     "you",
+     "yourself"
+    ],
+    "answer": 3,
+    "explain": "상대가 마음대로 가져다 쓰라고 허락할 때 Help yourself라고 한다. Help out은 '거들다'는 뜻이라 빌려 가라는 대답이 되지 않는다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "Help yourself.",
+    "ko": "마음껏 쓰세요."
+   }
+  ]
+ },
+ {
+  "id": "v2-1-01",
+  "part": "V2",
+  "set": 1,
+  "passage": "The new evidence ____ serious doubt on the theory that the settlement was abandoned because of war.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "casts",
+     "lays",
+     "puts off",
+     "gives away"
+    ],
+    "answer": 0,
+    "explain": "cast doubt on은 '~에 의문을 제기하다'는 연어다. lay는 lay blame, lay emphasis처럼 쓰지만 doubt와는 어울리지 않는다.",
+    "tag": "연어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "cast doubt on",
+    "ko": "~에 의문을 던지다"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-02",
+  "part": "V2",
+  "set": 1,
+  "passage": "Because the two studies used different age groups, their results are not directly ____.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "comparative",
+     "considerable",
+     "comparable",
+     "compatible"
+    ],
+    "answer": 2,
+    "explain": "결과를 직접 비교할 수 없다는 뜻이므로 comparable이 맞다. comparative는 '비교를 통한, 상대적인'이라는 뜻이라 두 결과가 비교 가능하다는 의미가 아니다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "comparable",
+    "ko": "비교할 만한"
+   },
+   {
+    "en": "compatible",
+    "ko": "호환되는"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-03",
+  "part": "V2",
+  "set": 1,
+  "passage": "The city council voted to ____ a ban on overnight parking along the narrow streets of the old quarter.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "infer",
+     "impose",
+     "inflict",
+     "immerse"
+    ],
+    "answer": 1,
+    "explain": "금지 조치를 시행한다는 뜻의 연어는 impose a ban이다. inflict는 피해나 고통을 가하다는 뜻이라 ban과 쓰지 않는다.",
+    "tag": "연어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "impose a ban",
+    "ko": "금지령을 내리다"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-04",
+  "part": "V2",
+  "set": 1,
+  "passage": "Regular exposure to a second language in childhood appears to ____ lasting advantages in pronunciation.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "consult",
+     "confine",
+     "confer",
+     "convene"
+    ],
+    "answer": 2,
+    "explain": "이점을 '부여하다'는 confer an advantage로 쓴다. confine은 '제한하다'라 문맥과 반대 방향이다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "confer",
+    "ko": "부여하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-05",
+  "part": "V2",
+  "set": 1,
+  "passage": "The committee's report was criticized for being too ____; it offered general remarks but no concrete proposals.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "vague",
+     "rigid",
+     "candid",
+     "blunt"
+    ],
+    "answer": 0,
+    "explain": "일반적인 말만 하고 구체적 제안이 없다는 설명이므로 vague가 맞다. blunt는 직설적이라는 뜻이라 오히려 분명하게 말하는 경우다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "vague",
+    "ko": "모호한"
+   },
+   {
+    "en": "candid",
+    "ko": "솔직한"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-06",
+  "part": "V2",
+  "set": 1,
+  "passage": "Farmers in the valley have had to ____ with water shortages for three consecutive summers.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "encounter",
+     "undergo",
+     "contend",
+     "confront"
+    ],
+    "answer": 2,
+    "explain": "뒤에 with가 있으므로 '(어려움과) 싸우다'인 contend with가 맞다. confront와 encounter, undergo는 with 없이 목적어를 바로 취한다.",
+    "tag": "연어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "contend with",
+    "ko": "~에 시달리며 대처하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-07",
+  "part": "V2",
+  "set": 1,
+  "passage": "The museum's curator insisted that the fragile manuscript be handled with the ____ care.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "foremost",
+     "topmost",
+     "utmost",
+     "uppermost"
+    ],
+    "answer": 2,
+    "explain": "'최대한의 주의'는 the utmost care다. foremost는 '으뜸가는' 사람이나 관심사를 가리키며 care의 정도를 나타내지 않는다.",
+    "tag": "연어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "with the utmost care",
+    "ko": "극히 조심스럽게"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-08",
+  "part": "V2",
+  "set": 1,
+  "passage": "Critics argue that the tax break would ____ benefit households that are already wealthy.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "disproportionately",
+     "interchangeably",
+     "incomparably",
+     "indiscriminately"
+    ],
+    "answer": 0,
+    "explain": "특정 계층이 몫에 비해 지나치게 큰 혜택을 본다는 뜻이므로 disproportionately가 맞다. indiscriminately는 '무차별적으로'라 특정 계층에 치우친다는 내용과 맞지 않는다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "disproportionately",
+    "ko": "불균형하게"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-09",
+  "part": "V2",
+  "set": 1,
+  "passage": "After the merger, several overlapping departments were ____ into a single unit to reduce costs.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "associated",
+     "assimilated",
+     "accumulated",
+     "consolidated"
+    ],
+    "answer": 3,
+    "explain": "중복 부서를 하나로 합친다는 뜻이므로 consolidated가 맞다. accumulate는 '쌓이다, 모으다'로 조직을 통합한다는 뜻이 없다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "consolidate",
+    "ko": "통합하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-10",
+  "part": "V2",
+  "set": 1,
+  "passage": "The witness's account was so ____ that the investigators could reconstruct the sequence of events minute by minute.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "sensible",
+     "imaginary",
+     "sensitive",
+     "detailed"
+    ],
+    "answer": 3,
+    "explain": "분 단위로 사건을 재구성할 수 있었으므로 진술이 상세했다는 detailed가 맞다. sensible은 '분별 있는'이라는 뜻으로 상세함과는 다르다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "sensible",
+    "ko": "분별 있는"
+   },
+   {
+    "en": "sensitive",
+    "ko": "민감한"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-11",
+  "part": "V2",
+  "set": 1,
+  "passage": "Volunteers are urged not to ____ to conclusions before all the survey forms have been collected.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "run",
+     "jump",
+     "skate",
+     "fall"
+    ],
+    "answer": 1,
+    "explain": "jump to conclusions는 '성급히 결론짓다'는 관용 표현이다. come이나 arrive는 쓸 수 있지만 run이나 fall은 conclusions와 결합하지 않는다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "jump to conclusions",
+    "ko": "속단하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-12",
+  "part": "V2",
+  "set": 1,
+  "passage": "The medication should ease the symptoms, but it does nothing to address the ____ cause of the illness.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "undermining",
+     "overriding",
+     "underlying",
+     "underrated"
+    ],
+    "answer": 2,
+    "explain": "'근본 원인'은 underlying cause다. overriding은 '가장 우선하는'이라는 뜻으로 concern, priority와 어울리지 원인의 밑바탕을 뜻하지 않는다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "underlying cause",
+    "ko": "근본 원인"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-13",
+  "part": "V2",
+  "set": 1,
+  "passage": "Heavy rain over the weekend forced organizers to ____ off the outdoor concert altogether.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "keep",
+     "cut",
+     "break",
+     "call"
+    ],
+    "answer": 3,
+    "explain": "행사를 취소하다는 call off다. break off는 협상이나 관계를 중단할 때 쓰며 행사 취소에는 쓰지 않는다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "call off",
+    "ko": "취소하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-14",
+  "part": "V2",
+  "set": 1,
+  "passage": "The government has pledged to ____ out the old licensing rules gradually over the next five years.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "phase",
+     "wear",
+     "stand",
+     "fill"
+    ],
+    "answer": 0,
+    "explain": "gradually와 함께 제도를 단계적으로 없앤다는 뜻이므로 phase out이 맞다. wear out은 '닳게 하다'라 제도 폐지와 무관하다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "phase out",
+    "ko": "단계적으로 폐지하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-15",
+  "part": "V2",
+  "set": 1,
+  "passage": "Although the two brothers look almost identical, their temperaments could hardly be more ____.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "dismissive",
+     "disjointed",
+     "dissimilar",
+     "disinterested"
+    ],
+    "answer": 2,
+    "explain": "겉모습은 같지만 성격은 전혀 다르다는 대조이므로 dissimilar가 맞다. disjointed는 글이나 말이 '두서없는'이라는 뜻이다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "temperament",
+    "ko": "기질"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-16",
+  "part": "V2",
+  "set": 1,
+  "passage": "The discovery of the vaccine is widely regarded as a ____ in the history of public health.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "touchstone",
+     "millstone",
+     "threshold",
+     "milestone"
+    ],
+    "answer": 3,
+    "explain": "역사에서 중대한 전환점이 된 사건은 milestone이다. touchstone은 다른 것을 판단하는 '기준'을 뜻한다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "milestone",
+    "ko": "획기적 사건"
+   },
+   {
+    "en": "touchstone",
+    "ko": "시금석, 기준"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-17",
+  "part": "V2",
+  "set": 1,
+  "passage": "Residents near the factory lodged a formal ____ about the noise late at night.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "complement",
+     "complaint",
+     "compliance",
+     "compliment"
+    ],
+    "answer": 1,
+    "explain": "lodge a complaint는 '정식으로 항의하다'는 연어다. compliment는 칭찬이라 소음 문맥과 반대된다.",
+    "tag": "연어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "lodge a complaint",
+    "ko": "정식으로 항의하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-18",
+  "part": "V2",
+  "set": 1,
+  "passage": "Rather than relying on a single supplier, the bakery decided to ____ its sources of flour.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "disperse",
+     "dissolve",
+     "differ",
+     "diversify"
+    ],
+    "answer": 3,
+    "explain": "한 공급처에 의존하지 않고 여러 곳으로 늘린다는 뜻이므로 diversify가 맞다. disperse는 모인 것을 흩어지게 한다는 뜻이다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "diversify",
+    "ko": "다양화하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-19",
+  "part": "V2",
+  "set": 1,
+  "passage": "The speaker's argument sounded persuasive at first, but it did not ____ up under close examination.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "take",
+     "keep",
+     "hold on",
+     "stand"
+    ],
+    "answer": 3,
+    "explain": "면밀히 따져 보니 설득력이 유지되지 않았다는 뜻이므로 stand up이 맞다. keep up은 '따라가다, 유지하다'라 검토를 견딘다는 뜻이 없다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "stand up (under scrutiny)",
+    "ko": "검토를 견디다"
+   }
+  ]
+ },
+ {
+  "id": "v2-1-20",
+  "part": "V2",
+  "set": 1,
+  "passage": "Sales of printed maps have been in steady ____ since navigation apps became widespread.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "decline",
+     "refusal",
+     "denial",
+     "descent"
+    ],
+    "answer": 0,
+    "explain": "be in decline은 '감소세에 있다'는 연어다. descent는 물리적 하강이나 혈통을 뜻해 판매량 감소에는 쓰지 않는다.",
+    "tag": "연어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "be in decline",
+    "ko": "감소하고 있다"
+   }
+  ]
+ }
+]

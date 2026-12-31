@@ -1,0 +1,122 @@
+[
+{"id":"work-01","category":"work","title":"회의 중 끼어들기","situation":"팀 회의에서 동료가 새 출시일을 거의 확정하려 한다. 당신은 검수 일정이 빠졌다는 걸 알고 있다.","goal":"흐름을 정중하게 끊고 빠진 위험 요소를 알린다.","turns":[
+{"who":"partner","en":"So if nobody has any objections, let's lock in the fifteenth for launch.","ko":"이의 없으면 출시일은 15일로 확정합시다."},
+{"who":"me","cue":"확정 전에 잠깐 끼어들어도 되는지 묻고, 짚을 점이 있다고 말한다.","sample":"Sorry to jump in, but before we lock that in, can I flag something?","simpler":"Wait, can I say one thing first?"},
+{"who":"partner","en":"Sure, go ahead.","ko":"네, 말씀하세요."},
+{"who":"me","cue":"품질 검수에 최소 닷새가 필요한데 지금 일정에는 반영되어 있지 않다고 설명한다.","sample":"The testing team needs at least five days, and I don't see that reflected in the timeline.","simpler":"We need five days for testing. It isn't in the plan."},
+{"who":"partner","en":"Can't we just test while development wraps up?","ko":"개발 마무리하면서 동시에 검수하면 안 되나요?"},
+{"who":"me","cue":"일부는 병행할 수 있지만 결제 기능은 완성된 뒤에야 검수할 수 있다고 반론한다.","sample":"Some of it, sure. But we can't test the payment flow until it's actually finished.","simpler":"Partly, yes. But payment must be finished first."},
+{"who":"partner","en":"Okay, what date are you comfortable with?","ko":"그럼 언제면 괜찮겠어요?"},
+{"who":"me","cue":"22일을 제안하고, 오늘 중으로 상세 일정을 공유하겠다고 한다.","sample":"I'd feel much better about the twenty-second. I can send out a detailed breakdown by end of day.","simpler":"The twenty-second is better. I'll send the schedule today."}
+],"expressions":[{"en":"Sorry to jump in, but ...","ko":"끼어들어 죄송하지만 ~"},{"en":"Can I flag something?","ko":"짚고 넘어갈 게 있는데요."},{"en":"I don't see that reflected in ...","ko":"~에 그게 반영이 안 된 것 같아요."},{"en":"What date are you comfortable with?","ko":"언제면 괜찮겠어요?"},{"en":"by end of day","ko":"오늘 업무 종료 전까지"}]},
+{"id":"work-02","category":"work","title":"겹치는 일정 조율","situation":"해외 협력사 담당자가 목요일 오후 회의를 제안했는데 당신은 그 시간에 고객 방문이 있다.","goal":"일정이 겹친다고 알리고 구체적인 대안을 제시해 합의한다.","turns":[
+{"who":"partner","en":"How does Thursday at three work for you?","ko":"목요일 3시 어떠세요?"},
+{"who":"me","cue":"그 시간은 고객 방문과 겹친다고 말하고 금요일 오전을 대신 제안한다.","sample":"Thursday afternoon's tough, I'll be out visiting a client. Could we do Friday morning instead?","simpler":"I'm busy on Thursday. How about Friday morning?"},
+{"who":"partner","en":"Friday morning is evening for us, and our engineer leaves at six.","ko":"금요일 오전이면 저희는 저녁인데, 엔지니어가 6시에 퇴근해요."},
+{"who":"me","cue":"그렇다면 이쪽이 8시로 당기면 그쪽이 몇 시인지, 그게 가능한지 확인한다.","sample":"What if we started at eight our time? Would that get your engineer in before six?","simpler":"Can we start at eight? Is that before six for you?"},
+{"who":"partner","en":"That'd be five our time. It works, but we'd need to keep it under an hour.","ko":"그러면 저희 시간으로 5시네요. 가능한데 한 시간 안에 끝내야 해요."},
+{"who":"me","cue":"45분이면 충분하다고 하고, 안건을 미리 보내 시간을 아끼겠다고 한다.","sample":"Forty-five minutes should do it. I'll circulate an agenda beforehand so we can hit the ground running.","simpler":"45 minutes is enough. I'll send the agenda first."},
+{"who":"partner","en":"Perfect. Can you send the invite?","ko":"좋아요. 초대장 보내 주시겠어요?"},
+{"who":"me","cue":"곧 보내겠다고 하고, 다른 참석자가 있으면 알려 달라고 한다.","sample":"I'll shoot it over in a few minutes. Let me know if anyone else should be on it.","simpler":"I'll send it soon. Tell me if others should join."}
+],"expressions":[{"en":"Thursday afternoon's tough.","ko":"목요일 오후는 어렵겠어요."},{"en":"What if we ...?","ko":"~하면 어떨까요?"},{"en":"... should do it.","ko":"~이면 충분할 거예요."},{"en":"hit the ground running","ko":"바로 본론에 들어가다"},{"en":"I'll shoot it over.","ko":"바로 보낼게요."}]},
+{"id":"work-03","category":"work","title":"지연된 업무 진행 보고","situation":"당신이 맡은 데이터 이전 작업이 예상보다 늦어지고 있다. 팀장이 진행 상황을 묻는다.","goal":"지연을 숨기지 않고 현황, 원인, 대책 순으로 보고한다.","turns":[
+{"who":"partner","en":"Where are we on the data migration?","ko":"데이터 이전 작업 어디까지 됐어요?"},
+{"who":"me","cue":"70% 정도 끝났지만 일정보다 사흘 늦다고 솔직하게 보고한다.","sample":"We're about seventy percent done, but I have to be upfront, we're running three days behind.","simpler":"It's 70 percent done. We're three days late."},
+{"who":"partner","en":"Three days? What happened?","ko":"사흘이나? 무슨 일이에요?"},
+{"who":"me","cue":"예전 기록에 중복 데이터가 예상보다 훨씬 많아 하나씩 확인해야 했다고 원인을 설명한다.","sample":"The old records had way more duplicates than we expected, and we've had to verify a lot of them by hand.","simpler":"There was a lot of duplicate data. We checked it by hand."},
+{"who":"partner","en":"Are we still going to make the month-end deadline?","ko":"월말 마감은 여전히 맞출 수 있나요?"},
+{"who":"me","cue":"한 명을 이틀만 지원해 주면 맞출 수 있지만 그렇지 않으면 위험하다고 말한다.","sample":"We can, if I can borrow someone for a couple of days. Without that, it's going to be tight.","simpler":"Yes, if one person can help for two days."},
+{"who":"partner","en":"I'll see if Priya's free. Anything else I should know?","ko":"프리야가 여유 있는지 볼게요. 더 알아야 할 게 있나요?"},
+{"who":"me","cue":"다른 위험은 없고, 금요일에 다시 상황을 알려 주겠다고 한다.","sample":"Nothing major. I'll give you another update on Friday, or sooner if anything changes.","simpler":"No. I'll report again on Friday."}
+],"expressions":[{"en":"Where are we on ...?","ko":"~은 어디까지 됐어요?"},{"en":"I have to be upfront.","ko":"솔직히 말씀드려야겠어요."},{"en":"We're running three days behind.","ko":"일정이 사흘 밀리고 있어요."},{"en":"It's going to be tight.","ko":"빠듯할 거예요."},{"en":"I'll give you another update on ...","ko":"~에 다시 상황 공유드릴게요."}]},
+{"id":"work-04","category":"work","title":"화상회의 연결 문제","situation":"해외 팀과 화상회의를 하는데 상대 목소리가 자꾸 끊기고 화면 공유도 안 보인다.","goal":"기술 문제를 구체적으로 알리고 회의를 이어 갈 방법을 제안한다.","turns":[
+{"who":"partner","en":"...and that brings us to the third quarter figures. Any questions so far?","ko":"...그래서 3분기 수치로 넘어갑니다. 여기까지 질문 있나요?"},
+{"who":"me","cue":"중간에 소리가 끊겨 마지막 부분을 놓쳤다며 다시 말해 달라고 한다.","sample":"Sorry, you're breaking up a bit. I missed the last part. Could you say that again?","simpler":"Sorry, I can't hear you well. Please say it again."},
+{"who":"partner","en":"Can you hear me now? I was saying sales are up, but margins are down.","ko":"이제 들리나요? 매출은 올랐는데 이익률은 떨어졌다고 했어요."},
+{"who":"me","cue":"이제 들리지만 공유한 화면이 검게 나온다고 알린다.","sample":"That's much better. I'm just seeing a black screen where your slides should be, though.","simpler":"I can hear you, but I can't see your screen."},
+{"who":"partner","en":"Hmm, it looks fine on my end. Is anyone else having trouble?","ko":"음, 제 쪽에서는 잘 보이는데요. 다른 분도 문제 있나요?"},
+{"who":"me","cue":"내 쪽 문제일 수 있으니 자료를 메일로 보내 주면 보면서 따라가겠다고 제안한다.","sample":"It might just be me. If you could email the deck, I'll follow along on my side.","simpler":"Maybe it's my problem. Please email the slides."},
+{"who":"partner","en":"Sending it now. Just tell me if you lose me again.","ko":"지금 보냅니다. 또 끊기면 말해 줘요."},
+{"who":"me","cue":"받았다고 확인하고, 몇 번 슬라이드인지 알려 달라고 한다.","sample":"Got it, thanks. Just give me a shout which slide you're on as we go.","simpler":"I got it. Please tell me the page number."}
+],"expressions":[{"en":"You're breaking up.","ko":"소리가 끊겨요."},{"en":"on my end","ko":"제 쪽에서는"},{"en":"It might just be me.","ko":"저만 그런 걸 수도 있어요."},{"en":"I'll follow along.","ko":"보면서 따라갈게요."},{"en":"if you lose me","ko":"제 말이 끊기면"}]},
+{"id":"work-05","category":"work","title":"동료에게 개선점 피드백 주기","situation":"후배 동료의 발표 자료는 분석이 좋지만 너무 빽빽해서 핵심이 안 보인다. 동료가 의견을 구한다.","goal":"장점을 짚고 구체적인 개선점을 상처 주지 않게 말한다.","turns":[
+{"who":"partner","en":"So, what did you think of my slides? Be honest.","ko":"제 슬라이드 어땠어요? 솔직하게요."},
+{"who":"me","cue":"분석이 탄탄하다고 먼저 칭찬하고, 특히 고객 사례 부분이 좋았다고 말한다.","sample":"The analysis is really solid. I especially liked how you used the customer example.","simpler":"The analysis is good. I liked the customer story."},
+{"who":"partner","en":"Thanks. But I can hear a \"but\" coming.","ko":"고마워요. 근데 '그런데'가 나올 것 같네요."},
+{"who":"me","cue":"한 장에 글이 너무 많아 핵심이 묻힌다고 말한다.","sample":"You got me. There's a lot of text on each slide, so the main point kind of gets buried.","simpler":"There is too much text. The main point is hard to see."},
+{"who":"partner","en":"I just didn't want to leave anything out. People always ask for details.","ko":"빠뜨리고 싶지 않았어요. 사람들이 꼭 세부 사항을 묻거든요."},
+{"who":"me","cue":"그 걱정은 이해한다며, 세부 내용은 부록으로 옮기고 장마다 메시지 하나만 남기라고 제안한다.","sample":"Totally get that. What if you move the details to an appendix and stick to one takeaway per slide?","simpler":"Put details at the end. One idea per page."},
+{"who":"partner","en":"That could work. Would you mind looking at it again tomorrow?","ko":"괜찮겠네요. 내일 한 번 더 봐 주실래요?"},
+{"who":"me","cue":"기꺼이 보겠다고 하고 점심 전까지 보내 달라고 한다.","sample":"Happy to. If you can get it to me before lunch, I'll go through it in the afternoon.","simpler":"Sure. Send it before lunch."}
+],"expressions":[{"en":"The analysis is really solid.","ko":"분석이 정말 탄탄해요."},{"en":"The main point kind of gets buried.","ko":"핵심이 묻혀요."},{"en":"Totally get that.","ko":"충분히 이해해요."},{"en":"stick to one takeaway per slide","ko":"슬라이드당 핵심 하나만 남기다"},{"en":"Happy to.","ko":"기꺼이요."}]},
+{"id":"work-06","category":"work","title":"비판적인 피드백 받고 대응하기","situation":"상사가 면담에서 당신이 회의에서 너무 조용하다고 지적한다. 당신은 나름의 이유가 있다.","goal":"방어하지 않고 의견을 받아들이면서 내 사정을 설명하고 개선 계획을 말한다.","turns":[
+{"who":"partner","en":"One thing I wanted to bring up: you've been pretty quiet in the planning meetings.","ko":"하나 얘기하고 싶은 게 있어요. 기획 회의에서 꽤 조용하더군요."},
+{"who":"me","cue":"말해 줘서 고맙다고 하고, 구체적으로 어떤 모습을 기대하는지 묻는다.","sample":"Thanks for telling me. Could you give me an idea of what you'd like to see from me?","simpler":"Thank you. What do you want me to do?"},
+{"who":"partner","en":"You usually have sharp points, but we only hear them afterward, one-on-one.","ko":"보통 좋은 지적을 하는데, 회의 끝나고 따로 있을 때만 듣게 돼요."},
+{"who":"me","cue":"맞다고 인정하고, 생각을 정리한 뒤 말하는 편인데 그사이 주제가 넘어간다고 설명한다.","sample":"That's fair. I like to think things through first, and by then we've usually moved on.","simpler":"Yes. I need time to think, and then the topic changes."},
+{"who":"partner","en":"I get it. Still, your input matters while we're deciding, not after.","ko":"이해해요. 그래도 당신 의견은 결정할 때 필요해요, 끝난 뒤가 아니라."},
+{"who":"me","cue":"안건을 미리 받으면 준비해 와서 먼저 의견을 내겠다고 제안한다.","sample":"If I could get the agenda a day early, I'd come prepared and speak up from the start.","simpler":"If I get the agenda early, I will prepare and speak."},
+{"who":"partner","en":"I can do that. Let's check in again in a month.","ko":"그렇게 하죠. 한 달 뒤에 다시 얘기해 봅시다."},
+{"who":"me","cue":"좋다고 하고, 그 전에라도 눈에 띄는 점이 있으면 바로 말해 달라고 부탁한다.","sample":"Sounds good. And if you notice anything before then, please don't hold back.","simpler":"Okay. Please tell me anytime."}
+],"expressions":[{"en":"That's fair.","ko":"맞는 말씀이에요."},{"en":"think things through","ko":"충분히 생각하다"},{"en":"speak up","ko":"의견을 말하다"},{"en":"Let's check in again.","ko":"다시 점검합시다."},{"en":"Please don't hold back.","ko":"주저 말고 말씀해 주세요."}]},
+{"id":"work-07","category":"work","title":"면접에서 경험 말하기","situation":"외국계 회사의 경력직 면접이다. 면접관이 갈등 해결 경험과 이직 이유를 묻는다.","goal":"상황, 행동, 결과 순으로 경험을 말하고 이직 이유를 긍정적으로 설명한다.","turns":[
+{"who":"partner","en":"Can you tell me about a time you dealt with a disagreement on your team?","ko":"팀 내 의견 충돌을 다뤘던 경험을 말해 주시겠어요?"},
+{"who":"me","cue":"디자인팀과 개발팀이 마감을 두고 부딪혔고 자신이 중재 역할을 맡았다고 상황을 연다.","sample":"Sure. At my last job, design and development were at odds over a deadline, and I ended up being the go-between.","simpler":"Two teams disagreed about a deadline, and I helped them."},
+{"who":"partner","en":"And how did you handle it?","ko":"어떻게 해결했나요?"},
+{"who":"me","cue":"양쪽을 따로 만나 진짜 걱정을 듣고, 기능을 두 단계로 나눠 출시해 기한을 지켰다고 말한다.","sample":"I met with each side separately, then suggested a two-phase release. We hit the deadline, and nobody had to cut corners.","simpler":"I listened to both teams and split the release into two parts."},
+{"who":"partner","en":"Nice. So why are you looking to leave your current role?","ko":"좋네요. 그럼 지금 자리를 떠나려는 이유는 뭔가요?"},
+{"who":"me","cue":"현 직장에 불만을 말하기보다, 배운 것은 많지만 해외 시장을 다룰 기회를 원한다고 답한다.","sample":"I've learned a lot there, but I'm ready to work on international markets, and that's not something they can offer.","simpler":"I want to work with global markets."},
+{"who":"partner","en":"Do you have any questions for us?","ko":"저희에게 질문 있으신가요?"},
+{"who":"me","cue":"입사 후 첫 6개월 동안 어떤 성과를 기대하는지 묻는다.","sample":"I do. What would success look like for this role in the first six months?","simpler":"What do you expect in the first six months?"}
+],"expressions":[{"en":"at odds over ...","ko":"~을 두고 대립하는"},{"en":"I ended up ...ing","ko":"결국 ~하게 됐어요."},{"en":"cut corners","ko":"대충 하고 넘어가다"},{"en":"I'm ready to ...","ko":"이제 ~할 준비가 됐어요."},{"en":"What would success look like?","ko":"어떤 모습이 성공일까요?"}]},
+{"id":"work-08","category":"work","title":"신규 거래처에 회사 소개","situation":"전시회에서 관심을 보인 잠재 거래처 담당자와 처음 미팅한다. 당신 회사는 소형 물류 소프트웨어를 만든다.","goal":"회사와 강점을 짧게 소개하고 상대의 필요를 물어 다음 단계를 잡는다.","turns":[
+{"who":"partner","en":"Thanks for making time. So, tell me a bit about what you do.","ko":"시간 내 주셔서 감사합니다. 어떤 일을 하시는지 좀 말씀해 주세요."},
+{"who":"me","cue":"우리 회사는 중소 창고를 위한 재고 관리 소프트웨어를 만들며 설치가 간편한 것이 강점이라고 소개한다.","sample":"We build inventory software for small and mid-sized warehouses. What sets us apart is that you can be up and running in a day.","simpler":"We make software for warehouses. It's very easy to set up."},
+{"who":"partner","en":"A day? Our last system took three months to set up.","ko":"하루요? 저희 지난번 시스템은 설치에 석 달 걸렸는데요."},
+{"who":"me","cue":"기존 스프레드시트를 그대로 불러올 수 있기 때문이라고 설명하되, 규모가 크면 더 걸릴 수 있다고 덧붙인다.","sample":"It imports your existing spreadsheets directly. To be fair, larger sites can take a bit longer.","simpler":"It uses your old files. Big sites need more time."},
+{"who":"partner","en":"We have two warehouses and a lot of returns. That's our real headache.","ko":"창고가 두 곳이고 반품이 많아요. 그게 진짜 골칫거리예요."},
+{"who":"me","cue":"반품이 구체적으로 어떤 점에서 힘든지 더 물어본다.","sample":"That's helpful to know. Where do things usually break down with returns?","simpler":"What is difficult about returns?"},
+{"who":"partner","en":"Items sit for days before anyone logs them back in.","ko":"물건이 며칠씩 쌓여 있다가 겨우 다시 등록돼요."},
+{"who":"me","cue":"그 문제를 보여 줄 수 있는 맞춤 시연을 다음 주에 하자고 제안한다.","sample":"We can tackle that. How about I put together a short demo around your returns process next week?","simpler":"We can help. Can I show you a demo next week?"}
+],"expressions":[{"en":"What sets us apart is ...","ko":"저희의 차별점은 ~"},{"en":"up and running","ko":"바로 가동되는"},{"en":"To be fair, ...","ko":"정확히 말씀드리면 ~"},{"en":"Where do things usually break down?","ko":"보통 어디서 막히나요?"},{"en":"put together a short demo","ko":"시연을 준비하다"}]},
+{"id":"work-09","category":"work","title":"추가 업무 거절과 우선순위","situation":"이미 마감이 두 개 걸려 있는데 다른 팀 매니저가 급한 보고서를 부탁한다.","goal":"못 한다고만 하지 않고 현재 업무량을 알리며 우선순위를 협의한다.","turns":[
+{"who":"partner","en":"I need someone to put together a market report by Wednesday. You're the obvious choice.","ko":"수요일까지 시장 보고서를 만들 사람이 필요해요. 당신이 딱이에요."},
+{"who":"me","cue":"맡겨 줘서 고맙지만 이번 주에 마감이 두 개라 그대로는 어렵다고 말한다.","sample":"I appreciate the vote of confidence, but I've got two deadlines this week, so I can't take that on as is.","simpler":"Thank you, but I have two deadlines this week."},
+{"who":"partner","en":"It's for the board, though. It really can't wait.","ko":"그런데 이사회용이에요. 정말 미룰 수가 없어요."},
+{"who":"me","cue":"그렇다면 기존 업무 중 하나를 미뤄야 하니 팀장과 우선순위를 정해 달라고 요청한다.","sample":"Understood. Then something else has to give. Could you sort out the priorities with my manager?","simpler":"Then I must delay other work. Please ask my manager."},
+{"who":"partner","en":"I'd rather not drag her into it. Can't you just squeeze it in?","ko":"팀장까지 끌어들이고 싶진 않은데. 그냥 어떻게 끼워 넣으면 안 돼요?"},
+{"who":"me","cue":"대충 하면 보고서 품질이 떨어지니, 수요일까지 핵심 요약 2쪽만이라면 가능하다고 제안한다.","sample":"If I squeeze it in, the quality's going to suffer. What I can do is a two-page summary by Wednesday.","simpler":"I can only make a two-page summary by Wednesday."},
+{"who":"partner","en":"A summary might be enough, actually. The board won't read more than that anyway.","ko":"사실 요약이면 될 수도 있겠네요. 어차피 이사회는 그 이상 안 읽을 거예요."},
+{"who":"me","cue":"그럼 다룰 핵심 질문 세 가지를 오늘 중에 보내 달라고 한다.","sample":"Great. Could you send me the top three questions they care about by this afternoon?","simpler":"Please send me three main questions today."}
+],"expressions":[{"en":"I appreciate the vote of confidence.","ko":"믿고 맡겨 주셔서 감사해요."},{"en":"take that on","ko":"그 일을 떠맡다"},{"en":"Something else has to give.","ko":"다른 뭔가를 포기해야 해요."},{"en":"squeeze it in","ko":"틈에 끼워 넣다"},{"en":"What I can do is ...","ko":"제가 할 수 있는 건 ~"}]},
+{"id":"work-10","category":"work","title":"메일 오해 풀기","situation":"당신이 급히 보낸 짧은 메일을 동료가 자기 작업에 대한 비난으로 받아들였다.","goal":"의도를 해명하고 감정을 인정해 관계를 회복한다.","turns":[
+{"who":"partner","en":"I got your email. If you thought my numbers were garbage, you could've just told me.","ko":"메일 받았어요. 제 수치가 엉망이라고 생각했으면 그냥 말하지 그랬어요."},
+{"who":"me","cue":"그런 뜻이 전혀 아니었다고 바로 해명하고, 급하게 써서 차갑게 읽혔을 것 같다고 말한다.","sample":"Oh, that's not what I meant at all. I dashed it off between meetings, and I can see how it came across as harsh.","simpler":"I didn't mean that. I wrote it too fast."},
+{"who":"partner","en":"You wrote, \"These don't add up.\" What else was I supposed to think?","ko":"'숫자가 안 맞는다'고 썼잖아요. 달리 어떻게 생각하겠어요?"},
+{"who":"me","cue":"합계가 재무팀 자료와 달라서 어느 버전이 최신인지 물으려던 것이라고 설명한다.","sample":"I was trying to ask which version was current, because the totals didn't match the finance file.","simpler":"I wanted to know which file is new."},
+{"who":"partner","en":"Oh. Finance is still using last month's sheet.","ko":"아. 재무팀은 아직 지난달 시트를 쓰고 있어요."},
+{"who":"me","cue":"그래서였다고 납득하고, 오해하게 한 점은 사과한다.","sample":"That explains it. I'm sorry for making it sound like your mistake.","simpler":"I see. I'm sorry about my email."},
+{"who":"partner","en":"It's fine. I probably overreacted. It's been a rough week.","ko":"괜찮아요. 제가 과민했나 봐요. 힘든 한 주였거든요."},
+{"who":"me","cue":"위로하고, 재무팀에는 내가 알리겠으며 다음에는 전화하겠다고 말한다.","sample":"No hard feelings. I'll loop finance in, and next time I'll just give you a call.","simpler":"It's okay. I'll tell finance. Next time I'll call you."}
+],"expressions":[{"en":"That's not what I meant at all.","ko":"전혀 그런 뜻이 아니었어요."},{"en":"It came across as harsh.","ko":"날카롭게 들렸겠네요."},{"en":"That explains it.","ko":"그래서 그랬군요."},{"en":"No hard feelings.","ko":"마음에 담아 두지 않아요."},{"en":"loop ... in","ko":"~에게도 공유하다"}]},
+{"id":"work-11","category":"work","title":"단가 인상 요청에 협상하기","situation":"납품업체 담당자가 다음 분기부터 가격을 12% 올리겠다고 통보한다. 예산은 이미 정해져 있다.","goal":"수용하기 어렵다고 말하고 조건을 바꿔 절충안을 만든다.","turns":[
+{"who":"partner","en":"Due to rising material costs, we'll need to raise our prices twelve percent next quarter.","ko":"원자재 가격 상승으로 다음 분기부터 12% 인상이 필요합니다."},
+{"who":"me","cue":"사정은 이해하지만 예산이 이미 확정돼 그 인상 폭은 받아들이기 어렵다고 말한다.","sample":"I understand you're under pressure, but our budget's already set. Twelve percent is going to be a hard sell.","simpler":"I understand, but 12 percent is too much for us."},
+{"who":"partner","en":"I hear you, but we can't keep absorbing these costs.","ko":"알겠지만 저희도 이 비용을 계속 떠안을 수는 없어요."},
+{"who":"me","cue":"1년 계약으로 물량을 보장하면 인상 폭을 낮출 수 있는지 묻는다.","sample":"What if we committed to a full year of orders? Would that give you some wiggle room?","simpler":"If we order for one year, can the price be lower?"},
+{"who":"partner","en":"With a twelve-month contract, I could probably bring it down to eight.","ko":"12개월 계약이면 8%까지는 낮출 수 있을 겁니다."},
+{"who":"me","cue":"8%도 부담되니 첫 6개월은 5%, 이후 8%로 단계적으로 올리는 안을 제안한다.","sample":"Eight's still steep. Could we phase it in, say five percent for six months and then eight?","simpler":"Can we do 5 percent first, then 8 percent later?"},
+{"who":"partner","en":"I'd have to run that by my director.","ko":"그건 이사님께 확인해 봐야 합니다."},
+{"who":"me","cue":"알겠다고 하고, 예산 일정상 언제까지 답이 필요한지 알린다.","sample":"Of course. Could you get back to me by Friday? We finalize next quarter's budget early next week.","simpler":"Okay. Please answer by Friday."}
+],"expressions":[{"en":"going to be a hard sell","ko":"설득하기 어려울"},{"en":"wiggle room","ko":"조정할 여지"},{"en":"... still steep.","ko":"그래도 부담이 커요."},{"en":"phase it in","ko":"단계적으로 적용하다"},{"en":"run that by my director","ko":"이사님께 확인받다"}]},
+{"id":"work-12","category":"work","title":"의견이 다른 회의에서 반대하기","situation":"동료가 고객 문의 응대를 전부 자동 응답으로 바꾸자고 주장한다. 당신은 부분 도입이 낫다고 본다.","goal":"근거를 들어 반대하고 시험 도입이라는 대안으로 합의를 이끈다.","turns":[
+{"who":"partner","en":"If we automate all customer inquiries, we could cut response time to almost nothing.","ko":"고객 문의를 전부 자동화하면 응답 시간을 거의 없앨 수 있어요."},
+{"who":"me","cue":"속도 면에는 동의하지만 전부 바꾸는 것에는 동의하기 어렵다고 말한다.","sample":"I'm with you on speed, but I'm not sold on automating everything.","simpler":"I agree it's fast, but I don't agree with all of it."},
+{"who":"partner","en":"Why not? Most questions are about shipping and passwords.","ko":"왜요? 대부분 배송이랑 비밀번호 문의잖아요."},
+{"who":"me","cue":"단순 문의는 맞지만 불만이 있는 고객까지 자동 응답을 받으면 더 화가 날 수 있다고 지적한다.","sample":"Sure, for the simple ones. But if someone's already upset and gets a canned reply, it could make things worse.","simpler":"Angry customers may become angrier with automatic answers."},
+{"who":"partner","en":"We can't afford to hire more people, so what's the alternative?","ko":"인원을 더 뽑을 여력은 없는데, 그럼 대안이 뭐죠?"},
+{"who":"me","cue":"단순 문의만 한 달간 시험 자동화하고 불만 건은 사람이 맡자고 제안한다.","sample":"Why don't we pilot it for a month on routine questions and have a person handle complaints?","simpler":"Let's test it for one month only for easy questions."},
+{"who":"partner","en":"How would we know if it's working?","ko":"효과가 있는지는 어떻게 알죠?"},
+{"who":"me","cue":"응답 시간과 고객 만족도를 함께 보고 한 달 뒤 결정하자고 한다.","sample":"We'd track both response time and satisfaction scores, then make the call after a month.","simpler":"We check the time and customer scores, then decide."}
+],"expressions":[{"en":"I'm with you on ..., but ...","ko":"~에는 동의하지만 ~"},{"en":"I'm not sold on ...","ko":"~은 썩 납득이 안 돼요."},{"en":"a canned reply","ko":"틀에 박힌 답변"},{"en":"pilot it for a month","ko":"한 달간 시험 도입하다"},{"en":"make the call","ko":"결정을 내리다"}]}
+]

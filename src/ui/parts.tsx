@@ -1,0 +1,81 @@
+import { useRef, useState } from 'react'
+import { BookmarkSimpleIcon, PauseIcon, PlayIcon, SpeakerHighIcon, StopIcon } from '@phosphor-icons/react'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { db } from '../data/db'
+import { addCards } from '../data/store'
+import type { CardSource } from '../domain/srs'
+import { useObjectUrl } from './hooks/timing'
+import { useSay, type Line } from './hooks/speech'
+import { Bars, VOICE } from './kit'
+
+export function Listen({ lines, label = '듣기' }: { lines: readonly Line[]; label?: string }) {
+  const { state, play, stop } = useSay()
+  if (state === 'unavailable') return <span className="muted small">이 기기에 영어 음성이 없다</span>
+  return (
+    <button type="button" className="btn quiet" onClick={() => (state === 'playing' ? stop() : void play(lines))}>
+      {state === 'playing' ? <StopIcon size={20} weight="fill" aria-hidden="true" /> : <SpeakerHighIcon size={20} weight="fill" aria-hidden="true" />}{state === 'playing' ? '멈추기' : label}
+    </button>
+  )
+}
+
+const clockText = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`
+/** 내 목소리 파형을 눌러 원하는 곳부터 듣는다. 길이는 녹음 때 잰 값을 쓴다(파일에는 길이가 없을 수 있다). */
+export function Playback({ blob, label, peaks, seconds }: { blob: Blob; label: string; peaks?: readonly number[] | undefined; seconds: number }) {
+  const url = useObjectUrl(blob)
+  const audio = useRef<HTMLAudioElement>(null)
+  const [playing, setPlaying] = useState(false)
+  const [at, setAt] = useState(0)
+  if (!url) return null
+  const bars = peaks?.length ? peaks : VOICE
+  return (
+    <div className="player">
+      <audio ref={audio} src={url} onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onEnded={() => setAt(0)} onTimeUpdate={(e) => setAt(e.currentTarget.currentTime)} />
+      <button type="button" aria-label={`${label} ${playing ? '멈추기' : '재생'}`} onClick={() => (playing ? audio.current?.pause() : void audio.current?.play().catch(() => setPlaying(false)))}>{playing ? <PauseIcon size={22} weight="fill" /> : <PlayIcon size={22} weight="fill" />}</button>
+      <span className="track"><Bars values={bars} on={Math.round((at / seconds) * bars.length)} /><input type="range" min={0} max={seconds} step={0.1} value={Math.min(at, seconds)} aria-label={`${label} 재생 위치`} onChange={(e) => { const t = Number(e.target.value); if (audio.current) audio.current.currentTime = t; setAt(t) }} /></span>
+      <span className="num small">{clockText(playing || at > 0 ? at : seconds)}</span>
+    </div>
+  )
+}
+
+export function Clock({ ms, total, small = false }: { ms: number; total: number; small?: boolean }) {
+  const seconds = Math.ceil(ms / 1000)
+  const text = total > 90 ? `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}` : String(seconds)
+  const width = 60 + Math.round((total ? Math.min(1, ms / 1000 / total) : 0) * 90)
+  return <span className={small ? 'clock small' : 'clock'} style={{ fontStretch: `${width}%` }} role="timer" aria-label={`남은 시간 ${text}`}>{text}</span>
+}
+
+export interface Phrase { en: string; ko: string }
+export function Phrases({ items, source, scope }: { items: readonly Phrase[]; source: CardSource; scope: string }) {
+  const ids = items.map((e) => `${source}:${scope}:${e.en}`)
+  const saved = useLiveQuery(async () => (await db.cards.bulkGet(ids)).filter(Boolean).length, [ids.join('|')]) ?? 0
+  if (!items.length) return null
+  const all = saved === items.length
+  return (
+    <section className="stack tight">
+      <div className="row between">
+        <h3>가져갈 표현</h3>
+        <button type="button" className="btn quiet" disabled={all} onClick={() => void addCards(items.map((e, i) => ({ id: ids[i]!, source, front: e.ko, back: e.en, note: '' })))}>
+          <BookmarkSimpleIcon size={18} weight={all ? 'fill' : 'bold'} aria-hidden="true" />{all ? '복습함에 있음' : '복습함에 담기'}
+        </button>
+      </div>
+      <dl className="stack tight">
+        {items.map((e) => <div key={e.en}><dt className="en" lang="en"><strong>{e.en}</strong></dt><dd className="muted">{e.ko}</dd></div>)}
+      </dl>
+    </section>
+  )
+}
+
+interface ChoiceProps<T> { label: string; value: T | undefined; options: readonly (readonly [T, string])[]; onChange: (v: T) => void }
+export function Choice<T extends string | number>({ label, value, options, onChange }: ChoiceProps<T>) {
+  return (
+    <fieldset>
+      <legend className="small muted">{label}</legend>
+      <div className="row" style={{ gap: '0.5rem' }}>
+        {options.map(([v, text]) => <button type="button" key={String(v)} className="btn" aria-pressed={value === v} onClick={() => onChange(v)}>{text}</button>)}
+      </div>
+    </fieldset>
+  )
+}
+export function Segments<T extends string | number>({ label, value, options, onChange }: ChoiceProps<T>) {
+  return <div className="seg" role="group" aria-label={label}>{options.map(([v, text]) => <button type="button" key={String(v)} aria-pressed={value === v} onClick={() => onChange(v)}>{text}</button>)}</div>
+}

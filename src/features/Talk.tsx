@@ -1,0 +1,123 @@
+import { use, useRef, useState } from 'react'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { loadTalk } from '../data/content'
+import { db } from '../data/db'
+import { addCards, saveAttempts, saveRecording } from '../data/store'
+import type { TalkScene } from '../domain/content'
+import { useRecorder, type Take } from '../ui/hooks/recorder'
+import { Browse } from '../ui/Browse'
+import { useLevelBars } from '../ui/hooks/timing'
+import { Back, Bars, Head, Loading } from '../ui/kit'
+import { Choice, Listen, Phrases, Playback } from '../ui/parts'
+
+const CATEGORY = { daily: '일상', travel: '여행', work: '회사' } as const
+
+function useLast(track: 'talk' | 'writing') {
+  return useLiveQuery(async () => new Map((await db.attempts.filter((a) => a.track === track).toArray()).sort((a, b) => a.at - b.at).map((a) => [a.unitId, a.at])), [track])
+}
+
+export default function Talk({ path }: { path: string[] }) {
+  const scenes = use(loadTalk())
+  const last = useLast('talk')
+  if (!last) return <Loading />
+  const next = path[0] === 'next' ? scenes.filter((s) => s.category === path[1]).sort((a, b) => (last.get(a.id) ?? 0) - (last.get(b.id) ?? 0))[0] : undefined
+  const scene = next ?? scenes.find((s) => s.id === path[0])
+  if (scene) return <Scene key={path.join('/')} first={scene} />
+  return (
+    <div className="stack wide">
+      <Head title="회화">한국어 지시를 보고 먼저 말한다. 예시는 그 뒤에 나온다.</Head>
+      <Browse categories={CATEGORY} items={scenes.map((s) => ({ id: s.id, category: s.category, title: s.title, detail: s.goal, done: last.has(s.id), href: `#/talk/${s.id}` }))} />
+    </div>
+  )
+}
+
+const SILENCE = Array.from({ length: 32 }, () => 0.05)
+function Live({ level }: { level: () => number }) {
+  const ref = useRef<HTMLDivElement>(null)
+  useLevelBars(ref, level)
+  return <div ref={ref} style={{ height: 64 }}><Bars values={SILENCE} className="live" /></div>
+}
+
+function Scene({ first }: { first: TalkScene }) {
+  const [scene] = useState(first)
+  const [at, setAt] = useState(0)
+  const [shown, setShown] = useState(false)
+  const [take, setTake] = useState<Take | null>(null)
+  const [startedAt, setStartedAt] = useState(() => Date.now())
+  const [scores, setScores] = useState<number[]>([])
+  const mic = useRecorder()
+  const turn = scene.turns[at]
+  const speak = async () => {
+    if (mic.recording) {
+      const result = await mic.stop()
+      mic.close()
+      setTake(result)
+      if (result) await saveRecording({ unitId: scene.id, question: at, ...result })
+      setShown(true)
+    } else if (await mic.open()) mic.start()
+  }
+  const rate = async (score: number) => {
+    if (turn?.who !== 'me') return
+    await saveAttempts([{ track: 'talk', part: scene.category, unitId: scene.id, question: at, score, seconds: Math.min(180, Math.round((Date.now() - startedAt) / 1000)), tag: '', mode: 'drill' }])
+    if (score < 1) await addCards([{ id: `talk:${scene.id}:${at}`, source: 'talk', front: `${scene.title}\n${turn.cue}`, back: turn.sample, note: `더 쉽게: ${turn.simpler}` }])
+    setScores([...scores, score])
+    setTake(null)
+    setShown(false)
+    setStartedAt(Date.now())
+    setAt(at + 1)
+  }
+  const stuck = scores.filter((s) => s < 1).length
+  return (
+    <div className="stack reader center">
+      <Back to="#/talk">회화 목록</Back>
+      <h1>{scene.title}</h1>
+      <p>{scene.situation}</p>
+      <p className="muted">익힐 것: {scene.goal}</p>
+      <ol className="stack">
+        {scene.turns.slice(0, at).map((t, i) => <li key={i} className={t.who === 'me' ? 'turn me' : 'turn'}><p className="en" lang="en">{t.who === 'me' ? t.sample : t.en}</p></li>)}
+        {turn && (
+          <li key={at} className={turn.who === 'me' ? 'turn now me stack' : 'turn now stack'}>
+            {turn.who === 'partner' ? (
+              <>
+                <p className="en sheet" lang="en">{turn.en}</p>
+                {shown ? <p className="muted">{turn.ko}</p> : null}
+                <div className="row">
+                  <Listen lines={[{ who: 'M', text: turn.en }]} />
+                  {!shown && <button type="button" className="btn quiet" onClick={() => setShown(true)}>뜻 보기</button>}
+                  <button type="button" className="btn main" onClick={() => { setShown(false); setStartedAt(Date.now()); setAt(at + 1) }}>내 차례</button>
+                </div>
+              </>
+            ) : (
+              <>
+                <p className="sheet"><strong>{turn.cue}</strong></p>
+                {mic.recording && <div className="stack tight" style={{ color: 'var(--f-text)' }}><p className="rec" role="status">녹음 중</p><Live level={mic.level} /></div>}
+                {mic.state === 'blocked' && <p className="note">마이크를 쓸 수 없다. 소리 내어 말한 뒤 예시를 본다.</p>}
+                {take && <Playback blob={take.blob} peaks={take.peaks} seconds={take.seconds} label="내 답변" />}
+                {shown ? (
+                  <>
+                    <div><p className="en sheet" lang="en">{turn.sample}</p><p className="en muted" lang="en">{turn.simpler}</p></div>
+                    <Listen lines={[{ who: 'W', text: turn.sample }]} label="예시 듣고 따라 말하기" />
+                    <Choice label="방금 내 말은" value={undefined as number | undefined} options={[[0, '막혔다'], [0.5, '더듬었다'], [1, '바로 나왔다']]} onChange={(v) => void rate(v)} />
+                  </>
+                ) : (
+                  <div className="row">
+                    <button type="button" className="btn main" onClick={() => void speak()}>{mic.recording ? '말하기 끝' : '녹음하며 말하기'}</button>
+                    {!mic.recording && <button type="button" className="btn quiet" onClick={() => setShown(true)}>말했다, 예시 보기</button>}
+                  </div>
+                )}
+              </>
+            )}
+          </li>
+        )}
+      </ol>
+      {!turn && (
+        <section className="stack panel" role="status">
+          <h2>대화를 마쳤다</h2>
+          <p>{stuck ? `바로 나오지 않은 ${stuck}문장을 복습함에 담았다.` : '모든 문장이 바로 나왔다.'}</p>
+          <Phrases items={scene.expressions} source="talk" scope={scene.id} />
+          <div className="row"><a className="btn main" href="#/">오늘 계획으로</a><a className="btn" href="#/talk">다른 상황</a></div>
+        </section>
+      )}
+    </div>
+  )
+}

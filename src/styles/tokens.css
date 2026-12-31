@@ -1,0 +1,30 @@
+:root {
+  color-scheme: light;
+  --bg: #f1f3f9; --surface: #ffffff; --sunken: #e4e8f2; --ink: #14183a; --muted: #565d80; --line: #d5daea;
+  --brand: #3a3fe0; --on-brand: #ffffff; --cta: #14183a; --on-cta: #ffffff; --good: #0b7a55; --good-soft: #d5f2e5; --bad: #b3261e; --bad-soft: #fbe1de; --warn-soft: #ffeec4;
+  --speaking: #ff7352; --on-speaking: #14183a; --speaking-soft: #ffe3da; --speaking-text: #b0351a;
+  --teps: #3a3fe0; --on-teps: #ffffff; --teps-soft: #e2e4ff; --teps-text: #3a3fe0;
+  --talk: #0b6b54; --on-talk: #ffffff; --talk-soft: #d3f0e6; --talk-text: #0a624d;
+  --writing: #8a35c4; --on-writing: #ffffff; --writing-soft: #f0e0fa; --writing-text: #8a35c4;
+  --review: #ffc23d; --on-review: #14183a; --review-soft: #ffeec4; --review-text: #7a5200;
+  --font: 'Wanted Sans Variable', 'Wanted Sans', system-ui, sans-serif;
+  --num: 'Anybody Variable', 'Wanted Sans Variable', system-ui, sans-serif;
+  --s1: 0.25rem; --s2: 0.5rem; --s3: 0.75rem; --s4: 1rem; --s5: 1.5rem; --s6: 2.25rem; --s7: 3.5rem;
+  --r-s: 12px; --r: 20px; --r-l: 32px;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0d1026; --surface: #1a1e3c; --sunken: #282d52; --ink: #f0f2ff; --muted: #a9b0d4; --line: #353b66;
+  --brand: #aeb2ff; --on-brand: #14183a; --good: #6fdcb2; --good-soft: #12402f; --bad: #ffa79f; --bad-soft: #4d1f24; --warn-soft: #473816;
+  --speaking-soft: #4b2623; --speaking-text: #ff9d84; --teps: #5055f0; --teps-soft: #2b2f6b; --teps-text: #b3b7ff;
+  --talk-soft: #12402f; --talk-text: #6fdcb2; --writing-soft: #43215a; --writing-text: #deb0fa; --review-soft: #473816; --review-text: #ffd071;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --bg: #0d1026; --surface: #1a1e3c; --sunken: #282d52; --ink: #f0f2ff; --muted: #a9b0d4; --line: #353b66;
+    --brand: #aeb2ff; --on-brand: #14183a; --good: #6fdcb2; --good-soft: #12402f; --bad: #ffa79f; --bad-soft: #4d1f24; --warn-soft: #473816;
+    --speaking-soft: #4b2623; --speaking-text: #ff9d84; --teps: #5055f0; --teps-soft: #2b2f6b; --teps-text: #b3b7ff;
+    --talk-soft: #12402f; --talk-text: #6fdcb2; --writing-soft: #43215a; --writing-text: #deb0fa; --review-soft: #473816; --review-text: #ffd071;
+  }
+}

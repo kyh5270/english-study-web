@@ -1,0 +1,806 @@
+[
+ {
+  "id": "v1-2-01",
+  "part": "V1",
+  "set": 2,
+  "passage": "A: Are you coming on the hiking trip on Saturday?\nB: I'd love to, but I'll have to take a ____. My knee's still sore.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "second look",
+     "rain check",
+     "back seat",
+     "day off"
+    ],
+    "answer": 1,
+    "explain": "이번에는 못 가지만 다음 기회에 하자는 뜻의 take a rain check가 맞다. take a day off는 근무를 쉰다는 뜻이라 초대를 미루는 대답이 아니다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "take a rain check",
+    "ko": "다음 기회로 미루다"
+   }
+  ]
+ },
+ {
+  "id": "v1-2-02",
+  "part": "V1",
+  "set": 2,
+  "passage": "A: I've been staring at this spreadsheet for two hours and the totals still don't match.\nB: Why don't you ____ it a day and check it again in the morning?",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "say",
+     "name",
+     "count",
+     "call"
+    ],
+    "answer": 3,
+    "explain": "call it a day는 '오늘은 여기까지 하다'는 뜻이다. name이나 say는 이 관용 표현에 쓰지 않는다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "call it a day",
+    "ko": "그날 일을 마치다"
+   }
+  ]
+ },
+ {
+  "id": "v1-2-03",
+  "part": "V1",
+  "set": 2,
+  "passage": "A: We're almost out of coffee beans.\nB: Already? I guess we ____ them faster than I thought.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "run across",
+     "go over",
+     "go through",
+     "get through to"
+    ],
+    "answer": 2,
+    "explain": "원두를 예상보다 빨리 써 없앤다는 뜻이므로 go through가 맞다. go over는 '검토하다'라 소비의 의미가 없다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "go through",
+    "ko": "다 써 버리다"
+   }
+  ]
+ },
+ {
+  "id": "v1-2-04",
+  "part": "V1",
+  "set": 2,
+  "passage": "A: My sister says she's going to run a marathon next month without any training.\nB: That sounds like a ____ order.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "high",
+     "tall",
+     "steep",
+     "long"
+    ],
+    "answer": 1,
+    "explain": "a tall order는 '무리한 요구, 하기 힘든 일'이라는 뜻이다. steep은 가격이 비싸다고 할 때 쓰며 order와 관용 표현을 이루지 않는다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "a tall order",
+    "ko": "벅찬 일"
+   }
+  ]
+ },
+ {
+  "id": "v1-2-05",
+  "part": "V1",
+  "set": 2,
+  "passage": "A: Could you ____ me in on what was decided while I was away?\nB: Sure. The main thing is that the launch has moved to May.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "check",
+     "put",
+     "bring up",
+     "fill"
+    ],
+    "answer": 3,
+    "explain": "빠진 사이의 내용을 알려 달라는 말이므로 fill someone in on이 맞다. bring up은 화제를 꺼내다는 뜻이며 in on과 함께 쓰지 않는다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "fill someone in on",
+    "ko": "~에게 ~을 알려 주다"
+   }
+  ]
+ },
+ {
+  "id": "v1-2-06",
+  "part": "V1",
+  "set": 2,
+  "passage": "A: The mechanic wants eight hundred dollars just to replace that part.\nB: That's ____ steep. Get a second quote.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "a few",
+     "much of",
+     "a lot of",
+     "a bit"
+    ],
+    "answer": 3,
+    "explain": "steep(비싼)을 수식하는 부사구가 필요하므로 a bit steep이 맞다. a lot of와 a few는 명사를 수식해 형용사 앞에 올 수 없다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "That's a bit steep.",
+    "ko": "좀 비싸다."
+   },
+   {
+    "en": "quote",
+    "ko": "견적"
+   }
+  ]
+ },
+ {
+  "id": "v1-2-07",
+  "part": "V1",
+  "set": 2,
+  "passage": "A: Did you manage to reach the plumber?\nB: I tried, but the call wouldn't ____.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "pass out",
+     "get along",
+     "go through",
+     "come off"
+    ],
+    "answer": 2,
+    "explain": "전화가 연결되지 않았다는 뜻이므로 go through가 맞다. come off는 '성공하다, 떨어지다'라 통화 연결에는 쓰지 않는다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "go through",
+    "ko": "(전화가) 연결되다"
+   }
+  ]
+ },
+ {
+  "id": "v1-2-08",
+  "part": "V1",
+  "set": 2,
+  "passage": "A: I heard you're moving to the night shift.\nB: Yes, and it'll ____ some getting used to.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "make",
+     "take",
+     "spend",
+     "need to"
+    ],
+    "answer": 1,
+    "explain": "적응하는 데 시간이 좀 걸리겠다는 말은 take some getting used to로 쓴다. need to 뒤에는 동사원형이 와야 하므로 some getting used to를 이어 쓸 수 없다.",
+    "tag": "연어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "take some getting used to",
+    "ko": "익숙해지는 데 시간이 걸리다"
+   }
+  ]
+ },
+ {
+  "id": "v1-2-09",
+  "part": "V1",
+  "set": 2,
+  "passage": "A: I completely forgot your birthday. I feel terrible.\nB: Don't ____ it. You've had a crazy week.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "worry",
+     "sweat",
+     "bother",
+     "mention"
+    ],
+    "answer": 1,
+    "explain": "Don't sweat it은 '신경 쓰지 마'라는 구어 표현이다. Don't mention it은 감사 인사에 대한 대답이라 사과를 받아 주는 이 상황에는 맞지 않는다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "Don't sweat it.",
+    "ko": "신경 쓰지 마."
+   }
+  ]
+ },
+ {
+  "id": "v1-2-10",
+  "part": "V1",
+  "set": 2,
+  "passage": "A: How's the new intern doing?\nB: Really well. She ____ things up quickly.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "picks",
+     "looks",
+     "takes",
+     "catches"
+    ],
+    "answer": 0,
+    "explain": "일을 빨리 배운다는 뜻은 pick things up이다. catch up은 뒤처진 것을 따라잡다는 뜻으로 things를 목적어로 배운다는 의미가 되지 않는다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "pick up",
+    "ko": "익히다"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-01",
+  "part": "V2",
+  "set": 2,
+  "passage": "The long drought has ____ a heavy toll on the region's orchards.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "taken",
+     "paid",
+     "made",
+     "given"
+    ],
+    "answer": 0,
+    "explain": "take a toll on은 '~에 큰 피해를 주다'는 연어다. pay a toll은 통행료를 낸다는 뜻이라 문맥과 다르다.",
+    "tag": "연어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "take a toll on",
+    "ko": "~에 타격을 주다"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-02",
+  "part": "V2",
+  "set": 2,
+  "passage": "Historians caution that the diary, written decades after the events, may not be a ____ source.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "reliable",
+     "reliant",
+     "reluctant",
+     "liable"
+    ],
+    "answer": 0,
+    "explain": "수십 년 뒤에 쓴 기록은 '믿을 만한' 자료가 아닐 수 있으므로 reliable이 맞다. reliant는 '의존하는'이라는 뜻이다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "reliable",
+    "ko": "믿을 만한"
+   },
+   {
+    "en": "reliant",
+    "ko": "의존하는"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-03",
+  "part": "V2",
+  "set": 2,
+  "passage": "The charity's funds were so badly ____ that it could no longer keep the shelter open at night.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "depleted",
+     "degraded",
+     "deprived",
+     "deflected"
+    ],
+    "answer": 0,
+    "explain": "자금이 바닥났다는 뜻은 depleted다. deprived는 사람이 무언가를 '빼앗긴' 상태에 쓰며 funds 자체가 고갈됐다는 뜻이 아니다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "deplete",
+    "ko": "고갈시키다"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-04",
+  "part": "V2",
+  "set": 2,
+  "passage": "Sleep researchers have found that irregular bedtimes can ____ the body's internal clock.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "corrupt",
+     "disrupt",
+     "erupt",
+     "intercept"
+    ],
+    "answer": 1,
+    "explain": "생체 리듬을 '교란하다'는 disrupt가 맞다. corrupt는 도덕이나 데이터를 망친다는 뜻이다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "disrupt",
+    "ko": "교란하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-05",
+  "part": "V2",
+  "set": 2,
+  "passage": "Before signing the lease, tenants should read the contract carefully to avoid being caught ____ guard by hidden fees.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "down",
+     "away",
+     "out of",
+     "off"
+    ],
+    "answer": 3,
+    "explain": "catch someone off guard는 '허를 찌르다'는 관용 표현이다. out of는 out of order처럼 쓰며 guard와 이 뜻으로 결합하지 않는다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "catch someone off guard",
+    "ko": "방심한 틈을 찌르다"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-06",
+  "part": "V2",
+  "set": 2,
+  "passage": "The architect's design strikes a careful ____ between preserving the old facade and modernizing the interior.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "balance",
+     "equation",
+     "average",
+     "medium"
+    ],
+    "answer": 0,
+    "explain": "'균형을 잡다'는 strike a balance다. a happy medium이라는 표현은 있지만 a careful medium between은 쓰지 않는다.",
+    "tag": "연어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "strike a balance",
+    "ko": "균형을 맞추다"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-07",
+  "part": "V2",
+  "set": 2,
+  "passage": "Only a ____ of the thousands of applications submitted each year are accepted into the program.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "fragment",
+     "segment",
+     "fraction",
+     "particle"
+    ],
+    "answer": 2,
+    "explain": "전체 중 극히 일부는 a fraction of로 쓴다. fragment는 깨진 조각을 뜻해 지원서 수의 비율을 나타내지 않는다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "a fraction of",
+    "ko": "~의 극히 일부"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-08",
+  "part": "V2",
+  "set": 2,
+  "passage": "The committee will not ____ any request that arrives after the deadline.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "indulge in",
+     "persuade",
+     "amuse",
+     "entertain"
+    ],
+    "answer": 3,
+    "explain": "요청을 '받아 주다, 고려하다'는 entertain a request다. indulge in은 즐거움에 빠지다는 뜻이다.",
+    "tag": "연어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "entertain a request",
+    "ko": "요청을 고려하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-09",
+  "part": "V2",
+  "set": 2,
+  "passage": "The author's later novels are markedly more ____ than her early ones, saying a great deal in very few words.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "precise",
+     "elaborate",
+     "concise",
+     "explicit"
+    ],
+    "answer": 2,
+    "explain": "적은 말로 많은 것을 전한다는 설명이므로 concise가 맞다. precise는 '정확한'이며 길이가 짧다는 뜻은 없다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "concise",
+    "ko": "간결한"
+   },
+   {
+    "en": "elaborate",
+    "ko": "공들인, 정교한"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-10",
+  "part": "V2",
+  "set": 2,
+  "passage": "Public support for the project began to ____ once residents learned how much it would cost.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "wane",
+     "waive",
+     "wince",
+     "wade"
+    ],
+    "answer": 0,
+    "explain": "비용을 알고 지지가 줄기 시작했으므로 wane(시들해지다)이 맞다. waive는 권리나 요금을 '면제하다'는 타동사다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "wane",
+    "ko": "약해지다"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-11",
+  "part": "V2",
+  "set": 2,
+  "passage": "The school has ____ out a new timetable that gives students a longer lunch break.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "spread",
+     "rolled",
+     "let",
+     "poured"
+    ],
+    "answer": 1,
+    "explain": "새 제도나 시간표를 도입해 시행하다는 roll out이다. spread out은 '펼치다, 분산시키다'라 새 시간표를 시행한다는 뜻이 아니다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "roll out",
+    "ko": "(제도를) 도입하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-12",
+  "part": "V2",
+  "set": 2,
+  "passage": "Engineers spent weeks trying to ____ down the source of the intermittent signal failure.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "settle",
+     "search",
+     "track",
+     "turn"
+    ],
+    "answer": 2,
+    "explain": "원인을 추적해 찾아내다는 track down이다. search down이라는 구동사는 쓰지 않는다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "track down",
+    "ko": "추적해 찾아내다"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-13",
+  "part": "V2",
+  "set": 2,
+  "passage": "The findings are preliminary and should therefore be interpreted with ____.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "caution",
+     "hesitation",
+     "precaution",
+     "warning"
+    ],
+    "answer": 0,
+    "explain": "'신중하게'는 with caution이다. precaution은 사고를 막기 위한 구체적 예방 조치(take precautions)를 뜻한다.",
+    "tag": "연어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "interpret with caution",
+    "ko": "신중히 해석하다"
+   },
+   {
+    "en": "precaution",
+    "ko": "예방 조치"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-14",
+  "part": "V2",
+  "set": 2,
+  "passage": "Many small shops on the street have gone ____ of business since the large mall opened.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "down",
+     "away",
+     "out",
+     "off"
+    ],
+    "answer": 2,
+    "explain": "go out of business는 '폐업하다'는 표현이다. 뒤에 of business가 이어지므로 off나 down은 쓸 수 없다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "go out of business",
+    "ko": "폐업하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-15",
+  "part": "V2",
+  "set": 2,
+  "passage": "The treaty was deliberately worded in ____ terms so that each side could interpret it in its own favor.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "ambitious",
+     "anonymous",
+     "ambiguous",
+     "ambivalent"
+    ],
+    "answer": 2,
+    "explain": "양측이 각자 유리하게 해석할 수 있었으므로 ambiguous(여러 뜻으로 읽히는)가 맞다. ambivalent는 사람의 감정이 엇갈릴 때 쓴다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "ambiguous",
+    "ko": "모호한"
+   },
+   {
+    "en": "ambivalent",
+    "ko": "양면적 감정의"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-16",
+  "part": "V2",
+  "set": 2,
+  "passage": "A lack of funding has seriously ____ efforts to restore the wetland.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "hammered out",
+     "hampered",
+     "hoarded",
+     "harbored"
+    ],
+    "answer": 1,
+    "explain": "자금 부족이 복원 노력을 '방해했다'는 hampered가 맞다. harbor는 감정을 품거나 숨겨 주다는 뜻이다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "hamper",
+    "ko": "방해하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-17",
+  "part": "V2",
+  "set": 2,
+  "passage": "The clinic's staff are bound by law to keep patients' records strictly ____.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "confident",
+     "considerate",
+     "secretive",
+     "confidential"
+    ],
+    "answer": 3,
+    "explain": "환자 기록은 '기밀'로 유지해야 하므로 confidential이 맞다. secretive는 사람의 성향이 비밀스럽다는 뜻이다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "confidential",
+    "ko": "기밀의"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-18",
+  "part": "V2",
+  "set": 2,
+  "passage": "The sudden rise in fuel prices prompted many commuters to ____ to public transportation.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "retire",
+     "adopt",
+     "resort",
+     "substitute"
+    ],
+    "answer": 2,
+    "explain": "어쩔 수 없이 다른 수단에 의지한다는 뜻의 resort to가 맞다. adopt는 to 없이 목적어를 바로 취한다.",
+    "tag": "연어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "resort to",
+    "ko": "~에 의지하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-19",
+  "part": "V2",
+  "set": 2,
+  "passage": "It goes without ____ that anyone handling food must wash their hands thoroughly.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "telling",
+     "mentioning",
+     "saying",
+     "speaking"
+    ],
+    "answer": 2,
+    "explain": "It goes without saying that은 '말할 것도 없이'라는 관용 표현이다. telling이나 mentioning으로는 바꿔 쓰지 않는다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "It goes without saying that",
+    "ko": "~은 말할 필요도 없다"
+   }
+  ]
+ },
+ {
+  "id": "v2-2-20",
+  "part": "V2",
+  "set": 2,
+  "passage": "The survey revealed a ____ gap between what employers expect and what graduates are prepared to do.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "considering",
+     "considerable",
+     "considered",
+     "considerate"
+    ],
+    "answer": 1,
+    "explain": "'상당한 격차'는 a considerable gap이다. considerate는 사람이 '사려 깊은'이라는 뜻이다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "considerable",
+    "ko": "상당한"
+   },
+   {
+    "en": "considerate",
+    "ko": "사려 깊은"
+   }
+  ]
+ }
+]

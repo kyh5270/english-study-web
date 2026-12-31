@@ -1,0 +1,43 @@
+import 'fake-indexeddb/auto'
+import { beforeEach, expect, it } from 'vitest'
+import { Rating } from 'ts-fsrs'
+import { exportBackup, importBackup } from '../src/data/backup'
+import { db } from '../src/data/db'
+import { addCards, gradeCard, saveAttempts, saveRecording } from '../src/data/store'
+
+const now = new Date(2027, 0, 2, 9)
+const card = { id: 'c1', source: 'teps' as const, front: 'f', back: 'b', note: '' }
+beforeEach(async () => { await Promise.all(db.tables.map((t) => t.clear())) })
+
+async function seed() {
+  await saveAttempts([{ track: 'teps', part: 'G1', unitId: 'g1-1-01', question: 0, score: 1, seconds: 20, tag: '시제', mode: 'drill' }], now)
+  await addCards([card], now)
+  await gradeCard((await db.cards.get('c1'))!, Rating.Good, now)
+  await db.settings.put({ key: 'goal', value: { minutes: 20 } })
+}
+it('백업을 되돌리면 기록이 같고 복습도 이어진다', async () => {
+  await seed()
+  const raw = await exportBackup(1)
+  await Promise.all(db.tables.map((t) => t.clear()))
+  expect(await importBackup(raw)).toEqual({ ok: true, attempts: 1, cards: 1 })
+  expect(JSON.parse(await exportBackup(1))).toEqual(JSON.parse(raw))
+  await gradeCard((await db.cards.get('c1'))!, Rating.Good, new Date(2027, 0, 3))
+})
+it('깨진 백업은 기존 기록을 건드리지 않는다', async () => {
+  await seed()
+  const before = await exportBackup(1)
+  for (const raw of ['x', '{}', before.replace('"score":1', '"score":9')]) expect(await importBackup(raw)).toEqual({ ok: false })
+  expect(await exportBackup(1)).toBe(before)
+})
+it('같은 카드를 다시 넣어도 복습 이력이 남는다', async () => {
+  await seed()
+  const before = await db.cards.get('c1')
+  expect(await addCards([card, { ...card, id: 'c2' }, { ...card, id: 'c2' }], now)).toBe(1)
+  expect(await db.cards.get('c1')).toEqual(before)
+})
+it('녹음 시간은 하루 단위로 쌓인다', async () => {
+  const r = { unitId: 'u', question: 0, seconds: 30, blob: new Blob(['x']), peaks: [1] }
+  await saveRecording(r, now)
+  await saveRecording(r, now)
+  expect((await db.voices.toArray())[0]).toMatchObject({ day: '2027-01-02', seconds: 60 })
+})

@@ -1,0 +1,208 @@
+[
+  {
+    "id": "report-01",
+    "category": "report",
+    "title": "주간 업무 보고",
+    "brief": "팀장에게 이번 주 업무 진행 상황을 보고한다. 모바일 앱 화면 개편을 맡고 있으며 로그인 화면은 끝냈고 결제 화면이 지연되고 있다. 지연 원인과 다음 주 계획을 밝힌다.",
+    "requirements": ["완료한 일", "지연 중인 일과 원인", "다음 주 계획", "필요한 지원"],
+    "minWords": 70,
+    "sample": "Weekly Update: Mobile App Redesign\n\nThis week, we completed the new login screen and tested it on five devices without any major issues. However, the payment screen is about three days behind schedule because we are still waiting for the updated design files.\n\nNext week, we plan to finish the payment screen and start user testing. It would help if the design team could send the files by Monday. Otherwise, the release date may need to be moved.",
+    "expressions": [
+      { "en": "about three days behind schedule", "ko": "일정보다 사흘 늦다" },
+      { "en": "we are still waiting for", "ko": "아직 ~을 기다리는 중이다" },
+      { "en": "It would help if", "ko": "~해 주면 도움이 되겠다" },
+      { "en": "Otherwise, the release date may need to be moved", "ko": "그렇지 않으면 출시일을 옮겨야 할 수 있다" }
+    ],
+    "watch": [
+      "'일정이 밀렸다'는 delayed나 behind schedule로 쓴다: The schedule was pushed late. → We are behind schedule.",
+      "wait는 for가 필요하다: We are waiting the files. → We are waiting for the files.",
+      "plan 뒤에는 to부정사를 쓴다: We plan finishing it. → We plan to finish it."
+    ]
+  },
+  {
+    "id": "report-02",
+    "category": "report",
+    "title": "월간 매출 요약",
+    "brief": "영업본부장에게 3월 온라인 매출을 요약해 보고한다. 매출은 전월보다 12% 늘었고, 주된 요인은 봄 할인 행사였다. 다만 반품률이 4%에서 7%로 올랐으므로 원인 조사를 제안한다.",
+    "requirements": ["매출 증감 수치", "증가 요인", "우려되는 지표", "제안하는 조치"],
+    "minWords": 80,
+    "sample": "March Online Sales Summary\n\nOnline sales rose by 12 percent in March compared with February. The increase was mainly driven by our spring discount campaign, which attracted a large number of first-time customers.\n\nOn the other hand, the return rate went up from 4 percent to 7 percent. Early feedback suggests that some size charts were inaccurate.\n\nI recommend that we review the size information for our best-selling items and survey customers who returned products. I will report the findings by April 20.",
+    "expressions": [
+      { "en": "rose by 12 percent", "ko": "~에 비해 12% 늘었다" },
+      { "en": "was mainly driven by", "ko": "주로 ~에 힘입다" },
+      { "en": "went up from 4 percent to 7 percent", "ko": "4%에서 7%로 올랐다" },
+      { "en": "Early feedback suggests that", "ko": "초기 의견으로는 ~로 보인다" },
+      { "en": "I recommend that we review", "ko": "검토할 것을 권한다" }
+    ],
+    "watch": [
+      "rise는 자동사, raise는 타동사다: Sales raised by 12%. → Sales rose by 12%.",
+      "증가 폭은 by, 도달 수치는 to다: increased to 12% (폭을 말할 때) → increased by 12%",
+      "recommend that 절은 동사원형을 쓴다: I recommend that he reviews it. → I recommend that he review it."
+    ]
+  },
+  {
+    "id": "report-03",
+    "category": "report",
+    "title": "서비스 장애 보고",
+    "brief": "운영 관리자에게 어제 발생한 예약 시스템 장애를 보고한다. 오후 2시부터 45분 동안 예약이 불가능했고, 원인은 서버 저장 공간 부족이었다. 조치 내용과 재발 방지책을 담는다.",
+    "requirements": ["발생 시각과 지속 시간", "영향", "원인과 조치", "재발 방지 대책"],
+    "minWords": 80,
+    "sample": "Incident Report: Booking System Outage\n\nOur booking system was unavailable for 45 minutes yesterday, starting at 2:00 p.m. During that time, customers could not make or change reservations, and our call center received about 60 complaints.\n\nThe problem was caused by a lack of storage space on one server. Our engineers deleted old log files and restarted the service at 2:45 p.m.\n\nTo prevent this from happening again, we will set up an alert that notifies us when storage usage reaches 80 percent.",
+    "expressions": [
+      { "en": "was unavailable for 45 minutes", "ko": "45분간 이용할 수 없었다" },
+      { "en": "The problem was caused by a lack of", "ko": "원인은 ~ 부족이었다" },
+      { "en": "To prevent this from happening again", "ko": "재발을 막기 위해" },
+      { "en": "set up an alert", "ko": "알림을 설정하다" }
+    ],
+    "watch": [
+      "lack은 명사일 때 of가 붙고 동사일 때는 붙지 않는다: We lack of space. → We lack space.",
+      "prevent는 from -ing를 쓴다: prevent this to happen → prevent this from happening",
+      "지속 시간은 for를 쓴다: unavailable during 45 minutes → unavailable for 45 minutes"
+    ]
+  },
+  {
+    "id": "report-04",
+    "category": "report",
+    "title": "출장 결과 보고",
+    "brief": "부서장에게 2박 3일 오사카 출장 결과를 보고한다. 현지 유통업체 두 곳을 만났고 한 곳이 시범 판매에 관심을 보였다. 후속 조치와 일정을 제안한다.",
+    "requirements": ["방문 목적", "면담 결과", "걸림돌", "후속 조치와 일정"],
+    "minWords": 90,
+    "sample": "Business Trip Report: Osaka, May 12-14\n\nThe purpose of the trip was to find a local distributor for our skincare line. I met with two companies during the visit.\n\nThe first one showed little interest because it already carries several similar brands. The second, however, is willing to run a three-month trial in ten of its stores. Its main concern is that our packaging does not include Japanese instructions.\n\nI suggest that we prepare a translated label and send samples by June 10. If the trial goes well, we could discuss a one-year contract in the fall.",
+    "expressions": [
+      { "en": "The purpose of the trip was to", "ko": "출장의 목적은 ~하는 것이었다" },
+      { "en": "showed little interest", "ko": "관심을 거의 보이지 않다" },
+      { "en": "is willing to run a three-month trial", "ko": "시범 운영을 할 의향이 있다" },
+      { "en": "Its main concern is that", "ko": "가장 큰 우려는 ~이다" },
+      { "en": "If the trial goes well", "ko": "시범 판매가 잘되면" }
+    ],
+    "watch": [
+      "discuss는 about 없이 쓴다: discuss about a contract → discuss a contract",
+      "little과 a little은 뜻이 다르다. '거의 없다'는 little이다: showed a little interest (약간 있다) → showed little interest (거의 없다)",
+      "'일본어 설명'은 복수 instructions를 쓴다: a Japanese instruction → Japanese instructions"
+    ]
+  },
+  {
+    "id": "report-05",
+    "category": "report",
+    "title": "재택근무 시범 결과",
+    "brief": "인사팀장에게 팀의 두 달간 주 2회 재택근무 시범 결과를 보고한다. 처리 건수는 비슷했고 직원 만족도는 올랐지만 신입 교육이 어려웠다. 지속 여부에 대한 의견을 낸다.",
+    "requirements": ["시범 기간과 방식", "성과 지표 변화", "문제점", "권고안"],
+    "minWords": 90,
+    "sample": "Results of the Remote Work Trial\n\nFrom September to October, our team worked from home two days a week. Overall, the number of cases we handled stayed about the same, at roughly 300 per month.\n\nIn a short survey, eight out of ten members said they were more satisfied with their work, mainly because they spent less time commuting. The biggest drawback was that our two new hires found it harder to ask questions.\n\nI recommend continuing the arrangement, but new employees should come to the office every day for their first three months.",
+    "expressions": [
+      { "en": "worked from home two days a week", "ko": "주 2일 재택근무를 하다" },
+      { "en": "stayed about the same", "ko": "거의 비슷하게 유지됐다" },
+      { "en": "eight out of ten", "ko": "10명 중 8명" },
+      { "en": "The biggest drawback was that", "ko": "가장 큰 단점은 ~였다" },
+      { "en": "spent less time commuting", "ko": "출퇴근에 시간을 덜 쓰다" }
+    ],
+    "watch": [
+      "the number of 뒤의 주어는 단수 취급한다: The number of cases were the same. → The number of cases was the same.",
+      "spend time 뒤에는 동명사를 쓴다: spend less time to commute → spend less time commuting",
+      "'재택근무'는 콩글리시 home office work가 아니다: do home office → work from home"
+    ]
+  },
+  {
+    "id": "report-06",
+    "category": "report",
+    "title": "고객 불만 분석",
+    "brief": "매장 총괄 매니저에게 지난달 고객 불만을 분석해 보고한다. 총 85건 중 절반 가까이가 계산 대기 시간이었다. 시간대를 짚고 인력 배치 개선안을 제시한다.",
+    "requirements": ["전체 건수와 주요 유형", "집중되는 시간대", "원인 분석", "개선안"],
+    "minWords": 80,
+    "sample": "Customer Complaint Analysis: November\n\nWe received 85 complaints last month, and nearly half of them were about long waits at the checkout. Most of these occurred between 6 and 8 p.m. on weekdays.\n\nDuring those hours, only two counters are usually open because several employees take their dinner break at the same time.\n\nI propose staggering the breaks so that at least four counters stay open. We could also add one self-checkout machine. I will compare the complaint numbers again in January.",
+    "expressions": [
+      { "en": "nearly half of them were about", "ko": "그중 절반 가까이가 ~에 관한 것이었다" },
+      { "en": "long waits at the checkout", "ko": "계산대의 긴 대기" },
+      { "en": "I propose staggering the breaks", "ko": "휴식 시간을 엇갈리게 할 것을 제안한다" },
+      { "en": "so that at least four counters stay open", "ko": "계산대가 최소 4곳은 열려 있도록" }
+    ],
+    "watch": [
+      "half of them의 동사는 them에 맞춰 복수다: Half of them was about waiting. → Half of them were about waiting.",
+      "'대부분의'는 almost를 명사 앞에 바로 쓰지 않는다: Almost complaints → Most complaints",
+      "'계산대'는 calculator와 무관하다: the calculation desk → the checkout counter"
+    ]
+  },
+  {
+    "id": "report-07",
+    "category": "report",
+    "title": "공급업체 비교 검토",
+    "brief": "구매팀장에게 사내 커피 원두 공급업체 두 곳을 비교해 보고한다. A사는 저렴하지만 배송이 주 1회이고, B사는 15% 비싸지만 주 3회 배송한다. 하나를 추천하고 근거를 댄다.",
+    "requirements": ["비교 대상과 가격 차이", "배송 조건 차이", "추천 업체", "추천 근거"],
+    "minWords": 80,
+    "sample": "Coffee Bean Supplier Comparison\n\nI compared two suppliers for our office coffee. Supplier A offers the lower price but delivers only once a week. Supplier B is about 15 percent more expensive, but it delivers three times a week.\n\nI recommend Supplier B. We have limited storage space, and we ran out of beans twice last quarter. More frequent deliveries would allow us to keep smaller stocks and serve fresher coffee. The extra cost would be roughly $60 per month, which seems reasonable.",
+    "expressions": [
+      { "en": "about 15 percent more expensive", "ko": "약 15% 더 비싸다" },
+      { "en": "we ran out of beans", "ko": "원두가 다 떨어졌다" },
+      { "en": "would allow us to keep smaller stocks", "ko": "재고를 적게 유지할 수 있게 해 준다" },
+      { "en": "which seems reasonable", "ko": "이는 타당해 보인다" }
+    ],
+    "watch": [
+      "price에는 cheap, expensive 대신 low, high를 쓴다: The price is cheaper. → The price is lower.",
+      "allow는 목적어 뒤에 to부정사를 쓴다: allow us keeping → allow us to keep",
+      "'주 3회'는 three times a week다: three times in one week → three times a week"
+    ]
+  },
+  {
+    "id": "report-08",
+    "category": "report",
+    "title": "사내 교육 결과 보고",
+    "brief": "인재개발팀장에게 지난주 엑셀 실무 교육 결과를 보고한다. 24명 신청에 19명이 참석했고 평균 만족도는 5점 만점에 4.3점이었다. 개선점과 다음 일정을 제안한다.",
+    "requirements": ["교육 개요", "참석 인원", "평가 결과", "개선점과 다음 계획"],
+    "minWords": 70,
+    "sample": "Training Report: Excel for Daily Work\n\nWe held a one-day Excel course last Friday. Of the 24 employees who signed up, 19 attended. The average satisfaction score was 4.3 out of 5.\n\nParticipants especially liked the hands-on exercises using our own sales data. Several of them, however, felt that the pace was too fast in the afternoon.\n\nFor the next session in July, I suggest splitting the course into two half-day classes to give learners more time to practice.",
+    "expressions": [
+      { "en": "Of the 24 employees who signed up", "ko": "신청한 24명 중" },
+      { "en": "4.3 out of 5", "ko": "5점 만점에 4.3점" },
+      { "en": "hands-on exercises", "ko": "직접 해 보는 실습" },
+      { "en": "the pace was too fast", "ko": "진도가 너무 빨랐다" },
+      { "en": "splitting the course into", "ko": "과정을 ~로 나누다" }
+    ],
+    "watch": [
+      "'교육을 진행했다'는 progress가 아니다: We progressed the education. → We held a training session.",
+      "'5점 만점'은 out of를 쓴다: 4.3 points in 5 points full → 4.3 out of 5",
+      "직장 '교육'은 education보다 training을 쓴다: an Excel education → Excel training"
+    ]
+  },
+  {
+    "id": "report-09",
+    "category": "report",
+    "title": "예산 초과 보고",
+    "brief": "재무 담당 임원에게 전시회 참가 예산이 8% 초과될 것 같다고 미리 보고한다. 부스 설치비 인상이 원인이다. 절감 방안과 승인 요청 사항을 담는다.",
+    "requirements": ["예상 초과 규모", "원인", "절감 방안", "승인 요청"],
+    "minWords": 90,
+    "sample": "Budget Alert: Spring Trade Show\n\nI would like to inform you that we are likely to exceed the trade show budget by about 8 percent, or roughly $2,400.\n\nThe main reason is that the organizer raised booth construction fees last week, after our plan had already been approved by your office.\n\nTo reduce the gap, we will reuse last year's display panels and print fewer brochures, which should save around $900. Even so, we will still be over budget. I would therefore appreciate your approval for an additional $1,500 by March 15.",
+    "expressions": [
+      { "en": "we are likely to exceed", "ko": "예산을 ~만큼 넘길 것 같다" },
+      { "en": "The main reason is that", "ko": "주된 이유는 ~이다" },
+      { "en": "To reduce the gap", "ko": "차액을 줄이기 위해" },
+      { "en": "Even so, we will still be over budget", "ko": "그래도 여전히 예산 초과다" },
+      { "en": "appreciate your approval for", "ko": "~에 대한 승인을 부탁한다" }
+    ],
+    "watch": [
+      "exceed는 전치사 없이 쓴다: exceed over the budget → exceed the budget",
+      "The reason 뒤에는 because보다 that을 쓴다: The reason is because fees rose. → The reason is that fees rose.",
+      "fewer와 less를 구분한다: less brochures → fewer brochures"
+    ]
+  },
+  {
+    "id": "report-10",
+    "category": "report",
+    "title": "프로젝트 위험 요소 보고",
+    "brief": "프로젝트 책임자에게 신규 창고 시스템 도입의 위험 요소를 보고한다. 직원 교육이 부족하고 기존 재고 데이터에 오류가 있다. 오픈일을 2주 미루는 방안을 제안한다.",
+    "requirements": ["현재 일정", "위험 요소 두 가지", "예상되는 영향", "제안"],
+    "minWords": 90,
+    "sample": "Risk Report: Warehouse System Launch\n\nThe new warehouse system is currently scheduled to go live on July 1. However, I see two serious risks today.\n\nFirst, only a third of the staff have completed the training. Second, we found that many item codes in the old database are duplicated. If these issues are not resolved, orders could be shipped incorrectly during our busiest month.\n\nI propose postponing the launch by two weeks. This would give us enough time to clean up the data and train all of the remaining employees.",
+    "expressions": [
+      { "en": "is currently scheduled to go live on", "ko": "~에 가동 예정이다" },
+      { "en": "only a third of the staff", "ko": "직원의 3분의 1만" },
+      { "en": "If these issues are not resolved", "ko": "이 문제가 해결되지 않으면" },
+      { "en": "postponing the launch by two weeks", "ko": "가동을 2주 미루다" },
+      { "en": "clean up the data", "ko": "데이터를 정리하다" }
+    ],
+    "watch": [
+      "postpone 뒤에는 동명사나 명사가 온다. 기간은 by로 쓴다: postpone two weeks later → postpone by two weeks",
+      "staff에는 복수형 -s를 붙이지 않는다: many staffs → many staff members",
+      "if 절에서는 미래를 현재형으로 쓴다: If we will not fix it → If we do not fix it"
+    ]
+  }
+]

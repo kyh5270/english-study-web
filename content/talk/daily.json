@@ -1,0 +1,122 @@
+[
+{"id":"daily-01","category":"daily","title":"잘못 나온 커피 바꾸기","situation":"바쁜 아침 카페에서 주문과 다른 음료를 받았다. 출근 시간이 얼마 남지 않았다.","goal":"상대를 탓하지 않고 실수를 알리고 빠른 해결을 요청한다.","turns":[
+{"who":"partner","en":"Here's your caramel latte. Have a good one!","ko":"주문하신 캐러멜 라테 나왔습니다. 좋은 하루 보내세요!"},
+{"who":"me","cue":"내가 주문한 것과 다른 것 같다고 조심스럽게 말하고, 원래 주문이 설탕 없는 아이스 아메리카노였다고 알린다.","sample":"Sorry, I think there might've been a mix-up. I ordered an iced Americano with no sugar.","simpler":"Sorry, this isn't mine. I ordered an iced Americano."},
+{"who":"partner","en":"Oh no, you're right. Someone must've grabbed yours. I can remake it, but it'll be about five minutes.","ko":"아이고, 맞네요. 다른 분이 손님 걸 가져가셨나 봐요. 다시 만들어 드릴 수 있는데 5분쯤 걸려요."},
+{"who":"me","cue":"시간이 빠듯하다고 설명하고 조금 더 빨리 받을 방법이 있는지 묻는다.","sample":"I'm kind of cutting it close. Is there any way you could bump it up the line?","simpler":"I don't have much time. Can you make it faster?"},
+{"who":"partner","en":"Sure, I'll make it next. Would you like a cookie while you wait? It's on us.","ko":"그럼요, 바로 다음으로 만들게요. 기다리시는 동안 쿠키 드릴까요? 서비스예요."},
+{"who":"me","cue":"고맙지만 쿠키는 괜찮고 커피만 빨리 주면 충분하다고 사양한다.","sample":"That's really nice of you, but I'm good. Just the coffee would be great.","simpler":"No, thank you. Just the coffee, please."},
+{"who":"partner","en":"No problem. Here you go, iced Americano, no sugar. Sorry again about that.","ko":"알겠습니다. 여기 설탕 없는 아이스 아메리카노요. 다시 한번 죄송해요."},
+{"who":"me","cue":"괜찮다고 안심시키고 빨리 처리해 줘서 고맙다고 인사한다.","sample":"No worries at all. Thanks for turning it around so fast.","simpler":"It's okay. Thank you for being so quick."}
+],"expressions":[{"en":"I think there might've been a mix-up.","ko":"뭔가 착오가 있었던 것 같아요."},{"en":"I'm kind of cutting it close.","ko":"시간이 좀 빠듯해요."},{"en":"Is there any way you could ...?","ko":"혹시 ~해 주실 방법이 있을까요?"},{"en":"That's really nice of you, but I'm good.","ko":"정말 친절하시지만 괜찮아요."},{"en":"No worries at all.","ko":"전혀 신경 쓰지 마세요."}]},
+{"id":"daily-02","category":"daily","title":"위층 소음 이야기하기","situation":"며칠째 밤늦게 위층에서 쿵쿵거리는 소리가 난다. 복도에서 위층 이웃을 마주쳤다.","goal":"관계를 해치지 않으면서 불편을 말하고 구체적인 타협안을 낸다.","turns":[
+{"who":"partner","en":"Hey, neighbor! I don't think we've properly met. I'm Dana, from 502.","ko":"안녕하세요, 이웃분! 제대로 인사한 적이 없는 것 같네요. 502호 데이나예요."},
+{"who":"me","cue":"인사를 받고, 괜찮다면 밤에 들리는 소리에 관해 잠깐 이야기해도 되는지 묻는다.","sample":"Nice to meet you, I'm right below you in 402. Do you have a quick minute? I wanted to mention some noise at night.","simpler":"Nice to meet you. Can I talk to you about the noise at night?"},
+{"who":"partner","en":"Oh, really? What kind of noise?","ko":"아, 그래요? 어떤 소리요?"},
+{"who":"me","cue":"자정 무렵에 뛰거나 뭔가 떨어지는 소리가 나서 잠을 설쳤다고 말하되, 일부러 그런 건 아닐 거라고 덧붙인다.","sample":"Around midnight there's a lot of thumping, like someone running. I'm sure you don't mean to, but it's been waking me up.","simpler":"I hear running at midnight. It wakes me up."},
+{"who":"partner","en":"I'm so sorry. That's probably my dog. He gets hyper when I come home from my late shift.","ko":"정말 죄송해요. 아마 저희 강아지일 거예요. 제가 야근하고 돌아오면 흥분하거든요."},
+{"who":"me","cue":"이해한다고 공감한 뒤, 러그를 깔거나 밤에는 조용한 놀이를 하는 방법을 제안한다.","sample":"That makes total sense. Would it help to put down a rug, or maybe keep playtime low-key after eleven?","simpler":"I understand. Can you put a rug on the floor?"},
+{"who":"partner","en":"A rug's a great idea. I'll get one this weekend. Text me if it's still bad, okay?","ko":"러그 좋은 생각이네요. 이번 주말에 살게요. 계속 심하면 문자 주세요."},
+{"who":"me","cue":"흔쾌히 받아 주어 고맙다고 말하고, 강아지를 한번 보고 싶다고 분위기를 부드럽게 한다.","sample":"I really appreciate you being so cool about it. And I'd love to meet the little troublemaker sometime.","simpler":"Thank you for understanding. I want to meet your dog."}
+],"expressions":[{"en":"Do you have a quick minute?","ko":"잠깐 시간 괜찮으세요?"},{"en":"I'm sure you don't mean to, but ...","ko":"일부러 그러시는 건 아니겠지만 ~"},{"en":"That makes total sense.","ko":"충분히 이해돼요."},{"en":"Would it help to ...?","ko":"~하면 도움이 될까요?"},{"en":"I really appreciate you being so cool about it.","ko":"흔쾌히 받아 주셔서 정말 고마워요."}]},
+{"id":"daily-03","category":"daily","title":"안 맞는 신발 환불받기","situation":"온라인으로 산 운동화를 매장에서 반품하려 한다. 영수증은 메일에만 있고 상자는 버렸다.","goal":"조건이 완벽하지 않을 때 가능한 대안을 끈기 있게 확인한다.","turns":[
+{"who":"partner","en":"Hi there, what can I do for you?","ko":"안녕하세요, 무엇을 도와드릴까요?"},
+{"who":"me","cue":"온라인에서 산 운동화가 생각보다 작아서 환불하고 싶다고 말한다.","sample":"I ordered these sneakers online, but they run really small. I'd like to return them for a refund.","simpler":"I want to return these shoes. They're too small."},
+{"who":"partner","en":"Sure. Do you have the receipt and the original box?","ko":"네. 영수증과 원래 상자 있으세요?"},
+{"who":"me","cue":"영수증은 메일로 보여 줄 수 있지만 상자는 버렸다고 솔직하게 말하고 그래도 가능한지 묻는다.","sample":"I can pull up the receipt on my phone, but I'm afraid I tossed the box. Is that a deal-breaker?","simpler":"I have the receipt on my phone, but no box. Is that okay?"},
+{"who":"partner","en":"Without the box, I can't give you cash back. I can offer store credit or an exchange, though.","ko":"상자가 없으면 현금 환불은 안 돼요. 대신 매장 적립금이나 교환은 가능해요."},
+{"who":"me","cue":"그렇다면 한 치수 큰 것으로 교환하겠다고 하고, 재고가 있는지 묻는다.","sample":"In that case, I'll just swap them for a half size up. Do you have any in stock?","simpler":"Then I'll exchange them. Do you have a bigger size?"},
+{"who":"partner","en":"We're out of that color in your size. We have it in navy, or we can ship the gray one to your place.","ko":"그 색상은 맞는 치수가 다 나갔어요. 남색은 있고, 회색은 댁으로 배송해 드릴 수 있어요."},
+{"who":"me","cue":"회색 배송을 택하되 배송비가 드는지, 언제쯤 도착하는지 확인한다.","sample":"I'd rather stick with the gray. Would I have to pay for shipping, and when should I expect it?","simpler":"I want the gray one. Is shipping free? When will it come?"}
+],"expressions":[{"en":"run really small","ko":"(치수가) 아주 작게 나오다"},{"en":"Is that a deal-breaker?","ko":"그러면 아예 안 되나요?"},{"en":"In that case, I'll just ...","ko":"그렇다면 그냥 ~할게요."},{"en":"I'd rather stick with ...","ko":"저는 그냥 ~로 할게요."},{"en":"When should I expect it?","ko":"언제쯤 받을 수 있을까요?"}]},
+{"id":"daily-04","category":"daily","title":"약속 시간에 늦은 친구","situation":"식당 앞에서 40분째 친구를 기다렸다. 친구가 이제야 도착했고 예약은 곧 취소될 상황이다.","goal":"서운한 마음을 솔직히 전하면서도 감정싸움으로 번지지 않게 마무리한다.","turns":[
+{"who":"partner","en":"I'm so, so sorry! The meeting ran over and my phone died.","ko":"진짜 진짜 미안해! 회의가 길어졌고 휴대폰도 꺼졌어."},
+{"who":"me","cue":"와 준 건 다행이지만 연락이 없어서 걱정도 되고 좀 속상했다고 말한다.","sample":"I'm glad you're okay, but I'm not gonna lie, I was getting worried. And a little annoyed.","simpler":"I was worried, and I was a bit upset."},
+{"who":"partner","en":"That's fair. I should've borrowed someone's phone. Did we lose the table?","ko":"그럴 만해. 누구 폰이라도 빌렸어야 했는데. 우리 자리 날아갔어?"},
+{"who":"me","cue":"식당에서 10분만 더 기다려 주겠다고 했으니 일단 들어가자고 한다.","sample":"Not yet. They said they'd hold it for another ten minutes, so let's head in.","simpler":"No, they will wait ten minutes. Let's go in."},
+{"who":"partner","en":"Dinner's on me tonight. It's the least I can do.","ko":"오늘 저녁은 내가 살게. 이 정도는 해야지."},
+{"who":"me","cue":"그럴 필요까지는 없지만 굳이 그러겠다면 말리지 않겠다고 농담한다.","sample":"You don't have to do that. But hey, I'm not gonna fight you on it.","simpler":"You don't have to. But okay, thank you!"},
+{"who":"partner","en":"Deal. And next time I'll text you the second I know I'm running late.","ko":"좋아. 그리고 다음엔 늦겠다 싶으면 바로 문자할게."},
+{"who":"me","cue":"그거면 충분하다고 하고, 이제 잊고 맛있게 먹자고 한다.","sample":"That's all I ask. Anyway, water under the bridge. I'm starving.","simpler":"That's enough for me. Let's forget it and eat."}
+],"expressions":[{"en":"I'm not gonna lie, ...","ko":"솔직히 말하면 ~"},{"en":"hold it for ...","ko":"~ 동안 (자리를) 잡아 두다"},{"en":"It's the least I can do.","ko":"이 정도는 해야지."},{"en":"That's all I ask.","ko":"내가 바라는 건 그거뿐이야."},{"en":"Water under the bridge.","ko":"다 지난 일이야."}]},
+{"id":"daily-05","category":"daily","title":"병원 진료 예약 앞당기기","situation":"허리 통증이 심해졌는데 잡아 둔 진료는 3주 뒤다. 병원에 전화를 걸었다.","goal":"증상의 심각성을 분명히 설명하고 더 빠른 진료를 협의한다.","turns":[
+{"who":"partner","en":"Good morning, Maple Street Clinic. How may I help you?","ko":"안녕하세요, 메이플 스트리트 의원입니다. 무엇을 도와드릴까요?"},
+{"who":"me","cue":"3주 뒤에 예약이 있는데 더 빨리 진료받을 수 있는지 묻는다.","sample":"Hi, I have an appointment on the twenty-first, but I was wondering if there's anything sooner.","simpler":"I have an appointment, but can I come earlier?"},
+{"who":"partner","en":"We're pretty booked up. Has something changed with your symptoms?","ko":"예약이 거의 찼는데요. 증상에 변화가 있었나요?"},
+{"who":"me","cue":"이틀 전부터 허리 통증이 심해져서 오래 앉아 있기 어렵고 잠도 못 잔다고 설명한다.","sample":"Yes, my lower back's gotten a lot worse in the last two days. I can barely sit, and it's keeping me up at night.","simpler":"My back hurts much more now. I can't sit or sleep well."},
+{"who":"partner","en":"I see. Any numbness in your legs, or trouble walking?","ko":"그렇군요. 다리가 저리거나 걷기 힘드신가요?"},
+{"who":"me","cue":"다리 저림은 없고 걸을 수는 있지만 몸을 숙일 때 특히 아프다고 답한다.","sample":"No numbness, and I can walk fine. It really flares up when I bend over, though.","simpler":"No. I can walk, but it hurts when I bend."},
+{"who":"partner","en":"We had a cancellation tomorrow at 8:15 with a different doctor. Would that work?","ko":"내일 8시 15분에 취소된 자리가 있는데 다른 선생님이에요. 괜찮으세요?"},
+{"who":"me","cue":"좋다고 바로 잡겠다고 하고, 미리 준비해 갈 것이 있는지 묻는다.","sample":"I'll take it. Is there anything I should bring or do beforehand?","simpler":"Yes, please. Do I need to bring anything?"}
+],"expressions":[{"en":"I was wondering if there's anything sooner.","ko":"더 빠른 시간이 있을까 해서요."},{"en":"gotten a lot worse","ko":"훨씬 심해진"},{"en":"It's keeping me up at night.","ko":"그것 때문에 밤에 잠을 못 자요."},{"en":"It really flares up when I ...","ko":"~할 때 확 심해져요."},{"en":"I'll take it.","ko":"그걸로 할게요."}]},
+{"id":"daily-06","category":"daily","title":"주말에 뭐 했는지 수다","situation":"헬스장에서 자주 마주치는 지인과 스트레칭을 하며 주말 이야기를 나눈다.","goal":"짧게 답하고 끝내지 않고 내용을 덧붙이며 되물어 대화를 이어 간다.","turns":[
+{"who":"partner","en":"Hey! Haven't seen you in a while. How was your weekend?","ko":"어, 오랜만이에요! 주말 어땠어요?"},
+{"who":"me","cue":"좋았다고 하고, 친구들과 처음으로 캠핑을 갔는데 생각보다 훨씬 재미있었다고 말한다.","sample":"Pretty great, actually. I went camping with some friends for the first time, and it was way more fun than I expected.","simpler":"It was good. I went camping for the first time."},
+{"who":"partner","en":"No way! I didn't picture you as the outdoorsy type.","ko":"설마요! 야외 활동 좋아하는 분인 줄은 몰랐네요."},
+{"who":"me","cue":"원래는 아니라고 인정하고, 비가 와서 텐트가 샜던 일을 웃으며 이야기한다.","sample":"Oh, I'm totally not. It poured the first night and our tent leaked, but somehow that was the best part.","simpler":"I'm not. It rained and the tent got wet, but it was funny."},
+{"who":"partner","en":"Ha! That's how you get the good stories. Would you go again?","ko":"하하! 그래야 이야깃거리가 생기죠. 또 갈 거예요?"},
+{"who":"me","cue":"가겠지만 다음에는 장비를 제대로 챙기겠다고 말한다.","sample":"In a heartbeat. I'd just invest in a decent tent next time.","simpler":"Yes, but I will buy a better tent."},
+{"who":"partner","en":"Smart. Mine was pretty boring. I just cleaned out my garage.","ko":"현명하네요. 저는 좀 심심했어요. 차고 정리만 했거든요."},
+{"who":"me","cue":"정리하면 개운하지 않냐고 공감하고, 뭔가 재미있는 물건이 나오지 않았는지 묻는다.","sample":"Hey, that's satisfying in its own way. Did you dig up anything interesting?","simpler":"That sounds nice too. Did you find anything fun?"}
+],"expressions":[{"en":"It was way more fun than I expected.","ko":"생각보다 훨씬 재미있었어요."},{"en":"I'm totally not.","ko":"전혀 아니에요."},{"en":"Somehow that was the best part.","ko":"이상하게 그게 제일 좋았어요."},{"en":"In a heartbeat.","ko":"당장이라도 또 가죠."},{"en":"Did you dig up anything interesting?","ko":"뭐 재미있는 거 나왔어요?"}]},
+{"id":"daily-07","category":"daily","title":"잘못 배달된 택배와 오해","situation":"이웃이 당신이 자기 택배를 가져갔다고 의심한다. 사실 당신은 관리실에 맡겼다.","goal":"방어적으로 굴지 않고 사실관계를 차분히 설명해 오해를 푼다.","turns":[
+{"who":"partner","en":"Excuse me, the camera shows you picking up a box from my door on Tuesday.","ko":"저기요, 화요일에 저희 집 앞에서 상자 가져가시는 게 카메라에 찍혔던데요."},
+{"who":"me","cue":"상황을 설명하겠다고 하고, 상자를 옮긴 건 맞지만 가져간 게 아니라 비를 맞아서 관리실에 맡겼다고 말한다.","sample":"Oh, I can explain. I did move it, but I didn't keep it. It was getting rained on, so I dropped it off at the front office.","simpler":"I moved it because of the rain. I gave it to the office."},
+{"who":"partner","en":"The front office? Nobody told me anything.","ko":"관리실이요? 아무도 말 안 해 줬는데요."},
+{"who":"me","cue":"쪽지를 남겼어야 했다고 인정하고 그 점은 미안하다고 한다.","sample":"That's on me. I should've left a note on your door. Sorry about the scare.","simpler":"Sorry. I should have left you a note."},
+{"who":"partner","en":"Well, it was a birthday present for my son, so I was kind of freaking out.","ko":"아들 생일 선물이었거든요. 그래서 좀 정신이 없었어요."},
+{"who":"me","cue":"그럴 만하다고 공감하고, 지금 함께 관리실에 가서 확인하자고 제안한다.","sample":"I'd have been freaking out too. Why don't we walk over right now and make sure it's there?","simpler":"I understand. Let's go to the office and check now."},
+{"who":"partner","en":"Okay. Sorry for jumping to conclusions.","ko":"좋아요. 섣불리 단정해서 미안해요."},
+{"who":"me","cue":"신경 쓰지 말라고 하고, 영상만 보면 충분히 그렇게 생각할 만하다고 말한다.","sample":"Don't sweat it. It probably looked pretty sketchy on camera.","simpler":"It's okay. It looked strange on the video."}
+],"expressions":[{"en":"I can explain.","ko":"설명드릴게요."},{"en":"That's on me.","ko":"그건 제 잘못이에요."},{"en":"I'd have been freaking out too.","ko":"저라도 엄청 당황했을 거예요."},{"en":"Why don't we ...?","ko":"우리 ~하는 게 어때요?"},{"en":"Don't sweat it.","ko":"신경 쓰지 마세요."}]},
+{"id":"daily-08","category":"daily","title":"갑작스러운 부탁 거절하기","situation":"친구가 이번 주 토요일 이사를 도와 달라고 한다. 당신은 가족 행사가 있다.","goal":"부탁을 분명하게 거절하면서 다른 방식의 도움을 제안한다.","turns":[
+{"who":"partner","en":"Hey, huge favor. Any chance you could help me move on Saturday?","ko":"야, 큰 부탁 하나만. 혹시 토요일에 이사 도와줄 수 있어?"},
+{"who":"me","cue":"돕고 싶지만 토요일은 어머니 생신 모임이라 안 된다고 분명히 말한다.","sample":"Ah, I wish I could, but Saturday's my mom's birthday thing. There's no getting out of that one.","simpler":"Sorry, I can't. It's my mom's birthday."},
+{"who":"partner","en":"Not even for a couple of hours in the morning? I'm really stuck.","ko":"아침에 두어 시간도 안 돼? 나 진짜 곤란해서 그래."},
+{"who":"me","cue":"아침 일찍 출발해야 해서 그것도 어렵다고 하되, 금요일 저녁에 짐 싸는 건 도울 수 있다고 제안한다.","sample":"I'm heading out first thing, so that's not gonna work. I could come over Friday night and help you pack, though.","simpler":"I leave early. But I can help you pack on Friday."},
+{"who":"partner","en":"That would actually help a ton. I haven't even started.","ko":"그거 진짜 큰 도움 돼. 아직 시작도 못 했거든."},
+{"who":"me","cue":"퇴근하고 저녁거리를 사서 가겠다고 한다.","sample":"Say no more. I'll swing by after work and grab some takeout on the way.","simpler":"Okay. I'll come after work with dinner."},
+{"who":"partner","en":"You're the best. Do you know anyone with a van, by any chance?","ko":"역시 너밖에 없다. 혹시 승합차 있는 사람 알아?"},
+{"who":"me","cue":"동료 중 한 명이 있는데 물어봐 주겠지만 장담은 못 한다고 말한다.","sample":"A guy at work might. I can ask him, but no promises.","simpler":"Maybe my coworker. I'll ask, but I'm not sure."}
+],"expressions":[{"en":"I wish I could, but ...","ko":"그러고 싶은데 ~"},{"en":"That's not gonna work.","ko":"그건 안 되겠어."},{"en":"Say no more.","ko":"더 말 안 해도 돼."},{"en":"I'll swing by after work.","ko":"퇴근하고 들를게."},{"en":"No promises.","ko":"장담은 못 해."}]},
+{"id":"daily-09","category":"daily","title":"헬스장 회원권 해지","situation":"이직으로 이사를 가게 되어 헬스장을 해지하려는데 직원이 위약금을 말한다.","goal":"규정을 확인하고 면제 근거를 들어 정중하게 물러서지 않는다.","turns":[
+{"who":"partner","en":"So you want to cancel. Just so you know, there's a ninety-dollar early termination fee.","ko":"해지하신다고요. 참고로 중도 해지 수수료가 90달러예요."},
+{"who":"me","cue":"직장 때문에 먼 곳으로 이사하게 되었는데 이 경우 면제 규정이 있는지 묻는다.","sample":"I'm relocating for work, about three hours away. Isn't there a waiver for that?","simpler":"I'm moving for work. Can you remove the fee?"},
+{"who":"partner","en":"There is, but only if you move more than twenty-five miles from any of our locations, with proof.","ko":"있긴 한데, 저희 어느 지점에서든 25마일 넘게 이사하시고 증빙이 있어야 해요."},
+{"who":"me","cue":"새 집 계약서가 있다고 하고, 그걸 증빙으로 인정하는지 확인한다.","sample":"I've got a signed lease for the new place. Would that count as proof?","simpler":"I have a contract for my new home. Is that okay?"},
+{"who":"partner","en":"That works. I'd need a copy, and the cancellation takes effect thirty days after we receive it.","ko":"됩니다. 사본이 필요하고, 해지는 서류 접수 후 30일 뒤에 적용돼요."},
+{"who":"me","cue":"30일이면 요금이 한 번 더 빠지는 것인지 확인한다.","sample":"Just to make sure I'm following, does that mean I'll be charged one more time?","simpler":"So will I pay one more month?"},
+{"who":"partner","en":"Yes, one last payment on the first of the month.","ko":"네, 다음 달 1일에 마지막으로 한 번 결제돼요."},
+{"who":"me","cue":"알겠다고 하고 해지 확인 내용을 메일로 보내 달라고 요청한다.","sample":"Fair enough. Could you email me a confirmation so I have it in writing?","simpler":"Okay. Please email me a confirmation."}
+],"expressions":[{"en":"Isn't there a waiver for that?","ko":"그런 경우는 면제되지 않나요?"},{"en":"Would that count as proof?","ko":"그것도 증빙으로 인정되나요?"},{"en":"Just to make sure I'm following, ...","ko":"제가 제대로 이해했는지 확인하자면 ~"},{"en":"Fair enough.","ko":"그럴 수 있죠. 알겠어요."},{"en":"so I have it in writing","ko":"기록으로 남게"}]},
+{"id":"daily-10","category":"daily","title":"모임 장소 의견 조율","situation":"동호회 송년 모임 장소를 두고 친구는 시끌벅적한 술집을, 당신은 조용한 식당을 원한다.","goal":"상대 의견을 인정하면서 다른 의견을 말하고 절충점을 찾는다.","turns":[
+{"who":"partner","en":"I'm thinking we book that rooftop bar. It's got live music and everything.","ko":"그 루프톱 바 예약하면 어떨까 해. 라이브 음악도 있고 다 갖췄어."},
+{"who":"me","cue":"분위기는 좋겠지만 음악 때문에 대화가 어려울까 걱정된다고 말한다.","sample":"I can see the appeal, but I'm worried we won't be able to hear each other over the band.","simpler":"It sounds fun, but it may be too loud to talk."},
+{"who":"partner","en":"Come on, it's a party. Nobody wants to sit around a quiet table all night.","ko":"에이, 파티잖아. 밤새 조용한 테이블에 앉아 있고 싶은 사람은 없어."},
+{"who":"me","cue":"그 말도 일리가 있지만 올해 새로 들어온 사람들이 많아서 서로 알아갈 시간이 필요하다고 주장한다.","sample":"I hear you, but we've got a bunch of new people this year. It'd be nice if they could actually get to know everyone.","simpler":"I understand, but new members need time to talk."},
+{"who":"partner","en":"Hmm, I hadn't thought about that. So what do you suggest?","ko":"음, 그건 생각 못 했네. 그럼 어떻게 하자는 거야?"},
+{"who":"me","cue":"저녁은 조용한 식당에서 먹고, 원하는 사람만 2차로 바에 가는 방안을 제안한다.","sample":"How about we do dinner somewhere chill, and whoever's up for it can hit the rooftop after?","simpler":"Let's eat at a quiet place first, then go to the bar."},
+{"who":"partner","en":"Best of both worlds. You want to handle the dinner reservation?","ko":"둘 다 챙기는 거네. 저녁 예약은 네가 맡을래?"},
+{"who":"me","cue":"맡겠다고 하고, 그 전에 참석 인원을 확정해 달라고 부탁한다.","sample":"Sure, I'm on it. Can you nail down a headcount by Friday?","simpler":"Okay. Please tell me the number of people by Friday."}
+],"expressions":[{"en":"I can see the appeal, but ...","ko":"왜 끌리는지는 알겠는데 ~"},{"en":"I hear you, but ...","ko":"무슨 말인지 알아, 그런데 ~"},{"en":"Whoever's up for it can ...","ko":"원하는 사람은 ~하면 돼."},{"en":"I'm on it.","ko":"내가 맡을게."},{"en":"nail down a headcount","ko":"참석 인원을 확정하다"}]},
+{"id":"daily-11","category":"daily","title":"미용실에서 원하는 스타일 설명","situation":"처음 가는 미용실이다. 지난번 다른 곳에서 너무 짧게 잘라 곤란했던 적이 있다.","goal":"원하는 정도와 원하지 않는 것을 구체적으로 설명한다.","turns":[
+{"who":"partner","en":"So what are we doing today?","ko":"오늘은 어떻게 해 드릴까요?"},
+{"who":"me","cue":"전체 느낌은 유지하면서 다듬기만 해 달라고 하고, 옆머리는 조금 더 짧게 해 달라고 한다.","sample":"Just a trim, keeping the same overall shape. You can take a bit more off the sides, though.","simpler":"Please cut a little. A bit shorter on the sides."},
+{"who":"partner","en":"Sure. Do you want me to use clippers, or just scissors?","ko":"네. 바리깡을 쓸까요, 가위만 쓸까요?"},
+{"who":"me","cue":"지난번에 너무 짧아져서 고생했으니 이번에는 가위로 해 달라고 부탁한다.","sample":"Scissors, please. Last time it got way too short, and I had to wear a hat for weeks.","simpler":"Scissors, please. Last time it was too short."},
+{"who":"partner","en":"Got it. How about the top? It's getting pretty heavy.","ko":"알겠어요. 윗머리는요? 꽤 무거워졌네요."},
+{"who":"me","cue":"숱은 좀 쳐 주되 길이는 거의 그대로 두고 싶다고 말한다.","sample":"Could you thin it out without losing much length?","simpler":"Please make it lighter, but not shorter."},
+{"who":"partner","en":"Absolutely. Take a look. How's that?","ko":"그럼요. 한번 보세요. 어때요?"},
+{"who":"me","cue":"마음에 들지만 앞머리가 눈을 살짝 가리니 조금만 더 손봐 달라고 한다.","sample":"That looks great. Could you just tidy up the front a little? It's still getting in my eyes.","simpler":"It's good. Please cut the front a little more."}
+],"expressions":[{"en":"Just a trim.","ko":"다듬기만 해 주세요."},{"en":"take a bit more off the sides","ko":"옆을 좀 더 치다"},{"en":"Could you thin it out?","ko":"숱 좀 쳐 주시겠어요?"},{"en":"tidy up the front","ko":"앞머리를 정리하다"},{"en":"getting in my eyes","ko":"(머리카락이) 눈을 찌르는"}]},
+{"id":"daily-12","category":"daily","title":"이중 결제 문의하기","situation":"구독 서비스 요금이 이번 달에 두 번 빠져나갔다. 고객센터에 전화했는데 상담원은 처음에 정상이라고 말한다.","goal":"근거를 들어 다시 확인을 요청하고 처리 일정을 받아 낸다.","turns":[
+{"who":"partner","en":"I'm looking at your account, and everything seems to be in order.","ko":"계정을 확인해 보니 모두 정상으로 보입니다."},
+{"who":"me","cue":"내 카드 명세서에는 같은 금액이 3일에 두 번 찍혀 있다고 말하며 다시 확인해 달라고 한다.","sample":"Could you take another look? My card statement shows two identical charges on the third.","simpler":"Please check again. I paid two times on the third."},
+{"who":"partner","en":"One moment. Ah, I see a second account under a slightly different email address.","ko":"잠시만요. 아, 이메일 주소가 살짝 다른 계정이 하나 더 있네요."},
+{"who":"me","cue":"두 번째 계정은 만든 기억이 없지만 예전에 가입하다 오류가 났던 적은 있다고 설명한다.","sample":"I don't remember setting up a second one. I did run into an error when I first signed up, though.","simpler":"I didn't make it. But I had an error when I signed up."},
+{"who":"partner","en":"That would explain it. I can close the duplicate and refund the extra charge.","ko":"그래서 그랬겠네요. 중복 계정을 해지하고 추가 결제분을 환불해 드릴 수 있어요."},
+{"who":"me","cue":"그렇게 해 달라고 하되, 내가 쓰던 계정의 기록은 그대로 남는지 확인한다.","sample":"Yes, please. Just to be clear, my main account and its history won't be affected, right?","simpler":"Yes. Will my main account stay the same?"},
+{"who":"partner","en":"Correct. The refund should show up in five to seven business days.","ko":"맞습니다. 환불은 영업일 기준 5~7일 안에 반영됩니다."},
+{"who":"me","cue":"알겠다고 하고, 안 들어올 경우를 대비해 문의 번호를 달라고 한다.","sample":"Great. Can I get a reference number in case it doesn't come through?","simpler":"Okay. Can I have a case number, please?"}
+],"expressions":[{"en":"Could you take another look?","ko":"다시 한번 확인해 주시겠어요?"},{"en":"I did run into an error.","ko":"오류가 났던 적은 있어요."},{"en":"Just to be clear, ..., right?","ko":"확실히 하자면, ~ 맞죠?"},{"en":"The refund should show up in ...","ko":"환불은 ~ 안에 반영될 거예요."},{"en":"in case it doesn't come through","ko":"혹시 안 들어올 경우에 대비해"}]}
+]

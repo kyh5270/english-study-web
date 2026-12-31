@@ -1,0 +1,207 @@
+[
+  {
+    "id": "opinion-01",
+    "category": "opinion",
+    "title": "재택근무와 사무실 근무",
+    "brief": "사내 영어 게시판에서 근무 방식 토론이 열렸다. 동료들이 읽는 글에 재택근무와 사무실 근무 중 어느 쪽이 더 나은지 의견을 밝힌다. 경험이나 구체적인 예를 들어 설득한다.",
+    "requirements": ["분명한 입장", "이유 두 가지", "구체적인 예", "결론"],
+    "minWords": 100,
+    "sample": "In my opinion, a mix of both is good, but if I had to choose one, I would choose working in the office.\n\nFirst, it is much easier to solve problems face to face. Last month, a coworker and I fixed a billing error in ten minutes at her desk. By message, it would probably have taken the whole morning.\n\nSecond, an office helps me separate work from rest. When I worked at home, I often answered emails late at night because my laptop was always nearby.\n\nAdmittedly, commuting is tiring and expensive. Even so, I believe the benefits of being in the same room outweigh that cost, especially for new employees who still have a lot to learn.",
+    "expressions": [
+      { "en": "if I had to choose one", "ko": "하나를 골라야 한다면" },
+      { "en": "separate work from rest", "ko": "일과 휴식을 분리하다" },
+      { "en": "Admittedly", "ko": "물론 인정하건대" },
+      { "en": "outweigh that cost", "ko": "장점이 그 비용보다 크다" }
+    ],
+    "watch": [
+      "'얼굴을 보고'는 face to face다: by face and face → face to face",
+      "과거 사실과 반대되는 추측은 would have p.p.를 쓴다: It would take the whole morning then. → It would have taken the whole morning.",
+      "'워라밸'은 영어에서 work-life balance다: I want walabel. → I want a better work-life balance."
+    ]
+  },
+  {
+    "id": "opinion-02",
+    "category": "opinion",
+    "title": "주 4일 근무제",
+    "brief": "영어 토론 모임에서 주 4일 근무제를 도입해야 하는지 묻는다. 회원들을 설득하는 글을 쓴다. 반대 의견 하나를 언급하고 반박한다.",
+    "requirements": ["찬반 입장", "근거 두 가지", "예상되는 반론과 답변", "결론"],
+    "minWords": 120,
+    "sample": "I support a four-day workweek, at least for office jobs.\n\nOne reason is that people tend to focus better when their time is limited. Many meetings in my workplace last an hour simply because an hour was booked. With one day fewer, we would be forced to cut the unnecessary ones.\n\nAnother reason is health. An extra day off would give employees time to exercise, see a doctor, or just sleep, which could reduce sick leave.\n\nSome people argue that customers need service five days a week. That is a fair point, but companies could have teams take different days off, so the office would never be empty.\n\nFor these reasons, I believe it is worth testing the idea for six months and measuring the results.",
+    "expressions": [
+      { "en": "people tend to focus better when", "ko": "사람들은 ~일 때 더 잘 집중하는 경향이 있다" },
+      { "en": "we would be forced to", "ko": "~할 수밖에 없게 된다" },
+      { "en": "That is a fair point, but", "ko": "일리 있는 말이지만" },
+      { "en": "take different days off", "ko": "서로 다른 날에 쉬다" },
+      { "en": "it is worth testing", "ko": "시험해 볼 가치가 있다" }
+    ],
+    "watch": [
+      "'주 4일제'의 day는 단수다: a four-days workweek → a four-day workweek",
+      "worth 뒤에는 동명사를 쓴다: worth to test → worth testing",
+      "support는 전치사 없이 쓴다: I support for the idea. → I support the idea."
+    ]
+  },
+  {
+    "id": "opinion-03",
+    "category": "opinion",
+    "title": "어린이의 스마트폰 사용",
+    "brief": "학부모 온라인 커뮤니티에서 초등학생에게 스마트폰을 사 주는 것이 좋은지 묻는 글이 올라왔다. 다른 부모들에게 답글을 쓴다. 조건부 의견도 가능하지만 입장은 분명해야 한다.",
+    "requirements": ["자신의 입장", "이유 두 가지", "대안이나 조건", "결론"],
+    "minWords": 100,
+    "sample": "I don't think elementary school children need their own smartphones.\n\nTo begin with, it is hard even for adults to put their phones down. A child who has one in bed is likely to watch videos instead of sleeping, and tired students struggle to pay attention in class.\n\nIn addition, young children may not know how to deal with strangers or unkind messages online.\n\nThat said, parents do need to reach their kids. A simple phone that only makes calls and sends texts would solve this problem. Once children are older and have shown they can follow rules, we can give them more freedom.\n\nIn short, waiting a few years is the safer choice.",
+    "expressions": [
+      { "en": "To begin with", "ko": "우선" },
+      { "en": "struggle to pay attention", "ko": "집중하기 힘들어하다" },
+      { "en": "That said", "ko": "그렇긴 해도" },
+      { "en": "In short", "ko": "요컨대" }
+    ],
+    "watch": [
+      "부정 의견은 주절을 부정하는 것이 자연스럽다: I think children don't need phones. → I don't think children need phones.",
+      "children은 이미 복수다: childrens → children",
+      "'핸드폰'은 hand phone이 아니다: a hand phone → a cellphone"
+    ]
+  },
+  {
+    "id": "opinion-04",
+    "category": "opinion",
+    "title": "회식 문화",
+    "brief": "외국인 동료가 많은 회사의 사내 소식지에 팀 저녁 회식에 대한 의견을 싣는다. 회식을 유지할지, 바꿀지, 없앨지 제안한다. 읽는 사람이 배경을 잘 모른다고 가정한다.",
+    "requirements": ["회식이 무엇인지 간단한 설명", "의견", "이유", "구체적인 대안"],
+    "minWords": 120,
+    "sample": "In many Korean companies, team dinners, often called hoesik, are a common way to build relationships. I think we should keep them, but change how they work.\n\nThe main benefit is that people talk more openly outside the office. I learned more about my manager over one meal than in three months of meetings.\n\nHowever, dinners that run late can be a burden, especially for parents and for people who don't drink. When attendance feels required, the event stops being enjoyable.\n\nI suggest holding a team lunch once a month and making evening gatherings completely optional. Everyone should also feel free to order whatever drink they like.\n\nThis way, we can stay close as a team without asking anyone to give up their personal time.",
+    "expressions": [
+      { "en": "a common way to build relationships", "ko": "관계를 쌓는 흔한 방법" },
+      { "en": "can be a burden", "ko": "부담이 될 수 있다" },
+      { "en": "completely optional", "ko": "전적으로 자율 참석" },
+      { "en": "feel free to order", "ko": "마음 편히 주문하다" },
+      { "en": "give up their personal time", "ko": "개인 시간을 포기하다" }
+    ],
+    "watch": [
+      "stop -ing와 stop to는 뜻이 다르다: The event stops to be enjoyable. → The event stops being enjoyable.",
+      "'부담스럽다'를 burdened로 잘못 쓰지 않는다: The dinner is burdened. → The dinner is a burden.",
+      "'분위기'가 좋다는 뜻으로 mood를 남용하지 않는다: The dinner mood is good. → The atmosphere is nice."
+    ]
+  },
+  {
+    "id": "opinion-05",
+    "category": "opinion",
+    "title": "AI 도구로 영어 공부하기",
+    "brief": "영어 학습자 블로그에 AI 도구를 활용한 영어 공부가 효과적인지 의견을 쓴다. 비슷한 목표를 가진 성인 학습자들이 읽는다. 장점과 주의할 점을 모두 다룬다.",
+    "requirements": ["전반적인 의견", "장점과 예", "주의할 점", "실천 조언"],
+    "minWords": 100,
+    "sample": "I believe AI tools can be very helpful for adult learners, as long as we use them actively.\n\nTheir biggest advantage is that they are available at any time. After work, I can practice a job interview for twenty minutes without worrying about making mistakes in front of someone.\n\nThe danger is that it is tempting to copy a polished answer without learning anything. A sentence I did not build myself rarely comes to mind when I need it.\n\nMy advice is to write or speak first and ask for feedback afterward. Then rewrite the sentence from memory the next day. Used this way, the tool works like a patient tutor rather than a shortcut.",
+    "expressions": [
+      { "en": "as long as we use them actively", "ko": "능동적으로 쓰기만 하면" },
+      { "en": "it is tempting to", "ko": "~하고 싶은 유혹이 든다" },
+      { "en": "rarely comes to mind", "ko": "좀처럼 떠오르지 않는다" },
+      { "en": "My advice is to", "ko": "내 조언은 ~하라는 것이다" },
+      { "en": "rather than a shortcut", "ko": "지름길이 아니라" }
+    ],
+    "watch": [
+      "advice, feedback은 셀 수 없다: an advice, many feedbacks → a piece of advice, a lot of feedback",
+      "'실수하다'는 make를 쓴다: do a mistake → make a mistake",
+      "'언제 어디서나'를 직역해 at anytime anywhere로 겹쳐 쓰지 않는다: at anytime → anytime 또는 at any time"
+    ]
+  },
+  {
+    "id": "opinion-06",
+    "category": "opinion",
+    "title": "도심 차량 통행 제한",
+    "brief": "시청 영어 시민 의견란에 주말마다 중심가를 보행자 전용으로 하자는 제안에 대한 의견을 낸다. 시 담당자가 읽는다. 상인에게 미칠 영향도 함께 고려한다.",
+    "requirements": ["찬반 입장", "시민에게 주는 영향", "상인에 대한 고려", "보완책 제안"],
+    "minWords": 110,
+    "sample": "I am in favor of closing the main street to cars on weekends.\n\nAt the moment, the sidewalks are narrow and crowded, and parents with strollers can barely pass each other. Without traffic, people could walk safely, breathe cleaner air, and enjoy outdoor events.\n\nSome shop owners may worry that customers will stay away if they cannot drive there. This concern should be taken seriously. However, people who stroll along a pleasant street often stop to buy a coffee or browse in stores they would normally drive past.\n\nTo make the plan work, the city should offer discounted parking nearby and allow delivery trucks in the early morning. I would suggest trying it for one summer before making a final decision.",
+    "expressions": [
+      { "en": "I am in favor of", "ko": "~에 찬성한다" },
+      { "en": "can barely pass each other", "ko": "서로 지나가기도 힘들다" },
+      { "en": "customers will stay away", "ko": "손님이 발길을 끊는다" },
+      { "en": "This concern should be taken seriously", "ko": "이 우려는 진지하게 받아들여야 한다" },
+      { "en": "To make the plan work", "ko": "계획이 성공하려면" }
+    ],
+    "watch": [
+      "barely는 그 자체로 부정의 뜻이다: can't barely pass → can barely pass",
+      "in favor of 뒤에는 동명사를 쓴다: in favor of close the street → in favor of closing the street",
+      "'거리에 차를 막다'는 close A to B 형태다: block cars in the street → close the street to cars"
+    ]
+  },
+  {
+    "id": "opinion-07",
+    "category": "opinion",
+    "title": "일회용 컵 사용 줄이기",
+    "brief": "회사 환경 캠페인 게시판에 사내 카페에서 일회용 컵을 없애야 하는지 의견을 쓴다. 전 직원이 읽는다. 불편을 줄일 방법까지 제안한다.",
+    "requirements": ["의견", "환경 측면의 이유", "예상되는 불편", "해결 방안"],
+    "minWords": 100,
+    "sample": "I think our office café should stop offering disposable cups.\n\nJust look at the trash bins near the elevators after lunch: they are overflowing with paper and plastic cups. Many of these are used for only fifteen minutes, and the plastic lining makes paper cups difficult to recycle.\n\nOf course, some employees will find it annoying to carry their own tumbler, especially visitors or people who forget it at home. To solve this, the café could lend reusable mugs for a small deposit and provide a place to wash them.\n\nIf we also give a discount to people who bring their own cups, I am confident most of us will adjust within a few weeks.",
+    "expressions": [
+      { "en": "overflowing with", "ko": "~로 넘쳐 나다" },
+      { "en": "will find it annoying to", "ko": "~하는 것을 번거로워하는 사람이 있을 것이다" },
+      { "en": "for a small deposit", "ko": "소액의 보증금을 받고" },
+      { "en": "adjust within a few weeks", "ko": "몇 주 안에 적응하다" }
+    ],
+    "watch": [
+      "빌려주는 것은 lend, 빌리는 것은 borrow다: The café can borrow us mugs. → The café can lend us mugs.",
+      "'일회용'은 one-time cup이 아니라 disposable cup이다: one-time cup → disposable cup",
+      "find it 형용사 to do에서 it을 빠뜨리지 않는다: find annoying to carry → find it annoying to carry"
+    ]
+  },
+  {
+    "id": "opinion-08",
+    "category": "opinion",
+    "title": "이직과 장기 근속",
+    "brief": "경력 상담 온라인 모임에서 후배가 한 회사에 오래 다니는 것과 자주 옮기는 것 중 무엇이 나은지 물었다. 후배에게 조언하는 글을 쓴다. 자신의 생각을 분명히 하되 예외도 짚는다.",
+    "requirements": ["어느 쪽을 권하는지", "이유 두 가지", "예외가 되는 경우", "마무리 조언"],
+    "minWords": 110,
+    "sample": "Since you asked, I would generally advise staying at a company for at least three years.\n\nFor one thing, it takes time to see a project from start to finish. If you leave after a year, you may learn how things begin but never how they turn out. For another, trust grows slowly, and managers usually give the most interesting work to people they know well.\n\nThere are exceptions, though. If your workplace damages your health, or if you have stopped learning despite asking for new tasks, you should not stay just to make your résumé look good.\n\nBefore deciding, write down what you want to be able to do in five years. Then ask whether your current job is moving you closer to that.",
+    "expressions": [
+      { "en": "I would generally advise staying", "ko": "대체로는 남는 것을 권한다" },
+      { "en": "For one thing", "ko": "우선 첫째로" },
+      { "en": "see a project from start to finish", "ko": "프로젝트를 처음부터 끝까지 경험하다" },
+      { "en": "how they turn out", "ko": "결과가 어떻게 되는지" },
+      { "en": "moving you closer to", "ko": "~에 더 가까워지게 하다" }
+    ],
+    "watch": [
+      "despite 뒤에는 절이 올 수 없다: despite I asked → despite asking / although I asked",
+      "'이직하다'는 change jobs로 복수형을 쓴다: change my job to another company → change jobs",
+      "'스펙'은 영어로 spec이 아니다: build my specs → build my résumé"
+    ]
+  },
+  {
+    "id": "opinion-09",
+    "category": "opinion",
+    "title": "온라인 회의에서 카메라 켜기",
+    "brief": "부서 업무 규칙을 정하기 전에 화상회의에서 카메라를 의무로 켜야 하는지 의견을 모으고 있다. 부서장에게 의견서를 낸다. 회의 종류에 따라 다를 수 있다.",
+    "requirements": ["의견", "이유", "상대 입장 인정", "구체적인 규칙 제안"],
+    "minWords": 100,
+    "sample": "I don't think cameras should be required in every online meeting.\n\nBeing on screen for hours is surprisingly tiring. I often catch myself checking my own face instead of listening. Some colleagues also join from shared spaces where they prefer not to show their surroundings.\n\nI understand why managers want cameras on. It is hard to tell whether people are following when all you see is a black box.\n\nTherefore, I suggest a simple rule. Cameras should be on for one-on-one talks, interviews, and first meetings with clients. For regular updates, they should be optional, and speakers may turn them on if they wish. This would respect both communication and comfort.",
+    "expressions": [
+      { "en": "I often catch myself checking", "ko": "어느새 ~을 확인하고 있곤 한다" },
+      { "en": "prefer not to show", "ko": "보여 주지 않는 편을 원한다" },
+      { "en": "It is hard to tell whether", "ko": "~인지 알기 어렵다" },
+      { "en": "one-on-one talks", "ko": "일대일 면담" }
+    ],
+    "watch": [
+      "'~하지 않는 편이 좋다'는 prefer not to를 쓴다: I don't prefer to show my room. → I prefer not to show my room.",
+      "카메라를 켜는 것은 open이 아니다: open the camera → turn on the camera",
+      "'눈치가 보인다'는 직역하지 않는다: I see my boss's nunchi. → I feel self-conscious."
+    ]
+  },
+  {
+    "id": "opinion-10",
+    "category": "opinion",
+    "title": "여행은 계획형과 즉흥형 중",
+    "brief": "여행 동호회 영어 소식지에 여행은 꼼꼼히 계획해야 하는지, 즉흥적으로 가야 하는지 의견을 싣는다. 회원들이 읽는다. 자신의 여행 경험을 예로 든다.",
+    "requirements": ["선호하는 방식", "이유", "실제 경험 예", "독자를 위한 제안"],
+    "minWords": 100,
+    "sample": "I prefer to plan the essentials and leave the rest open.\n\nBooking flights and rooms in advance saves money and prevents stress. However, a schedule packed with sights can turn a holiday into a second job.\n\nOn a trip to Jeju two years ago, I had listed seven places to visit in one day. It started raining, so I gave up and stepped into a tiny noodle shop. The owner recommended a quiet coastal path that was not in any of my notes. Walking it the next morning became my favorite memory of the trip.\n\nSo here is my suggestion: fix only one activity a day. You will still feel prepared, but there will be room for pleasant surprises.",
+    "expressions": [
+      { "en": "leave the rest open", "ko": "나머지는 비워 두다" },
+      { "en": "a schedule packed with", "ko": "~로 빽빽한 일정" },
+      { "en": "turn a holiday into a second job", "ko": "휴가를 또 하나의 일로 만들다" },
+      { "en": "there will be room for pleasant surprises", "ko": "뜻밖의 즐거움이 생길 여지가 있다" }
+    ],
+    "watch": [
+      "'여행을 가다'는 go on a trip이다: go a trip to Jeju → go on a trip to Jeju",
+      "travel은 보통 셀 수 없는 명사다: a travel → a trip",
+      "과거의 한 시점보다 앞선 일은 과거완료를 쓴다: I have listed seven places before it rained. → I had listed seven places before it rained."
+    ]
+  }
+]

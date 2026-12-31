@@ -1,0 +1,122 @@
+[
+{"id":"travel-01","category":"travel","title":"수하물 분실 신고","situation":"공항 수하물 벨트가 멈췄는데 내 가방만 나오지 않았다. 가방에는 내일 쓸 옷이 들어 있다.","goal":"분실물의 특징을 설명하고 배송과 보상 절차를 확인한다.","turns":[
+{"who":"partner","en":"Baggage services. What seems to be the problem?","ko":"수하물 서비스입니다. 무슨 일이세요?"},
+{"who":"me","cue":"방금 도착한 비행기의 짐이 다 나왔는데 내 가방만 없다고 말한다.","sample":"My suitcase never showed up. The belt's stopped, and I was on the flight that just landed.","simpler":"My bag didn't come out. I was on the last flight."},
+{"who":"partner","en":"I'm sorry about that. Can you describe the bag for me?","ko":"불편드려 죄송합니다. 가방 모양을 설명해 주시겠어요?"},
+{"who":"me","cue":"중간 크기의 짙은 초록색 하드 케이스이고 손잡이에 노란 리본이 묶여 있다고 설명한다.","sample":"It's a medium-sized, dark green hard-shell case with a yellow ribbon tied to the handle.","simpler":"It's a green hard bag with a yellow ribbon."},
+{"who":"partner","en":"It looks like it missed the connection. It should be on the first flight tomorrow morning.","ko":"환승편에 못 실린 것 같습니다. 내일 아침 첫 비행기로 올 거예요."},
+{"who":"me","cue":"내일 가방 안의 옷이 필요하다며, 호텔로 언제까지 배송해 줄 수 있는지 묻는다.","sample":"I really need my clothes tomorrow. What's the latest it would get to my hotel?","simpler":"I need it tomorrow. When will it arrive at my hotel?"},
+{"who":"partner","en":"By early afternoon, most likely. I can't guarantee an exact time.","ko":"아마 이른 오후까지는 갈 겁니다. 정확한 시간은 보장드리기 어렵습니다."},
+{"who":"me","cue":"그럼 오늘 필요한 물건을 사면 비용을 돌려받을 수 있는지 묻는다.","sample":"In that case, if I pick up a few essentials tonight, can I get reimbursed?","simpler":"If I buy some things, will you pay me back?"}
+],"expressions":[{"en":"My suitcase never showed up.","ko":"제 가방이 끝내 안 나왔어요."},{"en":"It missed the connection.","ko":"환승편에 못 실렸어요."},{"en":"What's the latest it would get to ...?","ko":"늦어도 언제까지 도착할까요?"},{"en":"pick up a few essentials","ko":"필수품 몇 가지를 사다"},{"en":"Can I get reimbursed?","ko":"비용을 돌려받을 수 있나요?"}]},
+{"id":"travel-02","category":"travel","title":"예약이 사라진 호텔 체크인","situation":"밤늦게 호텔에 도착했는데 직원이 예약을 찾지 못한다. 확인 메일은 휴대폰에 있다.","goal":"당황하지 않고 증거를 제시하며 호텔의 책임 있는 조치를 요청한다.","turns":[
+{"who":"partner","en":"I'm not finding a reservation under that name, I'm afraid.","ko":"죄송하지만 그 이름으로 된 예약이 안 보입니다."},
+{"who":"me","cue":"확인 메일과 예약 번호를 보여 주며 다른 철자나 날짜로 다시 찾아 달라고 한다.","sample":"That's odd. Here's my confirmation email. Could you try searching by the booking number instead?","simpler":"I have an email. Can you search with this number?"},
+{"who":"partner","en":"I see the problem. It was booked for next month, not tonight.","ko":"문제를 찾았습니다. 오늘이 아니라 다음 달로 예약돼 있네요."},
+{"who":"me","cue":"내 실수인지 메일을 확인해 보니 메일에는 오늘 날짜가 적혀 있다고 차분히 지적한다.","sample":"Hmm, my email clearly shows tonight's date. It looks like something went wrong on your end.","simpler":"My email says today. I think it's your system."},
+{"who":"partner","en":"You're right, I apologize. Unfortunately, we're fully booked tonight.","ko":"맞습니다, 죄송합니다. 안타깝게도 오늘은 만실이에요."},
+{"who":"me","cue":"이 시간에 다른 곳을 찾기 어려우니 호텔 쪽에서 근처 숙소를 잡아 주고 차액을 부담해 달라고 요청한다.","sample":"It's almost midnight. Could you arrange a room somewhere nearby and cover the difference?","simpler":"It's very late. Please find me another hotel and pay the extra."},
+{"who":"partner","en":"Let me call our sister property. It's a ten-minute drive, and we'll pay for your taxi.","ko":"계열 호텔에 전화해 보겠습니다. 차로 10분 거리이고 택시비는 저희가 냅니다."},
+{"who":"me","cue":"좋다고 하되, 내일 다시 이곳으로 옮길 수 있는지 확인한다.","sample":"That works for tonight. Would I be able to move back here tomorrow?","simpler":"Okay. Can I come back here tomorrow?"}
+],"expressions":[{"en":"under that name","ko":"그 이름으로"},{"en":"Something went wrong on your end.","ko":"그쪽에서 문제가 생긴 것 같아요."},{"en":"We're fully booked.","ko":"만실입니다."},{"en":"cover the difference","ko":"차액을 부담하다"},{"en":"That works for tonight.","ko":"오늘 밤은 그걸로 됐어요."}]},
+{"id":"travel-03","category":"travel","title":"항공편 결항과 대체편","situation":"폭설로 저녁 비행기가 결항됐다. 내일 정오에는 목적지에서 친구 결혼식에 참석해야 한다.","goal":"절대 시한을 알리고 여러 대안을 적극적으로 묻는다.","turns":[
+{"who":"partner","en":"We've rebooked you on tomorrow's 3 p.m. flight.","ko":"내일 오후 3시 항공편으로 다시 예약해 드렸습니다."},
+{"who":"me","cue":"내일 정오에 결혼식이 있어 그 시간은 안 된다고 설명한다.","sample":"I'm afraid that's too late. I have a wedding to get to by noon tomorrow.","simpler":"That's too late. I have a wedding at noon."},
+{"who":"partner","en":"I understand, but the morning flights are sold out.","ko":"사정은 알겠지만 오전 항공편은 매진입니다."},
+{"who":"me","cue":"대기 명단에 올려 줄 수 있는지, 아니면 근처 다른 공항으로 가는 편은 없는지 묻는다.","sample":"Can you put me on standby? Or is there anything flying into a nearby airport?","simpler":"Can I wait for an empty seat? Or go to another airport?"},
+{"who":"partner","en":"There's a 7 a.m. to Easton with seats. It's about ninety minutes by train from your destination.","ko":"오전 7시 이스턴행에 좌석이 있습니다. 목적지까지 기차로 90분 정도예요."},
+{"who":"me","cue":"그걸로 하겠다고 하고, 변경 수수료가 없는지 확인한다.","sample":"That'll work. There's no change fee since the cancellation was on your side, is there?","simpler":"I'll take it. Is the change free?"},
+{"who":"partner","en":"No fee. But we don't cover the train ticket or the hotel for weather delays.","ko":"수수료는 없습니다. 다만 기상으로 인한 지연은 기차표나 숙박비를 지원하지 않습니다."},
+{"who":"me","cue":"알겠다고 하면서, 숙박 할인권이라도 받을 수 있는지 묻는다.","sample":"I get that the weather's out of your hands. Is there at least a discount voucher for a hotel?","simpler":"I understand. Can I get a hotel discount?"}
+],"expressions":[{"en":"I'm afraid that's too late.","ko":"죄송하지만 그건 너무 늦어요."},{"en":"Can you put me on standby?","ko":"대기 명단에 올려 주시겠어요?"},{"en":"That'll work.","ko":"그거면 돼요."},{"en":"on your side","ko":"그쪽 사정으로"},{"en":"out of your hands","ko":"어쩔 수 없는, 통제 밖인"}]},
+{"id":"travel-04","category":"travel","title":"길 물어보기","situation":"낯선 도시에서 미술관을 찾다가 휴대폰 배터리가 거의 떨어졌다. 지나가는 사람에게 묻는다.","goal":"설명을 되짚어 말하며 제대로 이해했는지 확인한다.","turns":[
+{"who":"partner","en":"You look a bit lost. Can I help?","ko":"길을 좀 헤매시는 것 같네요. 도와드릴까요?"},
+{"who":"me","cue":"반가워하며 시립 미술관에 가는 길인데 휴대폰이 곧 꺼질 것 같다고 말한다.","sample":"Yes, please! I'm trying to get to the city art museum, and my phone's about to die.","simpler":"Yes. Where is the art museum? My phone is almost off."},
+{"who":"partner","en":"Go straight two blocks, hang a left at the pharmacy, and it's past the fountain.","ko":"두 블록 직진해서 약국에서 왼쪽으로 꺾으면, 분수 지나서 있어요."},
+{"who":"me","cue":"들은 내용을 되풀이해 확인한다.","sample":"So two blocks straight, left at the pharmacy, and then just past the fountain?","simpler":"Two blocks, turn left, then after the fountain?"},
+{"who":"partner","en":"You got it. Though I think the main entrance is closed for repairs.","ko":"맞아요. 그런데 정문은 공사 때문에 닫힌 것 같아요."},
+{"who":"me","cue":"그럼 어디로 들어가야 하는지 묻는다.","sample":"Oh, good to know. Where do I get in, then?","simpler":"Then where is the door?"},
+{"who":"partner","en":"Around the back, by the sculpture garden. It's about a fifteen-minute walk altogether.","ko":"뒤쪽 조각 정원 옆이에요. 다 해서 걸어서 15분쯤 걸려요."},
+{"who":"me","cue":"정말 큰 도움이 됐다고 인사하며, 아니었으면 한참 헤맸을 거라고 말한다.","sample":"You're a lifesaver. I'd have been wandering around forever.","simpler":"Thank you so much. You helped me a lot."}
+],"expressions":[{"en":"My phone's about to die.","ko":"휴대폰이 곧 꺼질 것 같아요."},{"en":"Hang a left at ...","ko":"~에서 왼쪽으로 꺾으세요."},{"en":"just past ...","ko":"~ 바로 지나서"},{"en":"Good to know.","ko":"알려 주셔서 다행이에요."},{"en":"You're a lifesaver.","ko":"덕분에 살았어요."}]},
+{"id":"travel-05","category":"travel","title":"식당 계산서 오류","situation":"해외 식당에서 계산서를 받았는데 주문하지 않은 와인이 포함되어 있다.","goal":"예의를 지키며 항목의 오류를 지적하고 정정을 요청한다.","turns":[
+{"who":"partner","en":"How was everything? Here's your check whenever you're ready.","ko":"식사는 어떠셨어요? 준비되시면 계산해 주세요."},
+{"who":"me","cue":"식사는 훌륭했지만 계산서에 주문하지 않은 와인 한 병이 있다고 알린다.","sample":"Everything was lovely, thank you. There's a bottle of wine on here that we didn't order, though.","simpler":"Food was great. But we didn't order this wine."},
+{"who":"partner","en":"Really? I have it down for table twelve.","ko":"그래요? 12번 테이블로 적혀 있는데요."},
+{"who":"me","cue":"우리는 물과 레모네이드만 마셨다고 설명하고 옆 테이블 것이 아닌지 묻는다.","sample":"We only had water and lemonade. Could it belong to another table?","simpler":"We drank water and lemonade only."},
+{"who":"partner","en":"Let me check. Yes, that was table twenty. My mistake. I'll fix it right away.","ko":"확인해 볼게요. 네, 20번 테이블이었네요. 제 실수예요. 바로 고쳐 드릴게요."},
+{"who":"me","cue":"괜찮다고 하며, 팁이 이미 포함된 것인지 묻는다.","sample":"No problem. While you're at it, is the tip already included?","simpler":"It's okay. Is the tip included?"},
+{"who":"partner","en":"There's an eighteen percent service charge for groups, but not for two people.","ko":"단체는 봉사료 18%가 붙는데, 두 분은 해당이 없어요."},
+{"who":"me","cue":"확인해 줘서 고맙다고 하고, 두 사람이 나눠 결제할 수 있는지 묻는다.","sample":"Thanks for clearing that up. Could we split it between two cards?","simpler":"Thank you. Can we pay with two cards?"}
+],"expressions":[{"en":"There's ... on here that we didn't order.","ko":"주문 안 한 ~가 여기 있어요."},{"en":"I have it down for ...","ko":"~로 적혀 있어요."},{"en":"While you're at it, ...","ko":"하시는 김에 ~"},{"en":"Thanks for clearing that up.","ko":"확실히 알려 주셔서 고마워요."},{"en":"Could we split it?","ko":"나눠서 낼 수 있을까요?"}]},
+{"id":"travel-06","category":"travel","title":"렌터카 흠집 분쟁","situation":"차를 반납하는데 직원이 뒤 범퍼 흠집의 비용을 청구하겠다고 한다. 인수할 때 사진을 찍어 두었다.","goal":"증거를 바탕으로 부당한 청구를 거절한다.","turns":[
+{"who":"partner","en":"There's a scratch on the rear bumper. We'll have to charge you for that.","ko":"뒤 범퍼에 흠집이 있네요. 비용을 청구해야겠습니다."},
+{"who":"me","cue":"그 흠집은 인수할 때부터 있었고 사진이 있다고 말한다.","sample":"Actually, that was there when I picked it up. I took photos, and they're time-stamped.","simpler":"It was there before. I have photos."},
+{"who":"partner","en":"It's not noted on your rental agreement, though.","ko":"그런데 대여 계약서에는 기록이 없어요."},
+{"who":"me","cue":"그때 직원이 작은 흠집은 적지 않아도 된다고 했다고 설명하고 사진을 직접 보라고 한다.","sample":"The agent told me small marks didn't need to be written down. Here, take a look at the date.","simpler":"Your staff said it was okay. Please see the photo."},
+{"who":"partner","en":"I see the photo, but I'd still need a manager to sign off on waiving it.","ko":"사진은 확인했는데, 면제하려면 관리자 승인이 필요해요."},
+{"who":"me","cue":"비행 시간이 있으니 지금 관리자를 불러 줄 수 있는지 묻는다.","sample":"Could you get your manager now? I've got a flight to catch.","simpler":"Please call your manager now. I have a flight."},
+{"who":"partner","en":"She's out until this afternoon. We can email you once she reviews it.","ko":"오후까지 자리에 없어요. 검토 후 메일로 알려 드릴 수 있습니다."},
+{"who":"me","cue":"그 방법에 동의하되, 승인 전에는 카드로 청구하지 않겠다는 내용을 적어 달라고 한다.","sample":"That's fine, as long as you put in writing that nothing gets charged to my card until then.","simpler":"Okay, but please write that you won't charge me yet."}
+],"expressions":[{"en":"That was there when I picked it up.","ko":"인수할 때부터 있었어요."},{"en":"sign off on ...","ko":"~을 승인하다"},{"en":"I've got a flight to catch.","ko":"비행기를 타야 해요."},{"en":"as long as ...","ko":"~하기만 하면"},{"en":"put in writing","ko":"서면으로 남기다"}]},
+{"id":"travel-07","category":"travel","title":"현지인에게 맛집 추천받기","situation":"민박 주인과 아침에 이야기하며 저녁 먹을 곳을 추천받는다. 당신은 해산물 알레르기가 있다.","goal":"취향과 제약을 말해 내게 맞는 추천을 끌어낸다.","turns":[
+{"who":"partner","en":"Got any plans for dinner? The harbor area has some amazing seafood.","ko":"저녁 계획 있어요? 항구 쪽에 끝내주는 해산물 집들이 있어요."},
+{"who":"me","cue":"해산물 알레르기가 있다고 말하고 다른 곳을 추천해 달라고 한다.","sample":"Sounds tempting, but I'm allergic to shellfish. Is there anything else you'd recommend?","simpler":"I can't eat seafood. Other places?"},
+{"who":"partner","en":"Sure. What are you in the mood for?","ko":"그럼요. 뭐가 당기세요?"},
+{"who":"me","cue":"관광객보다 동네 사람이 가는 편안한 곳에서 이 지역 음식을 먹고 싶다고 말한다.","sample":"Something local, ideally a laid-back spot where people from the neighborhood actually go.","simpler":"I want local food in a quiet, local place."},
+{"who":"partner","en":"Then try Rosa's, up on the hill. The lamb stew is to die for, but it gets packed.","ko":"그럼 언덕 위의 로사네에 가 보세요. 양고기 스튜가 기가 막힌데 붐벼요."},
+{"who":"me","cue":"예약이 필요한지, 몇 시쯤 가야 덜 기다리는지 묻는다.","sample":"Do I need a reservation, or if I just show up, when's the best time?","simpler":"Should I book? When is it less busy?"},
+{"who":"partner","en":"They don't take reservations. Go before six and you'll be fine.","ko":"예약은 안 받아요. 6시 전에 가면 괜찮을 거예요."},
+{"who":"me","cue":"그렇게 하겠다고 하고, 걸어서 갈 만한 거리인지 확인한다.","sample":"Early dinner it is. Is it within walking distance from here?","simpler":"Okay. Can I walk there?"}
+],"expressions":[{"en":"Sounds tempting, but ...","ko":"끌리긴 하는데 ~"},{"en":"What are you in the mood for?","ko":"뭐가 당기세요?"},{"en":"to die for","ko":"끝내주게 맛있는"},{"en":"if I just show up","ko":"그냥 가면"},{"en":"within walking distance","ko":"걸어갈 만한 거리에"}]},
+{"id":"travel-08","category":"travel","title":"입국 심사","situation":"입국 심사대에서 심사관이 방문 목적과 일정을 묻는다. 일주일은 출장이고 그 뒤 사흘은 여행이다.","goal":"질문에 간결하고 정확하게 답하고 헷갈릴 수 있는 부분을 분명히 한다.","turns":[
+{"who":"partner","en":"Passport, please. What's the purpose of your visit?","ko":"여권 주세요. 방문 목적이 뭡니까?"},
+{"who":"me","cue":"출장이 주목적이고 끝나고 며칠 관광한다고 답한다.","sample":"Mainly business. I'm attending a conference, and then I'm taking a few days to sightsee.","simpler":"Business, and a short vacation."},
+{"who":"partner","en":"How long are you staying?","ko":"얼마나 체류합니까?"},
+{"who":"me","cue":"총 열흘이며 귀국 항공권이 있다고 말한다.","sample":"Ten days altogether. I've got my return ticket right here.","simpler":"Ten days. Here is my return ticket."},
+{"who":"partner","en":"So you'll be working here?","ko":"그럼 여기서 일하는 겁니까?"},
+{"who":"me","cue":"현지에서 돈을 받고 일하는 게 아니라 한국 회사 소속으로 회의에 참석하는 것이라고 분명히 한다.","sample":"No, not in that sense. I work for a company back in Korea, and I'm only here to attend meetings.","simpler":"No. My company is in Korea. I only join meetings."},
+{"who":"partner","en":"Where will you be staying?","ko":"어디에 묵을 예정입니까?"},
+{"who":"me","cue":"시내 호텔에 묵고, 관광하는 사흘은 친구 집에서 지낸다고 답한다.","sample":"At a hotel downtown for the first week, then at a friend's place for the last three days.","simpler":"A hotel first, then my friend's house."}
+],"expressions":[{"en":"Mainly business.","ko":"주로 업무차요."},{"en":"Ten days altogether.","ko":"전부 열흘이요."},{"en":"Not in that sense.","ko":"그런 뜻의 ~은 아니에요."},{"en":"I'm only here to ...","ko":"~하러 온 것뿐이에요."},{"en":"at a friend's place","ko":"친구 집에서"}]},
+{"id":"travel-09","category":"travel","title":"시끄러운 객실 바꾸기","situation":"호텔 방 바로 옆이 공사 중이라 잠을 잘 수 없었다. 프런트에 객실 변경을 요청한다.","goal":"불편을 구체적으로 말하고 거절당하면 다른 보상을 요청한다.","turns":[
+{"who":"partner","en":"Good morning. How's your stay so far?","ko":"안녕하세요. 지내시기 어떠세요?"},
+{"who":"me","cue":"옆 공사 소음이 아침 7시부터 나서 잠을 못 잤다며 방을 바꿔 달라고 한다.","sample":"Not great, to be honest. The construction next door started at seven. Could I switch rooms?","simpler":"Not good. It's very noisy. Can I change rooms?"},
+{"who":"partner","en":"I'm sorry to hear that. We don't have anything on the quiet side until tomorrow.","ko":"유감입니다. 조용한 쪽 방은 내일까지 없습니다."},
+{"who":"me","cue":"내일 옮기겠다고 예약해 두되, 오늘 밤 일에 대해 도움을 줄 수 있는지 묻는다.","sample":"Could you pencil me in for one tomorrow, then? And is there anything you can do about last night?","simpler":"Please keep a room for tomorrow. Can you help me for last night?"},
+{"who":"partner","en":"I can offer earplugs and complimentary breakfast this morning.","ko":"귀마개와 오늘 아침 무료 조식을 드릴 수 있습니다."},
+{"who":"me","cue":"고맙지만 광고에 '조용한 객실'이라고 되어 있었으니 하루 요금 일부를 깎아 달라고 요청한다.","sample":"I appreciate that, but the listing advertised quiet rooms. Would you be able to knock something off the rate?","simpler":"Thank you, but can you give me a discount?"},
+{"who":"partner","en":"Let me see. I can take twenty percent off last night.","ko":"확인해 보죠. 어젯밤 요금을 20% 빼 드릴 수 있습니다."},
+{"who":"me","cue":"받아들이고, 방이 준비되면 연락해 달라고 부탁한다.","sample":"That sounds reasonable. Could you give me a heads-up when the new room's ready?","simpler":"Okay. Please call me when the room is ready."}
+],"expressions":[{"en":"Not great, to be honest.","ko":"솔직히 별로예요."},{"en":"pencil me in","ko":"제 이름으로 일단 잡아 두다"},{"en":"knock something off the rate","ko":"요금을 좀 깎다"},{"en":"That sounds reasonable.","ko":"그 정도면 괜찮네요."},{"en":"give me a heads-up","ko":"미리 알려 주다"}]},
+{"id":"travel-10","category":"travel","title":"투어 일정 변경 요청","situation":"내일 고래 관찰 투어를 예약했는데 일행이 몸살이 났다. 환불 불가 조건이다.","goal":"규정을 인정하면서 예외나 날짜 변경을 부탁한다.","turns":[
+{"who":"partner","en":"Bayview Tours, this is Marcus speaking.","ko":"베이뷰 투어의 마커스입니다."},
+{"who":"me","cue":"내일 투어를 예약했는데 일행이 아파서 날짜를 바꾸고 싶다고 말한다.","sample":"Hi, we're booked for tomorrow's whale watching, but my friend's come down with something. Can we move it?","simpler":"My friend is sick. Can we change the date?"},
+{"who":"partner","en":"I'm afraid those tickets are non-refundable.","ko":"죄송하지만 그 표는 환불이 안 됩니다."},
+{"who":"me","cue":"환불을 바라는 게 아니라 다른 날로 옮기고 싶다는 점을 분명히 한다.","sample":"I get that. I'm not asking for a refund, just a different day.","simpler":"I don't want money back. I want another day."},
+{"who":"partner","en":"Normally we need forty-eight hours' notice for changes.","ko":"원래 변경은 48시간 전에 알려 주셔야 해요."},
+{"who":"me","cue":"갑자기 아픈 거라 미리 알릴 수 없었다며 한 번만 예외를 부탁한다.","sample":"I understand, but this came out of nowhere. Is there any chance you could make an exception?","simpler":"She got sick suddenly. Can you help just once?"},
+{"who":"partner","en":"I can move you to Friday, but the morning tour only, and there's a ten-dollar fee per person.","ko":"금요일로 옮겨 드릴 수 있는데 오전 투어만 되고, 1인당 수수료 10달러가 있습니다."},
+{"who":"me","cue":"받아들이되, 친구가 그때도 아프면 다른 사람이 대신 갈 수 있는지 묻는다.","sample":"That's totally fair. If she's still under the weather, could someone else take her spot?","simpler":"Okay. Can another person go instead of her?"}
+],"expressions":[{"en":"come down with something","ko":"(몸살 등에) 걸리다"},{"en":"I'm not asking for a refund.","ko":"환불해 달라는 게 아니에요."},{"en":"came out of nowhere","ko":"갑자기 벌어졌다"},{"en":"make an exception","ko":"예외를 두다"},{"en":"under the weather","ko":"몸이 안 좋은"}]},
+{"id":"travel-11","category":"travel","title":"기차에서 좌석 겹침","situation":"지정 좌석에 갔더니 다른 승객이 앉아 있다. 상대도 같은 좌석 번호의 표를 갖고 있다.","goal":"상대를 몰아세우지 않고 표를 비교해 착오를 확인한다.","turns":[
+{"who":"partner","en":"Sorry, are you looking for something?","ko":"실례지만 뭐 찾으세요?"},
+{"who":"me","cue":"이 자리가 내 좌석인 것 같다며 번호를 확인해 달라고 한다.","sample":"I think you might be in my seat. I've got 14C. Mind double-checking yours?","simpler":"I think this is my seat. Can you check your ticket?"},
+{"who":"partner","en":"Mine says 14C too. See?","ko":"제 것도 14C인데요. 보이시죠?"},
+{"who":"me","cue":"표를 비교해 보고, 상대 표는 객차 번호가 다르다는 걸 친절하게 알려 준다.","sample":"Oh, I see what happened. Yours is for car three, and this is car five.","simpler":"Your ticket is car three. This is car five."},
+{"who":"partner","en":"Oh my gosh, you're right. I didn't even look. Let me grab my stuff.","ko":"어머, 맞네요. 보지도 않았어요. 짐 챙길게요."},
+{"who":"me","cue":"서두를 필요 없다고 하고 짐 내리는 것을 돕겠다고 한다.","sample":"No rush. Want a hand getting your bag down?","simpler":"Take your time. Can I help with your bag?"},
+{"who":"partner","en":"That'd be great. Do you know which direction car three is?","ko":"그래 주시면 좋죠. 3호차가 어느 쪽인지 아세요?"},
+{"who":"me","cue":"확실하지는 않지만 진행 방향 앞쪽인 것 같다며 승무원에게 물어보라고 권한다.","sample":"I'm not a hundred percent sure, but I think it's toward the front. The conductor would know.","simpler":"Maybe the front. Please ask the staff."}
+],"expressions":[{"en":"I think you might be in my seat.","ko":"제 자리에 앉으신 것 같아요."},{"en":"I see what happened.","ko":"어떻게 된 건지 알겠네요."},{"en":"No rush.","ko":"천천히 하세요."},{"en":"Want a hand?","ko":"도와드릴까요?"},{"en":"I'm not a hundred percent sure, but ...","ko":"100% 확실하진 않지만 ~"}]},
+{"id":"travel-12","category":"travel","title":"약국에서 증상 말하기","situation":"여행 중 배탈이 나 약국에 왔다. 평소 혈압약을 먹고 있다.","goal":"증상과 복용 중인 약을 정확히 알리고 복용법을 확인한다.","turns":[
+{"who":"partner","en":"Hi, can I help you find something?","ko":"안녕하세요, 찾으시는 게 있나요?"},
+{"who":"me","cue":"어젯밤부터 속이 안 좋고 설사가 있다며 약을 추천해 달라고 한다.","sample":"My stomach's been acting up since last night, and I've got diarrhea. Is there anything you'd suggest?","simpler":"My stomach hurts. Do you have medicine?"},
+{"who":"partner","en":"Any fever or vomiting? And are you taking anything else?","ko":"열이나 구토는요? 따로 드시는 약이 있나요?"},
+{"who":"me","cue":"열과 구토는 없고 혈압약을 매일 먹는다고 알린다.","sample":"No fever, no throwing up. I do take medication for high blood pressure every day.","simpler":"No fever. I take blood pressure medicine."},
+{"who":"partner","en":"Then I'd go with this one. It's gentle, but drink plenty of fluids.","ko":"그럼 이걸 권해 드려요. 순한 약이고, 물을 충분히 드세요."},
+{"who":"me","cue":"혈압약과 같이 먹어도 괜찮은지 확인한다.","sample":"Just to be on the safe side, is it okay to take with my blood pressure pills?","simpler":"Is it safe with my other medicine?"},
+{"who":"partner","en":"It should be fine if you space them a couple of hours apart. If it lasts more than two days, see a doctor.","ko":"두어 시간 간격을 두면 괜찮아요. 이틀 넘게 지속되면 병원에 가세요."},
+{"who":"me","cue":"하루에 몇 번 먹는지, 식후에 먹어야 하는지 묻는다.","sample":"Got it. How often should I take it, and does it need to be with food?","simpler":"How many times a day? After eating?"}
+],"expressions":[{"en":"My stomach's been acting up.","ko":"속이 계속 말썽이에요."},{"en":"throwing up","ko":"토하기"},{"en":"just to be on the safe side","ko":"혹시 모르니 확실히 하자면"},{"en":"space them ... apart","ko":"~ 간격을 두다"},{"en":"Does it need to be with food?","ko":"식사와 함께 먹어야 하나요?"}]}
+]

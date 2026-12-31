@@ -1,0 +1,37 @@
+import type { CSSProperties, ReactNode } from 'react'
+import { ArticleIcon, BookOpenTextIcon, BriefcaseIcon, CaretLeftIcon, CardsIcon, ChatCenteredTextIcon, ChatsCircleIcon, CheckIcon, EnvelopeSimpleIcon, ExamIcon, HeadphonesIcon, HouseIcon, ImageIcon, MicrophoneIcon, PencilSimpleLineIcon, PhoneCallIcon, PresentationChartIcon, PuzzlePieceIcon, SuitcaseRollingIcon, TableIcon, TextAaIcon } from '@phosphor-icons/react'
+import type { PlanItem } from '../domain/planner'
+
+export const TRACK: Record<PlanItem['track'], { label: string; Icon: typeof HouseIcon }> = {
+  speaking: { label: '토익 스피킹', Icon: MicrophoneIcon }, teps: { label: 'TEPS', Icon: ExamIcon }, talk: { label: '회화', Icon: ChatsCircleIcon },
+  writing: { label: '작문', Icon: PencilSimpleLineIcon }, review: { label: '복습', Icon: CardsIcon },
+}
+const PART_ICON: Record<string, typeof HouseIcon> = {
+  read: BookOpenTextIcon, picture: ImageIcon, respond: PhoneCallIcon, info: TableIcon, opinion: ChatCenteredTextIcon, L3: ChatsCircleIcon, L4: MicrophoneIcon, L5: PresentationChartIcon, L: HeadphonesIcon, V1: ChatCenteredTextIcon, G3: ExamIcon, R4: BookOpenTextIcon, V: TextAaIcon, G: PuzzlePieceIcon, R: ArticleIcon,
+  daily: HouseIcon, travel: SuitcaseRollingIcon, work: BriefcaseIcon, email: EnvelopeSimpleIcon, report: PresentationChartIcon,
+}
+export function PartIcon({ part, done = false }: { part: string; done?: boolean }) {
+  const Icon = done ? CheckIcon : (PART_ICON[part] ?? PART_ICON[part.slice(0, 1)] ?? ArticleIcon)
+  return <span className="icon" aria-hidden="true"><Icon size={24} weight={done ? 'bold' : 'duotone'} /></span>
+}
+
+export const VOICE = [0.18, 0.34, 0.62, 0.4, 0.78, 1, 0.7, 0.44, 0.24, 0.52, 0.86, 0.64, 0.36, 0.2, 0.46, 0.92, 0.74, 0.5, 0.3, 0.16, 0.38, 0.68, 0.48, 0.22]
+export function Bars({ values = VOICE, on = 0, className = '' }: { values?: readonly number[]; on?: number; className?: string }) {
+  return <span className={`bars ${className}`} aria-hidden="true">{values.map((v, i) => <i key={i} className={i < on ? 'on' : undefined} style={{ '--v': Math.max(0.05, v), '--n': i } as CSSProperties} />)}</span>
+}
+
+const AROUND = 2 * Math.PI * 54
+export function Ring({ value, children }: { value: number; children: ReactNode }) {
+  return (
+    <div className="ring">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54" />{value > 0 && <circle className="on" cx="60" cy="60" r="54" strokeDasharray={AROUND} strokeDashoffset={AROUND * (1 - Math.min(1, value))} />}</svg>
+      <div>{children}</div>
+    </div>
+  )
+}
+export const Meter = ({ value }: { value: number }) => <span className="meter" aria-hidden="true"><i style={{ width: `${Math.round(value * 100)}%` }} /></span>
+export const Back = ({ to, children }: { to: string; children: ReactNode }) => <a className="back" href={to}><CaretLeftIcon size={18} weight="bold" aria-hidden="true" />{children}</a>
+export const Loading = () => <p className="muted" role="status">불러오는 중</p>
+export function Head({ title, children }: { title: string; children: ReactNode }) {
+  return <header className="head"><div className="stack tight"><h1>{title}</h1><p>{children}</p></div><Bars /></header>
+}

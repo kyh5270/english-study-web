@@ -1,0 +1,97 @@
+import { use, useState } from 'react'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { loadWriting } from '../data/content'
+import { db, type Draft } from '../data/db'
+import { saveAttempts } from '../data/store'
+import type { WritingTask } from '../domain/content'
+import { wordCount, wordDiff } from '../domain/diff'
+import { FeedbackBox } from '../ui/FeedbackBox'
+import { Browse } from '../ui/Browse'
+import { Back, Head, Loading } from '../ui/kit'
+import { Phrases } from '../ui/parts'
+
+const CATEGORY = { daily: '일상', email: '메일', report: '보고', opinion: '의견' } as const
+
+export default function Writing({ path }: { path: string[] }) {
+  const tasks = use(loadWriting())
+  const drafts = useLiveQuery(async () => new Map((await db.drafts.toArray()).map((d) => [d.taskId, d])), [])
+  if (!drafts) return <Loading />
+  const seen = (t: WritingTask) => { const d = drafts.get(t.id); return !d ? 1 : d.done ? 1 + d.at : 0 }
+  const next = path[0] === 'next' ? tasks.filter((t) => t.category === path[1]).sort((a, b) => seen(a) - seen(b))[0] : undefined
+  const task = next ?? tasks.find((t) => t.id === path[0])
+  if (task) return <Task key={path.join('/')} first={task} saved={drafts.get(task.id)} />
+  return (
+    <div className="stack wide">
+      <Head title="작문">초안을 쓰고, 예시와 견준 뒤, 내 글을 직접 고친다.</Head>
+      <Browse categories={CATEGORY} items={tasks.map((t) => { const d = drafts.get(t.id); return { id: t.id, category: t.category, title: t.title, detail: d && !d.done ? '쓰는 중' : `${t.minWords}단어 이상`, done: d?.done ?? false, href: `#/writing/${t.id}` } })} />
+    </div>
+  )
+}
+
+function Task({ first: initial, saved }: { first: WritingTask; saved: Draft | undefined }) {
+  const [task] = useState(initial)
+  const [draft, setDraft] = useState<Draft>(saved && !saved.done ? saved : { taskId: task.id, first: '', revised: '', done: false, at: 0 })
+  const [stage, setStage] = useState<'draft' | 'revise' | 'done'>(draft.revised ? 'revise' : 'draft')
+  const [met, setMet] = useState<ReadonlySet<number>>(new Set())
+  const [startedAt] = useState(() => Date.now())
+  const save = (d: Draft) => {
+    const next = { ...d, at: Date.now() }
+    setDraft(next)
+    void db.drafts.put(next)
+  }
+  const words = wordCount(stage === 'draft' ? draft.first : draft.revised)
+  const finish = async () => {
+    save({ ...draft, done: true })
+    await saveAttempts([{ track: 'writing', part: task.category, unitId: task.id, question: 0, score: met.size / task.requirements.length, seconds: Math.min(3600, Math.round((Date.now() - startedAt) / 1000)), tag: '', mode: 'drill' }])
+    setStage('done')
+  }
+  const taskText = `${task.brief}\n조건: ${task.requirements.join(' / ')}`
+  return (
+    <div className="stack">
+      <Back to="#/writing">작문 목록</Back>
+      <h1>{task.title}</h1>
+      <div className="cols">
+        <div className="stack">
+          <p>{task.brief}</p>
+          {stage === 'draft' && (
+            <>
+              <label className="field">초안<textarea lang="en" spellCheck={false} value={draft.first} onChange={(e) => save({ ...draft, first: e.target.value })} /></label>
+              <div className="row between"><p className="muted"><span className="num">{words}</span> / {task.minWords}단어</p><button type="button" className="btn main" disabled={words < 10} onClick={() => { save({ ...draft, revised: draft.first }); setStage('revise') }}>초안 끝내고 예시 보기</button></div>
+              {words < 10 && <p className="muted small">열 단어 이상 쓰면 예시가 열린다.</p>}
+            </>
+          )}
+          {stage === 'revise' && (
+            <>
+              <label className="field">고쳐 쓰기<textarea lang="en" value={draft.revised} onChange={(e) => save({ ...draft, revised: e.target.value })} /></label>
+              <p className="muted"><span className="num">{words}</span> / {task.minWords}단어</p>
+              <FeedbackBox kind="영어 작문" task={taskText} answer={draft.revised} criteria="조건 충족, 문법, 자연스러운 표현, 읽는 사람에게 맞는 말투" scope={task.id} />
+              <button type="button" className="btn main" style={{ justifySelf: 'start' }} onClick={() => void finish()}>수정 끝내기</button>
+            </>
+          )}
+          {stage === 'done' && (
+            <section className="stack" role="status">
+              <h2>무엇이 달라졌나</h2>
+              <p className="panel en sheet" lang="en">{wordDiff(draft.first, draft.revised).map((p, i) => p.kind === 'same' ? <span key={i}>{p.text} </span> : p.kind === 'add' ? <ins key={i}>{p.text} </ins> : <del key={i}>{p.text} </del>)}</p>
+              <div className="row"><a className="btn main" href="#/">오늘 계획으로</a><a className="btn" href="#/writing">다른 과제</a></div>
+            </section>
+          )}
+        </div>
+        <aside className="stack panel">
+          <fieldset>
+            <legend><strong>꼭 담을 내용</strong></legend>
+            {task.requirements.map((r, i) => <label className="check" key={r}><input type="checkbox" checked={met.has(i)} disabled={stage === 'done'} onChange={() => { const s = new Set(met); if (!s.delete(i)) s.add(i); setMet(s) }} /><span>{r}</span></label>)}
+          </fieldset>
+          {stage !== 'draft' && (
+            <>
+              <h3>예시</h3>
+              <p className="en pre" lang="en">{task.sample}</p>
+              <h3>자주 틀리는 점</h3>
+              <ul className="stack tight">{task.watch.map((w) => <li key={w}>{w}</li>)}</ul>
+              <Phrases items={task.expressions} source="writing" scope={task.id} />
+            </>
+          )}
+        </aside>
+      </div>
+    </div>
+  )
+}

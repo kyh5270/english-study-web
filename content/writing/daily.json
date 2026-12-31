@@ -1,0 +1,203 @@
+[
+  {
+    "id": "daily-01",
+    "category": "daily",
+    "title": "이웃에게 택배 부탁하기",
+    "brief": "이번 주말에 여행을 가게 되어 옆집 이웃 Sarah에게 메시지를 보낸다. 토요일 오후에 도착하는 택배를 대신 받아 달라고 부탁해야 한다. 언제 돌아와서 찾아갈지도 알려 준다.",
+    "requirements": ["집을 비우는 기간", "택배가 도착하는 때", "보관 부탁", "찾아갈 시간과 감사 인사"],
+    "minWords": 50,
+    "sample": "Hi Sarah, I hope you're doing well. I'll be away from Friday night until Sunday afternoon, and a package is supposed to arrive on Saturday around 2 p.m. Would you mind picking it up and keeping it at your place? It's just a small box of books. I can drop by on Sunday at about six to get it. Thank you so much!",
+    "expressions": [
+      { "en": "I'll be away from Friday night until Sunday", "ko": "A부터 B까지 집을 비운다" },
+      { "en": "a package is supposed to arrive", "ko": "택배가 도착하기로 되어 있다" },
+      { "en": "Would you mind picking it up?", "ko": "대신 받아 줄 수 있을까?" },
+      { "en": "I can drop by on Sunday", "ko": "들러서 가져갈 수 있다" }
+    ],
+    "watch": [
+      "'~까지 계속'은 until을 쓴다: I'll be away by Sunday. → I'll be away until Sunday.",
+      "Would you mind 뒤에는 동명사를 쓴다: Would you mind to keep it? → Would you mind keeping it?",
+      "대명사 목적어는 동사와 부사 사이에 넣는다: Could you pick up it? → Could you pick it up?"
+    ]
+  },
+  {
+    "id": "daily-02",
+    "category": "daily",
+    "title": "친구와의 저녁 약속 변경하기",
+    "brief": "목요일 저녁에 친구 Daniel과 밥을 먹기로 했는데 갑자기 야근이 잡혔다. 미안한 마음을 전하고 다른 날짜를 제안해야 한다. 식당 예약은 직접 바꾸겠다고 알린다.",
+    "requirements": ["사과와 약속을 못 지키는 이유", "대안 날짜와 시간", "예약 변경을 맡겠다는 말"],
+    "minWords": 50,
+    "sample": "Hey Daniel, I'm really sorry, but I can't make it to dinner on Thursday. My team has to finish an urgent project, so I'll probably be stuck at the office until ten. Are you free next Tuesday at seven instead? If that works for you, I'll call the restaurant and move our reservation. Dinner is on me this time!",
+    "expressions": [
+      { "en": "I can't make it to dinner", "ko": "저녁 약속에 못 간다" },
+      { "en": "be stuck at the office", "ko": "회사에 꼼짝없이 잡혀 있다" },
+      { "en": "If that works for you", "ko": "그때 괜찮으면" },
+      { "en": "Dinner is on me", "ko": "저녁은 내가 살게" }
+    ],
+    "watch": [
+      "약속을 '취소'가 아니라 못 간다고 할 때는 make it을 쓴다: I can't keep the dinner. → I can't make it to dinner.",
+      "'야근'은 직역하지 않는다: I have a night duty. → I have to work late.",
+      "시간이 되는지 물을 때: Do you have time next Tuesday? 도 되지만 the time을 붙이면 시각을 묻는 말이 된다: Do you have the time? → Are you free?"
+    ]
+  },
+  {
+    "id": "daily-03",
+    "category": "daily",
+    "title": "윗집 소음 정중히 말하기",
+    "brief": "새벽까지 이어지는 윗집의 발소리와 음악 때문에 잠을 설치고 있다. 윗집 이웃에게 문 앞에 붙일 쪽지를 쓴다. 감정적으로 몰아붙이지 않고 시간대를 구체적으로 알리며 협조를 부탁한다.",
+    "requirements": ["자신이 누구인지", "소음이 나는 시간대와 종류", "생활에 미치는 영향", "정중한 요청"],
+    "minWords": 60,
+    "sample": "Hello, I'm your downstairs neighbor in Apartment 302. I'm not sure if you're aware, but I've been hearing loud music and footsteps after midnight for the past week. Our ceiling is quite thin, and I've had trouble sleeping before work. Would it be possible to keep the noise down after 11 p.m.? Please feel free to knock if you'd like to talk. Thanks for understanding.",
+    "expressions": [
+      { "en": "I'm not sure if you're aware, but", "ko": "아시는지 모르겠지만" },
+      { "en": "I've had trouble sleeping", "ko": "잠을 잘 못 자다" },
+      { "en": "keep the noise down", "ko": "소음을 줄이다" },
+      { "en": "Please feel free to knock", "ko": "편하게 문을 두드려 달라" }
+    ],
+    "watch": [
+      "일주일째 계속되는 일은 현재완료진행형을 쓴다: I hear noise since last week. → I've been hearing noise since last week.",
+      "trouble 뒤에는 to부정사가 아니라 동명사를 쓴다: I have trouble to sleep. → I have trouble sleeping.",
+      "'아랫집 사람'은 the under house가 아니다: I'm the under house. → I'm your downstairs neighbor."
+    ]
+  },
+  {
+    "id": "daily-04",
+    "category": "daily",
+    "title": "온라인 주문 오배송 문의",
+    "brief": "온라인 매장에서 파란색 여행 가방을 주문했는데 검은색이 도착했다. 고객센터 채팅창에 상황을 설명하고 교환을 요청한다. 다음 주 수요일 출장 전에 받아야 한다. 주문 번호는 48217이다.",
+    "requirements": ["주문 번호", "주문한 것과 받은 것의 차이", "원하는 해결 방법", "필요한 기한"],
+    "minWords": 60,
+    "sample": "Hello, I'm writing about order number 48217. I ordered a blue carry-on suitcase, but I received a black one instead. I haven't used it, and the tags are still attached. Could you send me the correct color as a replacement? I'm leaving on a business trip next Wednesday, so I need it by Tuesday. Please let me know how to return the black suitcase. Thank you.",
+    "expressions": [
+      { "en": "but I received a black one instead", "ko": "A를 주문했는데 대신 B를 받았다" },
+      { "en": "the tags are still attached", "ko": "태그가 그대로 붙어 있다" },
+      { "en": "as a replacement", "ko": "교환품을 보내다" },
+      { "en": "Please let me know how to return", "ko": "반품 방법을 알려 달라" }
+    ],
+    "watch": [
+      "one을 쓸 때도 색 앞에 관사가 필요하다: I received black one. → I received a black one.",
+      "'화요일까지(기한)'는 by를 쓴다: I need it until Tuesday. → I need it by Tuesday.",
+      "'교환'을 change로 직역하지 않는다: Please change it to blue. → Could you exchange it for a blue one?"
+    ]
+  },
+  {
+    "id": "daily-05",
+    "category": "daily",
+    "title": "주말 일상 일기 쓰기",
+    "brief": "영어 교환 모임의 게시판에 지난 주말에 한 일을 올린다. 처음 만나는 회원들이 읽고 댓글을 달 수 있게 구체적인 활동과 느낌을 담는다. 마지막에는 질문을 던진다.",
+    "requirements": ["지난 주말에 한 활동 두 가지 이상", "각 활동에 대한 느낌", "읽는 사람에게 던지는 질문"],
+    "minWords": 60,
+    "sample": "Last weekend was surprisingly relaxing. On Saturday morning, I went hiking near my apartment with an old coworker. The trail was steeper than I expected, but the view from the top was worth it. On Sunday, I tried making tomato soup from scratch. It turned out a bit salty, although my family finished it anyway. I felt refreshed on Monday for once. What do you usually do to recharge on weekends?",
+    "expressions": [
+      { "en": "steeper than I expected", "ko": "예상보다 가파른" },
+      { "en": "was worth it", "ko": "그럴 만한 가치가 있다" },
+      { "en": "from scratch", "ko": "처음부터 직접 만들다" },
+      { "en": "It turned out a bit salty", "ko": "해 보니 좀 짰다" },
+      { "en": "recharge on weekends", "ko": "주말에 재충전하다" }
+    ],
+    "watch": [
+      "'등산'은 동사 go hiking으로 쓴다: I did a climbing to the mountain. → I went hiking.",
+      "지난 주말 일은 과거형으로 통일한다: Last Saturday I go hiking. → Last Saturday I went hiking.",
+      "'힐링했다'는 콩글리시다: I healed this weekend. → I felt refreshed this weekend."
+    ]
+  },
+  {
+    "id": "daily-06",
+    "category": "daily",
+    "title": "헬스장 회원권 일시정지 요청",
+    "brief": "허리를 다쳐 6주 동안 운동을 할 수 없게 되었다. 다니는 헬스장 직원에게 이메일 대신 앱 문의창으로 회원권 정지를 요청한다. 정지 시작일과 비용 여부, 필요한 서류를 확인해야 한다.",
+    "requirements": ["정지를 요청하는 이유", "정지 기간과 시작일", "수수료 여부 질문", "필요한 서류 질문"],
+    "minWords": 60,
+    "sample": "Hi, I'd like to put my membership on hold. I injured my lower back last week, and my doctor told me to avoid exercise for six weeks. Could you freeze my account starting from March 3? I'd also like to know whether there is a fee for this. If you need a doctor's note, I can upload one through the app. I look forward to coming back soon. Thank you.",
+    "expressions": [
+      { "en": "put my membership on hold", "ko": "회원권을 일시정지하다" },
+      { "en": "I injured my lower back", "ko": "허리를 다치다" },
+      { "en": "know whether there is a fee", "ko": "수수료가 있는지 알고 싶다" },
+      { "en": "a doctor's note", "ko": "진단서, 의사 소견서" }
+    ],
+    "watch": [
+      "'허리'는 waist가 아니다: I hurt my waist. → I hurt my lower back.",
+      "tell은 to부정사를 쓴다: My doctor said me to rest. → My doctor told me to rest.",
+      "간접의문문은 평서문 어순이다: I want to know is there a fee. → I want to know whether there is a fee."
+    ]
+  },
+  {
+    "id": "daily-07",
+    "category": "daily",
+    "title": "동네 요리 수업 후기 남기기",
+    "brief": "동네 문화센터에서 4주짜리 파스타 요리 수업을 들었다. 수강을 고민하는 사람들이 보는 후기란에 글을 남긴다. 좋았던 점과 아쉬운 점을 모두 쓰고 추천 대상을 밝힌다.",
+    "requirements": ["수업 정보와 참여 기간", "좋았던 점", "아쉬운 점", "추천하는 사람"],
+    "minWords": 70,
+    "sample": "I took the four-week pasta class at our community center last month, and I really enjoyed it. The instructor explained each step patiently and let us knead the dough ourselves. I can now make fresh noodles at home without looking at the recipe. My only complaint is that the kitchen was a little crowded, so we sometimes had to wait for the stove. Still, I would highly recommend this course to beginners who want to learn practical skills.",
+    "expressions": [
+      { "en": "explained each step patiently", "ko": "단계마다 차근차근 설명하다" },
+      { "en": "My only complaint is that", "ko": "유일하게 아쉬운 점은" },
+      { "en": "wait for the stove", "ko": "가스레인지 차례를 기다리다" },
+      { "en": "I would highly recommend this course to", "ko": "이 수업을 ~에게 강력히 추천한다" }
+    ],
+    "watch": [
+      "수업을 듣는 것은 hear가 아니다: I heard a cooking class. → I took a cooking class.",
+      "recommend는 '사람 + to do' 구조를 쓰지 않는다: I recommend you to take it. → I recommend that you take it.",
+      "숫자가 붙은 복합 형용사는 단수형이다: a four-weeks class → a four-week class"
+    ]
+  },
+  {
+    "id": "daily-08",
+    "category": "daily",
+    "title": "집주인에게 수리 요청하기",
+    "brief": "해외에서 단기 임대 중인 원룸의 온수기가 이틀 전부터 작동하지 않는다. 집주인 Mr. Lewis에게 메시지를 보낸다. 직접 해 본 조치를 알리고 방문 가능한 시간을 제시한다.",
+    "requirements": ["고장 난 것과 시작 시점", "직접 시도한 조치", "방문 가능한 시간", "빠른 처리를 원하는 요청"],
+    "minWords": 70,
+    "sample": "Dear Mr. Lewis, I'm sorry to bother you, but the water heater in my studio stopped working two days ago. There has been no hot water since Monday morning. I tried turning it off and on again, and I also checked the circuit breaker, but nothing changed. Could you send someone to take a look at it? I'll be home after 5 p.m. any day this week. I'd appreciate it if this could be fixed soon. Best regards, Minjun",
+    "expressions": [
+      { "en": "I'm sorry to bother you, but", "ko": "번거롭게 해서 미안하지만" },
+      { "en": "stopped working", "ko": "작동을 멈추다" },
+      { "en": "take a look at it", "ko": "한번 살펴보다" },
+      { "en": "I'd appreciate it if", "ko": "~해 주면 감사하겠다" }
+    ],
+    "watch": [
+      "ago는 과거형과 함께 쓴다: It has stopped two days ago. → It stopped two days ago.",
+      "'콘센트를 뽑았다 꽂다, 껐다 켜다'는 순서대로 쓴다: I did on and off it. → I turned it off and on again.",
+      "appreciate 뒤에는 it을 넣어야 if절이 이어진다: I'd appreciate if you help. → I'd appreciate it if you could help."
+    ]
+  },
+  {
+    "id": "daily-09",
+    "category": "daily",
+    "title": "분실물 문의하기",
+    "brief": "어제 저녁 시립도서관에 노트북 파우치를 두고 온 것 같다. 도서관 안내 데스크에 문의 메시지를 보낸다. 알아볼 수 있는 특징과 앉았던 자리를 구체적으로 알려야 한다.",
+    "requirements": ["두고 온 날짜와 장소", "물건의 생김새와 내용물", "확인과 보관 요청", "연락받을 방법"],
+    "minWords": 60,
+    "sample": "Hello, I think I left a laptop sleeve at the library yesterday evening. I was sitting at a table by the window on the second floor until about 8 p.m. The sleeve is dark gray with a small yellow sticker, and it has a charger and a green notebook inside. Has anyone turned it in? If so, could you hold it for me? You can reach me at this email address. Thank you for your help.",
+    "expressions": [
+      { "en": "I think I left", "ko": "B에 A를 두고 온 것 같다" },
+      { "en": "Has anyone turned it in?", "ko": "누가 맡긴 사람이 있는가?" },
+      { "en": "hold it for me", "ko": "내 대신 보관해 주다" },
+      { "en": "You can reach me at", "ko": "~로 연락하면 된다" }
+    ],
+    "watch": [
+      "장소에 두고 온 것은 forget이 아니라 leave를 쓴다: I forgot my bag at the library. → I left my bag at the library.",
+      "'2층'은 관사와 서수를 함께 쓴다: in second floor → on the second floor",
+      "무늬나 부착물은 with로 잇는다: a gray pouch which is having a sticker → a gray pouch with a sticker"
+    ]
+  },
+  {
+    "id": "daily-10",
+    "category": "daily",
+    "title": "집들이 초대장 보내기",
+    "brief": "새 아파트로 이사해 외국인 친구들을 집들이에 초대한다. 단체 채팅방에 날짜, 장소, 오는 방법을 알리는 글을 쓴다. 음식은 준비하니 선물은 필요 없다고 말하고 참석 여부를 언제까지 알려 달라고 한다.",
+    "requirements": ["날짜와 시간", "집 위치와 오는 방법", "준비하는 것과 가져올 필요 없는 것", "참석 회신 기한"],
+    "minWords": 70,
+    "sample": "Hi everyone! I finally moved into my new apartment, and I'd love to have you over for a housewarming party. It's on Saturday, April 12, starting at 6 p.m. My place is a five-minute walk from Exit 3 of Maple Station, in Building B, Room 1104. I'll cook some Korean dishes and have drinks ready, so there's no need to bring anything. Could you let me know by Wednesday if you can come? I can't wait to see you all!",
+    "expressions": [
+      { "en": "I'd love to have you over", "ko": "우리 집에 초대하고 싶다" },
+      { "en": "a five-minute walk from", "ko": "~에서 걸어서 5분" },
+      { "en": "there's no need to bring anything", "ko": "아무것도 안 가져와도 된다" },
+      { "en": "Could you let me know by Wednesday?", "ko": "수요일까지 알려 줄 수 있어?" }
+    ],
+    "watch": [
+      "'우리 집에 초대하다'는 have someone over가 자연스럽다: I invite you to my house party of moving. → I'd love to have you over.",
+      "'5분 거리'의 minute은 단수다: a five-minutes walk → a five-minute walk",
+      "I can't wait 뒤에 동명사를 쓰지 않는다: I can't wait seeing you. → I can't wait to see you."
+    ]
+  }
+]

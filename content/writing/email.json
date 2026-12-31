@@ -1,0 +1,205 @@
+[
+  {
+    "id": "email-01",
+    "category": "email",
+    "title": "회의 일정 변경 요청",
+    "brief": "협력사 담당자 Ms. Carter와 화요일 오전에 제품 검토 회의를 하기로 했다. 같은 시간에 본부장 보고가 잡혀 회의를 옮겨야 한다. 대안 시간 두 개를 제시하고 자료는 예정대로 먼저 보내겠다고 알린다.",
+    "requirements": ["기존 일정과 변경 사유", "대안 시간 두 가지", "자료를 언제 보낼지", "불편에 대한 사과"],
+    "minWords": 70,
+    "sample": "Subject: Request to Reschedule Tuesday's Product Review\n\nDear Ms. Carter,\n\nI'm writing to ask if we could reschedule our product review, which is set for Tuesday at 10 a.m. I have just been asked to present to our division head at the same time.\n\nWould either Wednesday at 2 p.m. or Thursday at 11 a.m. work for you? I will still send you the review materials by Monday, so you will have time to look them over.\n\nI apologize for the inconvenience and look forward to your reply.\n\nBest regards,\nJihoon Park",
+    "expressions": [
+      { "en": "I'm writing to ask if we could reschedule", "ko": "일정을 바꿀 수 있는지 여쭙고자 메일을 쓴다" },
+      { "en": "Would either Wednesday at 2 p.m. or Thursday at 11 a.m. work for you?", "ko": "A와 B 중 가능한 때가 있는가?" },
+      { "en": "look them over", "ko": "훑어보다" },
+      { "en": "I apologize for the inconvenience", "ko": "불편을 드려 사과한다" }
+    ],
+    "watch": [
+      "'일정을 미루다/당기다'를 구분한다. 당기는데 postpone을 쓰면 틀린다: postpone the meeting earlier → move the meeting up",
+      "discuss처럼 reschedule도 전치사 없이 쓴다: reschedule about the meeting → reschedule the meeting",
+      "either 뒤의 선택지는 or로 잇는다: either Wednesday and Thursday → either Wednesday or Thursday"
+    ]
+  },
+  {
+    "id": "email-02",
+    "category": "email",
+    "title": "첨부 견적서 송부",
+    "brief": "사무용 가구 견적을 요청한 고객사 담당자 Mr. Nguyen에게 견적서를 보낸다. 책상 30개 기준이고 견적 유효 기간은 14일이다. 배송에 3주가 걸린다는 점과 추가 질문 창구를 안내한다.",
+    "requirements": ["첨부 파일 안내", "견적 조건(수량과 유효 기간)", "예상 배송 기간", "문의 안내"],
+    "minWords": 60,
+    "sample": "Subject: Quotation for 30 Office Desks\n\nDear Mr. Nguyen,\n\nThank you for your interest in our office furniture. Please find attached our quotation for 30 adjustable desks, including installation.\n\nThe prices are valid for 14 days from today. Delivery usually takes about three weeks after we receive your purchase order.\n\nIf you have any questions or would like to see a sample, please don't hesitate to contact me.\n\nSincerely,\nHana Seo",
+    "expressions": [
+      { "en": "Please find attached", "ko": "첨부 파일을 확인해 달라" },
+      { "en": "are valid for 14 days", "ko": "14일간 유효하다" },
+      { "en": "after we receive your purchase order", "ko": "발주서를 받은 뒤" },
+      { "en": "please don't hesitate to contact me", "ko": "언제든 연락해 달라" }
+    ],
+    "watch": [
+      "attach는 to와 함께 쓰며 '첨부했다'는 현재완료나 attached로 표현한다: I attach the file in this mail. → I have attached the file to this email.",
+      "hesitate 뒤에는 to부정사를 쓴다: don't hesitate contacting me → don't hesitate to contact me",
+      "'3주 뒤 도착'이 아니라 '걸리는 기간'은 take를 쓴다: Delivery is needed three weeks. → Delivery takes three weeks."
+    ]
+  },
+  {
+    "id": "email-03",
+    "category": "email",
+    "title": "납품 지연 사과와 대책",
+    "brief": "고객사 담당자 Ms. Brown에게 부품 500개를 이번 금요일에 납품하기로 했다. 공장 설비 고장으로 일부만 보낼 수 있다. 분할 납품 일정과 추가 비용을 부담하겠다는 내용을 알려야 한다.",
+    "requirements": ["사과와 지연 원인", "먼저 보내는 수량과 날짜", "나머지 납품 날짜", "보상 또는 비용 부담 약속"],
+    "minWords": 80,
+    "sample": "Subject: Delay in Your Order of 500 Parts\n\nDear Ms. Brown,\n\nI am sorry to inform you that we will not be able to deliver your full order this Friday. One of our machines broke down on Monday, which has slowed production considerably.\n\nWe can still ship 300 parts on Friday as planned. The remaining 200 will be sent by next Wednesday. We will, of course, cover the extra shipping cost.\n\nPlease let me know if this arrangement causes any problems for your schedule. We sincerely appreciate your patience.\n\nKind regards,\nDohyun Lim",
+    "expressions": [
+      { "en": "I am sorry to inform you that", "ko": "유감스럽게도 ~을 알린다" },
+      { "en": "One of our machines broke down", "ko": "설비 한 대가 고장 났다" },
+      { "en": "The remaining 200 will be sent by", "ko": "나머지 200개는 ~까지 보낸다" },
+      { "en": "cover the extra shipping cost", "ko": "추가 배송비를 부담하다" },
+      { "en": "We sincerely appreciate your patience", "ko": "기다려 주셔서 진심으로 감사하다" }
+    ],
+    "watch": [
+      "break down은 수동태로 쓰지 않는다: The machine was broken down. → The machine broke down.",
+      "One of 뒤에는 복수명사와 단수동사가 온다: One of our machine were broken. → One of our machines broke down.",
+      "'양해 부탁'은 직역하지 않는다: Please understand us. → We appreciate your understanding."
+    ]
+  },
+  {
+    "id": "email-04",
+    "category": "email",
+    "title": "휴가 승인 요청",
+    "brief": "팀장 Ms. Kim에게 6월 9일부터 11일까지 연차를 신청하는 메일을 쓴다. 가족 행사 때문이며, 그 기간의 업무는 동료 Alex가 맡기로 했다. 급한 일은 연락받을 수 있다고 덧붙인다.",
+    "requirements": ["휴가 날짜", "사유", "업무 대행자와 인수인계", "긴급 연락 가능 여부"],
+    "minWords": 60,
+    "sample": "Subject: Leave Request for June 9-11\n\nDear Ms. Kim,\n\nI would like to request three days of annual leave from June 9 to June 11 to attend a family event out of town.\n\nAlex has agreed to cover my client calls while I am away, and I will finish the monthly report before I leave. I will also check my phone once a day in case anything urgent comes up.\n\nPlease let me know if this is all right.\n\nThank you,\nSumin",
+    "expressions": [
+      { "en": "request three days of annual leave", "ko": "연차 3일을 신청하다" },
+      { "en": "cover my client calls", "ko": "내 고객 전화를 대신 맡다" },
+      { "en": "while I am away", "ko": "자리를 비운 동안" },
+      { "en": "in case anything urgent comes up", "ko": "급한 일이 생길 경우에 대비해" }
+    ],
+    "watch": [
+      "request는 for 없이 목적어를 바로 쓴다: I request for a leave. → I request leave.",
+      "leave는 '휴가' 뜻일 때 셀 수 없다: three annual leaves → three days of annual leave",
+      "in case 절은 미래여도 현재형을 쓴다: in case something will happen → in case something happens"
+    ]
+  },
+  {
+    "id": "email-05",
+    "category": "email",
+    "title": "회의 후속 정리 메일",
+    "brief": "마케팅팀과 가을 행사 준비 회의를 마쳤다. 참석자 전원에게 결정 사항과 담당자, 마감일을 정리해 보낸다. 빠진 내용이 있으면 알려 달라고 한다.",
+    "requirements": ["회의에 대한 감사", "결정 사항 두 가지 이상", "담당자와 마감일", "수정 의견 요청"],
+    "minWords": 80,
+    "sample": "Subject: Summary of Today's Fall Event Meeting\n\nHi all,\n\nThank you for joining the meeting this afternoon. Here is a quick summary of what we agreed on.\n\nFirst, the event will be held on October 18 in the main lobby. Second, we will limit the guest list to 120 people. Yuna will book the caterer by Friday, and Chris will draft the invitation by next Monday.\n\nIf I have missed anything or got something wrong, please reply to this email by tomorrow noon.\n\nThanks,\nMinho",
+    "expressions": [
+      { "en": "Here is a quick summary of what we agreed on", "ko": "합의한 내용을 간단히 정리한다" },
+      { "en": "limit the guest list to", "ko": "초대 인원을 ~로 제한하다" },
+      { "en": "draft the invitation", "ko": "초대장 초안을 쓰다" },
+      { "en": "If I have missed anything", "ko": "빠뜨린 것이 있으면" }
+    ],
+    "watch": [
+      "행사가 '열리다'는 수동태로 쓴다: The event will hold on Friday. → The event will be held on Friday.",
+      "agree는 전치사가 필요하다: what we agreed → what we agreed on",
+      "'~까지 완료'는 by를 쓴다: Chris will draft it until Monday. → Chris will draft it by Monday."
+    ]
+  },
+  {
+    "id": "email-06",
+    "category": "email",
+    "title": "시스템 접근 권한 요청",
+    "brief": "재무팀으로 새로 발령받아 경비 관리 시스템 권한이 필요하다. IT 지원팀에 권한을 요청하는 메일을 쓴다. 필요한 권한 범위와 승인자, 언제까지 필요한지를 밝힌다.",
+    "requirements": ["본인 소속과 상황", "필요한 시스템과 권한", "승인자", "필요한 기한과 이유"],
+    "minWords": 60,
+    "sample": "Subject: Access Request for the Expense System\n\nDear IT Support Team,\n\nMy name is Jiwon Han, and I joined the Finance Department this week. Could you give me access to the expense management system? I need permission to view and approve travel claims.\n\nMy manager, Mr. Davis, has already approved this request and is copied on this email. I would be grateful if it could be set up by Thursday, since monthly closing starts on Friday.\n\nThank you,\nJiwon",
+    "expressions": [
+      { "en": "give me access to", "ko": "~에 접근 권한을 주다" },
+      { "en": "is copied on this email", "ko": "이 메일에 참조로 들어 있다" },
+      { "en": "I would be grateful if it could be set up by", "ko": "~까지 설정해 주면 감사하겠다" },
+      { "en": "monthly closing", "ko": "월 마감" }
+    ],
+    "watch": [
+      "access는 명사일 때만 to가 붙고 동사일 때는 붙지 않는다: I can't access to the system. → I can't access the system.",
+      "'참조'는 reference가 아니다: I referenced my manager. → I've copied my manager.",
+      "information, access는 셀 수 없다: an access → access"
+    ]
+  },
+  {
+    "id": "email-07",
+    "category": "email",
+    "title": "채용 면접 일정 확인",
+    "brief": "지원자 Ms. Lopez에게 화상 면접을 안내한다. 일시는 5월 20일 오후 3시(한국 시간)이고 40분 정도 걸린다. 준비할 것과 참석 확인 방법을 알려 준다.",
+    "requirements": ["면접 일시와 소요 시간", "면접 방식", "지원자가 준비할 것", "참석 확인 요청"],
+    "minWords": 70,
+    "sample": "Subject: Your Video Interview on May 20\n\nDear Ms. Lopez,\n\nThank you for applying for the designer position. We are pleased to invite you to a video interview on May 20 at 3 p.m. Korea Standard Time.\n\nThe interview will last about 40 minutes. Please prepare a short presentation of one project from your portfolio. We will send you the meeting link a day in advance.\n\nCould you confirm your attendance by replying to this email by May 15?\n\nBest regards,\nSeojun Choi\nHR Team",
+    "expressions": [
+      { "en": "We are pleased to invite you to", "ko": "~에 모시게 되어 기쁘다" },
+      { "en": "The interview will last about", "ko": "면접은 약 ~ 걸린다" },
+      { "en": "a day in advance", "ko": "하루 전에" },
+      { "en": "Could you confirm your attendance?", "ko": "참석 여부를 확인해 줄 수 있는가?" }
+    ],
+    "watch": [
+      "지원하다는 apply for를 쓴다: Thank you for applying our company position. → Thank you for applying for the position.",
+      "'~에 초대하다'의 전치사는 in이 아니라 to다: invite you in an interview → invite you to an interview",
+      "시간 앞의 전치사를 구분한다: in May 20, on 3 p.m. → on May 20, at 3 p.m."
+    ]
+  },
+  {
+    "id": "email-08",
+    "category": "email",
+    "title": "청구 금액 오류 정정 요청",
+    "brief": "이번 달 인쇄 업체 청구서에 1,200달러가 적혀 있는데 합의한 금액은 950달러다. 업체 담당자 Mr. Green에게 정정을 요청한다. 청구서 번호 K-774와 근거 자료를 언급한다.",
+    "requirements": ["청구서 번호", "잘못된 금액과 맞는 금액", "근거 자료", "수정 청구서 요청과 기한"],
+    "minWords": 70,
+    "sample": "Subject: Correction Needed on Invoice K-774\n\nDear Mr. Green,\n\nI have just reviewed invoice K-774, and there seems to be an error in the total amount. The invoice shows $1,200, but the price we agreed on was $950.\n\nI have attached your quotation dated March 4 for your reference. Could you check it and send us a revised invoice by the end of this week? We will process the payment as soon as we receive it.\n\nThank you,\nEunji Jung",
+    "expressions": [
+      { "en": "there seems to be an error in", "ko": "~에 오류가 있는 것 같다" },
+      { "en": "the price we agreed on", "ko": "합의한 가격" },
+      { "en": "for your reference", "ko": "참고하도록" },
+      { "en": "send us a revised invoice", "ko": "수정 청구서를 보내 주다" },
+      { "en": "process the payment", "ko": "대금을 처리하다" }
+    ],
+    "watch": [
+      "seem 뒤에 there 구문을 쓸 때 to be가 필요하다: There seems an error. → There seems to be an error.",
+      "'참고로 첨부'는 for your reference이며 reference를 동사처럼 쓰지 않는다: Please reference of the file. → I've attached the file for your reference.",
+      "as soon as 절은 현재형이다: as soon as we will receive it → as soon as we receive it"
+    ]
+  },
+  {
+    "id": "email-09",
+    "category": "email",
+    "title": "교육 참석 거절과 대안",
+    "brief": "본사 교육 담당자 Ms. White가 다음 달 리더십 워크숍에 초대했다. 그 주에 고객사 출장이 있어 참석할 수 없다. 감사를 표하고 다음 회차 신청 가능 여부와 자료 공유를 요청한다.",
+    "requirements": ["초대에 대한 감사", "참석 불가 사유", "다음 회차 문의", "자료 공유 요청"],
+    "minWords": 60,
+    "sample": "Subject: Re: Invitation to the Leadership Workshop\n\nDear Ms. White,\n\nThank you very much for inviting me to the leadership workshop. Unfortunately, I will be visiting a client in Busan that week, so I won't be able to attend.\n\nIs there going to be another session later this year? If so, I would love to sign up. In the meantime, would it be possible to share the handouts with me?\n\nBest regards,\nTaeyang Oh",
+    "expressions": [
+      { "en": "so I won't be able to attend", "ko": "아쉽게도 참석하지 못한다" },
+      { "en": "I would love to sign up", "ko": "꼭 신청하고 싶다" },
+      { "en": "In the meantime", "ko": "그동안" },
+      { "en": "would it be possible to share", "ko": "공유해 주는 것이 가능한가" }
+    ],
+    "watch": [
+      "attend는 타동사다: attend to the workshop → attend the workshop",
+      "'워크숍에 초대'는 invite me to다: invite me the workshop → invite me to the workshop",
+      "미래에 이미 정해진 일정은 will be -ing로 쓴다: I visit a client next month that week. → I will be visiting a client that week."
+    ]
+  },
+  {
+    "id": "email-10",
+    "category": "email",
+    "title": "전사 사무실 공사 안내",
+    "brief": "총무 담당자로서 전 직원에게 3층 공사를 알린다. 8월 4일부터 8일까지 회의실 두 곳을 쓸 수 없고 낮에 소음이 있다. 대체 공간과 문의처를 안내한다.",
+    "requirements": ["공사 기간과 장소", "직원에게 미치는 영향", "대체 공간", "문의처"],
+    "minWords": 80,
+    "sample": "Subject: Renovation on the 3rd Floor, August 4-8\n\nDear all,\n\nPlease be aware that renovation work will take place on the third floor from August 4 to August 8.\n\nDuring this period, Meeting Rooms A and B will be closed, and you may hear some drilling between 10 a.m. and 4 p.m. We suggest booking the rooms on the fifth floor or using the lounge for small discussions.\n\nWe apologize for any disruption. If you have any concerns, please contact me at extension 215.\n\nThank you,\nKyungsoo\nGeneral Affairs",
+    "expressions": [
+      { "en": "Please be aware that", "ko": "~을 알아 두기 바란다" },
+      { "en": "renovation work will take place", "ko": "개보수 공사가 진행된다" },
+      { "en": "We suggest booking", "ko": "예약하기를 권한다" },
+      { "en": "We apologize for any disruption", "ko": "불편을 끼쳐 사과한다" },
+      { "en": "at extension 215", "ko": "내선 215번으로" }
+    ],
+    "watch": [
+      "take place는 수동태가 불가능하다: Work will be taken place. → Work will take place.",
+      "suggest 뒤에는 to부정사를 쓰지 않는다: We suggest to use the lounge. → We suggest using the lounge.",
+      "'리모델링 공사'를 직역하지 않는다: remodeling construction → renovation work"
+    ]
+  }
+]

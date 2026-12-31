@@ -1,0 +1,632 @@
+[
+ {
+  "id": "g1-2-01",
+  "part": "G1",
+  "set": 2,
+  "passage": "A: Where's Daniel? I need his signature.\nB: He just left. If you had come five minutes earlier, you ____ him.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "had caught",
+     "would have caught",
+     "would catch",
+     "will have caught"
+    ],
+    "answer": 1,
+    "explain": "if절이 과거완료이고 주절도 과거의 일이므로 would have p.p.가 맞다. would catch는 현재나 미래의 결과를 말할 때 쓴다.",
+    "tag": "가정법"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-2-02",
+  "part": "G1",
+  "set": 2,
+  "passage": "A: The ground is soaked this morning.\nB: It ____ quite hard during the night.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "must rain",
+     "had to rain",
+     "should have rained",
+     "must have rained"
+    ],
+    "answer": 3,
+    "explain": "젖은 땅을 근거로 과거를 강하게 추측하므로 must have p.p.가 맞다. should have rained는 '비가 왔어야 했는데'라는 뜻이다.",
+    "tag": "조동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-2-03",
+  "part": "G1",
+  "set": 2,
+  "passage": "A: Do you know ____?\nB: I think it's on the second floor, next to the elevators.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "where is the pharmacy",
+     "the pharmacy is where is",
+     "where the pharmacy is",
+     "where does the pharmacy be"
+    ],
+    "answer": 2,
+    "explain": "간접의문문은 의문사 + 주어 + 동사 순서다. where is the pharmacy는 직접의문문의 어순이다.",
+    "tag": "어순·도치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-2-04",
+  "part": "G1",
+  "set": 2,
+  "passage": "A: Why is your brother so tired lately?\nB: He isn't used to ____ up at five for his new job.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "get",
+     "have got",
+     "getting",
+     "got"
+    ],
+    "answer": 2,
+    "explain": "be used to(~에 익숙하다)의 to는 전치사라 동명사가 온다. get은 '~하곤 했다'인 used to와 혼동한 형태다.",
+    "tag": "준동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-2-05",
+  "part": "G1",
+  "set": 2,
+  "passage": "A: I haven't tried that new noodle place yet.\nB: ____. Let's go together on Friday.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "I haven't neither",
+     "Neither I have",
+     "So have I",
+     "Neither have I"
+    ],
+    "answer": 3,
+    "explain": "부정문에 '나도 그렇다'고 맞장구칠 때는 Neither + 조동사 + 주어를 쓴다. So have I는 긍정문에 대한 대답이다.",
+    "tag": "어순·도치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-2-06",
+  "part": "G1",
+  "set": 2,
+  "passage": "A: Can we meet at three?\nB: Sorry, I ____ the dentist then. How about four?",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "will be seeing",
+     "would have seen",
+     "saw",
+     "have seen"
+    ],
+    "answer": 0,
+    "explain": "세 시라는 미래 시점에 예정된 일이므로 미래진행형이 맞다. have seen은 미래 시점과 함께 쓸 수 없다.",
+    "tag": "시제"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-2-07",
+  "part": "G1",
+  "set": 2,
+  "passage": "A: The meeting room is a mess.\nB: Yes, it looks as if nobody ____ it up after the workshop.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "cleaning",
+     "to clean",
+     "cleaned",
+     "clean"
+    ],
+    "answer": 2,
+    "explain": "워크숍 이후 아무도 치우지 않았다는 과거 일이므로 cleaned가 맞다. clean은 단수 주어 nobody와 수가 맞지 않고, cleaning과 to clean은 정동사가 아니다.",
+    "tag": "시제"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-2-08",
+  "part": "G1",
+  "set": 2,
+  "passage": "A: Is there anything you want from the store?\nB: Could you get me two ____ of toothpaste?",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "sheets",
+     "tube",
+     "pieces",
+     "tubes"
+    ],
+    "answer": 3,
+    "explain": "toothpaste는 불가산명사라 용기 단위로 세며 two 뒤이므로 복수형 tubes를 쓴다. pieces는 치약을 세는 단위가 아니다.",
+    "tag": "관사·명사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-2-09",
+  "part": "G1",
+  "set": 2,
+  "passage": "A: Why are you taking the stairs?\nB: The elevator ____ since Monday.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "is being out of order",
+     "has been out of order",
+     "had been out of order",
+     "was being out of order"
+    ],
+    "answer": 1,
+    "explain": "Monday부터 지금까지 이어지는 상태이므로 현재완료가 맞다. had been은 과거의 어느 시점까지를 말하므로 지금 계단을 쓰는 상황과 맞지 않는다.",
+    "tag": "시제"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-2-10",
+  "part": "G1",
+  "set": 2,
+  "passage": "A: Did the landlord fix the heater?\nB: Finally. But I had to call him three times to get it ____.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "to do",
+     "done",
+     "do",
+     "doing"
+    ],
+    "answer": 1,
+    "explain": "get + 목적어 + 과거분사는 그 일이 되게 한다는 뜻이며, it(수리)은 행해지는 대상이므로 done이 맞다. to do는 it이 무언가를 하는 주체가 된다.",
+    "tag": "태"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-2-01",
+  "part": "G2",
+  "set": 2,
+  "passage": "Each of the participants ____ asked to keep a food diary for two weeks.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "were",
+     "have been",
+     "was",
+     "being"
+    ],
+    "answer": 2,
+    "explain": "Each of + 복수명사는 단수 취급한다. were는 participants에 수를 맞춘 오류다.",
+    "tag": "수 일치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-2-02",
+  "part": "G2",
+  "set": 2,
+  "passage": "The hotel, ____ we stayed during the conference, has since been converted into apartments.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "that",
+     "which",
+     "where",
+     "what"
+    ],
+    "answer": 2,
+    "explain": "뒤에 we stayed라는 완전한 절이 오므로 장소의 관계부사 where가 맞다. which는 at which처럼 전치사가 있어야 하고 that은 계속적 용법에 쓸 수 없다.",
+    "tag": "관계사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-2-03",
+  "part": "G2",
+  "set": 2,
+  "passage": "____ the heavy snow, the mail carriers managed to complete their rounds on time.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "Whereas",
+     "Even though",
+     "In spite of",
+     "Although"
+    ],
+    "answer": 2,
+    "explain": "뒤에 명사구만 있으므로 전치사구 In spite of가 맞다. Although와 Even though, Whereas는 절을 이끄는 접속사다.",
+    "tag": "전치사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-2-04",
+  "part": "G2",
+  "set": 2,
+  "passage": "It is essential that every passenger ____ a valid ticket before boarding the ferry.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "has",
+     "have",
+     "having",
+     "will have"
+    ],
+    "answer": 1,
+    "explain": "It is essential that 뒤에는 (should) + 동사원형을 쓴다. has는 당위의 절에서 쓰지 않는 직설법 형태다.",
+    "tag": "가정법"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-2-05",
+  "part": "G2",
+  "set": 2,
+  "passage": "So ____ that the audience sat in silence for nearly a minute after it ended.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "moving the film was",
+     "the film was moving",
+     "was moving the film",
+     "moving was the film"
+    ],
+    "answer": 3,
+    "explain": "So + 형용사가 문두에 오면 be동사가 주어 앞으로 도치된다. moving the film was는 도치되지 않은 어순이다.",
+    "tag": "어순·도치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-2-06",
+  "part": "G2",
+  "set": 2,
+  "passage": "The engineer suggested ____ the old pipes before winter rather than repairing them again.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "replacing",
+     "replace",
+     "to replace",
+     "having been replaced"
+    ],
+    "answer": 0,
+    "explain": "suggest는 목적어로 동명사를 취한다. to replace는 suggest 뒤에 쓰지 않는다.",
+    "tag": "준동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-2-07",
+  "part": "G2",
+  "set": 2,
+  "passage": "By the time the rescue team arrived, the climbers ____ without food for two days.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "had been",
+     "have been",
+     "will have been",
+     "were being"
+    ],
+    "answer": 0,
+    "explain": "과거의 도착 시점까지 이어진 상태이므로 과거완료가 맞다. have been은 현재까지를 나타낸다.",
+    "tag": "시제"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-2-08",
+  "part": "G2",
+  "set": 2,
+  "passage": "The fewer distractions there are in the room, ____ students tend to absorb the material.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "the most easily",
+     "the more easily",
+     "more easily",
+     "the easier"
+    ],
+    "answer": 1,
+    "explain": "The 비교급, the 비교급 구문에서 동사 absorb를 수식하므로 부사 비교급 the more easily가 맞다. the easier는 형용사라 동사를 수식할 수 없다.",
+    "tag": "어순·도치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-2-09",
+  "part": "G2",
+  "set": 2,
+  "passage": "Residents of the coastal town have long been accustomed to ____ strong winds in early spring.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "having dealt",
+     "dealing with",
+     "deal with",
+     "be dealt with"
+    ],
+    "answer": 1,
+    "explain": "be accustomed to의 to는 전치사라 동명사가 온다. having dealt는 with가 없어 strong winds를 목적어로 취할 수 없다.",
+    "tag": "준동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-2-10",
+  "part": "G2",
+  "set": 2,
+  "passage": "The data ____ the survey was based were collected from only three neighborhoods.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "of what",
+     "on which",
+     "in that",
+     "which"
+    ],
+    "answer": 1,
+    "explain": "be based on의 전치사 on이 관계대명사 앞으로 이동한 형태다. which만 쓰면 on이 빠져 절이 성립하지 않는다.",
+    "tag": "관계사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-2-11",
+  "part": "G2",
+  "set": 2,
+  "passage": "Only after the lights went out ____ that nobody had brought a flashlight.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "we discovered",
+     "discovered we",
+     "did we discover",
+     "we did discover"
+    ],
+    "answer": 2,
+    "explain": "Only + 부사절이 문두에 오면 주절이 도치된다. we discovered는 도치가 없어 틀리다.",
+    "tag": "어순·도치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-2-12",
+  "part": "G2",
+  "set": 2,
+  "passage": "The factory will not reopen ____ the safety inspectors are satisfied that the fault has been corrected.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "by",
+     "until",
+     "during",
+     "despite"
+    ],
+    "answer": 1,
+    "explain": "'점검관이 만족할 때까지'라는 뜻이며 절을 이끌 수 있는 until이 맞다. by는 전치사라 절을 이끌지 못한다.",
+    "tag": "접속사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-2-13",
+  "part": "G2",
+  "set": 2,
+  "passage": "A considerable amount of the city's drinking water ____ through leaks in aging pipes.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "have been lost",
+     "is losing",
+     "is lost",
+     "are lost"
+    ],
+    "answer": 2,
+    "explain": "주어 A considerable amount of water는 단수이고 물은 손실되는 대상이므로 is lost가 맞다. is losing은 물이 무언가를 잃는다는 능동의 뜻이다.",
+    "tag": "태"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-2-14",
+  "part": "G2",
+  "set": 2,
+  "passage": "You ____ to submit the form in person; the office also accepts it by mail.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "needn't",
+     "don't have",
+     "had better not",
+     "must not"
+    ],
+    "answer": 1,
+    "explain": "우편 제출도 되므로 '직접 낼 필요는 없다'인 don't have to가 맞다. needn't는 뜻은 비슷해도 뒤에 to 없이 동사원형이 온다. must not과 had better not도 to를 붙일 수 없다.",
+    "tag": "조동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-2-15",
+  "part": "G2",
+  "set": 2,
+  "passage": "____ for the timely help of a neighbor, the fire would have spread to the entire building.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "Had it not been",
+     "It had not been",
+     "If it has not been",
+     "Were it not to be"
+    ],
+    "answer": 0,
+    "explain": "주절이 would have p.p.이므로 조건절은 과거완료이며, if를 생략해 도치한 Had it not been (for)이 맞다. It had not been은 도치되지 않아 접속사 없이 조건절이 될 수 없다.",
+    "tag": "가정법"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-2-01",
+  "part": "G3",
+  "set": 2,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "A: Have you finished reading the novel I lent you?",
+     "B: Almost. I can't put it down.",
+     "A: I told you it was worth to read.",
+     "B: You were right. The ending of each chapter pulls me into the next."
+    ],
+    "answer": 2,
+    "explain": "be worth 뒤에는 동명사를 쓴다. 고친 문장은 \"I told you it was worth reading.\"이다.",
+    "tag": "준동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-2-02",
+  "part": "G3",
+  "set": 2,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "Each year the neighborhood organize a cleanup of the riverbank.",
+     "Volunteers are given gloves and bags when they arrive.",
+     "Last spring they collected enough waste to fill two trucks.",
+     "Those who cannot attend are encouraged to donate supplies."
+    ],
+    "answer": 0,
+    "explain": "주어 the neighborhood는 단수이므로 동사도 단수여야 한다. 고친 문장은 \"Each year the neighborhood organizes a cleanup of the riverbank.\"이다.",
+    "tag": "수 일치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-2-03",
+  "part": "G3",
+  "set": 2,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "A: I'm moving into my new place this weekend.",
+     "B: Do you need a hand with anything?",
+     "A: That would be great. I have a lot of boxes to carry.",
+     "B: No problem. I'll be there as soon as I will finish work."
+    ],
+    "answer": 3,
+    "explain": "시간 부사절에서는 현재시제가 미래를 대신한다. 고친 문장은 \"I'll be there as soon as I finish work.\"이다.",
+    "tag": "시제"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-2-04",
+  "part": "G3",
+  "set": 2,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "Honey has been valued as a food for thousands of years.",
+     "Because it contains very few water, it can keep for a remarkably long time.",
+     "If it is stored in a sealed jar, it can stay safe to eat for years.",
+     "Even so, honey should not be given to babies under one year old."
+    ],
+    "answer": 1,
+    "explain": "water는 불가산명사라 few가 아니라 little로 수식한다. 고친 문장은 \"Because it contains very little water, it can keep for a remarkably long time.\"이다.",
+    "tag": "관사·명사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-2-05",
+  "part": "G3",
+  "set": 2,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "A: The photos from your trip look wonderful.",
+     "B: Thanks. The weather was perfect the whole time.",
+     "A: Which of the two islands did you like it better?",
+     "B: The smaller one, mainly because it was so quiet."
+    ],
+    "answer": 2,
+    "explain": "Which of the two islands가 like의 목적어이므로 it을 중복해 쓸 수 없다. 고친 문장은 \"Which of the two islands did you like better?\"이다.",
+    "tag": "어순·도치"
+   }
+  ],
+  "vocab": []
+ }
+]
