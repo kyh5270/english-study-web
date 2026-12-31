@@ -101,3 +101,8 @@ export const progressed = (before: GuideProgress, id: string, next: Partial<Guid
   const old = before[id] ?? { cards: 0, best: 0 }
   return { ...before, [id]: { cards: Math.max(old.cards, next.cards ?? 0), best: Math.max(old.best, next.best ?? 0) } }
 }
+/** 두 기기의 공부법 기록을 단원별로 합친다. 어느 쪽에서 합쳐도 글자까지 같도록 단원 이름순으로 적는다. */
+export const joinProgress = (a: GuideProgress, b: GuideProgress): GuideProgress => {
+  const all = Object.entries(b).reduce((sum, [id, done]) => progressed(sum, id, done), a)
+  return Object.fromEntries(Object.keys(all).sort().map((id) => [id, { cards: all[id]!.cards, best: all[id]!.best }]))
+}

@@ -152,7 +152,7 @@ describe('AI 피드백', () => {
 })
 
 describe('문항 더하기', () => {
-  const unit = { passage: 'He ____ yesterday.', questions: [{ prompt: 'p', options: ['a', 'b', 'c', 'd'], answer: 0, explain: 'e', tag: 't' }], vocab: [] }
+  const unit = { passage: 'He ____ yesterday.', questions: [{ prompt: 'p', options: ['a', 'b', 'c', 'd'], answer: 0, explain: 'e', tag: '시제' }], vocab: [] }
   it('맞는 문항만 받고 같은 문항은 같은 id가 된다', () => {
     const one = parseMore('G2', JSON.stringify([unit]))
     const two = parseMore('G2', `설명 [참고] 없음\n${JSON.stringify([unit])}`.replace('[참고]', ''))
@@ -161,6 +161,7 @@ describe('문항 더하기', () => {
   })
   it.each([
     ['빈칸 없음', [{ ...unit, passage: 'x' }]], ['보기 중복', [{ ...unit, questions: [{ ...unit.questions[0], options: ['a', 'A', 'c', 'd'] }] }]],
+    ['모르는 꼬리표', [{ ...unit, questions: [{ ...unit.questions[0], tag: '동명사' }] }]],
     ['정답 범위', [{ ...unit, questions: [{ ...unit.questions[0], answer: 4 }] }]], ['빈 배열', []], ['질문 둘', [{ ...unit, questions: [...unit.questions, ...unit.questions] }]],
   ])('%s은 거절한다', (_, value) => { expect(parseMore('G2', JSON.stringify(value)).ok).toBe(false) })
   it('청해에는 대본이 있어야 하고 약한 태그가 요청문에 들어간다', () => {
@@ -182,7 +183,8 @@ describe('도구', () => {
     expect(Math.max(...peaks(Float32Array.from({ length: 4800 }, (_, i) => Math.sin(i) * (i / 4800))))).toBe(1)
   })
   it('안 푼 유닛을 먼저 고르고 유닛을 쪼개지 않는다', () => {
-    const units = ['a', 'b', 'c'].map((id) => ({ id, part: 'R4', questions: [{}, {}] }) as unknown as TepsUnit)
+    const units = ['a', 'b', 'c'].map((id) => ({ id, part: 'R4', set: 0, questions: [{}, {}] }) as unknown as TepsUnit)
     expect(drillItems(units, ['R4'], new Map([['a', 5]]), 3).map((i) => i.unit.id)).toEqual(['b', 'b', 'c', 'c'])
+    expect(drillItems([{ ...units[0]!, set: 1 }], ['R4'], new Map(), 3)).toEqual([])
   })
 })

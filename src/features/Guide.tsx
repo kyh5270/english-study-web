@@ -101,6 +101,7 @@ function Example({ id, worked: w }: { id: string; worked: Worked }) {
             </button>
           )
         })}</div>}
+        {chosen !== null && <h3 ref={focusHere} tabIndex={-1} role="status">{chosen === w.answer ? '맞았다' : `정답은 ${LETTERS[w.answer!]}`}</h3>}
         {open ? <ol className="guide-walk" aria-label="푸는 순서">{w.walk.map((s, i) => <li key={i}><strong>{s.do}</strong><p>{s.say}</p></li>)}</ol> : <p className="muted">먼저 골라 본다. 고르면 근거와 푸는 순서가 나온다.</p>}
       </div>
     </div>

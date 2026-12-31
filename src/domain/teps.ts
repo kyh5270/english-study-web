@@ -22,9 +22,9 @@ export function toItems(units: readonly TepsUnit[]): TepsItem[] {
 export function sectionItems(units: readonly TepsUnit[], section: TepsSectionId, set: number): TepsItem[] {
   return toItems(TEPS_SECTIONS[section].parts.flatMap((part) => units.filter((u) => u.set === set && u.part === part)))
 }
-/** 안 푼 문항, 오래전에 푼 문항 순으로 고른다. 약점(tag)을 고르면 그것을 묻는 문항만 남긴다. */
+/** 모의시험 문항은 미리 풀지 않게 뺀다. 안 푼 문항, 오래전에 푼 문항 순으로 고른다. 약점(tag)을 고르면 그것을 묻는 문항만 남긴다. */
 export function drillItems(units: readonly TepsUnit[], parts: readonly TepsPart[], lastSeen: ReadonlyMap<string, number>, count: number, tag?: string): TepsItem[] {
-  const pool = units.filter((u) => parts.includes(u.part) && (tag === undefined || u.questions.some((q) => q.tag === tag)))
+  const pool = units.filter((u) => u.set === 0 && parts.includes(u.part) && (tag === undefined || u.questions.some((q) => q.tag === tag)))
   const order = pool.map((unit, i) => ({ unit, i, seen: lastSeen.get(unit.id) ?? 0 })).sort((a, b) => a.seen - b.seen || a.i - b.i)
   const picked: TepsItem[] = []
   for (const { unit } of order) {

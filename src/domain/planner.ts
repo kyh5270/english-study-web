@@ -67,7 +67,7 @@ export function planDay(goal: Goal, attempts: readonly Attempt[], dueCards: numb
     const reason = untried.length
       ? '아직 기록이 적어 실력을 확인한다'
       : target.slow > 0.5
-        ? `최근 문항의 ${Math.round(target.slow * 100)}%가 실전 속도보다 느렸다`
+        ? `최근 문항의 ${Math.round(target.slow * 100)}%가 권하는 속도보다 느렸다`
         : '최근 성과와 속도를 합쳐 가장 약한 파트다'
     items.push({ track, part: target.part, label: target.label, minutes, reason })
   })

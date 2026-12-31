@@ -64,6 +64,29 @@ test('모의시험을 중단해도 답과 남은 시간이 이어지고, 시간�
   await expect(page.getByText(/135문항/)).toBeVisible()
 })
 
+/** 자동 저장은 5초마다 돌아서, 남은 시간이 5의 배수면 시험이 끝나는 순간과 겹친다. */
+test('시간이 끝나는 순간 자동 저장이 겹쳐도 끝난 시험이 되살아나지 않는다', async ({ page }) => {
+  await page.goto('#/teps')
+  await expect(page.getByRole('heading', { level: 1, name: 'TEPS' })).toBeVisible()
+  await page.evaluate(() => new Promise<void>((resolve, reject) => {
+    const open = indexedDB.open('english-study')
+    open.onerror = () => reject(open.error)
+    open.onsuccess = () => {
+      const work = open.result.transaction('sessions', 'readwrite')
+      work.objectStore('sessions').put({ id: 'teps-1', data: { section: 2, at: 0, remaining: 10_000, answers: {}, spent: {} }, at: Date.now() })
+      work.oncomplete = () => { open.result.close(); resolve() }
+    }
+  }))
+  await page.reload()
+  await page.getByRole('link', { name: '모의 1 이어 풀기' }).click()
+  await page.getByRole('button', { name: '이어 풀기' }).click()
+  await expect(page.getByRole('heading', { name: 'TEPS 모의 1 결과' })).toBeVisible({ timeout: 15_000 })
+  await page.waitForTimeout(500)
+  await page.goto('#/teps')
+  await expect(page.getByRole('heading', { level: 1, name: 'TEPS' })).toBeVisible()
+  await expect(page.getByRole('link', { name: '모의 1 이어 풀기' })).toHaveCount(0)
+})
+
 test('AI가 만든 새 문항을 검사해 받고, 새 문항부터 풀고, 백업에도 담는다', async ({ page }) => {
   const unit = (n: number, extra = {}) => ({ passage: `She has ____ in Busan since 201${n}.`, questions: [{ prompt: 'Choose the best answer for the blank.', options: ['live', 'lived', 'living', 'lives'], answer: 1, explain: '현재완료다.', tag: '시제' }], vocab: [], ...extra })
   await page.goto('#/teps/more/G2')

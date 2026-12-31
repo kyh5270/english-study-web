@@ -2,6 +2,7 @@ import { z } from 'zod'
 import { tepsUnit, type TepsPart, type TepsUnit } from './content'
 import { TEPS_PART } from './exam-spec'
 import { extractJson } from './feedback'
+import { TOPICS } from './weak'
 
 const FORM: Record<TepsPart, string> = {
   L1: 'script는 한 줄. 이어질 가장 알맞은 응답 고르기', L2: 'script는 A-B-A 세 줄. 이어질 응답 고르기', L3: 'script는 6~8줄 대화. 주제, 세부, 추론 질문 하나',
@@ -10,6 +11,8 @@ const FORM: Record<TepsPart, string> = {
   G3: 'passage는 "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.", options는 이어지는 문장 넷. 하나에만 문법 오류', R1: 'passage는 80~110단어, 빈칸은 ____',
   R2: 'passage는 도입 문장, options는 이어지는 문장 넷. 하나만 흐름에 어긋남', R3: 'passage는 100~140단어. 질문 하나', R4: 'passage는 170~220단어. 질문 둘',
 }
+/** 약점 통계가 아는 꼬리표만 받아야 새 문항도 세부 약점에 잡힌다. */
+const tagsOf = (part: TepsPart) => TOPICS.filter((t) => t.parts.includes(part)).map((t) => t.tag)
 const twoQuestions = (part: TepsPart) => part === 'L5' || part === 'R4'
 
 export function morePrompt(part: TepsPart, weakTags: readonly string[]): string {
@@ -24,6 +27,7 @@ export function morePrompt(part: TepsPart, weakTags: readonly string[]): string 
 - 정답은 반드시 하나다. 다 만든 뒤 정답을 보지 않고 다시 풀어 보고, 답이 둘이 될 수 있는 문항은 버리고 새로 쓴다.
 - 정답 위치를 고르게 섞고, 정답만 유난히 길지 않게 한다.
 - explain은 한국어로 정답의 근거와 헷갈리는 오답이 틀린 이유를 쓴다.
+- tag는 이 가운데 하나만 그대로 쓴다: ${tagsOf(part).join(', ')}
 - answer는 0부터 3까지의 번호다. 설명 없이 JSON 배열만 출력한다.
 [{${source},"questions":[{"prompt":"...","options":["...","...","...","..."],"answer":0,"explain":"...","tag":"..."}],"vocab":[{"en":"...","ko":"..."}]}]`
 }
@@ -56,6 +60,7 @@ export function parseMore(part: TepsPart, raw: string): { ok: true; units: TepsU
     if (part.startsWith('L') ? !u.script?.length : !u.passage) return { ok: false, message: `${i + 1}번째 문항에 ${part.startsWith('L') ? '대본' : '지문'}이 없다.` }
     if (/^(V|G1|G2|R1)/.test(part) && !u.passage?.includes('____')) return { ok: false, message: `${i + 1}번째 문항에 빈칸(____)이 없다.` }
     if (u.questions.length !== (twoQuestions(part) ? 2 : 1)) return { ok: false, message: `${i + 1}번째 문항의 질문 수가 맞지 않는다.` }
+    if (u.questions.some((q) => !tagsOf(part).includes(q.tag))) return { ok: false, message: `${i + 1}번째 문항의 tag는 ${tagsOf(part).join(', ')} 가운데 하나여야 한다.` }
     units.push({ ...u, id: unitId(part, textOf(u)), part, set: 0 })
   }
   return { ok: true, units }

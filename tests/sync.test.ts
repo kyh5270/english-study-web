@@ -100,6 +100,21 @@ it('한쪽에서 지운 별표, 내 단어, 달력 표시는 되살아나지 않
   await sync()
   expect(await db.stars.count()).toBe(1)
 })
+it('두 기기에서 서로 다른 공부법 단원을 봐도 둘 다 남는다', async () => {
+  await setSetting('guide', { 'teps-l1': { cards: 9, best: 0.9 }, 'teps-r1': { cards: 2, best: 0.5 } })
+  await connect(TOKEN, T)
+  await use('pc')
+  await setSetting('guide', { 'teps-g1': { cards: 3, best: 0.8 }, 'teps-r1': { cards: 1, best: 0.7 } })
+  await connect(TOKEN, T)
+  const all = { 'teps-g1': { cards: 3, best: 0.8 }, 'teps-l1': { cards: 9, best: 0.9 }, 'teps-r1': { cards: 2, best: 0.7 } }
+  expect((await db.settings.get('guide'))?.value).toEqual(all)
+  await use('phone')
+  await sync()
+  expect((await db.settings.get('guide'))?.value).toEqual(all)
+  const puts = github.puts
+  await sync()
+  expect(github.puts).toBe(puts)
+})
 it('같은 카드는 나중에 복습한 쪽을, 목표는 나중에 바꾼 쪽을 따르고 화면 설정은 기기마다 둔다', async () => {
   await addCards([{ id: 'c', source: 'teps', front: 'f', back: 'b', note: '' }], false, new Date(T))
   await connect(TOKEN, T)

@@ -1,3 +1,4 @@
+import { joinProgress, type GuideProgress } from '../domain/guide'
 import { isGone, toTake } from '../domain/merge'
 import { backupSchema, exportBackup, type Backup } from './backup'
 import { db, goneId, type Problem } from './db'
@@ -56,6 +57,8 @@ export async function mergeIn(text: string | null): Promise<string> {
       await take(db.voices, mine.voices, theirs.voices, (r) => r.day, (r) => r.seconds)
       await take(db.drafts, mine.drafts, theirs.drafts, (r) => r.taskId, (r) => r.at)
       await take(db.settings, mine.settings, theirs.settings, (r) => r.key, (r) => r.at ?? 0)
+      const [ours, other] = [mine, theirs].map((b) => b.settings.find((s) => s.key === 'guide'))
+      if (ours && other) await db.settings.put({ key: 'guide', value: joinProgress(ours.value as GuideProgress, other.value as GuideProgress), at: Math.max(ours.at ?? 0, other.at ?? 0) })
       await take(db.extra, mine.extra, theirs.extra, (r) => r.id, zero)
       const own = new Set(mine.attempts.map(attemptKey))
       await db.attempts.bulkAdd(theirs.attempts.filter((a) => !own.has(attemptKey(a))))

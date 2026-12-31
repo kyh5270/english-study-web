@@ -14,6 +14,7 @@ import { Finish, NextPlan, PlanLeft } from '../ui/Finish'
 import { cue } from '../ui/hooks/cue'
 import { focusHere } from '../ui/hooks/focus'
 import { useExamScreen } from '../ui/hooks/device'
+import { useLatch } from '../ui/hooks/once'
 import { unlockAudio, useSay } from '../ui/hooks/speech'
 import { useCountdown, useEvery, useKeys, useOnMount } from '../ui/hooks/timing'
 import { Clock, Phrases, Verdict } from '../ui/parts'
@@ -232,7 +233,8 @@ function Mock({ set }: { set: number }) {
     await db.transaction('rw', db.attempts, db.cards, db.sessions, async () => {
       if (!(await db.sessions.get(id))) return
       await saveAttempts(items.map((i) => ({ ...attemptOf(i, final.answers[i.key], Math.round((final.spent[i.key] ?? 0) / 1000)), mode: 'mock', mock: set })))
-      await addCards(items.filter((i) => final.flags[i.key] || final.answers[i.key] !== i.unit.questions[i.question]!.answer).slice(0, 40).map(wrongCard), true)
+      const missed = (i: TepsItem) => final.answers[i.key] !== i.unit.questions[i.question]!.answer
+      await addCards([...items.filter(missed), ...items.filter((i) => final.flags[i.key] && !missed(i))].slice(0, 40).map(wrongCard), true)
       await db.sessions.delete(id)
       await db.sessions.put({ id: `${id}-result`, data: final.answers, at: Date.now() })
     })
@@ -270,28 +272,30 @@ function Section({ set, items, stage, initial, onSave, onEnd }: { set: number; i
   const [state, setState] = useState(initial)
   const [since, setSince] = useState(() => Date.now())
   const [asking, setAsking] = useState(false)
+  const over = useLatch()
   const item = items[state.at]!
   const q = item.unit.questions[item.question]!
   const section = sectionOf(item.unit.part)
   const audio = section === 'listening'
   const snapshot = (s: MockState): MockState => {
-    const now = Date.now()
-    return { ...s, remaining: Math.max(0, (deadline ?? now) - now), spent: { ...s.spent, [item.key]: (s.spent[item.key] ?? 0) + now - since } }
+    const now = Math.min(Date.now(), deadline ?? Infinity)
+    return { ...s, remaining: Math.max(0, (deadline ?? now) - now), spent: { ...s.spent, [item.key]: (s.spent[item.key] ?? 0) + Math.max(0, now - since) } }
   }
   const commit = (change: Partial<MockState>) => {
+    if (over.shut) return
     const next = { ...snapshot(state), ...change }
     setState(next)
     setSince(Date.now())
     onSave(next)
   }
   const end = () => {
-    if (deadline === null) return
+    if (!over.close()) return
     const final = snapshot(state)
     setDeadline(null)
     void onEnd(final)
   }
   const remaining = useCountdown(deadline, initial.remaining, end)
-  useEvery(5000, () => { if (deadline !== null) commit({}) })
+  useEvery(5000, () => commit({}))
   const move = (at: number) => { if (at >= 0 && at < items.length) { window.scrollTo(0, 0); setAsking(false); commit({ at }) } }
   const pick = (n: number) => commit({ answers: { ...state.answers, [item.key]: n } })
   const flagged = state.flags[item.key] === true
@@ -311,7 +315,7 @@ function Section({ set, items, stage, initial, onSave, onEnd }: { set: number; i
       <div className={item.unit.passage && section === 'reading' ? 'split two' : 'split reader center'}>
         <Passage unit={item.unit} />
         <Tray key={item.key} on={Boolean(item.unit.passage) && section === 'reading'}>
-          {audio ? <ExamAudio key={item.key} item={item} chosen={state.answers[item.key]} onPick={pick} /> : <><h1 className="en ask" lang="en">{q.prompt}</h1><Options item={item} chosen={state.answers[item.key]} revealed={false} hideText={false} onPick={pick} /></>}
+          {audio ? <ExamAudio key={item.key} item={item} chosen={state.answers[item.key]} onPick={pick} /> : <><h1 className="en ask" lang="en" ref={focusHere} tabIndex={-1}>{q.prompt}</h1><Options item={item} chosen={state.answers[item.key]} revealed={false} hideText={false} onPick={pick} /></>}
           <div className="dock">
             {!audio && <button type="button" className="btn" disabled={state.at === 0} onClick={() => move(state.at - 1)}>이전</button>}
             {isLast ? <button type="button" className="btn main" onClick={() => (blank && !asking ? setAsking(true) : end())}>{asking ? '그래도 제출' : `${audio ? '청해' : '시험'} 제출`}</button> : <button type="button" className="btn main" onClick={() => move(state.at + 1)}>다음</button>}
@@ -322,7 +326,7 @@ function Section({ set, items, stage, initial, onSave, onEnd }: { set: number; i
         </Tray>
       </div>
       {!audio && <Sheet items={items} state={state} move={move} />}
-      <p><a href="#/teps" onClick={() => onSave(snapshot(state))}>저장하고 나가기</a></p>
+      <p><a href="#/teps" onClick={() => { if (!over.shut) onSave(snapshot(state)) }}>저장하고 나가기</a></p>
     </div>
   )
 }
@@ -352,7 +356,7 @@ function ExamAudio({ item, chosen, onPick }: { item: TepsItem; chosen: number | 
   const text = state === 'unavailable'
   return (
     <div className="stack">
-      <h1 style={{ fontSize: '1.15rem' }}>{text ? <span className="en" lang="en">{q.prompt}</span> : state === 'playing' ? '음성이 나오고 있다' : state === 'cut' ? '음성이 끊겼다' : '답을 고른다'}</h1>
+      <h1 style={{ fontSize: '1.15rem' }} ref={focusHere} tabIndex={-1}>{text ? <span className="en" lang="en">{q.prompt}</span> : state === 'playing' ? '음성이 나오고 있다' : state === 'cut' ? '음성이 끊겼다' : '답을 고른다'}</h1>
       {state === 'cut' && <div className="row"><button type="button" className="btn" onClick={() => void play(listeningLines(item, true), 1)}>끊긴 음성 다시 듣기</button></div>}
       {!text && <div className="panel" style={{ height: '7rem', color: state === 'playing' ? 'var(--f-text)' : 'var(--line)' }}><Bars /></div>}
       {text && <div className="panel stack tight en" lang="en">{(item.unit.script ?? []).map((l, i) => <p key={i}>{l.who === 'N' ? '' : <strong>{l.who}: </strong>}{l.text}</p>)}</div>}

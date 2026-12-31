@@ -67,7 +67,7 @@ function Weak({ attempts }: { attempts: readonly Attempt[] }) {
       <ul className="weak">
         {shown.map((s, i) => { const r = rate(s.part); return (
           <li key={s.part}>
-            <span><strong>{s.label}</strong><span className="muted small">{s.count ? `최근 ${s.count}문항` : '아직 안 풀었다'}{s.slow > 0.5 && ', 실전보다 느림'}</span></span>
+            <span><strong>{s.label}</strong><span className="muted small">{s.count ? `최근 ${s.count}문항` : '아직 안 풀었다'}{s.slow > 0.5 && ', 권하는 속도보다 느림'}</span></span>
             <strong className="num">{percent(r)}</strong>
             <a className={i === 0 ? 'btn main' : 'btn'} href={`#/${track}/drill/${s.part}`} aria-label={`${s.label} 연습`}>연습</a>
             <Meter value={r ?? 0} />
