@@ -1,0 +1,9 @@
+"""아직 녹음이 없는 말만 골라 여러 대가 나눠 만들 목록으로 쪼갠다. 사용법: plan.py 몫의수 출력폴더 us.json gb.json"""
+import json,os,sys
+n,out,*src=sys.argv[1:];n=int(n);L=[]
+for f in src:
+    acc='gb' if os.path.basename(f).startswith('gb') else 'us'
+    L+=[{**l,'acc':acc} for l in json.load(open(f)) if not os.path.exists('public/'+l['file'])]
+L.sort(key=lambda l:-len(l['text']));os.makedirs(out,exist_ok=True)
+for i in range(n): json.dump(L[i::n],open(f'{out}/{i}.json','w'),ensure_ascii=False)
+print('만들 말',len(L))

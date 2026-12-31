@@ -60,13 +60,14 @@ def job(a):
     subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(RATE),'-ac','1','-i','-','-b:a','32k','-map_metadata','-1','-f','mp3',f+'.tmp'],input=x.astype(np.float32).tobytes(),check=True);os.rename(f+'.tmp',f)
     return how and [l['text'],l['stops'],how[2],round(how[3],2),round(how[0],2)]
 if __name__=='__main__':
-    acc,src,home,out=sys.argv[1:5];L=json.load(open(src))
+    acc,src,home,out=sys.argv[1:5] # acc가 all이면 목록의 acc를 따른다
+    L=json.load(open(src))
     kind=lambda l:'ex' if l.get('ex') else 'one' if l.get('one') else 'rest'
     if len(sys.argv)>5: L=[l for l in L if kind(l)==sys.argv[5]]
     if len(sys.argv)>6: L=[l for l in L if l['who']==sys.argv[6]]
     t=time.time();bad=0
     with Pool(4,init,(home,)) as p:
-        for i,r in enumerate(p.imap(job,((l,out,VOICES[acc]) for l in L),chunksize=4)):
+        for i,r in enumerate(p.imap(job,((l,out,VOICES[l['acc'] if acc=='all' else acc]) for l in L),chunksize=4)):
             if r and r[4]>0: bad+=1;print('기준 미달',r,flush=True)
             if i%200==0: print(i,len(L),'미달',bad,round(time.time()-t),flush=True)
     print('끝',len(L),'미달',bad,flush=True)
