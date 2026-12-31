@@ -1552,7 +1552,7 @@
      "So you'll be gone before it even starts."
     ],
     "answer": 1,
-    "explain": "당직이 9시에 끝나고 공연은 9시 30분에 시작하므로 갈 수 있으니 자리를 맡아 두라는 답이 맞다. 공연 전에 가 버린다는 말은 당직 중이라 늦게야 끝난다는 말과 어긋난다.",
+    "explain": "당직이 9시에 끝나고 공연은 9시 30분에 시작하므로 갈 수 있으니 자리를 맡아 두라는 답이 맞다. 공연 전에 가 버린다는 말은 당직이 끝난 뒤 공연에 갈 수 있다는 흐름과 어긋난다.",
     "tag": "응답 고르기"
    }
   ],
@@ -3100,7 +3100,7 @@
      "So that the pipes under the road can be chosen"
     ],
     "answer": 0,
-    "explain": "공급이 재개될 때 가전(가스 기구)을 점검해야 해서 누군가 집에 있어야 한다. 주차 금지는 별도 사항이다.",
+    "explain": "공급이 재개될 때 가스 기구를 점검해야 해서 누군가 집에 있어야 한다. 주차 금지는 별도 사항이다.",
     "tag": "세부"
    }
   ],
@@ -3464,7 +3464,7 @@
      "A pool is raising its fees to pay for a new roof."
     ],
     "answer": 1,
-    "explain": "지붕 수리 중 바닥 균열이 발견돼 재개장이 두 달 늦어진다는 소식이다. 시는 추가 예산을 승인했고 회비는 동결된다.",
+    "explain": "지붕 수리 중 바닥 균열이 발견돼 재개장이 두 달 늦어진다는 소식이다. 시는 추가 예산을 승인했고 재개장까지 회비는 부과되지 않는다.",
     "tag": "주제"
    }
   ],
@@ -9056,7 +9056,7 @@
     "options": [
      "Children under ten are not allowed in the building.",
      "Children can blow their own glass cups.",
-     "The painting table is included at no cost.",
+     "Children can decorate a cup there for free.",
      "Young children may not go onto the furnace floor."
     ],
     "answer": 3,
@@ -11082,7 +11082,7 @@
      "Saturday's fine, after ten."
     ],
     "answer": 3,
-    "explain": "가져가는 것은 주말에 되느냐는 질문이므로 토요일 열 시 이후가 좋다는 답이 맞다. 그쪽 집에 들르겠다는 말은 의자가 말하는 사람 집에 있는 상황과 어긋난다.",
+    "explain": "이번 주말에 가지러 가도 되느냐는 질문이므로 토요일 열 시 이후가 좋다는 답이 맞다. 그쪽 집에 들르겠다는 말은 의자가 말하는 사람 집에 있는 상황과 어긋난다.",
     "tag": "응답 고르기"
    }
   ],
@@ -11641,7 +11641,7 @@
      "It takes about fifty minutes to go around the bay."
     ],
     "answer": 1,
-    "explain": "다음다음 편이 몇 시인지 묻고 있으므로 3시 15분이며 자리가 많다는 답이 맞다. 만을 도는 데 걸리는 시간은 출발 시각이 아니다.",
+    "explain": "다음다음 편이 몇 시인지 묻고 있으므로 3시 15분이며 자리가 있다는 답이 맞다. 만을 도는 데 걸리는 시간은 출발 시각이 아니다.",
     "tag": "응답 고르기"
    }
   ],
@@ -14487,7 +14487,7 @@
      "Well, that explains it. Set a timer next time."
     ],
     "answer": 3,
-    "explain": "정해진 시간보다 10분 더 구워 딱딱해진 것이므로 그게 원인이니 타이머를 맞추라는 답이 맞다. 더 구우면 부드러워진다는 말은 사실과 반대다.",
+    "explain": "정해진 시간보다 10분 더 구운 것이 딱딱해진 원인이므로 다음에는 타이머를 맞추라는 답이 맞다. 더 구우면 부드러워진다는 말은 사실과 반대다.",
     "tag": "응답 고르기"
    }
   ],
@@ -15793,7 +15793,7 @@
      "He has not yet started reading the novel"
     ],
     "answer": 1,
-    "explain": "남자는 깔끔한 결말 때문에 최고점을 줬다고 했으므로 그는 결말을 좋게 본 것이다. 열린 결말인지 물은 것은 여자의 불만 이유를 짐작한 것일 뿐이다.",
+    "explain": "남자는 깔끔한 결말 때문에 최고점을 줬다고 했으므로 결말을 좋게 본 것이다. 열린 결말인지 물은 것은 여자의 불만 이유를 짐작한 것일 뿐이다.",
     "tag": "추론"
    }
   ],
@@ -16118,7 +16118,7 @@
    },
    {
     "who": "M",
-    "text": "Read at double speed. Drivers can't write that down anyway."
+    "text": "And it's rattled off at double speed. Drivers can't write that down anyway."
    },
    {
     "who": "W",
@@ -17061,10 +17061,10 @@
      "Great. Could I have a receipt as well?",
      "No, thanks. I already have a credit card.",
      "That's odd. Could you try it once more?",
-     "I'm sorry to hear you can't accept it either way."
+     "I'm sorry to hear you've stopped taking cards."
     ],
     "answer": 2,
-    "explain": "결제가 거절됐다는 말에는 이상하다며 다시 시도해 달라는 반응이 맞다. 영수증 요청은 결제가 된 뒤에 할 말이고, 카드 사양은 가입 권유에 대한 답이다.",
+    "explain": "결제가 거절됐다는 말에는 이상하다며 다시 시도해 달라는 반응이 맞다. 영수증 요청은 결제가 된 뒤에 할 말이고, 카드가 있다며 거절하는 말은 가입 권유에 대한 답이다.",
     "tag": "응답 고르기"
    }
   ],
@@ -17544,7 +17544,7 @@
     "prompt": "Choose the most appropriate response.",
     "options": [
      "You'd better replace the headlight bulb, then.",
-     "Good thing you stopped for gas before it gets too low.",
+     "Good thing you stopped for gas before it got too low.",
      "Then pull over and make sure the cap's on tight.",
      "So you must have run out of fuel on the way."
     ],
@@ -22379,7 +22379,7 @@
      "Send the company its own terms with the key part highlighted",
      "Accept the refund and forget about the booking fee",
      "Book a different tour with the same company",
-     "Ask the company to put its refusal to pay the fee in writing"
+     "Ask the company to put its refusal to refund the fee in writing"
     ],
     "answer": 0,
     "explain": "업체 약관에 전액 환불 조항이 있으므로 해당 줄에 표시해 보내라고 했다. 거절 답변을 서면으로 받으라는 말이 아니다.",
@@ -24122,10 +24122,10 @@
      "Oh, I didn't realize you were staying home.",
      "All right, as long as you don't expect miracles.",
      "Great, then you won't need to tell me anything.",
-     "Thanks, I'll water them while you're gone."
+     "Thanks for offering to water mine while I'm away."
     ],
     "answer": 1,
-    "explain": "적어 두겠으니 걱정 말라는 말에 큰 기대만 하지 않는다면 맡겠다고 하는 것이 맞다. 집을 비우는 사람은 상대이므로 상대가 물을 주겠다는 식의 반응은 뒤바뀐 것이다.",
+    "explain": "적어 두겠으니 걱정 말라는 말에 큰 기대만 하지 않는다면 맡겠다고 하는 것이 맞다. 집을 비우는 사람은 상대이므로 자기 화분에 물을 주겠다고 해서 고맙다는 말은 역할이 뒤바뀐 것이다.",
     "tag": "응답 고르기"
    }
   ],

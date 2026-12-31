@@ -111,7 +111,7 @@
 ],"expressions":[{"en":"Just a trim.","ko":"다듬기만 해 주세요."},{"en":"take a bit more off the sides","ko":"옆을 좀 더 치다"},{"en":"Could you thin it out?","ko":"숱 좀 쳐 주시겠어요?"},{"en":"tidy up the front","ko":"앞머리를 정리하다"},{"en":"getting in my eyes","ko":"(머리카락이) 눈을 찌르는"}]},
 {"id":"daily-12","category":"daily","title":"이중 결제 문의하기","situation":"구독 서비스 요금이 이번 달에 두 번 빠져나갔다. 고객센터에 전화했는데 상담원은 처음에 정상이라고 말한다.","goal":"근거를 들어 다시 확인을 요청하고 처리 일정을 받아 낸다.","turns":[
 {"who":"partner","en":"I'm looking at your account, and everything seems to be in order.","ko":"계정을 확인해 보니 모두 정상으로 보입니다."},
-{"who":"me","cue":"내 카드 명세서에는 같은 금액이 3일에 두 번 찍혀 있다고 말하며 다시 확인해 달라고 한다.","sample":"Could you take another look? My card statement shows two identical charges on the third.","simpler":"Please check again. I paid two times on the third."},
+{"who":"me","cue":"내 카드 명세서에는 같은 금액이 3일에 두 번 찍혀 있다고 말하며 다시 확인해 달라고 한다.","sample":"Could you take another look? My card statement shows two identical charges on the third.","simpler":"Please check again. I was charged twice on the third."},
 {"who":"partner","en":"One moment. Ah, I see a second account under a slightly different email address.","ko":"잠시만요. 아, 이메일 주소가 살짝 다른 계정이 하나 더 있네요."},
 {"who":"me","cue":"두 번째 계정은 만든 기억이 없지만 예전에 가입하다 오류가 났던 적은 있다고 설명한다.","sample":"I don't remember setting up a second one. I did run into an error when I first signed up, though.","simpler":"I didn't make it. But I had an error when I signed up."},
 {"who":"partner","en":"That would explain it. I can close the duplicate and refund the extra charge.","ko":"그래서 그랬겠네요. 중복 계정을 해지하고 추가 결제분을 환불해 드릴 수 있어요."},

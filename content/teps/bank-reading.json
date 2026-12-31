@@ -244,7 +244,7 @@
      "cancel the meeting and send a short note"
     ],
     "answer": 0,
-    "explain": "고객의 결정에 핵심인 예산과 일정 부분만 제대로 마치고 나머지는 후속 자료로 내자는 제안이다. 날짜 복원 요청이나 인원 추가는 뒤 문장에서 설명하지 않는다.",
+    "explain": "고객의 결정에 핵심인 예산과 일정 부분만 제대로 마치고 나머지는 후속 자료로 내자는 제안이다. 날짜 복원 요청이나 인원 추가는 뒤에 이어지는 제안 이유와 연결되지 않는다.",
     "tag": "빈칸"
    }
   ],
@@ -2038,7 +2038,7 @@
      "The figures will have to be checked again before the 30th"
     ],
     "answer": 0,
-    "explain": "모금 목표 달성 소식이 마지막 단락에 있어 바쁜 독자가 거기까지 못 읽을 것이라고 했다. 수치에는 수정이 없고, 인쇄소에는 보내지 말라고 했으므로 아직 보내지 않은 상황으로 다룬다.",
+    "explain": "모금 목표 달성 소식이 마지막 단락에 있어 바쁜 독자가 거기까지 못 읽을 것이라고 했다. 수치에는 수정이 없고, 인쇄소에는 보내지 말라고 했으므로 아직 보내지 않았다고 볼 수 있다.",
     "tag": "추론"
    }
   ],
@@ -4821,7 +4821,7 @@
   "id": "r3-b03-03",
   "part": "R3",
   "set": 0,
-  "passage": "A modern piano is not tuned in the purest possible way. Intervals whose frequencies form simple ratios sound especially smooth, but if a keyboard is tuned to make them perfect in one key, some chords in other keys become harsh. Over the centuries, musicians tried various compromises. The system now usual divides the octave into twelve equal steps. No interval except the octave is quite pure under this arrangement, but the errors are small and spread evenly, so a piece can move from one key to any other without unpleasant surprises. What players gained in freedom, they paid for with a slight loss of sweetness everywhere.",
+  "passage": "A modern piano is not tuned in the purest possible way. Intervals whose frequencies form simple ratios sound especially smooth, but if a keyboard is tuned to make them perfect in one key, some chords in other keys become harsh. Over the centuries, musicians tried various compromises. The system most common today divides the octave into twelve equal steps. No interval except the octave is quite pure under this arrangement, but the errors are small and spread evenly, so a piece can move from one key to any other without unpleasant surprises. What players gained in freedom, they paid for with a slight loss of sweetness everywhere.",
   "questions": [
    {
     "prompt": "What is the passage mainly about?",
@@ -5099,7 +5099,7 @@
   "id": "r3-b03-12",
   "part": "R3",
   "set": 0,
-  "passage": "A small museum of maritime history seeks a part-time translator to prepare its exhibit labels in Spanish. The work consists of about eighty short texts and an audio script, to be completed between September and December. Most of it can be done from home, but the translator will be expected to attend a meeting at the museum every other Thursday to discuss terms with the curators. Candidates should be native or near-native speakers of Spanish. A background in history is helpful but not essential. Payment is made per word, with half due after the labels are approved and half after the audio script. Please send two samples of earlier translations with your application.",
+  "passage": "A small museum of maritime history seeks a part-time translator to prepare its exhibit labels in Spanish. The work consists of about eighty short texts and an audio script, to be completed between September and December. Most of it can be done from home, but the translator will be expected to attend a meeting at the museum every other Thursday to discuss terminology with the curators. Candidates should be native or near-native speakers of Spanish. A background in history is helpful but not essential. Payment is made per word, with half due after the labels are approved and half after the audio script. Please send two samples of earlier translations with your application.",
   "questions": [
    {
     "prompt": "Which of the following is true about the job?",
@@ -6387,7 +6387,7 @@
   "id": "r1-b05-14",
   "part": "R1",
   "set": 0,
-  "passage": "Beginners in photography often blame their camera when a picture disappoints. A more expensive model will certainly focus faster and cope better with dim rooms. It may also record finer detail and survive rougher handling. Reviews often praise these gains as if they would transform anyone's work. ____, it cannot decide where the photographer should stand, what to leave out of the frame, or when to press the button. Those choices, which shape a picture more than any technical figure, remain with the person holding it.",
+  "passage": "Beginners in photography often blame their camera when a picture disappoints. A more expensive model will certainly focus faster and cope better with dim rooms. It may also record finer detail and survive rougher handling. Reviews often praise these gains as if they would transform anyone's work. ____, such a camera cannot decide where the photographer should stand, what to leave out of the frame, or when to press the button. Those choices, which shape a picture more than any technical figure, remain with the person holding it.",
   "questions": [
    {
     "prompt": "Choose the option that best completes the passage.",
@@ -6519,7 +6519,7 @@
   "id": "r1-b05-18",
   "part": "R1",
   "set": 0,
-  "passage": "Read a list containing words such as “bed,” “pillow,” “dream,” and “tired,” and many people will later claim that “sleep” was on it, although it never appeared. They are not guessing carelessly; some say they clearly remember hearing it. They may even describe the voice that said it, and feel surprised when shown the written list. The words they did hear were all closely linked to the missing one. The finding suggests that memory does not simply store what arrives. It also ____.",
+  "passage": "Read aloud a list containing words such as “bed,” “pillow,” “dream,” and “tired,” and many people will later claim that “sleep” was on it, although it never appeared. They are not guessing carelessly; some say they clearly remember hearing it. They may even describe the voice that said it, and feel surprised when shown the written list. The words they did hear were all closely linked to the missing one. The finding suggests that memory does not simply store what arrives. It also ____.",
   "questions": [
    {
     "prompt": "Choose the option that best completes the passage.",
@@ -7651,7 +7651,7 @@
   "id": "r4-b05-04",
   "part": "R4",
   "set": 0,
-  "passage": "Please Do Not Turn to Page Forty\n\nFor twelve years I taught chemistry by the book, beginning each topic with definitions and ending, if time allowed, with something that fizzed. Last autumn I reversed the order, almost by accident. A delivery of textbooks was late, so I handed each group three unlabelled white powders and asked them to find out which was which.\n\nThe lesson was untidy. Two groups tasted nothing but wanted to, which led to a sharp reminder about safety. One proposed a test that could not possibly work, and I had to bite my tongue while they discovered this. Yet when the books finally arrived, something had changed. Students read the section on reactions as though it were an answer to a question, which for once it was.\n\nI have not become a convert to leaving children to work everything out for themselves. My class did not reinvent chemistry, and some left that first session with mistaken ideas that I had to correct the following week. Explanation remains my job. What I have changed is its timing. A short struggle beforehand seems to give an explanation somewhere to land. Without one, even a clear account can slide off.",
+  "passage": "Please Do Not Turn to Page Forty\n\nFor twelve years I taught chemistry by the book, beginning each topic with definitions and ending, if time allowed, with something that fizzed. Last autumn I reversed the order, almost by accident. A delivery of textbooks was late, so I handed each group three unlabelled white powders and asked them to find out which was which.\n\nThe lesson was untidy. Two groups did not actually taste anything but clearly wanted to, which led to a sharp reminder about safety. One proposed a test that could not possibly work, and I had to bite my tongue while they discovered this. Yet when the books finally arrived, something had changed. Students read the section on reactions as though it were an answer to a question, which for once it was.\n\nI have not become a convert to leaving children to work everything out for themselves. My class did not reinvent chemistry, and some left that first session with mistaken ideas that I had to correct the following week. Explanation remains my job. What I have changed is its timing. A short struggle beforehand seems to give an explanation somewhere to land. Without one, even a clear account can slide off.",
   "questions": [
    {
     "prompt": "What is the writer's main point?",
@@ -8215,7 +8215,7 @@
   "id": "r1-b04-08",
   "part": "R1",
   "set": 0,
-  "passage": "Many firms treat a new employee's first week as a matter of paperwork: forms to sign, passwords to collect, and a pile of manuals to read alone. By Friday, the newcomer has learned the official rules but meets hardly anyone who can explain how things are really done around the office. Some workplaces take a different approach. ____, they assign each arrival an experienced colleague who shares lunch, answers small questions, and points out the customs that no manual mentions.",
+  "passage": "Many firms treat a new employee's first week as a matter of paperwork: forms to sign, passwords to collect, and a pile of manuals to read alone. By Friday, the newcomer has learned the official rules but has met hardly anyone who can explain how things are really done around the office. Some workplaces take a different approach. ____, they assign each arrival an experienced colleague who shares lunch, answers small questions, and points out the customs that no manual mentions.",
   "questions": [
    {
     "prompt": "Choose the option that best completes the passage.",
@@ -8663,10 +8663,10 @@
      "The oil soon gathers into larger drops and rises to the top.",
      "Egg yolk helps prevent this because it contains substances that coat tiny droplets of oil.",
      "With that coating in place, the droplets cannot easily join up again, which is why mayonnaise stays thick and smooth.",
-     "Olive trees can go on bearing fruit for hundreds of years when they are well tended."
+     "Many cooks choose olive oil for salad dressings because they enjoy its rich, peppery flavor."
     ],
     "answer": 3,
-    "explain": "기름과 식초가 분리되는 이유와 노른자가 이를 막는 원리를 설명한다. 올리브나무의 수명은 유화와 관련이 없다.",
+    "explain": "기름과 식초가 분리되는 이유와 노른자가 이를 막는 원리를 설명한다. 올리브유의 풍미를 선호한다는 문장은 유화와 관련이 없다.",
     "tag": "흐름"
    }
   ],
@@ -12358,7 +12358,7 @@
      "how long the object has been resting there"
     ],
     "answer": 0,
-    "explain": "두 숟가락의 온도는 같은데 금속이 손에서 열을 더 빨리 빼앗아 차게 느껴진다고 했으므로, 피부가 반응하는 것은 열을 잃는 속도이다. 물체가 가진 열의 양은 같은 온도라는 설명과 연결되지 않는다.",
+    "explain": "두 숟가락의 온도는 같은데 금속이 손에서 열을 더 빨리 빼앗아 차게 느껴진다고 했으므로, 피부가 반응하는 것은 열을 잃는 속도이다. 물체가 이미 가진 열의 양은 손에서 열을 빼앗는 속도를 말하는 마지막 문장과 이어지지 않는다.",
     "tag": "빈칸"
    }
   ],
@@ -12568,7 +12568,7 @@
      "run a stall and sell your own produce"
     ],
     "answer": 0,
-    "explain": "특히 필요한 일이 쓰레기통 비우기처럼 눈에 띄지 않는 일이므로 아무도 잘 알아주지 않는 일을 할 의향이 있다면이 맞다. 무대 자리는 이미 찼다.",
+    "explain": "특히 필요한 일이 쓰레기통 비우기처럼 눈에 띄지 않는 일이므로 '아무도 잘 알아주지 않는 일을 할 의향이 있다면'이 맞다. 무대 자리는 이미 찼다.",
     "tag": "빈칸"
    }
   ],
@@ -13981,7 +13981,7 @@
   "id": "r1-b07-60",
   "part": "R4",
   "set": 0,
-  "passage": "Editorial: The Bus That Comes When Called\n\nFor six months the county has swapped its two thinnest rural bus routes for small vehicles that residents summon by phone or application. The transport office calls the trial a success, and on its own terms there is much to support that. Waiting time fell, the vehicles no longer circle empty lanes, and some hamlets that the old routes missed are now served.\n\nBut look at those terms. The office counts waiting time from the moment a ride is confirmed. It does not count the attempts that end with a message saying no vehicle is available, and it has not said how many there were. A rider on a fixed route knew that the 8:10 would come. A rider now knows that something will come quickly, provided that anything comes at all.\n\nFor a trip to the shops, this is a tolerable gamble. For a dialysis appointment or the start of a shift, it may not be. Several residents told us that they now ask relatives for lifts on the days that matter most.\n\nWe do not ask for the old timetable back. We ask that refused requests be counted and published, and that riders be able to reserve essential journeys days ahead, before the scheme is extended across the county.",
+  "passage": "Editorial: The Bus That Comes When Called\n\nSix months ago the county swapped its two thinnest rural bus routes for small vehicles that residents summon by phone or application. The transport office calls the trial a success, and on its own terms there is much to support that. Waiting time fell, the vehicles no longer circle empty lanes, and some hamlets that the old routes missed are now served.\n\nBut look at those terms. The office counts waiting time from the moment a ride is confirmed. It does not count the attempts that end with a message saying no vehicle is available, and it has not said how many there were. A rider on a fixed route knew that the 8:10 would come. A rider now knows that something will come quickly, provided that anything comes at all.\n\nFor a trip to the shops, this is a tolerable gamble. For a dialysis appointment or the start of a shift, it may not be. Several residents told us that they now ask relatives for lifts on the days that matter most.\n\nWe do not ask for the old timetable back. We ask that refused requests be counted and published, and that riders be able to reserve essential journeys days ahead, before the scheme is extended across the county.",
   "questions": [
    {
     "prompt": "What problem does the editorial identify with the office's figures?",
@@ -14184,7 +14184,7 @@
      "how many letters the author had consulted"
     ],
     "answer": 0,
-    "explain": "모든 것을 똑같은 비중으로 담아 중요한 것과 사소한 것이 구별되지 않는다는 비판이므로, 어느 오후가 왜 중요했는지는 말할 수 없었다가 맞다. 어디 있었는지는 거의 알 수 있었다고 했으므로 사는 도시를 모른다는 것은 모순이다.",
+    "explain": "모든 것을 똑같은 비중으로 담아 중요한 것과 사소한 것이 구별되지 않는다는 비판이므로, '어느 오후가 왜 중요했는지는 말할 수 없었다'가 맞다. 어디 있었는지는 거의 알 수 있었다고 했으므로 사는 도시를 모른다는 것은 모순이다.",
     "tag": "빈칸"
    }
   ],
@@ -14323,7 +14323,7 @@
   "id": "r1-b08-12",
   "part": "R1",
   "set": 0,
-  "passage": "For many centuries, European paper was made largely from old linen and cotton rags. Collecting and sorting them was a trade in itself. The supply of rags was limited by how quickly people wore out their clothes, while the demand for paper kept rising with newspapers and schooling. Papermakers searched for years for another source of fiber. In the nineteenth century, makers turned in a big way to wood. Paper became far cheaper. Much of the early wood paper, however, turned brown and brittle within decades, so that some books of that period are ____ than volumes printed centuries earlier.",
+  "passage": "For many centuries, European paper was made largely from old linen and cotton rags. Collecting and sorting them was a trade in itself. The supply of rags was limited by how quickly people wore out their clothes, while the demand for paper kept rising with newspapers and schooling. Papermakers searched for years for another source of fiber. In the nineteenth century, papermakers turned to wood on a large scale. Paper became far cheaper. Much of the early wood paper, however, turned brown and brittle within decades, so that some books of that period are ____ than volumes printed centuries earlier.",
   "questions": [
    {
     "prompt": "Choose the option that best completes the passage.",

@@ -52,7 +52,7 @@
 "intro":"Imagine that a publishing company is doing a telephone survey in your city. You have agreed to answer some questions about reading.",
 "questions":[
 {"question":"How many books do you read in a year, and what kind of books are they?","sample":"I read about six books a year. Most of them are books about money or self-improvement, but I sometimes read a mystery novel when I want to have fun."},
-{"question":"When and where do you usually read?","sample":"I usually read in bed before I go to sleep. It helps me relax and keeps me away from my phone for a while before bed."},
+{"question":"When and where do you usually read?","sample":"I usually read in bed before I go to sleep. It helps me relax and keeps me away from my phone for a while."},
 {"question":"Do you prefer paper books or electronic books? Explain why.","sample":"I prefer electronic books these days. First of all, I can carry hundreds of them on one small device, so my bag stays light. It is also easy to make the letters bigger when my eyes are tired. Paper books feel nice, but my apartment is small, and I don't have much space for bookshelves. That's why e-books work better for me."}],
 "expressions":[{"en":"self-improvement","ko":"자기 계발"},{"en":"keep me away from","ko":"~에서 멀어지게 해 주다"},{"en":"That's why ...","ko":"그래서 ~이다."}]},
 {"id":"respond-09","part":"respond","mock":null,"title":"재활용",

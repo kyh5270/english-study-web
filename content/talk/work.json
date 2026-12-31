@@ -37,7 +37,7 @@
 {"who":"partner","en":"Hmm, it looks fine on my end. Is anyone else having trouble?","ko":"음, 제 쪽에서는 잘 보이는데요. 다른 분도 문제 있나요?"},
 {"who":"me","cue":"내 쪽 문제일 수 있으니 자료를 메일로 보내 주면 보면서 따라가겠다고 제안한다.","sample":"It might just be me. If you could email the deck, I'll follow along on my side.","simpler":"Maybe it's my problem. Please email the slides."},
 {"who":"partner","en":"Sending it now. Just tell me if you lose me again.","ko":"지금 보냅니다. 또 끊기면 말해 줘요."},
-{"who":"me","cue":"받았다고 확인하고, 몇 번 슬라이드인지 알려 달라고 한다.","sample":"Got it, thanks. Just give me a shout which slide you're on as we go.","simpler":"I got it. Please tell me the page number."}
+{"who":"me","cue":"받았다고 확인하고, 몇 번 슬라이드인지 알려 달라고 한다.","sample":"Got it, thanks. Just let me know which slide you're on as we go.","simpler":"I got it. Please tell me the page number."}
 ],"expressions":[{"en":"You're breaking up.","ko":"소리가 끊겨요."},{"en":"on my end","ko":"제 쪽에서는"},{"en":"It might just be me.","ko":"저만 그런 걸 수도 있어요."},{"en":"I'll follow along.","ko":"보면서 따라갈게요."},{"en":"if you lose me","ko":"제 말이 끊기면"}]},
 {"id":"work-05","category":"work","title":"동료에게 개선점 피드백 주기","situation":"후배 동료의 발표 자료는 분석이 좋지만 너무 빽빽해서 핵심이 안 보인다. 동료가 의견을 구한다.","goal":"장점을 짚고 구체적인 개선점을 상처 주지 않게 말한다.","turns":[
 {"who":"partner","en":"So, what did you think of my slides? Be honest.","ko":"제 슬라이드 어땠어요? 솔직하게요."},
@@ -107,7 +107,7 @@
 {"who":"partner","en":"With a twelve-month contract, I could probably bring it down to eight.","ko":"12개월 계약이면 8%까지는 낮출 수 있을 겁니다."},
 {"who":"me","cue":"8%도 부담되니 첫 6개월은 5%, 이후 8%로 단계적으로 올리는 안을 제안한다.","sample":"Eight's still steep. Could we phase it in, say five percent for six months and then eight?","simpler":"Can we do 5 percent first, then 8 percent later?"},
 {"who":"partner","en":"I'd have to run that by my director.","ko":"그건 이사님께 확인해 봐야 합니다."},
-{"who":"me","cue":"알겠다고 하고, 예산 일정상 언제까지 답이 필요한지 알린다.","sample":"Of course. Could you get back to me by Friday? We finalize next quarter's budget early next week.","simpler":"Okay. Please answer by Friday."}
+{"who":"me","cue":"알겠다고 하고, 발주 일정상 언제까지 답이 필요한지 알린다.","sample":"Of course. Could you get back to me by Friday? We need to place next quarter's orders early next week.","simpler":"Okay. Please answer by Friday."}
 ],"expressions":[{"en":"going to be a hard sell","ko":"설득하기 어려울"},{"en":"wiggle room","ko":"조정할 여지"},{"en":"... still steep.","ko":"그래도 부담이 커요."},{"en":"phase it in","ko":"단계적으로 적용하다"},{"en":"run that by my director","ko":"이사님께 확인받다"}]},
 {"id":"work-12","category":"work","title":"의견이 다른 회의에서 반대하기","situation":"동료가 고객 문의 응대를 전부 자동 응답으로 바꾸자고 주장한다. 당신은 부분 도입이 낫다고 본다.","goal":"근거를 들어 반대하고 시험 도입이라는 대안으로 합의를 이끈다.","turns":[
 {"who":"partner","en":"If we automate all customer inquiries, we could cut response time to almost nothing.","ko":"고객 문의를 전부 자동화하면 응답 시간을 거의 없앨 수 있어요."},
@@ -117,6 +117,6 @@
 {"who":"partner","en":"We can't afford to hire more people, so what's the alternative?","ko":"인원을 더 뽑을 여력은 없는데, 그럼 대안이 뭐죠?"},
 {"who":"me","cue":"단순 문의만 한 달간 시험 자동화하고 불만 건은 사람이 맡자고 제안한다.","sample":"Why don't we pilot it for a month on routine questions and have a person handle complaints?","simpler":"Let's test it for one month only for easy questions."},
 {"who":"partner","en":"How would we know if it's working?","ko":"효과가 있는지는 어떻게 알죠?"},
-{"who":"me","cue":"응답 시간과 고객 만족도를 함께 보고 한 달 뒤 결정하자고 한다.","sample":"We'd track both response time and satisfaction scores, then make the call after a month.","simpler":"We check the time and customer scores, then decide."}
+{"who":"me","cue":"응답 시간과 고객 만족도를 함께 보고 한 달 뒤 결정하자고 한다.","sample":"We'd track both response time and satisfaction scores, then make the call after a month.","simpler":"We'll check the time and customer scores, then decide."}
 ],"expressions":[{"en":"I'm with you on ..., but ...","ko":"~에는 동의하지만 ~"},{"en":"I'm not sold on ...","ko":"~은 썩 납득이 안 돼요."},{"en":"a canned reply","ko":"틀에 박힌 답변"},{"en":"pilot it for a month","ko":"한 달간 시험 도입하다"},{"en":"make the call","ko":"결정을 내리다"}]}
 ]

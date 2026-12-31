@@ -61,7 +61,7 @@
 ],"expressions":[{"en":"That was there when I picked it up.","ko":"인수할 때부터 있었어요."},{"en":"sign off on ...","ko":"~을 승인하다"},{"en":"I've got a flight to catch.","ko":"비행기를 타야 해요."},{"en":"as long as ...","ko":"~하기만 하면"},{"en":"put in writing","ko":"서면으로 남기다"}]},
 {"id":"travel-07","category":"travel","title":"현지인에게 맛집 추천받기","situation":"민박 주인과 아침에 이야기하며 저녁 먹을 곳을 추천받는다. 당신은 해산물 알레르기가 있다.","goal":"취향과 제약을 말해 내게 맞는 추천을 끌어낸다.","turns":[
 {"who":"partner","en":"Got any plans for dinner? The harbor area has some amazing seafood.","ko":"저녁 계획 있어요? 항구 쪽에 끝내주는 해산물 집들이 있어요."},
-{"who":"me","cue":"해산물 알레르기가 있다고 말하고 다른 곳을 추천해 달라고 한다.","sample":"Sounds tempting, but I'm allergic to shellfish. Is there anything else you'd recommend?","simpler":"I can't eat seafood. Other places?"},
+{"who":"me","cue":"해산물 알레르기가 있다고 말하고 다른 곳을 추천해 달라고 한다.","sample":"Sounds tempting, but I'm allergic to seafood. Is there anything else you'd recommend?","simpler":"I can't eat seafood. Other places?"},
 {"who":"partner","en":"Sure. What are you in the mood for?","ko":"그럼요. 뭐가 당기세요?"},
 {"who":"me","cue":"관광객보다 동네 사람이 가는 편안한 곳에서 이 지역 음식을 먹고 싶다고 말한다.","sample":"Something local, ideally a laid-back spot where people from the neighborhood actually go.","simpler":"I want local food in a quiet, local place."},
 {"who":"partner","en":"Then try Rosa's, up on the hill. The lamb stew is to die for, but it gets packed.","ko":"그럼 언덕 위의 로사네에 가 보세요. 양고기 스튜가 기가 막힌데 붐벼요."},
@@ -81,9 +81,9 @@
 ],"expressions":[{"en":"Mainly business.","ko":"주로 업무차요."},{"en":"Ten days altogether.","ko":"전부 열흘이요."},{"en":"Not in that sense.","ko":"그런 뜻의 ~은 아니에요."},{"en":"I'm only here to ...","ko":"~하러 온 것뿐이에요."},{"en":"at a friend's place","ko":"친구 집에서"}]},
 {"id":"travel-09","category":"travel","title":"시끄러운 객실 바꾸기","situation":"호텔 방 바로 옆이 공사 중이라 잠을 잘 수 없었다. 프런트에 객실 변경을 요청한다.","goal":"불편을 구체적으로 말하고 거절당하면 다른 보상을 요청한다.","turns":[
 {"who":"partner","en":"Good morning. How's your stay so far?","ko":"안녕하세요. 지내시기 어떠세요?"},
-{"who":"me","cue":"옆 공사 소음이 아침 7시부터 나서 잠을 못 잤다며 방을 바꿔 달라고 한다.","sample":"Not great, to be honest. The construction next door started at seven. Could I switch rooms?","simpler":"Not good. It's very noisy. Can I change rooms?"},
+{"who":"me","cue":"옆 공사 소음이 아침 7시부터 나서 잠을 못 잤다며 방을 바꿔 달라고 한다.","sample":"Not great, to be honest. The construction next door started at seven, so I couldn't sleep. Could I switch rooms?","simpler":"Not good. It's very noisy. Can I change rooms?"},
 {"who":"partner","en":"I'm sorry to hear that. We don't have anything on the quiet side until tomorrow.","ko":"유감입니다. 조용한 쪽 방은 내일까지 없습니다."},
-{"who":"me","cue":"내일 옮기겠다고 예약해 두되, 오늘 밤 일에 대해 도움을 줄 수 있는지 묻는다.","sample":"Could you pencil me in for one tomorrow, then? And is there anything you can do about last night?","simpler":"Please keep a room for tomorrow. Can you help me for last night?"},
+{"who":"me","cue":"내일 옮기겠다고 예약해 두되, 오늘 밤 일에 대해 도움을 줄 수 있는지 묻는다.","sample":"Could you pencil me in for one tomorrow, then? And is there anything you can do about last night?","simpler":"Please keep a room for tomorrow. Can you do something about last night?"},
 {"who":"partner","en":"I can offer earplugs and complimentary breakfast this morning.","ko":"귀마개와 오늘 아침 무료 조식을 드릴 수 있습니다."},
 {"who":"me","cue":"고맙지만 광고에 '조용한 객실'이라고 되어 있었으니 하루 요금 일부를 깎아 달라고 요청한다.","sample":"I appreciate that, but the listing advertised quiet rooms. Would you be able to knock something off the rate?","simpler":"Thank you, but can you give me a discount?"},
 {"who":"partner","en":"Let me see. I can take twenty percent off last night.","ko":"확인해 보죠. 어젯밤 요금을 20% 빼 드릴 수 있습니다."},

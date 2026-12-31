@@ -1884,12 +1884,12 @@
     "prompt": "Choose the best answer for the blank.",
     "options": [
      "called",
-     "call",
+     "calling",
      "have called",
      "will call"
     ],
     "answer": 0,
-    "explain": "I'd rather 뒤에 다른 주어가 오면 현재나 미래의 바람은 과거형 동사로 나타낸다. 원형이나 will은 쓸 수 없다.",
+    "explain": "I'd rather 뒤에 다른 주어가 오면 현재나 미래의 바람은 과거형 동사로 나타낸다. -ing형이나 will은 쓸 수 없다.",
     "tag": "가정법"
    }
   ],
@@ -3951,13 +3951,13 @@
    {
     "prompt": "Choose the best answer for the blank.",
     "options": [
-     "hold",
+     "keep",
      "own",
      "bear",
      "wear"
     ],
     "answer": 2,
-    "explain": "'~와 매우 닮다'는 bear a resemblance to라고 한다. wear, hold, own은 resemblance와 함께 쓰지 않는다.",
+    "explain": "'~와 매우 닮다'는 bear a resemblance to라고 한다. wear, keep, own은 resemblance와 함께 쓰지 않는다.",
     "tag": "연어"
    }
   ],
@@ -4223,7 +4223,7 @@
     "prompt": "Choose the best answer for the blank.",
     "options": [
      "will wait",
-     "wait",
+     "waiting",
      "to wait",
      "waited"
     ],
@@ -9333,10 +9333,10 @@
      "temperate",
      "tentative",
      "tenacious",
-     "definite"
+     "tedious"
     ],
     "answer": 1,
-    "explain": "5월까지 무료 취소가 가능하므로 '잠정적인' tentative가 맞다. definite는 '확정된'이라 덜 맞고 tenacious는 '끈질긴'이다.",
+    "explain": "5월까지 무료 취소가 가능하므로 '잠정적인' tentative가 맞다. temperate는 '온화한, 절제하는', tenacious는 '끈질긴', tedious는 '지루한'이라 예약의 성격을 나타내지 않는다.",
     "tag": "학술 어휘"
    }
   ],
@@ -11065,11 +11065,11 @@
     "options": [
      "count",
      "measure",
-     "figure",
+     "reflect",
      "wait"
     ],
     "answer": 0,
-    "explain": "도움을 약속하는 말이므로 count on(믿고 의지하다)이 맞다. figure on은 '~을 예상하다'이고 wait on은 '시중들다', measure on은 의지의 뜻이 없다.",
+    "explain": "도움을 약속하는 말이므로 count on(믿고 의지하다)이 맞다. reflect on은 '곰곰이 생각하다'이고 wait on은 '시중들다', measure on은 의지의 뜻이 없다.",
     "tag": "구동사"
    }
   ],
@@ -11864,7 +11864,7 @@
   "id": "v2-b04-27",
   "part": "V2",
   "set": 0,
-  "passage": "A vaccination campaign across several years finally helped ____ the disease from the island's goats.",
+  "passage": "A vaccination campaign spanning several years finally helped ____ the disease from the island's goats.",
   "questions": [
    {
     "prompt": "Choose the best answer for the blank.",
@@ -11994,7 +11994,7 @@
   "id": "v2-b04-32",
   "part": "V2",
   "set": 0,
-  "passage": "All attempts to start the drowned engine proved ____, so they rowed back to shore.",
+  "passage": "All attempts to start the flooded engine proved ____, so they rowed back to shore.",
   "questions": [
    {
     "prompt": "Choose the best answer for the blank.",
@@ -15033,7 +15033,7 @@
      "to be worn"
     ],
     "answer": 2,
-    "explain": "재킷은 입혀진 대상이고 반품 요청보다 앞선 일이므로 완료 수동 동명사가 맞다. having worn은 재킷이 무언가를 입었다는 뜻이 된다.",
+    "explain": "재킷은 '입는' 동작의 대상이고 반품 요청보다 앞선 일이므로 완료 수동 동명사가 맞다. having worn은 재킷이 무언가를 입었다는 뜻이 된다.",
     "tag": "태"
    }
   ],
@@ -15117,7 +15117,7 @@
      "pick up"
     ],
     "answer": 2,
-    "explain": "피아노는 가져가져야 하는 대상이므로 want + 목적어 + 과거분사가 맞다. to pick up은 피아노가 무언가를 가지러 간다는 뜻이 된다.",
+    "explain": "피아노는 누군가 가져가야 하는 대상이므로 want + 목적어 + 과거분사가 맞다. to pick up은 피아노가 무언가를 가지러 간다는 뜻이 된다.",
     "tag": "준동사"
    }
   ],
@@ -15348,7 +15348,7 @@
      "assuming"
     ],
     "answer": 3,
-    "explain": "'흠집을 괜찮아한다면'이라는 조건이므로 assuming이 맞다. unless는 괜찮아하지 않아야 판다는 뜻이 된다.",
+    "explain": "'흠집을 개의치 않는다면'이라는 조건이므로 assuming이 맞다. unless는 흠집을 싫어해야 판다는 뜻이 된다.",
     "tag": "접속사"
    }
   ],
@@ -16122,7 +16122,7 @@
      "Honest research depends on more than clever ideas.",
      "Scientists must record their results accurately, even disappointing ones.",
      "They also need to explain how the data were collected.",
-     "Without such openness, others have no way of knowing that the findings can trust."
+     "Without such openness, others have no way of knowing whether the findings can trust."
     ],
     "answer": 3,
     "explain": "findings는 신뢰받는 대상이므로 수동태가 필요하다. whether the findings can be trusted로 고친다.",
@@ -18834,13 +18834,13 @@
    {
     "prompt": "Choose the best answer for the blank.",
     "options": [
-     "mustn't",
+     "must",
      "needn't",
      "can't",
      "should"
     ],
     "answer": 2,
-    "explain": "종일 병원에 있었으므로 '보았을 리 없다'는 can't have p.p.가 맞다. mustn't have는 금지의 조동사라 과거 추측에 쓰지 않고, should have는 보았어야 했다는 뜻이다.",
+    "explain": "종일 병원에 있었으므로 '보았을 리 없다'는 can't have p.p.가 맞다. must have는 '보았음이 틀림없다'라 뒤의 내용과 모순되고, should have는 보았어야 했다는 뜻이다.",
     "tag": "조동사"
    }
   ],

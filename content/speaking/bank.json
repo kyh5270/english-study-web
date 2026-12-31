@@ -3644,7 +3644,7 @@
    },
    {
     "question": "What kind of class would you like the community center to offer? Why?",
-    "sample": "I'd like the center to offer an evening class on basic home repairs. Many people don't know how to fix a leaky faucet or hang a shelf properly, including me. Calling a repair person for small jobs costs too much. If the class were held once a week after work, I'm sure a lot of office workers would sign up."
+    "sample": "I'd like the center to offer an evening class on basic home repairs. Many people, including me, don't know how to fix a leaky faucet or hang a shelf properly. Calling a repair person for small jobs costs too much. If the class were held once a week after work, I'm sure a lot of office workers would sign up."
    }
   ],
   "expressions": [
@@ -5295,7 +5295,7 @@
   "outline": [
    "주장: 모두에게 무료로 하는 것에는 반대한다",
    "이유: 세금 부담이 커지고 서비스가 나빠질 수 있다, 도움이 필요한 사람에게 집중하는 편이 효과적이다",
-   "예: 요금 대신 배차를 늘리면 버스를 오래 기다려 차를 모는 사람이 버스를 탈 것이다",
+   "예: 무료화하는 대신 배차를 늘리면, 버스를 오래 기다리기 싫어 차를 몰던 사람도 버스를 탈 것이다",
    "마무리: 학생, 노인, 저소득층에게 할인하자"
   ],
   "sample": "I don't think public transportation should be free for everyone. First, running buses and trains costs a lot of money. If there are no fares, taxes may have to go up, or the quality of service could get worse. Second, I believe it's more effective to focus support on people who really need it. Many office workers can afford the fare. What they want is faster and more frequent service. In my neighborhood, a bus comes only every twenty-five minutes, so many people drive instead. If the money were spent on adding more buses, some of those drivers would probably switch. For these reasons, I suggest offering discounts to students, older people, and low-income families while keeping regular fares for everyone else.",
@@ -5539,7 +5539,7 @@
   "part": "read",
   "mock": null,
   "title": "식물원 온실 관람 안내",
-  "text": "Welcome to the glass greenhouse at Riverside Botanical Garden. Inside, you will find tall palm trees, colorful orchids, and plants from dry deserts. The air is warm and humid, so you may want to take off your jacket. Please stay on the stone path and do not pick any flowers.",
+  "text": "Welcome to the glass greenhouse at Riverside Botanical Garden. Inside, you will find tall palm trees, colorful orchids, and plants from dry deserts. The air inside is quite warm, so you may want to take off your jacket. Please stay on the stone path and do not pick any flowers.",
   "focus": [
    "palm의 l은 소리 나지 않는다[팜].",
    "orchids[오r키즈]의 ch는 k 소리이다.",
@@ -6020,7 +6020,7 @@
    },
    {
     "question": "Who do you usually buy souvenirs for?",
-    "sample": "I mostly buy them for my family and my closest coworkers. For my coworkers, I choose snacks that are wrapped one by one, so they're easy to share."
+    "sample": "I mostly buy them for my family and my closest coworkers. For my coworkers, I choose individually wrapped snacks, so they're easy to share."
    },
    {
     "question": "Which is better as a souvenir, local food or a decorative item? Why?",
