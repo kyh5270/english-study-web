@@ -108,7 +108,7 @@ export function WordStudy({ track, extra, most = Infinity }: { track: Track; ext
   const learned = () => { setLearnt(learnt + 1); move(true) }
   useKeys((key) => { if (quiz?.step !== 'learn' || (key !== 'Enter' && key !== ' ')) return false; learned(); return true })
   if (failed) return <div className="stack"><Bar to={`#/words/${track}`} title="단어를 불러오지 못했다" /><p role="alert">인터넷 연결을 확인한다. 학습 기록은 그대로 있다.</p><button type="button" className="btn main" onClick={() => window.location.reload()}>다시 불러오기</button></div>
-  if (!ready) return <div className="stack"><Bar to={`#/words/${track}`} title="단어" /><Loading /></div>
+  if (!ready) return <div className="stack"><Bar to={`#/words/${track}`} title="단어" heading="p" /><Loading /></div>
   if (!quiz)
     return (
       <Finish scores={scores} title={scores.length ? '단어를 마쳤다' : '지금 할 단어가 없다'} more={<a className="btn quiet" href={`#/words/${track}`}>단어장으로</a>}>

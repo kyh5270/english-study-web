@@ -25,6 +25,9 @@ const covered = (page: Page) => page.evaluate(() => {
   return out
 })
 
+/** 내용이 늦게 채워지면 끝이 달라지므로 잴 때마다 다시 끝까지 내린다. */
+const atEnd = async (page: Page) => { await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight)); return covered(page) }
+
 for (const [name, width, height] of SIZES) {
   test(`${name}에서 끝까지 내리면 가려지거나 넘치는 것이 없다`, async ({ page }) => {
     await page.setViewportSize({ width, height })
@@ -32,8 +35,7 @@ for (const [name, width, height] of SIZES) {
     for (const path of PAGES) {
       await page.goto(`#/${path}`)
       await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-      await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
-      await expect.poll(() => covered(page), { message: path || 'today' }).toEqual([])
+      await expect.poll(() => atEnd(page), { message: path || 'today' }).toEqual([])
     }
   })
   test(`${name}에서 답을 확인한 뒤와 끝낸 뒤에도 가려지거나 넘치는 것이 없다`, async ({ page }) => {
@@ -53,13 +55,11 @@ for (const [name, width, height] of SIZES) {
         await page.getByRole('button', { name: '정답 확인' }).click()
         const next = page.getByRole('button', { name: '다음' })
         await expect(next).toBeInViewport({ ratio: 1 })
-        await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
-        await expect.poll(() => covered(page), { message: `${part} ${i}` }).toEqual([])
+        await expect.poll(() => atEnd(page), { message: `${part} ${i}` }).toEqual([])
         await next.click()
       }
       await expect(page.getByRole('link', { name: /^이어서 / })).toBeVisible()
-      await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight))
-      await expect.poll(() => covered(page), { message: `${part} 완료` }).toEqual([])
+      await expect.poll(() => atEnd(page), { message: `${part} 완료` }).toEqual([])
     }
   })
   test(`${name}에서 랜덤 듣기가 한 화면에 들어온다`, async ({ page }) => {
