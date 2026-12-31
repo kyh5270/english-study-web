@@ -4,6 +4,7 @@ test('랜덤 듣기는 멈출 때까지 다음 말로 넘어가고, 고른 영�
   await page.route(/\/voice\//, (route) => route.fulfill({ path: 'public/voice/silent.mp3', contentType: 'audio/mpeg' }))
   await page.addInitScript(() => {
     HTMLMediaElement.prototype.play = function () { setTimeout(() => this.dispatchEvent(new Event('playing')), 0); if (!this.loop) setTimeout(() => this.dispatchEvent(new Event('ended')), 60); return Promise.resolve() }
+    window.speechSynthesis.speak = (u) => { setTimeout(() => u.dispatchEvent(new Event('start')), 0); setTimeout(() => u.dispatchEvent(new Event('end')), 120) }
   })
   await page.goto('#/words/talk')
   await page.getByRole('link', { name: '랜덤 듣기' }).filter({ visible: true }).first().click()
