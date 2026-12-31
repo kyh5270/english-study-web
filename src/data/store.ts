@@ -62,6 +62,10 @@ export async function saveRecording(input: { unitId: string; question: number; s
   })
 }
 export const setSetting = (key: Setting['key'], value: unknown) => db.settings.put({ key, value, at: Date.now() })
+/** 연달아 눌러도 앞의 것을 덮어쓰지 않게, 저장된 값을 읽고 바꾸는 일을 한 번에 한다. */
+export const changeSetting = <T>(key: Setting['key'], change: (saved: Partial<T> | undefined) => T) => db.transaction('rw', db.settings, async () => {
+  await setSetting(key, change((await db.settings.get(key))?.value as Partial<T> | undefined))
+})
 export async function removeOldRecordings(days: number, now = Date.now()): Promise<number> {
   return db.recordings.where('at').below(now - days * 86_400_000).delete()
 }

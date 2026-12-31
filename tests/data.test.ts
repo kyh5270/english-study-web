@@ -4,7 +4,7 @@ import { Rating } from 'ts-fsrs'
 import { exportBackup, importBackup } from '../src/data/backup'
 import { db } from '../src/data/db'
 import { addMyWord, removeMyWord } from '../src/data/words'
-import { addCards, gradeCard, gradeWord, saveAttempts, saveRecording } from '../src/data/store'
+import { addCards, changeSetting, gradeCard, gradeWord, saveAttempts, saveRecording } from '../src/data/store'
 
 const now = new Date(2027, 0, 2, 9)
 const card = { id: 'c1', source: 'teps' as const, front: 'f', back: 'b', note: '' }
@@ -52,4 +52,9 @@ it('같은 단어를 두 영역에 넣을 수 있고, 한쪽에서 빼도 외운
   await removeMyWord('talk', 'word:follow up')
   expect((await db.myWords.toArray()).map((w) => w.track)).toEqual(['writing'])
   expect(await db.cards.get('word:follow up')).toBeDefined()
+})
+it('설정을 연달아 바꿔도 앞에 바꾼 것이 사라지지 않는다', async () => {
+  const drop = (t: string) => changeSetting<{ tracks: string[] }>('listen', (v) => ({ tracks: (v?.tracks ?? ['a', 'b', 'c']).filter((x) => x !== t) }))
+  await Promise.all([drop('a'), drop('b')])
+  expect((await db.settings.get('listen'))?.value).toEqual({ tracks: ['c'] })
 })

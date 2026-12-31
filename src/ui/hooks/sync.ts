@@ -5,6 +5,7 @@ const QUIET = 20_000
 const GAP = 180_000
 const WATCHED = /\/(attempts|cards|voices|drafts|settings|extra|myWords|stars|marks)\//
 
+/** 인터넷이 끊겨 이 기능의 파일을 못 받으면 다음 기회에 다시 한다. */
 /** 열 때와 돌아올 때 받고, 공부가 잠시 멈추면 올린다. 화면을 떠날 때는 기다리지 않고 바로 올린다. */
 export function useSync(): void {
   useEffect(() => {
@@ -16,7 +17,7 @@ export function useSync(): void {
       window.clearTimeout(timer)
       dirty = false
       last = Date.now()
-      void import('../../data/sync').then((m) => m.sync())
+      void import('../../data/sync').then((m) => m.sync(), () => { dirty = true })
     }
     const onChange = (parts: object) => {
       if (!Object.keys(parts).some((k) => WATCHED.test(k))) return

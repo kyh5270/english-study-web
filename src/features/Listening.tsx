@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { PauseIcon, PlayIcon, RepeatOnceIcon, SkipBackIcon, SkipForwardIcon, SlidersHorizontalIcon, XIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../data/db'
-import { setSetting } from '../data/store'
+import { changeSetting } from '../data/store'
 import { loadWords } from '../data/words'
 import type { Track } from '../domain/progress'
 import { sentenceOf, type Word } from '../domain/words'
@@ -58,8 +58,9 @@ export default function Listening() {
   }, [])
   if (!data) return <Loading />
   const { choice, pool } = data
-  const set = (next: Partial<Choice>) => void setSetting('listen', { ...choice, ...next })
-  const flip = (t: Track) => { const tracks = TRACKS.filter((x) => (x === t ? !choice.tracks.includes(x) : choice.tracks.includes(x))); if (tracks.length > 0) set({ tracks }) }
+  const change = (next: (now: Choice) => Partial<Choice>) => void changeSetting<Choice>('listen', (saved) => { const now = { ...START, ...saved }; return { ...now, ...next(now) } })
+  const set = (next: Partial<Choice>) => change(() => next)
+  const flip = (t: Track) => change((now) => { const tracks = TRACKS.filter((x) => (x === t) !== now.tracks.includes(x)); return tracks.length > 0 ? { tracks } : {} })
   return (
     <div className="stack reader center listen-page">
       <Back to="#/words">단어장</Back>

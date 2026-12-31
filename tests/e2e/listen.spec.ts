@@ -11,7 +11,7 @@ test('랜덤 듣기는 멈출 때까지 다음 말로 넘어가고, 고른 영�
   await page.getByRole('button', { name: '듣기 설정' }).click()
   const areas = page.getByRole('group', { name: '들을 영역' })
   for (const name of ['회화', '작문', '토스']) await areas.getByRole('button', { name }).click()
-  await expect(areas.getByRole('button', { name: '토스' })).toHaveAttribute('aria-pressed', 'false')
+  for (const name of ['회화', '작문', '토스']) await expect(areas.getByRole('button', { name })).toHaveAttribute('aria-pressed', 'false')
   await areas.getByRole('button', { name: '텝스' }).click()
   await expect(areas.getByRole('button', { name: '텝스' })).toHaveAttribute('aria-pressed', 'true')
   const now = page.getByRole('region', { name: '지금 듣는 말' }).getByRole('heading')
