@@ -9,6 +9,9 @@ jobs:
   look:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix: { mode: [asis, nosw, noroute] }
     steps:
       - uses: actions/checkout@v7
         with: { persist-credentials: false }
@@ -17,7 +20,5 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps firefox
       - run: npm run build
-      - run: npx playwright test --trace off --project=pc-firefox listen -g 고른 --repeat-each 40
-        env: { ALL_BROWSERS: '1' }
-      - if: failure()
-        run: find test-results -name error-context.md -exec sed -n 1,70p {} \;
+      - run: npx playwright test --trace off --project=pc-firefox debug --repeat-each 60
+        env: { ALL_BROWSERS: '1', MODE: '${{ matrix.mode }}' }
