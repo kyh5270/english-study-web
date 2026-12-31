@@ -81,7 +81,7 @@ function Scene({ first }: { first: TalkScene }) {
         {turn && (
           <li key={at} className={turn.who === 'me' ? 'turn now me stack' : 'turn now stack'}>
             {turn.who === 'partner' ? (
-              <ReadAlong key={at} line={{ who: 'M', text: turn.en }}>{(lit, button) => <>
+              <ReadAlong key={at} line={{ other: true, text: turn.en }}>{(lit, button) => <>
                 <p className="en sheet" lang="en"><Slashed text={turn.en} lit={lit} /></p>
                 {shown ? <p className="muted">{turn.ko}</p> : null}
                 <div className="row">
@@ -98,7 +98,7 @@ function Scene({ first }: { first: TalkScene }) {
                 {take && <Playback blob={take.blob} peaks={take.peaks} seconds={take.seconds} label="내 답변" />}
                 {shown ? (
                   <>
-                    <ReadAlong key={at} line={{ who: 'W', text: turn.sample }} label="예시 듣고 따라 말하기">{(lit, button) => <>
+                    <ReadAlong key={at} line={{ text: turn.sample }} label="예시 듣고 따라 말하기">{(lit, button) => <>
                       <div><p className="en sheet" lang="en"><Slashed text={turn.sample} lit={lit} /></p><p className="en muted" lang="en">{turn.simpler}</p></div>
                       {button}
                     </>}</ReadAlong>

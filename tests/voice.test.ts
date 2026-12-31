@@ -4,20 +4,20 @@ import { loadSpeaking, loadTalk, loadTeps, loadVoiceNames } from '../src/data/co
 import { loadWords } from '../src/data/words'
 import { listeningLines, toItems } from '../src/domain/teps'
 import { questionText, sampleText, unitSteps } from '../src/domain/timeline'
-import { spoken, voiceName, voicePath, type Accent, type Line } from '../src/domain/voice'
+import { cast, spoken, voiceName, voicePath, type Accent, type Line } from '../src/domain/voice'
 import { readPauses, sentenceOf } from '../src/domain/words'
 
 /** 앱이 소리 내는 모든 말. 새 문항을 넣으면 여기서 빠진 음성 파일이 드러난다. */
 async function everyLine(): Promise<Map<string, Line>> {
   const lines: Line[] = [{ text: 'Hello. If you can hear this, the sound is working.' }]
   for (const t of ['talk', 'writing', 'speaking', 'teps'] as const) for (const w of await loadWords(t)) lines.push({ text: w.en }, ...(w.example ? [{ text: sentenceOf(w.example) }] : []))
-  for (const s of await loadTalk()) for (const t of s.turns) lines.push(t.who === 'me' ? { who: 'W', text: t.sample } : { who: 'M', text: t.en })
+  for (const s of await loadTalk()) for (const t of s.turns) lines.push(t.who === 'me' ? { text: t.sample } : { other: true, text: t.en })
   for (const u of await loadSpeaking()) for (const s of unitSteps(u)) {
     if (u.part === 'respond' || u.part === 'info') lines.push({ who: 'W', text: questionText(u, s.question) })
-    lines.push({ who: 'W', text: sampleText(u, s.question) })
+    lines.push({ text: sampleText(u, s.question) })
   }
   for (const i of toItems(await loadTeps.listening())) lines.push(...listeningLines(i, true))
-  return new Map(lines.filter((l) => l.text).map((l) => [voiceName(l), l]))
+  return new Map(lines.filter((l) => l.text).flatMap((l) => [cast(l, 'W'), cast(l, 'M')]).map((l) => [voiceName(l), l]))
 }
 it.each(['us', 'gb'] as const)('%s: 음성 목록과 실제 파일이 같고, 쓰지 않거나 겹치는 파일이 없다', async (accent: Accent) => {
   const root = accent === 'gb' ? 'voice-gb' : 'voice'
@@ -39,4 +39,7 @@ it('숙어의 물결표와 줄임표는 읽지 않는다', () => {
 })
 it('끊는 자리는 원래 문장의 빈칸이다', () => {
   expect([...readPauses(['I waited / because it rained.'])]).toEqual([['I waited because it rained.', [8]]])
+})
+it('고른 목소리가 내 말을, 반대 목소리가 상대 말을 맡고, 정해진 배역은 바뀌지 않는다', () => {
+  expect([cast({ text: 'a' }, 'M').who, cast({ text: 'a', other: true }, 'M').who, cast({ text: 'a', who: 'W' }, 'M').who]).toEqual(['M', 'W', 'W'])
 })

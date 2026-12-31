@@ -6,12 +6,13 @@ const LEAD = 0.09
 const TAIL = 0.15
 
 /** 낱말마다 시작하는 때를 0~1로 어림한다. 글자가 많을수록, 쉼표와 마침표 뒤일수록 길게 잡는다. 받아쓰기로 재면 보통 0.1초 안에서 맞는다. */
-export function wordTimes(text: string): Word[] {
+export function wordTimes(text: string, cuts: readonly number[] = []): Word[] {
   const found = [...text.matchAll(/\S+/g)]
   let sum = 0
-  const starts = found.map(([w], i) => {
+  const starts = found.map((m, i) => {
+    const w = m[0]
     const at = sum
-    const rest = i === found.length - 1 ? 0 : /[.?!]["”]?$/.test(w) ? 7 : /[,;:]["”]?$/.test(w) ? 5 : 0
+    const rest = i === found.length - 1 ? 0 : /[.?!]["”]?$/.test(w) ? 7 : /[,;:]["”]?$/.test(w) || cuts.includes(m.index + w.length) ? 5 : 0
     sum += w.replace(/[^A-Za-z0-9']/g, '').length + 1.5 + rest
     return at
   })

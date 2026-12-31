@@ -208,7 +208,7 @@ function Answer({ step, take, score, numbered, onScore }: { step: Step; take: Ta
       {score !== undefined && (
         <div className="stack">
           <h3>예시 답변</h3>
-          <ReadAlong line={{ who: 'W', text: sampleText(unit, question) }} label="예시 듣기">{(lit, button) => <>
+          <ReadAlong line={{ text: sampleText(unit, question) }} label="예시 듣기">{(lit, button) => <>
             <p className="en" lang="en"><Slashed text={sampleText(unit, question)} lit={lit} /></p>
             <VoiceBar>{button}</VoiceBar>
           </>}</ReadAlong>

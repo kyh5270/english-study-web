@@ -3,14 +3,16 @@ import { liveQuery } from 'dexie'
 import { loadVoiceNames } from '../../data/content'
 import { db } from '../../data/db'
 import { spotAt, spotOfChar, wordTimes, type Spot } from '../../domain/readalong'
-import { spoken, voiceName, voicePath, type Accent, type Line } from '../../domain/voice'
+import { cast, spoken, voiceName, voicePath, type Accent, type Line, type Voice } from '../../domain/voice'
 
 export type { Line }
 /** 누른 순간에 바로 소리를 내야 하므로 고른 발음을 미리 들고 있는다. */
 let accent: Accent = 'us'
 let speed = 1
+let mine: Voice = 'W'
 liveQuery(() => db.settings.get('accent')).subscribe((s) => { accent = s?.value === 'gb' ? 'gb' : 'us' })
 liveQuery(() => db.settings.get('speed')).subscribe((s) => { speed = Number(s?.value ?? 1) })
+liveQuery(() => db.settings.get('voice')).subscribe((s) => { mine = s?.value === 'M' ? 'M' : 'W' })
 
 const MALE = /\b(guy|david|mark|daniel|alex|aaron|arthur|male|oliver|tom|ryan|andrew|brian|evan|nathan)\b/i
 const FEMALE = /\b(jenny|aria|zira|samantha|kate|serena|stephanie|martha|karen|moira|female|google us english|victoria|susan|emma|ava|allison|zoe|joelle)\b/i
@@ -77,7 +79,7 @@ function utter(line: Line, voice: SpeechSynthesisVoice | null, rate: number, sig
     const guard = window.setTimeout(stop, START_LIMIT + 4000 + (line.text.length * 130) / rate)
     u.onstart = () => { startedAt = performance.now(); window.clearTimeout(late) }
     if (onSpot) {
-      const words = wordTimes(line.text)
+      const words = wordTimes(line.text, line.cuts)
       u.onboundary = (e) => { if (e.name !== 'sentence') onSpot(spotOfChar(words, u.text, e.charIndex)) }
     }
     u.onend = () => finish(startedAt > 0 && performance.now() - startedAt > 60 ? 'done' : 'silent')
@@ -94,6 +96,12 @@ let recorded: Awaited<ReturnType<typeof loadVoiceNames>> | null = null
 void loadVoiceNames().then((names) => { recorded = names }, () => undefined)
 /** 파일이 없는 말은 누른 순간에 바로 기기 음성으로 읽는다. 파일을 기다린 뒤에는 iOS가 소리를 막는다. */
 const hasFile = (line: Line) => navigator.onLine && (recorded?.[accent].has(voiceName(line).slice(0, 8)) ?? false)
+/** 고른 목소리의 파일이 아직 없으면 다른 성별의 녹음으로, 그것도 없으면 기기 음성으로 읽는다. */
+function pickLine(raw: Line): Line {
+  const line = cast(raw, mine)
+  const swap = cast(raw, mine === 'W' ? 'M' : 'W')
+  return hasFile(line) || !hasFile(swap) ? line : swap
+}
 const LOAD_LIMIT = 5000
 const file = (path: string) => `${import.meta.env.BASE_URL}${path}`
 /** 미리 만들어 둔 음성 파일을 읽는다. 파일이 없거나 연결이 끊겨 소리가 시작되지 않으면 silent다. */
@@ -102,7 +110,7 @@ function playFile(line: Line, rate: number, signal: AbortSignal, onSpot?: OnSpot
   return new Promise((resolve) => {
     const life = new AbortController()
     let started = false
-    const words = onSpot ? wordTimes(line.text) : []
+    const words = onSpot ? wordTimes(line.text, line.cuts) : []
     let frame = 0
     const follow = () => {
       onSpot?.(spotAt(words, el.currentTime, el.duration))
@@ -143,7 +151,8 @@ async function clear(signal: AbortSignal): Promise<void> {
 /** 고른 음성이 조용하면 기기의 기본 영어 음성으로 다시 읽는다. 영어 음성이 없는 것과 읽다가 끊긴 것을 나눠 알린다. */
 export async function say(lines: readonly Line[], signal: AbortSignal, rate = 1, onSpot?: OnSpot): Promise<Said> {
   if (synth()?.speaking || synth()?.pending) await clear(signal)
-  for (const [i, line] of lines.entries()) {
+  for (const [i, raw] of lines.entries()) {
+    const line = pickLine(raw)
     if (signal.aborted) return 'cut'
     if (i > 0) await pause(350, signal)
     if (hasFile(line)) {
