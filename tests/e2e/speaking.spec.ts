@@ -75,6 +75,8 @@ test('마이크가 중간에 끊겨도 앞 녹음이 남고, 채점 전에 나�
   await expect(page.getByRole('heading', { name: /채점/ })).toBeVisible()
   await expect(page.locator('audio')).toHaveCount(3)
   await page.getByRole('button', { name: '내용이 맞고 매끄러움' }).first().click()
+  await expect(page.getByRole('button', { name: '2문항 더 채점하기' })).toBeVisible()
+  await page.waitForTimeout(500)
   await page.reload()
   await page.getByRole('button', { name: '이어서 채점' }).click()
   await expect(page.locator('audio')).toHaveCount(3)
