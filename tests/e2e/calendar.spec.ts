@@ -1,0 +1,20 @@
+import { expect, test } from './base'
+
+test('공부한 것은 달력에 저절로 남고, 따로 한 것은 직접 표시하고 지울 수 있다', async ({ page }) => {
+  await page.goto('#/teps/drill/G1')
+  await page.getByRole('group', { name: '보기' }).getByRole('button').first().click()
+  await page.getByRole('button', { name: '정답 확인' }).click()
+  await expect(page.getByRole('button', { name: '다음' })).toBeVisible()
+  await page.goto('#/calendar')
+  const day = page.getByRole('region', { name: '고른 날' })
+  await expect(day.getByText('자동 기록')).toHaveCount(1)
+  await day.getByRole('button', { name: '회화 단어 했음으로 표시' }).click()
+  const today = page.locator('.cal [aria-current="date"]')
+  await expect(today).toHaveAccessibleName(/텝스, 회화 단어 했음/)
+  await page.reload()
+  await expect(today).toHaveAccessibleName(/텝스, 회화 단어 했음/)
+  await day.getByRole('button', { name: '회화 단어 표시 지우기' }).click()
+  await expect(today).not.toHaveAccessibleName(/회화 단어/)
+  await page.getByRole('button', { name: '이전 달' }).click()
+  await expect(today).toHaveCount(0)
+})

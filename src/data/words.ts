@@ -1,6 +1,6 @@
 import type { Track } from '../domain/progress'
-import { collectWords, fromSpeaking, fromTalk, fromTeps, fromWriting, withEntries, wordId, wordKey, type Word } from '../domain/words'
-import { loadSpeaking, loadTalk, loadTepsAll, loadWordEntries, loadWriting } from './content'
+import { collectWords, fromSpeaking, fromTalk, fromTeps, fromWriting, withEntries, withHelp, wordId, wordKey, type Word } from '../domain/words'
+import { loadExampleKo, loadIpa, loadSpeaking, loadTalk, loadTepsAll, loadWordEntries, loadWriting } from './content'
 import { db } from './db'
 
 const load: Record<Track, () => Promise<Word[]>> = {
@@ -14,7 +14,7 @@ const load: Record<Track, () => Promise<Word[]>> = {
 }
 const cache = new Map<Track, Promise<Word[]>>()
 export function loadWords(track: Track): Promise<Word[]> {
-  const found = cache.get(track) ?? load[track]()
+  const found = cache.get(track) ?? Promise.all([load[track](), loadIpa(), loadExampleKo[track]()]).then((x) => withHelp(...x))
   cache.set(track, found)
   return found
 }

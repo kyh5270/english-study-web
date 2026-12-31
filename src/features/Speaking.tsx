@@ -1,4 +1,4 @@
-import { lazy, use, useRef, useState } from 'react'
+import { lazy, Suspense, use, useRef, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { loadSpeaking } from '../data/content'
 import { db } from '../data/db'
@@ -142,7 +142,7 @@ function Prompt({ unit, question, hideQuestion = false, reading = false }: { uni
       {unit.part === 'info' && <InfoTable unit={unit} />}
       {unit.part === 'info' && reading ? <p className="muted">표를 읽는다. 질문은 음성으로 나온다.</p> : hideQuestion ? <p className="muted">실제 시험처럼 질문은 음성으로만 나온다.</p> : <p className="en sheet" lang="en"><strong>{text}</strong></p>}
       {unit.part === 'read' && <p className="en sheet panel" lang="en">{unit.text}</p>}
-      {unit.part === 'picture' && <Scene id={unit.scene} />}
+      {unit.part === 'picture' && <Suspense fallback={<div className="scene panel" style={{ aspectRatio: '3 / 2' }} />}><Scene id={unit.scene} /></Suspense>}
     </div>
   )
 }

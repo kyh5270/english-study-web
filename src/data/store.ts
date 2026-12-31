@@ -1,4 +1,5 @@
 import { Rating, type Grade } from 'ts-fsrs'
+import type { Activity } from '../domain/activity'
 import { dayKey } from '../domain/day'
 import type { TepsUnit } from '../domain/content'
 import type { Attempt, Track } from '../domain/progress'
@@ -26,8 +27,18 @@ export async function addUnits(units: readonly TepsUnit[]): Promise<number> {
     return fresh.length
   })
 }
-export async function gradeCard(card: ReviewCard, grade: Grade, now = new Date()): Promise<void> {
-  await db.cards.put(review(card, grade, now))
+export async function gradeCard(card: ReviewCard, grade: Grade, seconds: number, now = new Date()): Promise<void> {
+  await db.transaction('rw', db.cards, db.attempts, async () => {
+    await db.cards.put(review(card, grade, now))
+    await saveAttempts([{ track: card.source === 'feedback' ? 'writing' : card.source, part: 'review', unitId: card.id, question: 0, score: grade === Rating.Again ? 0 : 1, seconds, tag: '복습', mode: 'drill' }], now)
+  })
+}
+/** 앱 밖에서 공부한 날을 달력에 직접 표시하거나 지운다. */
+export async function toggleMark(day: string, activity: Activity): Promise<void> {
+  await db.transaction('rw', db.marks, async () => {
+    if (await db.marks.get([day, activity])) await db.marks.delete([day, activity])
+    else await db.marks.add({ day, activity })
+  })
 }
 /** 처음 채점한 순간에 카드가 생긴다. 그래서 중간에 나가도 배우지 않은 단어가 복습에 섞이지 않는다. */
 export async function gradeWord(track: Track, word: Word, grade: Grade, seconds: number, now = new Date()): Promise<void> {

@@ -39,3 +39,11 @@ it.each(['talk', 'writing', 'speaking', 'teps'] as const)('%s 단어마다 뜻�
     expect(new Set(list.map((x) => x.ko)).size).toBe(4)
   }
 })
+
+it.each(['talk', 'writing', 'speaking', 'teps'] as const)('%s: 모든 예문에 해석이, 모든 개별 단어에 발음기호가 있다', async (track) => {
+  const words = await loadWords(track)
+  expect(words.filter((w) => w.example && !/[가-힣]/.test(w.exampleKo ?? '')).map((w) => w.example)).toEqual([])
+  expect(words.filter((w) => w.kind === 'word' && !w.ipa).map((w) => w.en)).toEqual([])
+  expect(words.filter((w) => w.ipa && /[^a-zæɑɪʊʌəɜɔðθŋʃʒɡː ˈˌ]/.test(w.ipa)).map((w) => `${w.en} ${w.ipa}`)).toEqual([])
+  expect(words.filter((w) => w.example && /\b(?:Mr|Mrs|Ms|Dr)\.$/.test(w.example.before + w.example.hit + w.example.after)).map((w) => w.en)).toEqual([])
+})

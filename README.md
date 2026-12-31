@@ -64,4 +64,4 @@ npm run check
 
 문항은 모두 새로 만든 연습용이다. 실제 시험의 난도와 다를 수 있고, 앱의 결과는 공식 점수가 아니다.
 TOEIC은 ETS의, TEPS는 서울대학교의 상표이며 이 프로젝트는 두 기관과 관계가 없다.
-글꼴은 Wanted Sans와 Anybody(SIL OFL 1.1), 아이콘은 Phosphor(MIT)다. 외부 스킬 출처는 `.agents/skills/SOURCES.md`에 있다.
+글꼴은 Wanted Sans와 Anybody(SIL OFL 1.1), 아이콘은 Phosphor(MIT)다. 발음기호는 CMU 발음 사전(Copyright 1993-2015 Carnegie Mellon University, BSD 2-Clause)을 미국식 IPA로 바꾸고, 없거나 품사에 따라 강세가 다른 단어는 직접 적었다. 외부 스킬 출처는 `.agents/skills/SOURCES.md`에 있다.

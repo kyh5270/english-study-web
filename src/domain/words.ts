@@ -3,7 +3,7 @@ import type { Track } from './progress'
 import type { ReviewCard } from './srs'
 
 export interface Example { before: string; hit: string; after: string }
-export interface Word { id: string; en: string; ko: string; kind: 'word' | 'idiom'; example: Example | null; mine: boolean; entry?: WordEntry }
+export interface Word { id: string; en: string; ko: string; kind: 'word' | 'idiom'; example: Example | null; mine: boolean; entry?: WordEntry; ipa?: string; exampleKo?: string }
 export interface MyWord { id: string; track: Track; en: string; ko: string; at: number }
 
 const HANGUL = /[가-힣]/
@@ -11,6 +11,7 @@ const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
 /** 문장 부호와 대소문자가 달라도 같은 말이면 같은 카드를 쓴다. 영역이 겹쳐도 한 번만 외운다. */
 export const wordKey = (en: string): string => en.toLowerCase().replace(/[’]/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim()
+export const sentenceOf = (e: Example): string => e.before + e.hit + e.after
 export const wordId = (en: string): string => `word:${wordKey(en)}`
 export const isWordCard = (card: Pick<ReviewCard, 'id'>): boolean => card.id.startsWith('word:')
 export const kindOf = (en: string): Word['kind'] => (/\s/.test(en.trim()) ? 'idiom' : 'word')
@@ -23,12 +24,15 @@ function finder(en: string): RegExp {
     : escape(first)
   return new RegExp(`(?<![A-Za-z'])${[forms, ...rest.map(escape)].join('\\s+')}(?![A-Za-z])`, 'i')
 }
-const sentences = (text: string) => text.split('\n').flatMap((l) => l.replace(/^[A-Z]:\s*/, '').split(/(?<=[.?!])\s+/)).map((s) => s.trim())
+const BREAK = /(?<=[.?!]["”’']?)(?<!\b(?:Mr|Mrs|Ms|Dr|Prof|St|No|vs)\.)(?<![ap]\.m\.(?=\s+[a-z]))\s+/
+const sentences = (text: string) => text.split('\n').flatMap((l) => l.replace(/^[A-Z]:\s*/, '').split(BREAK)).map((s) => s.trim())
+/** 제목이나 선택지 조각은 예문으로 쓰지 않는다. */
+const isWhole = (s: string) => /^["“‘'A-Z0-9]/.test(s) && /[.?!]["”’']?$/.test(s) && s.split(' ').length > 2
 
 export function findExample(en: string, texts: readonly string[]): Example | null {
   const pattern = finder(en)
   for (const s of texts.flatMap(sentences)) {
-    const found = s.length <= 220 && !HANGUL.test(s) && !s.includes('__') ? pattern.exec(s) : null
+    const found = s.length <= 220 && isWhole(s) && !HANGUL.test(s) && !s.includes('__') ? pattern.exec(s) : null
     if (found && found[0].length < s.length - 1) return { before: s.slice(0, found.index), hit: found[0], after: s.slice(found.index + found[0].length) }
   }
   return null
@@ -75,8 +79,17 @@ export function withEntries(words: readonly Word[], entries: readonly WordEntry[
   const taken = new Set(full.map((w) => w.id))
   return inOrder([...full, ...words.filter((w) => !taken.has(w.id))])
 }
+const pickKnown = (w: Word | undefined) => w && { example: w.example, ...(w.ipa ? { ipa: w.ipa } : {}), ...(w.exampleKo ? { exampleKo: w.exampleKo } : {}) }
+/** 발음기호와 예문 해석을 붙인다. 해석은 영어 문장 자체로 찾으므로 예문이 바뀌면 엉뚱한 해석이 붙지 않는다. */
+export function withHelp(words: readonly Word[], ipa: Readonly<Record<string, string>>, ko: Readonly<Record<string, string>>): Word[] {
+  return words.map((w) => {
+    const sound = w.kind === 'word' ? ipa[w.en.toLowerCase()] : undefined
+    const meaning = w.entry?.exKo ?? (w.example ? ko[sentenceOf(w.example)] : undefined)
+    return { ...w, ...(sound ? { ipa: sound } : {}), ...(meaning ? { exampleKo: meaning } : {}) }
+  })
+}
 export function withMine(words: readonly Word[], mine: readonly MyWord[]): Word[] {
-  const own = mine.map((m) => ({ id: m.id, en: m.en, ko: m.ko, kind: kindOf(m.en), example: words.find((w) => w.id === m.id)?.example ?? null, mine: true }))
+  const own = mine.map((m) => ({ id: m.id, en: m.en, ko: m.ko, kind: kindOf(m.en), example: null, ...pickKnown(words.find((w) => w.id === m.id)), mine: true }))
   const taken = new Set(own.map((w) => w.id))
   return [...own, ...words.filter((w) => !taken.has(w.id))]
 }

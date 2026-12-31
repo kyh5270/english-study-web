@@ -19,6 +19,15 @@ export const loadWordEntries = {
   talk: once<WordEntry>(() => Promise.all([import('../../content/words/talk.json')])),
   writing: once<WordEntry>(() => Promise.all([import('../../content/words/writing.json')])),
 }
+const table = (load: () => Promise<{ default: Record<string, string> }>) => {
+  let cache: Promise<Record<string, string>> | null = null
+  return () => (cache ??= load().then((f) => f.default))
+}
+export const loadIpa = table(() => import('../../content/words/ipa.json'))
+export const loadExampleKo = {
+  talk: table(() => import('../../content/words/ko-talk.json')), writing: table(() => import('../../content/words/ko-writing.json')),
+  speaking: table(() => import('../../content/words/ko-speaking.json')), teps: table(() => import('../../content/words/ko-teps.json')),
+}
 export const loadTeps: Record<TepsSectionId, () => Promise<TepsUnit[]>> = {
   listening: once<TepsUnit>(() => Promise.all([import('../../content/teps/listening-1.json'), import('../../content/teps/listening-2.json'), import('../../content/teps/bank-listening.json')])),
   language: once<TepsUnit>(() => Promise.all([

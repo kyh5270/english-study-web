@@ -68,6 +68,7 @@ export function Today() {
         <section className="panel today" aria-label="학습 시간">
           <Ring value={studied / goal.minutes}><strong>{studied}</strong><span className="small muted">/ {goal.minutes}분</span></Ring>
           <ol className="week">{weekOf(today).map((day, i) => { const min = Math.round(minutes.get(day) ?? 0); return <li key={day} className={day === today ? 'now' : ''}><i style={{ '--v': Math.min(1, min / goal.minutes) } as CSSProperties} />{'월화수목금토일'[i]}<span className="sr"> {min}분</span></li> })}</ol>
+          <a className="small" href="#/calendar">달력에서 날짜별로 보기</a>
         </section>
         <div className="more">
         {plan.filter((i) => i !== now).map((i) => {

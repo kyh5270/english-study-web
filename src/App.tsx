@@ -1,5 +1,5 @@
 import { Component, lazy, Suspense, useState, ViewTransition, type ReactNode } from 'react'
-import { CardsIcon, ChartBarIcon, ChatsCircleIcon, ExamIcon, HouseIcon, MicrophoneIcon, PencilSimpleLineIcon, TextAaIcon, WaveformIcon, XIcon } from '@phosphor-icons/react'
+import { CalendarCheckIcon, CardsIcon, ChartBarIcon, ChatsCircleIcon, ExamIcon, HouseIcon, MicrophoneIcon, PencilSimpleLineIcon, TextAaIcon, WaveformIcon, XIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useRegisterSW } from 'virtual:pwa-register/react'
 import { isUnlocked } from './data/lock'
@@ -18,10 +18,11 @@ const Talk = lazy(() => import('./features/Talk'))
 const Writing = lazy(() => import('./features/Writing'))
 const Review = lazy(() => import('./features/Review'))
 const Words = lazy(() => import('./features/Words'))
+const Calendar = lazy(() => import('./features/Calendar'))
 const Records = lazy(() => import('./features/Records'))
 
 const AREAS = [['', '오늘', HouseIcon], ['speaking', '토스', MicrophoneIcon], ['teps', '텝스', ExamIcon], ['talk', '회화', ChatsCircleIcon], ['writing', '작문', PencilSimpleLineIcon]] as const
-const TOOLS = [['review', '복습', CardsIcon], ['records', '기록', ChartBarIcon]] as const
+const TOOLS = [['calendar', '달력', CalendarCheckIcon], ['review', '복습', CardsIcon], ['records', '기록', ChartBarIcon]] as const
 
 class Boundary extends Component<{ children: ReactNode }, { failed: boolean }> {
   state = { failed: false }
@@ -45,6 +46,7 @@ function Page({ area, rest }: { area: string; rest: string[] }) {
   if (area === 'writing') return <Writing path={rest} />
   if (area === 'words') return <Words path={rest} />
   if (area === 'review') return <Review />
+  if (area === 'calendar') return <Calendar />
   if (area === 'records') return <Records />
   return <Today />
 }

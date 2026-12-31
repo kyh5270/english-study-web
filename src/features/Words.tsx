@@ -36,9 +36,10 @@ export function WordBody({ word, starred }: { word: Word; starred: boolean }) {
     <>
       <p className="row between"><span className="chip">{word.entry?.pos ?? (word.kind === 'word' ? '단어' : '숙어·표현')}</span></p>
       <p className={word.en.length > 18 ? 'term long en' : 'term en'} lang="en">{word.en}</p>
+      {word.ipa && <p className="ipa" lang="en-fonipa"><span className="sr">미국식 발음기호 </span>[{word.ipa}]</p>}
       <p className="mean">{word.ko}</p>
       <div className="row"><Listen key={word.id} lines={[{ text: word.en }]} label="발음 듣기" /><button type="button" className="btn quiet" aria-pressed={starred} onClick={() => void toggleStar(word.id)}><StarIcon size={20} weight={starred ? 'fill' : 'bold'} aria-hidden="true" />별표</button></div>
-      {word.example && <div className="stack tight"><p className="small muted">예문</p><p className="en" lang="en">{word.example.before}<mark>{word.example.hit}</mark>{word.example.after}</p>{word.entry && <p className="muted">{word.entry.exKo}</p>}<div><Listen key={`${word.id}-s`} lines={[{ text: word.example.before + word.example.hit + word.example.after }]} label="예문 듣기" /></div></div>}
+      {word.example && <div className="stack tight"><p className="small muted">예문</p><p className="en" lang="en">{word.example.before}<mark>{word.example.hit}</mark>{word.example.after}</p>{word.exampleKo && <p className="muted">{word.exampleKo}</p>}<div><Listen key={`${word.id}-s`} lines={[{ text: word.example.before + word.example.hit + word.example.after }]} label="예문 듣기" /></div></div>}
       {word.entry && <Extra title="함께 쓰는 말" items={word.entry.with} />}
       {word.entry?.mix && <Extra title="헷갈리는 말" items={[word.entry.mix]} />}
     </>

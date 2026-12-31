@@ -3,6 +3,7 @@ import type { Attempt } from '../domain/progress'
 import type { ReviewCard } from '../domain/srs'
 import type { TepsUnit } from '../domain/content'
 import type { Goal } from '../domain/planner'
+import type { Mark } from '../domain/activity'
 import type { MyWord } from '../domain/words'
 
 export interface DayVoice { day: string; seconds: number; peaks: number[] }
@@ -23,6 +24,7 @@ export class StudyDb extends Dexie {
   settings!: EntityTable<Setting, 'key'>
   myWords!: Table<MyWord, [MyWord['track'], string]>
   stars!: EntityTable<Star, 'id'>
+  marks!: Table<Mark, [string, Mark['activity']]>
   constructor(name = 'english-study') {
     super(name)
     this.version(1).stores({
@@ -36,6 +38,7 @@ export class StudyDb extends Dexie {
       extra: 'id, part',
     })
     this.version(2).stores({ myWords: '[track+id], track', stars: 'id' })
+    this.version(3).stores({ marks: '[day+activity], day' })
   }
 }
 export const db = new StudyDb()

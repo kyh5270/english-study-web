@@ -1,11 +1,11 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Rating, type Grade } from 'ts-fsrs'
 import { db } from '../data/db'
 import { dueCards, gradeCard } from '../data/store'
 import { isWordCard } from '../domain/words'
 import { intervalLabel, type CardSource } from '../domain/srs'
-import { useKeys, useMinute } from '../ui/hooks/timing'
+import { useKeys, useMinute, useOnMount } from '../ui/hooks/timing'
 import { Bars, Loading } from '../ui/kit'
 import { Listen } from '../ui/parts'
 
@@ -23,9 +23,13 @@ export default function Review() {
   }), [done, minute])
   const card = data?.due[0]
   const open = card !== undefined && openId === card.id
+  const shownAt = useRef(0)
+  useOnMount(() => { shownAt.current = Date.now() })
   const grade = async (g: Grade) => {
     if (!card) return
-    await gradeCard(card, g)
+    const seconds = Math.min(90, (Date.now() - shownAt.current) / 1000)
+    shownAt.current = Date.now()
+    await gradeCard(card, g, seconds)
     setOpenId(null)
     setDone((n) => n + 1)
   }
