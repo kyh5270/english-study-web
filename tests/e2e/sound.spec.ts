@@ -75,6 +75,28 @@ test.describe('녹음된 음성', () => {
     await expect.poll(() => files.length).toBeGreaterThan(0)
     expect(files.every((f) => f.includes('/voice-gb/'))).toBe(true)
   })
+  test('여성과 남성, 미국과 영국을 바꾸면 네 가지 다른 녹음이 실제로 나온다', async ({ page }) => {
+    await page.addInitScript(fakeSynth, { broken: false })
+    const files: string[] = []
+    page.on('response', (r) => { if (/\/voice(-gb)?\/[0-9a-f]{2}\//.test(r.url()) && r.ok()) files.push(new URL(r.url()).pathname) })
+    await page.goto('#/words/talk')
+    const card = page.getByRole('complementary', { name: '고른 단어' })
+    await card.getByRole('button', { name: '소리 설정' }).click()
+    const heard = new Set<string>()
+    for (const accent of ['미국', '영국']) for (const voice of ['여성', '남성']) {
+      await card.getByRole('group', { name: '영어 발음' }).getByRole('button', { name: accent }).click()
+      await card.getByRole('group', { name: '목소리' }).getByRole('button', { name: voice }).click()
+      await expect(card.getByRole('button', { name: '소리 설정' })).toContainText(`${accent} ${voice}`)
+      await expect(card.getByText('기기 음성')).toHaveCount(0)
+      files.length = 0
+      await card.getByRole('button', { name: '예문 듣기' }).click()
+      await expect.poll(() => files.length).toBeGreaterThan(0)
+      heard.add(files[0]!)
+      await card.getByRole('button', { name: '멈추기' }).click()
+    }
+    expect(heard.size).toBe(4)
+    expect(await page.evaluate(() => (window as unknown as { said: string[] }).said)).toEqual([])
+  })
   test('음성 파일이 없는 말은 누른 그 순간에 기기 음성으로 읽는다', async ({ page }) => {
     await page.addInitScript(fakeSynth, { broken: false })
     await page.goto('#/words/talk')
