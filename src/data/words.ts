@@ -16,6 +16,7 @@ const cache = new Map<Track, Promise<Word[]>>()
 export function loadWords(track: Track): Promise<Word[]> {
   const found = cache.get(track) ?? Promise.all([load[track](), loadIpa(), loadExampleKo[track](), loadPauses()]).then((x) => withHelp(...x))
   cache.set(track, found)
+  found.catch(() => cache.delete(track))
   return found
 }
 export async function toggleStar(id: string, now = Date.now()): Promise<void> {

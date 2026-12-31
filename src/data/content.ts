@@ -4,9 +4,14 @@ import { readPauses } from '../domain/words'
 import type { SpeakingUnit, TalkScene, TepsUnit, WordEntry, WritingTask } from '../domain/content'
 import type { TepsSectionId } from '../domain/exam-spec'
 
+/** 연결이 끊겨 받지 못한 내용은 기억하지 않는다. 다음에 열 때 다시 받는다. */
+const forget = (clear: () => void) => (e: unknown): never => {
+  clear()
+  throw e
+}
 const once = <T,>(load: () => Promise<{ default: unknown }[]>) => {
   let cache: Promise<T[]> | null = null
-  return () => (cache ??= load().then((files) => files.flatMap((f) => f.default as T[])))
+  return () => (cache ??= load().then((files) => files.flatMap((f) => f.default as T[])).catch(forget(() => { cache = null })))
 }
 export const loadSpeaking = once<SpeakingUnit>(() => Promise.all([
   import('../../content/speaking/read.json'), import('../../content/speaking/picture.json'), import('../../content/speaking/respond.json'),
@@ -25,7 +30,7 @@ export const loadWordEntries = {
 export const loadExams = once<Exam>(() => Promise.all([import('../../content/exams.json')]))
 const table = (load: () => Promise<{ default: Record<string, string> }>) => {
   let cache: Promise<Record<string, string>> | null = null
-  return () => (cache ??= load().then((f) => f.default))
+  return () => (cache ??= load().then((f) => f.default).catch(forget(() => { cache = null })))
 }
 export const loadIpa = table(async () => {
   const [word, phrase] = await Promise.all([import('../../content/words/ipa.json'), import('../../content/words/ipa-phrases.json')])

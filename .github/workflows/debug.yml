@@ -1,0 +1,23 @@
+name: 파이어폭스 확인
+on:
+  push:
+    branches: [claude/gifted-johnson-xq480h]
+    paths: [.github/workflows/debug.yml]
+permissions:
+  contents: read
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx playwright install --with-deps firefox
+      - run: npm run build
+      - run: npx playwright test --trace off --project=pc-firefox listen -g 고른 --repeat-each 40
+        env: { ALL_BROWSERS: '1' }
+      - if: failure()
+        run: find test-results -name error-context.md -exec sed -n 1,70p {} \;
