@@ -1,27 +1,50 @@
-import { test } from '@playwright/test'
+import { expect, test } from '@playwright/test'
 import { openLock } from './base'
 
 const mode = process.env['MODE']
 test.use({ serviceWorkers: mode === 'nosw' ? 'block' : 'allow' })
-test('새로고침이 끝나는지 본다', async ({ page }) => {
+test('원래 듣기 검사를 조건만 바꿔 되풀이한다', async ({ page }) => {
   test.setTimeout(30_000)
-  const open = new Map<object, string>()
-  page.on('request', (r) => open.set(r, r.url()))
-  page.on('requestfinished', (r) => open.delete(r))
-  page.on('requestfailed', (r) => { console.log('FAILED', r.url(), r.failure()?.errorText); open.delete(r) })
-  if (mode !== 'noroute') await page.route(/\/voice\//, (route) => route.fulfill({ path: 'public/voice/silent.mp3', contentType: 'audio/mpeg' }))
+  if (mode !== 'noroute') await page.route(/\/voice(-gb)?\//, (route) => route.abort('internetdisconnected'))
   await openLock(page)
   await page.goto('about:blank')
-  try {
-    await page.goto('#/words/talk', { timeout: 8000 })
-    await page.getByRole('link', { name: '랜덤 듣기' }).filter({ visible: true }).first().click()
-    await page.getByRole('button', { name: '듣기 설정' }).waitFor({ timeout: 8000 })
-    await page.waitForTimeout(1500)
-    await page.reload({ timeout: 8000 })
-    await page.getByRole('button', { name: '듣기 설정' }).waitFor({ timeout: 8000 })
-  } catch (e) {
-    const state = await Promise.race([page.evaluate(async () => { const r = await navigator.serviceWorker.getRegistration(); return JSON.stringify({ ready: document.readyState, controlled: !!navigator.serviceWorker.controller, installing: r?.installing?.state, waiting: r?.waiting?.state, active: r?.active?.state }) }), new Promise((d) => setTimeout(() => d('멈춤'), 3000))])
-    console.log('HANG', String(e).split('\n')[0], state, 'OPEN', JSON.stringify([...open.values()]))
-    throw e
-  }
+  if (mode !== 'noroute') await page.route(/\/voice\//, (route) => route.fulfill({ path: 'public/voice/silent.mp3', contentType: 'audio/mpeg' }))
+  await page.addInitScript(() => {
+    HTMLMediaElement.prototype.play = function () { setTimeout(() => this.dispatchEvent(new Event('playing')), 0); if (!this.loop) setTimeout(() => this.dispatchEvent(new Event('ended')), 60); return Promise.resolve() }
+    window.speechSynthesis.speak = (u) => { setTimeout(() => u.dispatchEvent(new Event('start')), 0); setTimeout(() => u.dispatchEvent(new Event('end')), 120) }
+  })
+  await page.goto('#/words/talk')
+  await page.getByRole('link', { name: '랜덤 듣기' }).filter({ visible: true }).first().click()
+  await page.getByRole('button', { name: '듣기 설정' }).click()
+  const areas = page.getByRole('group', { name: '들을 영역' })
+  for (const name of ['회화', '작문', '토스']) await areas.getByRole('button', { name }).click()
+  await expect(areas.getByRole('button', { name: '토스' })).toHaveAttribute('aria-pressed', 'false')
+  await areas.getByRole('button', { name: '텝스' }).click()
+  await expect(areas.getByRole('button', { name: '텝스' })).toHaveAttribute('aria-pressed', 'true')
+  const now = page.getByRole('region', { name: '지금 듣는 말' }).getByRole('heading')
+  const first = await now.innerText()
+  await page.getByRole('button', { name: '듣기 시작' }).click()
+  await expect(now).not.toHaveText(first, { timeout: 8000 })
+  await page.getByRole('button', { name: '멈추기' }).click()
+  await expect(page.getByRole('button', { name: '듣기 시작' })).toBeVisible()
+  const stopped = await now.innerText()
+  await page.getByRole('button', { name: '이전' }).click()
+  await expect(now).toHaveText(first)
+  expect(stopped).not.toBe(first)
+  const loop = page.getByRole('button', { name: '이것만 반복' })
+  await loop.click()
+  await page.waitForTimeout(6000)
+  await expect(now).toHaveText(first)
+  await page.getByRole('button', { name: '다음' }).click()
+  await expect(loop).toHaveAttribute('aria-pressed', 'false')
+  await expect(now).not.toHaveText(first)
+  await page.reload()
+  await page.getByRole('button', { name: '듣기 설정' }).click()
+  await expect(areas.getByRole('button', { name: '회화' })).toHaveAttribute('aria-pressed', 'false')
+  await page.getByRole('button', { name: '차량 모드' }).click()
+  await expect(page.locator('.car').getByRole('button', { name: '듣기 시작' })).toBeInViewport()
+  await page.setViewportSize({ width: 874, height: 402 })
+  await expect(page.locator('.car .say')).toHaveCount(0)
+  await page.getByRole('button', { name: '차량 모드 끝내기' }).click()
+  await expect(page.locator('.car')).toHaveCount(0)
 })
