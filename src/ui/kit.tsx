@@ -1,5 +1,5 @@
 import type { CSSProperties, ReactNode } from 'react'
-import { ArticleIcon, BookOpenTextIcon, BriefcaseIcon, CaretLeftIcon, CardsIcon, ChatCenteredTextIcon, ChatsCircleIcon, CheckIcon, EnvelopeSimpleIcon, ExamIcon, HeadphonesIcon, HouseIcon, ImageIcon, MicrophoneIcon, PencilSimpleLineIcon, PhoneCallIcon, PresentationChartIcon, PuzzlePieceIcon, SuitcaseRollingIcon, TableIcon, TextAaIcon } from '@phosphor-icons/react'
+import { ArticleIcon, BookOpenTextIcon, BriefcaseIcon, CaretLeftIcon, CardsIcon, ChatCenteredTextIcon, ChatsCircleIcon, CheckIcon, EnvelopeSimpleIcon, ExamIcon, HeadphonesIcon, HouseIcon, ImageIcon, MicrophoneIcon, PencilSimpleLineIcon, PhoneCallIcon, PresentationChartIcon, PuzzlePieceIcon, SuitcaseRollingIcon, TableIcon, TextAaIcon, XIcon } from '@phosphor-icons/react'
 import type { PlanItem } from '../domain/planner'
 
 export const TRACK: Record<PlanItem['track'], { label: string; Icon: typeof HouseIcon }> = {
@@ -24,17 +24,18 @@ export function Bars({ values = VOICE, on = 0, className = '' }: { values?: read
   return <span className={`bars ${className}`} aria-hidden="true">{values.map((v, i) => <i key={i} className={i < on ? 'on' : undefined} style={{ '--v': Math.max(0.05, v), '--n': i } as CSSProperties} />)}</span>
 }
 
-const AROUND = 2 * Math.PI * 54
-export function Ring({ value, children }: { value: number; children: ReactNode }) {
-  return (
-    <div className="ring">
-      <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54" />{value > 0 && <circle className="on" cx="60" cy="60" r="54" strokeDasharray={AROUND} strokeDashoffset={AROUND * (1 - Math.min(1, value))} />}</svg>
-      <div>{children}</div>
-    </div>
-  )
+/** 점수(0~1)를 막대 높이와 색으로 남긴다. 푸는 동안에는 진행 막대가 되고, 끝나면 그대로 결과가 된다. */
+export function Marks({ scores, total, at = scores.length, big = false }: { scores: readonly number[]; total: number; at?: number; big?: boolean }) {
+  return <div className={big ? 'marks big' : 'marks'} aria-hidden="true">{Array.from({ length: total }, (_, i) => { const s = scores[i]; return <i key={i} className={s === undefined ? (i === at ? 'now' : '') : `${s >= 0.99 ? 'hit' : 'miss'}${i === at ? ' here' : ''}`} style={big && s !== undefined ? { '--v': 0.25 + s * (0.5 + VOICE[(i * 5) % VOICE.length]! * 0.25), '--n': i } as CSSProperties : undefined} /> })}</div>
 }
 export const Meter = ({ value }: { value: number }) => <span className="meter" aria-hidden="true"><i style={{ width: `${Math.round(value * 100)}%` }} /></span>
 export const Back = ({ to, children }: { to: string; children: ReactNode }) => <a className="back" href={to}><CaretLeftIcon size={18} weight="bold" aria-hidden="true" />{children}</a>
+/** 공부하는 화면의 맨 위 줄. 나가기, 제목, 진행을 한 줄에 둔다. */
+export function Bar({ to, title, children }: { to: string; title: string; children?: ReactNode }) {
+  return <div className="bar"><a className="leave" href={to} aria-label="나가기"><XIcon size={26} weight="bold" aria-hidden="true" /></a><h1>{title}</h1>{children}</div>
+}
+/** 아이폰에서는 회화와 작문이 한 탭에 있어 여기서 오간다. */
+export const Pair = ({ here }: { here: 'talk' | 'writing' }) => <nav className="pair" aria-label="회화와 작문">{(['talk', 'writing'] as const).map((t) => <a key={t} href={`#/${t}`} aria-current={here === t ? 'page' : undefined}>{TRACK[t].label}</a>)}</nav>
 export const Loading = () => <p className="muted" role="status">불러오는 중</p>
 export function Head({ title, children }: { title: string; children: ReactNode }) {
   return <header className="head"><div className="stack tight"><h1>{title}</h1><p>{children}</p></div><Bars /></header>

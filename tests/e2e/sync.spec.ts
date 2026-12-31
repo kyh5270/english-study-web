@@ -34,7 +34,7 @@ test('아이폰에서 한 기록이 PC에 이어지고, 지운 표시는 되살�
   const phone = await device(402, 660)
   const pc = await device(1440, 900)
   const link = async (page: Page, key: string) => {
-    await page.goto('#/records')
+    await page.goto('#/settings')
     const box = page.getByRole('region', { name: '기기 간 이어 하기' })
     await box.getByLabel('연결 키', { exact: true }).fill(key)
     await box.getByRole('button', { name: '이 기기 연결' }).click()
@@ -59,7 +59,7 @@ test('아이폰에서 한 기록이 PC에 이어지고, 지운 표시는 되살�
   await expect(same).toHaveAttribute('aria-pressed', 'true')
   await same.click()
   await expect(same).toHaveAttribute('aria-pressed', 'false')
-  await pc.goto('#/records')
+  await pc.goto('#/settings')
   await box.getByRole('button', { name: '지금 맞추기' }).click()
   await expect.poll(() => file.text).toContain('"gone":[{"id":"star|')
   await phone.reload({ waitUntil: 'domcontentloaded' })

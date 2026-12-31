@@ -7,7 +7,8 @@ import type { WritingTask } from '../domain/content'
 import { wordCount, wordDiff } from '../domain/diff'
 import { FeedbackBox } from '../ui/FeedbackBox'
 import { Browse } from '../ui/Browse'
-import { Back, Head, Loading } from '../ui/kit'
+import { NextPlan } from '../ui/Finish'
+import { Bar, Head, Loading, Pair } from '../ui/kit'
 import { Phrases } from '../ui/parts'
 
 const CATEGORY = { daily: '일상', email: '메일', report: '보고', opinion: '의견' } as const
@@ -22,6 +23,7 @@ export default function Writing({ path }: { path: string[] }) {
   if (task) return <Task key={path.join('/')} first={task} saved={drafts.get(task.id)} />
   return (
     <div className="stack wide">
+      <Pair here="writing" />
       <Head title="작문">초안을 쓰고, 예시와 견준 뒤, 내 글을 직접 고친다.</Head>
       <Browse categories={CATEGORY} items={tasks.map((t) => { const d = drafts.get(t.id); return { id: t.id, category: t.category, title: t.title, detail: d && !d.done ? '쓰는 중' : `${t.minWords}단어 이상`, done: d?.done ?? false, href: `#/writing/${t.id}` } })} />
     </div>
@@ -57,8 +59,7 @@ function Task({ first: initial, saved }: { first: WritingTask; saved: Draft | un
   const taskText = `${task.brief}\n조건: ${task.requirements.join(' / ')}`
   return (
     <div className="stack">
-      <Back to="#/writing">작문 목록</Back>
-      <h1>{task.title}</h1>
+      <Bar to="#/writing" title={task.title} />
       <div className="cols">
         <div className="stack">
           <p>{task.brief}</p>
@@ -81,7 +82,7 @@ function Task({ first: initial, saved }: { first: WritingTask; saved: Draft | un
             <section className="stack" role="status">
               <h2>{past ? `${new Date(draft.at).toLocaleDateString('ko-KR')}에 고친 글` : '무엇이 달라졌나'}</h2>
               <p className="panel en sheet" lang="en">{wordDiff(draft.first, draft.revised).map((p, i) => p.kind === 'same' ? <span key={i}>{p.text} </span> : p.kind === 'add' ? <ins key={i}>{p.text} </ins> : <del key={i}>{p.text} </del>)}</p>
-              <div className="row">{past ? <button type="button" className="btn main" onClick={() => void again()}>예시 가리고 다시 쓰기</button> : <a className="btn main" href="#/">오늘 계획으로</a>}<a className="btn" href="#/writing">다른 과제</a></div>
+              <div className="row">{past ? <button type="button" className="btn main" onClick={() => void again()}>예시 가리고 다시 쓰기</button> : <NextPlan />}<a className="btn quiet" href="#/writing">다른 과제</a></div>
             </section>
           )}
         </div>

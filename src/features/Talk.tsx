@@ -7,7 +7,8 @@ import type { TalkScene } from '../domain/content'
 import { useRecorder, type Take } from '../ui/hooks/recorder'
 import { Browse } from '../ui/Browse'
 import { useLevelBars } from '../ui/hooks/timing'
-import { Back, Bars, Head, Loading } from '../ui/kit'
+import { Finish, PlanLeft } from '../ui/Finish'
+import { Bar, Bars, Head, Loading, Marks, Pair } from '../ui/kit'
 import { Choice, ReadAlong, Phrases, Playback } from '../ui/parts'
 import { Slashed } from '../ui/Slashed'
 import { VoiceBar } from '../ui/VoiceBar'
@@ -27,6 +28,7 @@ export default function Talk({ path }: { path: string[] }) {
   if (scene) return <Scene key={path.join('/')} first={scene} />
   return (
     <div className="stack wide">
+      <Pair here="talk" />
       <Head title="회화">한국어 지시를 보고 먼저 말한다. 예시는 그 뒤에 나온다.</Head>
       <Browse categories={CATEGORY} items={scenes.map((s) => ({ id: s.id, category: s.category, title: s.title, detail: s.goal, done: last.has(s.id), href: `#/talk/${s.id}` }))} />
     </div>
@@ -69,16 +71,24 @@ function Scene({ first }: { first: TalkScene }) {
     setAt(at + 1)
   }
   const stuck = scores.filter((s) => s < 1).length
+  if (!turn)
+    return (
+      <Finish scores={scores} title="대화를 마쳤다" more={<a className="btn quiet" href="#/talk">다른 상황 고르기</a>}>
+        <p>{stuck ? `바로 나오지 않은 ${stuck}문장을 복습함에 담았다.` : '모든 문장이 바로 나왔다.'} <span className="muted"><PlanLeft /></span></p>
+        <section className="panel stack"><Phrases items={scene.expressions} source="talk" scope={scene.id} />
+          <details><summary>나눈 대화 다시 보기</summary><ol className="stack">{scene.turns.map((t, i) => <li key={i} className={t.who === 'me' ? 'turn me' : 'turn'}><p className="en" lang="en">{t.who === 'me' ? t.sample : t.en}</p></li>)}</ol></details>
+        </section>
+      </Finish>
+    )
   return (
     <div className="stack reader center">
-      <Back to="#/talk">회화 목록</Back>
-      <h1>{scene.title}</h1>
+      <Bar to="#/talk" title={scene.title} />
+      <Marks scores={scores} total={scene.turns.filter((t) => t.who === 'me').length} />
       <p>{scene.situation}</p>
       <p className="muted">익힐 것: {scene.goal}</p>
       <VoiceBar />
       <ol className="stack">
         {scene.turns.slice(0, at).map((t, i) => <li key={i} className={t.who === 'me' ? 'turn me' : 'turn'}><p className="en" lang="en">{t.who === 'me' ? t.sample : t.en}</p></li>)}
-        {turn && (
           <li key={at} className={turn.who === 'me' ? 'turn now me stack' : 'turn now stack'}>
             {turn.who === 'partner' ? (
               <ReadAlong key={at} line={{ other: true, text: turn.en }}>{(lit, button) => <>
@@ -113,16 +123,7 @@ function Scene({ first }: { first: TalkScene }) {
               </>
             )}
           </li>
-        )}
       </ol>
-      {!turn && (
-        <section className="stack panel" role="status">
-          <h2>대화를 마쳤다</h2>
-          <p>{stuck ? `바로 나오지 않은 ${stuck}문장을 복습함에 담았다.` : '모든 문장이 바로 나왔다.'}</p>
-          <Phrases items={scene.expressions} source="talk" scope={scene.id} />
-          <div className="row"><a className="btn main" href="#/">오늘 계획으로</a><a className="btn" href="#/talk">다른 상황</a></div>
-        </section>
-      )}
     </div>
   )
 }

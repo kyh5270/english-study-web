@@ -273,7 +273,7 @@ export function useSay(follow = false) {
 }
 
 let audio: AudioContext | null = null
-function context(): AudioContext | null {
+export function context(): AudioContext | null {
   try {
     return (audio ??= new AudioContext())
   } catch {

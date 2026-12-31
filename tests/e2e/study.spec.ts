@@ -45,7 +45,7 @@ test('백업을 저장하고 다른 브라우저에서 불러오면 기록이 �
   await page.goto('#/teps/drill/V1')
   await page.getByRole('group', { name: '보기' }).getByRole('button').first().click()
   await page.getByRole('button', { name: '정답 확인' }).click()
-  await page.goto('#/records')
+  await page.goto('#/settings')
   await page.getByLabel('TEPS', { exact: true }).fill('2027-06-13')
   const waiting = page.waitForEvent('download')
   await page.getByRole('button', { name: '백업 저장' }).click()
@@ -53,7 +53,7 @@ test('백업을 저장하고 다른 브라우저에서 불러오면 기록이 �
   expect(JSON.parse(readFileSync(file, 'utf8')).attempts).toHaveLength(1)
   const other = await (await browser.newContext({ baseURL: 'http://localhost:4173/english-study-web/' })).newPage()
   await openLock(other)
-  await other.goto('#/records')
+  await other.goto('#/settings')
   await other.getByLabel('백업 불러오기').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{}') })
   await other.getByRole('button', { name: '바꾸기' }).click()
   await expect(other.getByText(/백업 파일이 아니거나/)).toBeVisible()
@@ -70,7 +70,7 @@ test('한 번 연 뒤에는 인터넷이 없어도 모든 영역이 열린다', 
   await expect.poll(() => page.evaluate(() => navigator.serviceWorker.controller !== null)).toBe(true)
   await context.setOffline(true)
   await page.reload()
-  for (const [path, name] of [['speaking/drill/picture', '사진 묘사'], ['teps/drill/R1', '빈칸'], ['talk', '회화'], ['writing', '작문'], ['records', '기록']] as const) {
+  for (const [path, name] of [['speaking/drill/picture', '사진 묘사'], ['teps/drill/R1', '빈칸'], ['talk', '회화'], ['writing', '작문'], ['records', '기록'], ['settings', '설정']] as const) {
     await page.goto(`#/${path}`)
     await expect(page.getByRole('heading', { level: 1, name })).toBeVisible()
   }

@@ -10,7 +10,7 @@ export function VoiceStrip({ voices, today }: { voices: readonly DayVoice[]; tod
   const now = days.indexOf(today) * BARS + BARS / 2
   return (
     <figure className="strip stack tight">
-      <figcaption className="row between"><h2>{today.slice(0, 4)}년 내 목소리</h2><span className="muted small">{filled ? `${filled}일 녹음했다` : '말하기를 녹음하면 오늘 자리에 파형이 새겨진다'}</span></figcaption>
+      <figcaption className="row between"><strong>{today.slice(0, 4)}년에 말한 날</strong><span className="muted small">{filled ? `${filled}일 녹음했다` : '말하기를 녹음하면 오늘 자리에 파형이 새겨진다'}</span></figcaption>
       <svg viewBox={`0 0 ${width} 100`} preserveAspectRatio="none" role="img" aria-label={`${today.slice(0, 4)}년 녹음 기록. ${filled}일 녹음함.`}>
         <rect className="flat" x="0" y="49" width={width} height="2" />
         {days.map((day, i) => {
@@ -24,7 +24,7 @@ export function VoiceStrip({ voices, today }: { voices: readonly DayVoice[]; tod
         })}
         <line className="now" x1={now} x2={now} y1="0" y2="100" />
       </svg>
-      <div className="months" aria-hidden="true">{Array.from({ length: 12 }, (_, m) => <span key={m}>{m + 1}월</span>)}</div>
+      <div className="months" aria-hidden="true">{Array.from({ length: 12 }, (_, m) => <span key={m}>{m % 3 === 0 && `${m + 1}월`}</span>)}</div>
     </figure>
   )
 }

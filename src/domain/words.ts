@@ -147,3 +147,7 @@ export function choices(word: Word, pool: readonly Word[]): Word[] {
 const spoken = (en: string) => wordKey(en.replace(/(?:~|(?<=\s)-)\S*/g, ' '))
 export const spelledRight = (word: Word, typed: string): boolean => spoken(typed) === spoken(word.en)
 export const spellHint = (en: string): string => en.replace(/(?<!(?:~|\s-)[A-Za-z]*)[A-Za-z']+/g, (w) => w[0]! + '_'.repeat(w.length - 1))
+
+const KNOWN_DAYS = 21
+/** 다음 복습까지 3주 넘게 벌어진 단어를 외운 것으로 센다. */
+export const isKnown = (card: ReviewCard | undefined) => (card?.state.scheduled_days ?? 0) >= KNOWN_DAYS

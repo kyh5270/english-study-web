@@ -12,7 +12,8 @@ import { useExamScreen } from '../ui/hooks/device'
 import { useSpeakingRun } from '../ui/hooks/exam'
 import { useRecorder, type Take } from '../ui/hooks/recorder'
 import { unlockAudio } from '../ui/hooks/speech'
-import { Back, Bars, Head, Loading, Meter, PartIcon } from '../ui/kit'
+import { NextPlan } from '../ui/Finish'
+import { Bar, Bars, Head, Loading, Meter, PartIcon } from '../ui/kit'
 import { useLevelBars } from '../ui/hooks/timing'
 import { Choice, Clock, ReadAlong, Phrases, Playback } from '../ui/parts'
 import { Slashed } from '../ui/Slashed'
@@ -84,12 +85,11 @@ function Exam({ steps: initial, title, mock, onRetry }: ExamProps) {
     setPhase('score')
   }
   if (phase === 'run') return <Run steps={steps} title={title} mock={mock} recorder={recorder} left={left} onDone={(t) => { void keep({}); setTakes(t); setPhase('score') }} />
-  if (phase === 'score') return <Score steps={steps} takes={takes} mock={mock} title={title} left={left} scores={scores} onScores={(s) => { setScores(s); void keep(s) }} onSaved={() => db.sessions.delete(id)} onRetry={onRetry} />
+  if (phase === 'score') return <Score steps={steps} takes={takes} mock={mock} title={title} left={left} startedAt={startedAt} scores={scores} onScores={(s) => { setScores(s); void keep(s) }} onSaved={() => db.sessions.delete(id)} onRetry={onRetry} />
   const minutes = Math.ceil(steps.reduce((s, x) => s + x.seconds, 0) / 60)
   return (
     <div className="stack reader">
-      <Back to="#/speaking">토익 스피킹</Back>
-      <h1>{title}</h1>
+      <Bar to="#/speaking" title={title} />
       <p>{mock ? '11문항을 실제 순서와 시간으로 푼다.' : '실제 시험과 같은 준비 시간과 응답 시간으로 한 문제를 푼다.'} 약 {minutes}분 걸린다.</p>
       <ul className="stack tight muted"><li>시작을 누르면 마이크 권한을 묻는다. 허용하지 않아도 시간에 맞춰 말할 수 있다.</li><li>녹음은 이 브라우저에만 저장된다.</li><li>시험 중 다른 앱으로 넘어가면 녹음이 끊길 수 있다.</li></ul>
       {waiting && <p className="note">채점을 마치지 않은 답변이 있다. 새로 시작하면 채점 기회는 사라진다.</p>}
@@ -164,12 +164,16 @@ function InfoTable({ unit }: { unit: Extract<SpeakingUnit, { part: 'info' }> }) 
 const RUBRIC: readonly (readonly [number, string])[] = [[0, '답하지 못함'], [1, '뜻이 거의 안 통함'], [2, '통하지만 멈춤·오류가 잦음'], [3, '내용이 맞고 매끄러움']]
 const RUBRIC_LONG: readonly (readonly [number, string])[] = [[0, '답하지 못함'], [1, '의견만 말함'], [2, '이유가 약함'], [3, '이유 하나를 설명함'], [4, '이유와 예가 분명함'], [5, '60초를 짜임새 있게 채움']]
 
-function Score({ steps, takes, mock, title, left, scores, onScores, onSaved, onRetry }: { steps: readonly Step[]; takes: ReadonlyMap<string, Take>; mock: number | undefined; title: string; left: number; scores: Record<string, number>; onScores: (s: Record<string, number>) => void; onSaved: () => Promise<void>; onRetry: (() => void) | undefined }) {
+/** 준비하고 듣고 채점한 시간까지 공부한 시간으로 센다. 채점을 미뤄 두었을 때는 시험 시간의 두 배까지만 센다. */
+const share = (steps: readonly Step[], startedAt: number, answers: number) => Math.round(Math.min((Date.now() - startedAt) / 1000, steps.reduce((s, x) => s + x.seconds, 0) * 2) / answers)
+
+function Score({ steps, takes, mock, title, left, startedAt, scores, onScores, onSaved, onRetry }: { steps: readonly Step[]; takes: ReadonlyMap<string, Take>; mock: number | undefined; title: string; left: number; startedAt: number; scores: Record<string, number>; onScores: (s: Record<string, number>) => void; onSaved: () => Promise<void>; onRetry: (() => void) | undefined }) {
   const answers = steps.filter((s) => s.kind === 'answer')
   const [saved, setSaved] = useState(false)
   const key = (s: Step) => `${s.unit.id}:${s.question}`
   const save = async () => {
-    await saveAttempts(answers.map((s) => ({ track: 'speaking', part: s.unit.part, unitId: s.unit.id, question: s.question, score: (scores[key(s)] ?? 0) / SPEAKING[s.unit.part].max, seconds: s.seconds, tag: '', mode: mock ? 'mock' : 'drill', ...(mock ? { mock } : {}) })))
+    const each = share(steps, startedAt, answers.length)
+    await saveAttempts(answers.map((s) => ({ track: 'speaking', part: s.unit.part, unitId: s.unit.id, question: s.question, score: (scores[key(s)] ?? 0) / SPEAKING[s.unit.part].max, seconds: Math.max(s.seconds, each), tag: '', mode: mock ? 'mock' : 'drill', ...(mock ? { mock } : {}) })))
     await addCards(answers.filter((s) => s.unit.part !== 'read' && s.unit.part !== 'picture' && (scores[key(s)] ?? 0) / SPEAKING[s.unit.part].max < 0.6).map((s) => ({ id: `speaking:${key(s)}`, source: 'speaking' as const, front: questionText(s.unit, s.question), back: sampleText(s.unit, s.question), note: '' })))
     await onSaved()
     setSaved(true)
@@ -185,7 +189,7 @@ function Score({ steps, takes, mock, title, left, scores, onScores, onSaved, onR
       </ol>
       <div className="dock">
         {saved
-          ? <><p role="status">저장했다.</p><a className="btn main" href="#/">오늘 계획으로</a>{onRetry && <button type="button" className="btn" onClick={onRetry}>바로 한 번 더</button>}</>
+          ? <><p role="status">저장했다.</p><NextPlan />{onRetry && <button type="button" className="btn" onClick={onRetry}>바로 한 번 더</button>}</>
           : <button type="button" className="btn main" disabled={missing > 0} onClick={() => void save()}>{missing ? `${missing}문항 더 채점하기` : '채점 저장'}</button>}
       </div>
     </div>

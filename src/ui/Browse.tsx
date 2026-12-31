@@ -1,5 +1,6 @@
+import { CheckIcon } from '@phosphor-icons/react'
 import { useState } from 'react'
-import { PartIcon } from './kit'
+import { topicIcon } from './topic'
 import { Segments } from './parts'
 
 export interface BrowseItem { id: string; category: string; title: string; detail: string; done: boolean; href: string }
@@ -17,7 +18,11 @@ export function Browse<C extends string>({ items, categories }: { items: readonl
         <p className="muted small">{list.length}개 중 {list.filter((i) => i.done).length}개 해 봄</p>
       </div>
       <ul className="tiles">
-        {list.slice(0, shown).map((i) => <li key={i.id}><a className={i.done ? 'tile done' : 'tile'} href={i.href}><PartIcon part={i.category} done={i.done} /><span><strong>{i.title}</strong><span className="muted small">{i.detail}</span></span></a></li>)}
+        {list.slice(0, shown).map((i, n) => {
+          const Icon = i.done ? CheckIcon : topicIcon(i.title)
+          const lead = n === 0 && !i.done
+          return <li key={i.id} className={lead ? 'lead' : undefined}><a className={i.done ? 'tile done' : 'tile'} href={i.href}><span className="icon" aria-hidden="true"><Icon size={lead ? 34 : 24} weight={i.done ? 'bold' : 'duotone'} /></span><span>{lead && <span className="chip">다음 차례</span>}<strong>{i.title}</strong><span className="muted small">{i.detail}</span></span></a></li>
+        })}
       </ul>
       {list.length > shown && <button type="button" className="btn" style={{ justifySelf: 'center' }} onClick={() => setShown(shown + PAGE)}>{list.length - shown}개 더 보기</button>}
     </section>

@@ -8,9 +8,11 @@ import { dayKey } from '../domain/day'
 import type { Track } from '../domain/progress'
 import { advance, buildSession, choices, spellHint, spelledRight, withMine, type Quiz, type Step, type Word } from '../domain/words'
 import { canSpeak } from '../ui/hooks/speech'
+import { cue } from '../ui/hooks/cue'
 import { useCountdown, useKeys, useOnMount } from '../ui/hooks/timing'
-import { Loading } from '../ui/kit'
-import { Clock, Listen } from '../ui/parts'
+import { Finish, PlanLeft } from '../ui/Finish'
+import { Bar, Loading, Marks } from '../ui/kit'
+import { Clock, Listen, Verdict } from '../ui/parts'
 import { WordBody } from './Words'
 
 const LIMIT = 25
@@ -18,14 +20,14 @@ const GRADES: readonly (readonly [Grade, string])[] = [[Rating.Again, '모름'],
 const ASK: Record<Step, string> = { learn: '새 단어', meaning: '뜻 고르기', listen: '듣고 뜻 고르기', context: '문맥에서 고르기', spell: '철자 쓰기', say: '영어로 말하기' }
 
 interface Ready { queue: Quiz[]; words: Word[] }
-async function prepare(track: Track, extra: number): Promise<Ready> {
+async function prepare(track: Track, extra: number, most: number): Promise<Ready> {
   const [words, mine, cards, stars, today, daily, hasVoice] = await Promise.all([
     loadWords(track), db.myWords.where('track').equals(track).toArray(), db.cards.where('id').startsWith('word:').toArray(), db.stars.toArray(),
     db.attempts.where('day').equals(dayKey(new Date())).toArray(), db.settings.get('newWords'), canSpeak(),
   ])
   const all = withMine(words, mine)
   const left = Math.max(0, ((daily?.value as number | undefined) ?? 12) - today.filter((a) => a.tag === '새 단어').length)
-  return { words: all, queue: buildSession(track, all, new Map(cards.map((c) => [c.id, c])), { now: Date.now(), fresh: extra || left, starred: new Set(stars.map((s) => s.id)), hasVoice }) }
+  return { words: all, queue: buildSession(track, all, new Map(cards.map((c) => [c.id, c])), { now: Date.now(), fresh: extra || left, starred: new Set(stars.map((s) => s.id)), hasVoice }).slice(0, most) }
 }
 
 function Question({ quiz, pool, onDone }: { quiz: Quiz; pool: readonly Word[]; onDone: (grade: Grade) => void }) {
@@ -38,7 +40,8 @@ function Question({ quiz, pool, onDone }: { quiz: Quiz; pool: readonly Word[]; o
   const ms = useCountdown(result === null ? deadline : null, LIMIT * 1000, () => setResult(false))
   const pick = step === 'meaning' || step === 'listen' || step === 'context'
   const [options] = useState(() => (pick ? choices(word, pool) : []))
-  const choose = (w: Word) => { if (result === null) { setPicked(w.id); setResult(w.id === word.id) } }
+  const judge = (right: boolean) => { cue(right); setResult(right) }
+  const choose = (w: Word) => { if (result === null) { setPicked(w.id); judge(w.id === word.id) } }
   const settle = () => onDone(result ? Rating.Good : Rating.Again)
   useKeys((key) => {
     if (result !== null && step !== 'say' && (key === 'Enter' || key === ' ')) { settle(); return true }
@@ -57,7 +60,7 @@ function Question({ quiz, pool, onDone }: { quiz: Quiz; pool: readonly Word[]; o
           {step === 'listen' && <><p>소리를 듣고 뜻을 고른다.</p><div><Listen lines={[{ text: word.en }]} label="단어 듣기" /></div></>}
           {step === 'context' && <><div className="row between"><p className="mean">{word.ko}</p><Clock ms={ms} total={LIMIT} small /></div>{word.example && <p className="en" lang="en">{word.example.before}<span aria-label="빈칸">______</span>{word.example.after}</p>}</>}
           {step === 'spell' && <><p className="mean">{word.ko}</p><p className="en num hint" aria-label="첫 글자 도움">{spellHint(word.en)}</p>
-            <form className="stack" onSubmit={(e) => { e.preventDefault(); setResult(spelledRight(word, typed)) }}>
+            <form className="stack" onSubmit={(e) => { e.preventDefault(); judge(spelledRight(word, typed)) }}>
               <label className="field">영어로 쓰기<input lang="en" autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} value={typed} onChange={(e) => setTyped(e.target.value)} /></label>
               <div className="row"><button type="submit" className="btn main" disabled={!typed.trim()}>확인</button><button type="button" className="btn quiet" onClick={() => setResult(false)}>모르겠다</button></div>
             </form></>}
@@ -67,23 +70,25 @@ function Question({ quiz, pool, onDone }: { quiz: Quiz; pool: readonly Word[]; o
       {pick && <div className="options" role="group" aria-label="보기">{options.map((w, i) => <button type="button" key={w.id} className={`option${result !== null && w.id === word.id ? ' right' : ''}${result === false && w.id === picked ? ' wrong' : ''}`} disabled={result !== null} onClick={() => choose(w)}><b>{i + 1}</b><span lang={step === 'context' ? 'en' : undefined} className={step === 'context' ? 'en' : undefined}>{step === 'context' ? w.en : w.ko}</span></button>)}</div>}
       {result !== null && (
         <>
-          {step !== 'say' && <p className={result ? 'verdict ok' : 'verdict'} role="status"><strong>{result ? '맞았다' : step === 'context' && !picked ? '시간이 끝났다' : '조금 뒤에 다시 나온다'}</strong>{step === 'spell' && !result && typed.trim() ? <span className="en"> 쓴 답: {typed}</span> : null}</p>}
           <section className="panel stack"><WordBody word={word} starred={starred} /></section>
-          <div className="dock">{step === 'say' ? <div className="grades wide">{GRADES.map(([g, label]) => <button type="button" className="btn" key={label} onClick={() => onDone(g)}>{label}</button>)}</div> : <button type="button" className="btn main big" onClick={settle}>다음</button>}</div>
+          {step === 'say'
+            ? <div className="dock"><div className="grades wide">{GRADES.map(([g, label]) => <button type="button" className="btn" key={label} onClick={() => onDone(g)}>{label}</button>)}</div></div>
+            : <Verdict ok={result} title={result ? '맞았다' : step === 'context' && !picked ? '시간이 끝났다' : '조금 뒤에 다시 나온다'} onNext={settle}>{step === 'spell' && !result && typed.trim() ? <p>쓴 답: <span className="en" lang="en">{typed}</span></p> : null}</Verdict>}
         </>
       )}
     </>
   )
 }
 
-export function WordStudy({ track, extra }: { track: Track; extra: number }) {
+export function WordStudy({ track, extra, most = Infinity }: { track: Track; extra: number; most?: number }) {
   const [ready, setReady] = useState<Ready | null>(null)
   const [turn, setTurn] = useState(0)
-  const [count, setCount] = useState({ right: 0, all: 0, fresh: 0 })
+  const [scores, setScores] = useState<number[]>([])
+  const [learnt, setLearnt] = useState(0)
   const [failed, setFailed] = useState(false)
   const started = useRef(0)
   useOnMount((signal) => {
-    prepare(track, extra).then((r) => { if (!signal.aborted) { started.current = Date.now(); setReady(r) } }, () => { if (!signal.aborted) setFailed(true) })
+    prepare(track, extra, most).then((r) => { if (!signal.aborted) { started.current = Date.now(); setReady(r) } }, () => { if (!signal.aborted) setFailed(true) })
   })
   const quiz = ready?.queue[0]
   const starred = useLiveQuery(async () => (quiz ? (await db.stars.get(quiz.word.id)) !== undefined : false), [quiz?.word.id]) ?? false
@@ -97,24 +102,24 @@ export function WordStudy({ track, extra }: { track: Track; extra: number }) {
     if (!quiz) return
     const seconds = Math.min(90, (Date.now() - started.current) / 1000)
     void gradeWord(track, quiz.word, grade, seconds)
-    setCount((c) => ({ ...c, all: c.all + 1, right: c.right + Number(grade !== Rating.Again) }))
+    setScores([...scores, Number(grade !== Rating.Again)])
     move(grade === Rating.Again)
   }
-  const learned = () => { setCount((c) => ({ ...c, fresh: c.fresh + 1 })); move(true) }
+  const learned = () => { setLearnt(learnt + 1); move(true) }
   useKeys((key) => { if (quiz?.step !== 'learn' || (key !== 'Enter' && key !== ' ')) return false; learned(); return true })
   if (failed) return <p className="note bad" role="alert">단어를 불러오지 못했다. 화면을 새로 고친다.</p>
   if (!ready) return <Loading />
   if (!quiz)
     return (
-      <div className="stack">
-        <h1>{count.all ? '오늘 단어를 마쳤다' : '지금 할 단어가 없다'}</h1>
-        {count.all > 0 && <p>새 단어 {count.fresh}개를 배웠고, {count.all}번 묻는 동안 {count.right}번 맞혔다.</p>}
-        <div className="row"><a className="btn main" href={`#/words/${track}`}>단어장으로</a><a className="btn" href="#/">오늘 계획으로</a></div>
-      </div>
+      <Finish scores={scores} title={scores.length ? '단어를 마쳤다' : '지금 할 단어가 없다'} more={<a className="btn quiet" href={`#/words/${track}`}>단어장으로</a>}>
+        {scores.length > 0 && <p>새 단어 {learnt}개를 배웠고, {scores.length}번 묻는 동안 {scores.filter(Boolean).length}번 맞혔다.</p>}
+        <p className="muted"><PlanLeft /></p>
+      </Finish>
     )
   return (
     <div className="stack">
-      <div className="row between"><h1 className="step">{ASK[quiz.step]}</h1><p className="muted"><span className="num">{ready.queue.length}</span>개 남음</p></div>
+      <Bar to={`#/words/${track}`} title={ASK[quiz.step]}><p className="muted"><span className="num">{ready.queue.length}</span>개 남음</p></Bar>
+      <Marks scores={scores} total={scores.length + ready.queue.length} />
       {quiz.step === 'learn'
         ? <><section className="panel stack"><WordBody word={quiz.word} starred={starred} /></section><div className="dock"><button type="button" className="btn main big" onClick={learned}>외웠다. 조금 뒤에 물어보기</button></div></>
         : <Question key={turn} quiz={quiz} pool={ready.words} onDone={done} />}

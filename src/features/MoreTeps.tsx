@@ -4,7 +4,7 @@ import { db } from '../data/db'
 import { addUnits } from '../data/store'
 import type { TepsPart } from '../domain/content'
 import { TEPS_PART } from '../domain/exam-spec'
-import { Back } from '../ui/kit'
+import { Bar } from '../ui/kit'
 import { morePrompt, parseMore } from '../domain/more'
 
 export function MoreTeps({ part }: { part: TepsPart }) {
@@ -36,8 +36,7 @@ export function MoreTeps({ part }: { part: TepsPart }) {
   }
   return (
     <div className="stack reader">
-      <Back to="#/teps">TEPS</Back>
-      <h1>{TEPS_PART[part].label} 문항 더하기</h1>
+      <Bar to="#/teps" title={`${TEPS_PART[part].label} 문항 더하기`} />
       <p>쓰던 ChatGPT나 Claude로 새 문항을 만들어 담는다. 담은 문항은 파트 훈련에서 먼저 나온다.{mine ? ` 지금까지 ${mine}개를 담았다.` : ''}</p>
       <p className="muted">AI가 만든 문항은 정답이 틀릴 수 있다. 형식만 검사하므로 해설이 이상하면 답을 의심한다. 모의시험에는 나오지 않는다.</p>
       <div className="row"><button type="button" className="btn" onClick={() => void copy()}>{copied === 'yes' ? '복사됨' : '요청문 복사'}</button></div>

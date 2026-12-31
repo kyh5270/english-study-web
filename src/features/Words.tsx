@@ -8,9 +8,9 @@ import { dayKey, daysBetween } from '../domain/day'
 import { WORD_TOPIC, type WordTopic } from '../domain/content'
 import type { Track } from '../domain/progress'
 import type { ReviewCard } from '../domain/srs'
-import { withMine, wordKey, type Word } from '../domain/words'
+import { isKnown, withMine, wordKey, type Word } from '../domain/words'
 import { useMinute, useOnMount } from '../ui/hooks/timing'
-import { Back, Loading, WORD_AREAS } from '../ui/kit'
+import { Loading, WORD_AREAS } from '../ui/kit'
 import { Listen, ReadAlong, Segments } from '../ui/parts'
 import { VoiceBar } from '../ui/VoiceBar'
 import { Slashed, SlashToggle, useSlashes } from '../ui/Slashed'
@@ -19,9 +19,8 @@ import { WordStudy } from './WordStudy'
 type Filter = 'all' | 'word' | 'idiom' | 'weak' | 'star' | 'mine'
 const FILTERS: readonly (readonly [Filter, string])[] = [['all', '전체'], ['word', '단어'], ['idiom', '숙어'], ['weak', '모르는 것'], ['star', '별표'], ['mine', '내 단어']]
 const PAGE = 30
-const KNOWN_DAYS = 21
+const SHORT = 5
 
-const isKnown = (card: ReviewCard | undefined) => (card?.state.scheduled_days ?? 0) >= KNOWN_DAYS
 function status(card: ReviewCard | undefined, now: number): string {
   if (!card) return '새 단어'
   if (isKnown(card)) return '외움'
@@ -147,6 +146,6 @@ export default function Words({ path }: { path: string[] }) {
   const asked = WORD_AREAS.find((a) => a.track === path[0])?.track
   if (!asked && !last) return <Loading />
   const track = asked ?? last?.track ?? 'talk'
-  if (path[1]) return <div className="stack reader center"><Back to={`#/words/${track}`}>단어장</Back><WordStudy track={track} extra={path[1] === 'more' ? 6 : 0} /></div>
+  if (path[1]) return <div className="reader center">{path[1] === 'short' ? <WordStudy track={track} extra={SHORT} most={SHORT} /> : <WordStudy track={track} extra={path[1] === 'more' ? 6 : 0} />}</div>
   return <Book key={track} track={track} />
 }

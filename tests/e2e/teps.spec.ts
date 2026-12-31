@@ -9,12 +9,15 @@ test('키보드만으로 파트 훈련 10문항을 풀고 틀린 문항을 복�
     await expect(page.getByText(`${i + 1} / 10`)).toBeVisible()
     await page.keyboard.press('1')
     await page.keyboard.press('Enter')
-    const status = page.getByText(/^(맞았다|틀렸다)/)
+    const status = page.getByRole('heading', { name: /^(맞았다|정답은 [A-D])$/ })
     await expect(status).toBeVisible()
-    if ((await status.textContent())?.startsWith('틀렸다')) wrong++
+    if ((await status.textContent())?.startsWith('정답은')) wrong++
     await page.keyboard.press('Enter')
   }
-  await expect(page.getByRole('heading', { name: `10문항 중 ${10 - wrong}문항 맞았다` })).toBeVisible()
+  await expect(page.getByRole('heading', { name: '문장 문법을 끝냈다' })).toBeVisible()
+  await expect(page.getByText(`10문항 중 ${10 - wrong}문항 맞았다`)).toBeAttached()
+  await expect(page.locator('.marks .hit')).toHaveCount(10 - wrong)
+  await expect(page.getByText(`틀린 ${wrong}문항은 복습함에 담았다.`)).toBeVisible()
   await page.goto('#/review')
   for (let i = 0; i < wrong; i++) {
     await expect(page.getByText(`${wrong - i}장 남음`)).toBeVisible()

@@ -6,22 +6,26 @@ import { dueCards, gradeCard } from '../data/store'
 import { isWordCard } from '../domain/words'
 import { intervalLabel, type CardSource } from '../domain/srs'
 import { useKeys, useMinute, useOnMount } from '../ui/hooks/timing'
-import { Bars, Loading } from '../ui/kit'
+import { Finish, PlanLeft } from '../ui/Finish'
+import { Loading, Marks } from '../ui/kit'
 import { Listen } from '../ui/parts'
 
 const GRADES: readonly (readonly [Grade, string])[] = [[Rating.Again, '모름'], [Rating.Hard, '어려움'], [Rating.Good, '맞음'], [Rating.Easy, '쉬움']]
 const SOURCE: Record<CardSource, string> = { teps: 'TEPS', talk: '회화', writing: '작문', speaking: '토익 스피킹', feedback: 'AI 피드백' }
 
-export default function Review() {
+const SHORT = 8
+export default function Review({ path }: { path: string[] }) {
   const [openId, setOpenId] = useState<string | null>(null)
-  const [done, setDone] = useState(0)
+  const [scores, setScores] = useState<number[]>([])
+  const done = scores.length
   const minute = useMinute()
   const data = useLiveQuery(async () => ({
     due: await dueCards().sortBy('due'),
     total: await db.cards.filter((c) => !isWordCard(c)).count(),
     next: await db.cards.orderBy('due').filter((c) => !isWordCard(c)).first(),
   }), [done, minute])
-  const card = data?.due[0]
+  const stopped = path[0] === 'short' && done >= SHORT
+  const card = stopped ? undefined : data?.due[0]
   const open = card !== undefined && openId === card.id
   const shownAt = useRef(0)
   useOnMount(() => { shownAt.current = Date.now() })
@@ -31,7 +35,7 @@ export default function Review() {
     shownAt.current = Date.now()
     await gradeCard(card, g, seconds)
     setOpenId(null)
-    setDone((n) => n + 1)
+    setScores((s) => [...s, g === Rating.Again ? 0 : 1])
   }
   useKeys((key) => {
     if (!card) return false
@@ -43,18 +47,16 @@ export default function Review() {
   if (!data) return <Loading />
   if (!card)
     return (
-      <div className="stack reader">
-        <div className="panel" style={{ height: '9rem', color: 'var(--f)' }}><Bars /></div>
-        <h1>{done ? `${done}장을 복습했다` : '지금 복습할 카드가 없다'}</h1>
-        <p className="muted">{data.next ? `다음 카드는 ${new Date(data.next.due).toLocaleString('ko-KR', { month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' })}에 나온다. 전체 ${data.total}장.` : '틀린 문항과 담아 둔 표현이 여기에 모인다.'}</p>
-        <div className="row"><a className="btn main" href="#/">오늘 계획으로</a></div>
-      </div>
+      <Finish scores={scores} title={done ? `${done}장을 복습했다` : '지금 복습할 카드가 없다'}>
+        <p className="muted">{stopped ? `남은 카드는 ${data.due.length}장이다.` : data.next ? `다음 카드는 ${new Date(data.next.due).toLocaleString('ko-KR', { month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' })}에 나온다. 전체 ${data.total}장.` : '틀린 문항과 담아 둔 표현이 여기에 모인다.'} <PlanLeft /></p>
+      </Finish>
     )
   const now = new Date()
   const back = <p className="en pre" lang="en"><strong>{card.back}</strong></p>
   return (
     <div className="stack reader center">
       <div className="row between"><h1>복습</h1><p className="muted"><span className="num">{data.due.length}</span>장 남음</p></div>
+      <Marks scores={scores} total={done + (path[0] === 'short' ? Math.min(SHORT - done, data.due.length) : data.due.length)} />
       <div className="panel flash">
         <p className="small muted">{SOURCE[card.source]}</p>
         <p className="pre">{card.front}</p>

@@ -1,17 +1,21 @@
-import { use, useState } from 'react'
+import { use, useState, type ReactNode } from 'react'
+import { CheckIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { loadTeps, loadTepsAll } from '../data/content'
 import { db } from '../data/db'
 import { addCards, saveAttempts } from '../data/store'
 import type { TepsPart, TepsUnit } from '../domain/content'
 import { paceSeconds, sectionOf, TEPS_PART, TEPS_PARTS_LIST, TEPS_SECTIONS, type TepsSectionId } from '../domain/exam-spec'
-import { partStats } from '../domain/progress'
+import { eul } from '../domain/particle'
+import { partStats, rawRate } from '../domain/progress'
 import { drillItems, listeningLines, sectionItems, type TepsItem } from '../domain/teps'
+import { Finish, NextPlan, PlanLeft } from '../ui/Finish'
+import { cue } from '../ui/hooks/cue'
 import { useExamScreen } from '../ui/hooks/device'
 import { unlockAudio, useSay } from '../ui/hooks/speech'
 import { useCountdown, useEvery, useKeys, useOnMount } from '../ui/hooks/timing'
-import { Clock, Phrases } from '../ui/parts'
-import { Back, Bars, Head, Loading, Meter, PartIcon, Ring } from '../ui/kit'
+import { Clock, Phrases, Verdict } from '../ui/parts'
+import { Back, Bar, Bars, Head, Loading, Marks, Meter, PartIcon } from '../ui/kit'
 import { MoreTeps } from './MoreTeps'
 import { VoiceBar } from '../ui/VoiceBar'
 
@@ -28,7 +32,7 @@ export default function Teps({ path }: { path: string[] }) {
   const set = Number(path[1])
   if (path[0] === 'mock' && (set === 1 || set === 2)) return <Mock key={set} set={set} />
   const part = TEPS_PARTS_LIST.find((p) => p === path[1])
-  if (path[0] === 'drill' && part) return <Drill key={part} part={part} last={last} extra={extra} />
+  if (path[0] === 'drill' && part) return <Drill key={part} part={part} last={last} extra={extra} count={path[2] === 'short' ? 3 : 10} />
   if (path[0] === 'more' && part) return <MoreTeps key={part} part={part} />
   return (
     <div className="stack wide">
@@ -49,6 +53,16 @@ export default function Teps({ path }: { path: string[] }) {
 }
 
 const intoView = (el: HTMLElement | null) => el?.scrollIntoView({ block: 'nearest' })
+/** 아이폰에서 지문을 읽는 동안 질문과 보기를 화면 아래에 붙여 둔다. 넓은 화면에서는 지문 옆에 놓인다. */
+function Tray({ on, children }: { on: boolean; children: ReactNode }) {
+  const [open, setOpen] = useState(true)
+  return (
+    <div className={on ? `stack tray${open ? '' : ' low'}` : 'stack'}>
+      {on && <button type="button" className="grip" aria-expanded={open} aria-label={open ? '보기 내리기' : '보기 올리기'} onClick={() => setOpen(!open)} />}
+      {children}
+    </div>
+  )
+}
 function Listening({ item, revealed }: { item: TepsItem; revealed: boolean }) {
   const { state, play, stop } = useSay()
   const [script, setScript] = useState(false)
@@ -71,10 +85,10 @@ function Passage({ unit }: { unit: TepsUnit }) {
 function Options({ item, chosen, revealed, hideText, onPick }: { item: TepsItem; chosen: number | undefined; revealed: boolean; hideText: boolean; onPick: (n: number) => void }) {
   const q = item.unit.questions[item.question]!
   return (
-    <div className="options" role="group" aria-label="보기">
+    <div ref={revealed ? intoView : undefined} className={revealed ? 'options told' : 'options'} role="group" aria-label="보기">
       {q.options.map((o, i) => (
         <button type="button" key={o} className={`option${revealed && i === q.answer ? ' right' : revealed && i === chosen ? ' wrong' : ''}`} aria-pressed={chosen === i} disabled={revealed} onClick={() => onPick(i)}>
-          <b>{LETTERS[i]}</b><span className="en" lang="en">{hideText ? <span className="sr">보기 {LETTERS[i]}</span> : o}{revealed && i === q.answer && <span className="sr" lang="ko"> 정답</span>}</span>
+          <b>{LETTERS[i]}</b><span className="en" lang="en">{hideText ? <span className="sr">보기 {LETTERS[i]}</span> : o}</span>{revealed && i === q.answer ? <CheckIcon size={22} weight="bold" aria-label="정답" /> : revealed && i === chosen ? <span className="small">내 답</span> : null}
         </button>
       ))}
     </div>
@@ -91,16 +105,17 @@ const attemptOf = (item: TepsItem, answer: number | undefined, seconds: number) 
   return { track: 'teps' as const, part: item.unit.part, unitId: item.unit.id, question: item.question, score: answer === q.answer ? 1 : 0, seconds, tag: q.tag }
 }
 
-function Drill({ part, last, extra }: { part: TepsPart; last: ReadonlyMap<string, number>; extra: readonly TepsUnit[] }) {
+function Drill({ part, last, extra, count }: { part: TepsPart; last: ReadonlyMap<string, number>; extra: readonly TepsUnit[]; count: number }) {
   const units = use(loadTeps[sectionOf(part)]())
-  const [items] = useState(() => drillItems([...extra, ...units], part, last, 10))
+  const [items] = useState(() => drillItems([...extra, ...units], part, last, count))
   const [started, setStarted] = useState(sectionOf(part) !== 'listening')
   const [at, setAt] = useState(0)
   const [chosen, setChosen] = useState<number | undefined>()
   const [revealed, setRevealed] = useState(false)
   const [since, setSince] = useState(() => Date.now())
   const [took, setTook] = useState(0)
-  const [right, setRight] = useState(0)
+  const [scores, setScores] = useState<number[]>([])
+  const right = scores.filter(Boolean).length
   const item = items[at]
   const pace = paceSeconds(part)
   const confirm = async () => {
@@ -109,7 +124,8 @@ function Drill({ part, last, extra }: { part: TepsPart; last: ReadonlyMap<string
     const attempt = attemptOf(item, chosen, seconds)
     setTook(seconds)
     setRevealed(true)
-    setRight(right + attempt.score)
+    setScores([...scores, attempt.score])
+    cue(attempt.score === 1)
     await saveAttempts([{ ...attempt, mode: 'drill' }])
     if (!attempt.score) await addCards([wrongCard(item)])
   }
@@ -129,42 +145,47 @@ function Drill({ part, last, extra }: { part: TepsPart; last: ReadonlyMap<string
   if (!started)
     return (
       <div className="stack reader">
-        <Back to="#/teps">TEPS</Back><h1>{TEPS_PART[part].label}</h1>
+        <Bar to="#/teps" title={TEPS_PART[part].label} />
         <p>{items.length}문항. 실제 시험처럼 보기까지 음성으로 나온다. 소리를 켜고 시작한다.</p>
         <div className="dock"><button type="button" className="btn main" onClick={() => { unlockAudio(); setSince(Date.now()); setStarted(true) }}>시작</button></div>
       </div>
     )
   if (!item)
     return (
-      <div className="stack reader center" role="status" style={{ justifyItems: 'center', textAlign: 'center', paddingTop: '2rem' }}>
-        <div style={{ width: 200 }}><Ring value={right / items.length}><strong>{right}</strong>{items.length}문항</Ring></div>
-        <h1>{items.length}문항 중 {right}문항 맞았다</h1>
-        <p className="muted">{right < items.length ? '틀린 문항은 복습함에 들어갔다.' : '틀린 문항이 없다.'}</p>
-        <div className="row"><a className="btn main" href="#/">오늘 계획으로</a><a className="btn" href="#/teps">다른 파트</a><a className="btn quiet" href={`#/teps/more/${part}`}>새 문항 더하기</a></div>
-      </div>
+      <Finish scores={scores} title={`${eul(TEPS_PART[part].label)} 끝냈다`} result={{ right, total: items.length, unit: '문항' }} more={<><a className="btn quiet" href="#/teps">다른 파트</a><a className="btn quiet" href={`#/teps/more/${part}`}>새 문항 더하기</a></>}>
+        <Recent part={part} />
+        <p>{right < items.length ? `틀린 ${items.length - right}문항은 복습함에 담았다. 내일 계획에 나온다.` : '틀린 문항이 없다.'} <span className="muted"><PlanLeft /></span></p>
+      </Finish>
     )
   const q = item.unit.questions[item.question]!
   const audio = sectionOf(part) === 'listening'
+  const reading = item.unit.passage !== undefined && sectionOf(part) === 'reading'
   return (
     <div className="stack">
-      <div className="stack tight"><div className="row between"><h1>{TEPS_PART[part].label}</h1><p className="muted"><span className="num">{at + 1}</span> / {items.length}</p></div><div className="steps" aria-hidden="true">{items.map((i, n) => <i key={i.key} className={n < at ? 'done' : n === at ? 'now' : ''} />)}</div></div>
-      <div className={item.unit.passage && sectionOf(part) === 'reading' ? 'split two' : 'split reader center'}>
+      <Bar to="#/teps" title={TEPS_PART[part].label}><p className="muted"><span className="num">{at + 1}</span> / {items.length}</p></Bar>
+      <Marks scores={scores} total={items.length} at={at} />
+      <div className={reading ? 'split two' : item.unit.passage ? 'split reader center duo' : 'split reader center'}>
         <Passage unit={item.unit} />
-        <div className="stack">
+        <Tray on={reading && !revealed}>
           {audio && <Listening key={item.key} item={item} revealed={revealed} />}
-          <h2 className="en" lang="en">{q.prompt}</h2>
+          <h2 className="en ask" lang="en">{q.prompt}</h2>
           <Options item={item} chosen={chosen} revealed={revealed} hideText={false} onPick={setChosen} />
-          {revealed && (
-            <div className="stack" role="status">
-              <div ref={intoView} className={chosen === q.answer ? 'verdict ok stack tight' : 'verdict stack tight'}><h3>{chosen === q.answer ? '맞았다' : `틀렸다. 정답은 ${LETTERS[q.answer]}`}</h3><p>{q.explain}</p>{pace && <p className="small">{took}초 걸렸다. 실전 기준은 {pace}초다.</p>}</div>
-              <Phrases items={item.unit.vocab} source="teps" scope={item.unit.id} />
-            </div>
-          )}
-          <div className="dock">{revealed ? <button type="button" className="btn main" onClick={next}>다음</button> : <button type="button" className="btn main" disabled={chosen === undefined} onClick={() => void confirm()}>정답 확인</button>}<span className="keys muted small">1~4로 고르고 Enter로 넘긴다</span></div>
-        </div>
+          {revealed
+            ? <><Phrases items={item.unit.vocab} source="teps" scope={item.unit.id} />
+              <Verdict ok={chosen === q.answer} title={chosen === q.answer ? '맞았다' : `정답은 ${LETTERS[q.answer]}`} onNext={next}><p>{q.explain}</p>{pace && <p className="small">{took}초 걸렸다. 실전 기준은 {pace}초다.</p>}</Verdict></>
+            : <div className="dock"><button type="button" className="btn main" disabled={chosen === undefined} onClick={() => void confirm()}>정답 확인</button><span className="keys muted small">1~4로 고르고 Enter로 넘긴다</span></div>}
+        </Tray>
       </div>
     </div>
   )
+}
+
+function Recent({ part }: { part: TepsPart }) {
+  const rate = useLiveQuery(async () => {
+    const list = (await db.attempts.where('[track+part]').equals(['teps', part]).toArray()).sort((a, b) => a.at - b.at).slice(-40)
+    return { count: list.length, value: rawRate(list) ?? 0 }
+  }, [part])
+  return rate ? <div className="line"><span className="muted">최근 {rate.count}문항 정답률</span><strong className="num">{Math.round(rate.value * 100)}%</strong><Meter value={rate.value} /></div> : null
 }
 
 interface Saved { section: number; at: number; remaining: number; answers: Record<string, number>; spent: Record<string, number> }
@@ -257,15 +278,15 @@ function Section({ set, items, section, initial, onSave, onEnd }: { set: number;
       <div className="row between"><p><strong>모의 {set} {TEPS_SECTIONS[section].label}</strong> <span className="muted"><span className="num">{item.number}</span> / {items.length}</span></p><Clock ms={remaining} total={TEPS_SECTIONS[section].minutes * 60} small /></div>
       <div className={item.unit.passage && section === 'reading' ? 'split two' : 'split reader center'}>
         <Passage unit={item.unit} />
-        <div className="stack">
-          {audio ? <ExamAudio key={item.key} item={item} chosen={state.answers[item.key]} onPick={pick} /> : <><h1 className="en" lang="en" style={{ fontSize: '1.15rem' }}>{q.prompt}</h1><Options item={item} chosen={state.answers[item.key]} revealed={false} hideText={false} onPick={pick} /></>}
+        <Tray on={Boolean(item.unit.passage) && section === 'reading'}>
+          {audio ? <ExamAudio key={item.key} item={item} chosen={state.answers[item.key]} onPick={pick} /> : <><h1 className="en ask" lang="en">{q.prompt}</h1><Options item={item} chosen={state.answers[item.key]} revealed={false} hideText={false} onPick={pick} /></>}
           <div className="dock">
             {!audio && <button type="button" className="btn" disabled={state.at === 0} onClick={() => move(state.at - 1)}>이전</button>}
             {isLast ? <button type="button" className="btn main" onClick={() => (blank && !asking ? setAsking(true) : end())}>{asking ? '그래도 제출' : `${TEPS_SECTIONS[section].label} 제출`}</button> : <button type="button" className="btn main" onClick={() => move(state.at + 1)}>다음</button>}
             <span className="keys muted small">1~4 선택, 방향키 이동</span>
           </div>
           {asking && <p className="note" role="alert">{blank}문항이 비어 있다. 제출하면 이 영역으로 돌아올 수 없다.</p>}
-        </div>
+        </Tray>
       </div>
       {!audio && <details><summary>문항 목록, 빈 문항 {blank}개</summary><div className="dots">{items.map((i, n) => <button type="button" key={i.key} className={state.answers[i.key] === undefined ? '' : 'done'} aria-current={n === state.at ? 'true' : undefined} aria-label={`${i.number}번${state.answers[i.key] === undefined ? ' 비어 있음' : ''}`} onClick={() => move(n)}>{i.number}</button>)}</div></details>}
       <p><a href="#/teps" onClick={() => onSave(snapshot(state))}>저장하고 나가기</a></p>
@@ -303,7 +324,7 @@ function Result({ set, result, left }: { set: number; result: { item: TepsItem; 
         {wrong.length > 40 && <p className="muted">앞의 40개만 복습함에 담았다.</p>}
         {wrong.map(({ item, answer }) => { const q = item.unit.questions[item.question]!; return <details key={item.key}><summary>{TEPS_PART[item.unit.part].label}: {q.tag}{answer === undefined ? ' (비움)' : ''}</summary><div className="stack"><p className="en pre" lang="en">{item.unit.passage ?? (item.unit.script ?? []).map((l) => `${l.who}: ${l.text}`).join('\n')}</p><p className="en" lang="en"><strong>{q.prompt}</strong></p><Options item={item} chosen={answer} revealed hideText={false} onPick={() => undefined} /><p>{q.explain}</p></div></details> })}
       </section>
-      <div className="row"><a className="btn main" href="#/">오늘 계획으로</a></div>
+      <div className="row"><NextPlan /></div>
     </div>
   )
 }

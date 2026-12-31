@@ -7,8 +7,9 @@ import { paceSeconds, SPEAKING, TEPS_PART, TEPS_SECTIONS } from '../src/domain/e
 import { feedbackPrompt, parseFeedback } from '../src/domain/feedback'
 import { morePrompt, parseMore } from '../src/domain/more'
 import { peaks } from '../src/domain/peaks'
-import { planDay, type Goal } from '../src/domain/planner'
-import { partStats, type Attempt } from '../src/domain/progress'
+import { eul } from '../src/domain/particle'
+import { minutesLeft, planDay, planProgress, type Goal } from '../src/domain/planner'
+import { partStats, weakFirst, type Attempt } from '../src/domain/progress'
 import { intervalLabel, newCard, review } from '../src/domain/srs'
 import { drillItems } from '../src/domain/teps'
 import { mockSteps } from '../src/domain/timeline'
@@ -68,6 +69,37 @@ describe('계획', () => {
     const before = planDay(goal, [], 0, '2027-01-06')
     const after = planDay(goal, Array.from({ length: 20 }, () => attempt({ day: '2027-01-06', score: 0 })), 0, '2027-01-06')
     expect(after).toEqual(before)
+  })
+  it('새 단어를 넣어도 시간 합이 목표와 같고, 나흘 동안 네 영역을 돈다', () => {
+    const tracks = new Set<string>()
+    for (const minutes of [20, 40, 60] as const)
+      for (const words of [6, 12, 20])
+        for (const [due, day] of [[0, '04'], [3, '05'], [400, '06'], [0, '07']] as const) {
+          const items = planDay({ ...goal, minutes }, [], due, `2027-01-${day}`, words)
+          expect(items.reduce((n, i) => n + i.minutes, 0)).toBe(minutes)
+          expect(items.every((i) => i.minutes >= 1)).toBe(true)
+          tracks.add(items.find((i) => i.part === 'word')!.track)
+        }
+    expect(tracks.size).toBe(4)
+  })
+  it('조금만 하면 남은 시간이 줄고, 충분히 하거나 다 비우면 끝난다', () => {
+    const day = '2027-01-06'
+    const plan = planDay(goal, [], 3, day, 12)
+    const main = plan.find((i) => i.track === 'speaking')!
+    const at = (minutes: number) => planProgress(plan, [attempt({ day, track: 'speaking', part: main.part, seconds: minutes * 60 })], day, { cards: 3, words: 12 })
+    expect(minutesLeft(at(0))).toBe(40)
+    expect(minutesLeft(at(5))).toBe(35)
+    expect(at(5).find((i) => i.track === 'speaking' && i.part === main.part)!.done).toBe(false)
+    expect(at(main.minutes).find((i) => i.track === 'speaking' && i.part === main.part)!.done).toBe(true)
+    const empty = planProgress(plan, [], day, { cards: 0, words: 0 })
+    expect(empty.filter((i) => i.done).map((i) => i.part)).toEqual(['', 'word'])
+  })
+  it('풀어 본 약한 파트가 먼저, 안 풀어 본 파트가 뒤에 온다', () => {
+    const list = [...Array.from({ length: 10 }, () => attempt({ part: 'V1', score: 0 })), ...Array.from({ length: 10 }, () => attempt({ part: 'R1' }))]
+    expect(weakFirst(partStats(list)).slice(0, 2).map((s) => s.part)).toEqual(['V1', 'R1'])
+  })
+  it('받침에 맞춰 을과 를을 붙인다', () => {
+    expect(['빈칸', '대화 어휘', '짧은 지문'].map(eul)).toEqual(['빈칸을', '대화 어휘를', '짧은 지문을'])
   })
   it('한 번 틀렸다고 최약점이 되지 않는다', () => {
     const list = [attempt({ part: 'G1', score: 0 }), ...Array.from({ length: 10 }, (_, i) => attempt({ part: 'V1', score: i < 3 ? 1 : 0 }))]

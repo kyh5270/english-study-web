@@ -39,6 +39,10 @@ export function partStats(attempts: readonly Attempt[]): PartStat[] {
   })
 }
 
+/** 풀어 본 파트를 약한 순서로 앞에, 안 풀어 본 파트를 뒤에 둔다. 맞혀도 느리면 실전에서 점수를 잃으므로 감점한다. */
+export const priority = (s: PartStat) => s.score - s.slow * 0.2
+export const weakFirst = (stats: readonly PartStat[]): PartStat[] => [...stats].sort((a, b) => Number(a.count === 0) - Number(b.count === 0) || priority(a) - priority(b))
+
 export const rawRate = (attempts: readonly Attempt[]): number | null =>
   attempts.length ? attempts.reduce((s, a) => s + a.score, 0) / attempts.length : null
 

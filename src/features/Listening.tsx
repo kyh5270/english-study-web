@@ -8,7 +8,7 @@ import type { Track } from '../domain/progress'
 import { sentenceOf, type Word } from '../domain/words'
 import { useExamScreen } from '../ui/hooks/device'
 import { useListen } from '../ui/hooks/listen'
-import { Back, Loading, WORD_AREAS } from '../ui/kit'
+import { Bar, Loading, WORD_AREAS } from '../ui/kit'
 import { DeviceVoice, Segments } from '../ui/parts'
 import { Slashed, useSlashes } from '../ui/Slashed'
 import { VoiceSettings } from '../ui/VoiceBar'
@@ -63,8 +63,7 @@ export default function Listening() {
   const flip = (t: Track) => change((now) => { const tracks = TRACKS.filter((x) => (x === t) !== now.tracks.includes(x)); return tracks.length > 0 ? { tracks } : {} })
   return (
     <div className="stack reader center listen-page">
-      <Back to="#/words">단어장</Back>
-      <div className="row between listen-head"><h1>랜덤 듣기</h1><button type="button" className="btn quiet" aria-label="듣기 설정" aria-expanded={open} onClick={() => setOpen(!open)}><SlidersHorizontalIcon size={22} weight="bold" aria-hidden="true" />설정</button></div>
+      <Bar to="#/words" title="랜덤 듣기"><button type="button" className="btn quiet" aria-label="듣기 설정" aria-expanded={open} onClick={() => setOpen(!open)}><SlidersHorizontalIcon size={22} weight="bold" aria-hidden="true" />설정</button></Bar>
       {open && (
         <section className="panel stack" aria-label="들을 내용">
           <div className="chips" role="group" aria-label="들을 영역">{WORD_AREAS.map((a) => <button type="button" key={a.track} aria-pressed={choice.tracks.includes(a.track)} onClick={() => flip(a.track)}>{a.short}</button>)}</div>

@@ -1,5 +1,5 @@
 import { useRef, useState, type ReactNode } from 'react'
-import { BookmarkSimpleIcon, PauseIcon, PlayIcon, SpeakerHighIcon, StopIcon } from '@phosphor-icons/react'
+import { BookmarkSimpleIcon, CheckCircleIcon, PauseIcon, PlayIcon, SpeakerHighIcon, StopIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../data/db'
 import { addCards } from '../data/store'
@@ -73,6 +73,16 @@ export function Phrases({ items, source, scope }: { items: readonly Phrase[]; so
         {items.map((e) => <div key={e.en}><dt className="en" lang="en"><strong>{e.en}</strong></dt><dd className="muted">{e.ko}</dd></div>)}
       </dl>
     </section>
+  )
+}
+
+/** 답을 확인한 뒤 아래에서 올라오는 판. 맞았는지, 왜 그런지, 다음을 한곳에 둔다. */
+export function Verdict({ ok, title, onNext, children }: { ok: boolean; title: string; onNext: () => void; children?: ReactNode }) {
+  return (
+    <div className={ok ? 'verdict ok' : 'verdict'}>
+      <div className="stack tight" role="status"><h2>{ok && <CheckCircleIcon size={28} weight="fill" aria-hidden="true" />}{title}</h2>{children}</div>
+      <button type="button" className="btn" onClick={onNext}>다음</button>
+    </div>
   )
 }
 
