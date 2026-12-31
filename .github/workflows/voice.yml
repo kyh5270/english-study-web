@@ -16,7 +16,7 @@ jobs:
     outputs: { count: '${{ steps.plan.outputs.count }}' }
     steps:
       - uses: actions/checkout@v7
-        with: { persist-credentials: false }
+        with: { persist-credentials: false, ref: '${{ github.ref_name }}' }
       - uses: actions/setup-node@v7
         with: { node-version: 22, cache: npm }
       - uses: actions/setup-python@v6
@@ -91,4 +91,4 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add public/voice public/voice-gb content/voice tools/voice/rhythm.json
           git commit -qm '새로 만든 음성을 더한다'
-          git push origin "HEAD:$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME" || { git pull -q --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; }
