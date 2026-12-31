@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { canSpeak } from './speech'
 
-/** 시험 중 화면이 꺼지지 않게 하고, 다른 앱에 다녀온 횟수를 센다. */
+/** 시험이나 이어 듣기 중에 화면이 꺼지지 않게 하고, 다른 앱에 다녀온 횟수를 센다. */
 export function useExamScreen(active: boolean): number {
   const [left, setLeft] = useState(0)
   useEffect(() => {

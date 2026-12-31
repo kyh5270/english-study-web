@@ -6,7 +6,7 @@
   --teps: #3a3fe0; --on-teps: #ffffff; --teps-soft: #e2e4ff; --teps-text: #3a3fe0;
   --talk: #0b6b54; --on-talk: #ffffff; --talk-soft: #d3f0e6; --talk-text: #0a624d;
   --writing: #8a35c4; --on-writing: #ffffff; --writing-soft: #f0e0fa; --writing-text: #8a35c4;
-  --lit: #ffe14d; --on-lit: #14183a; --review: #ffc23d; --on-review: #14183a; --review-soft: #ffeec4; --review-text: #7a5200;
+  --night: #05071a; --on-night: #ffffff; --night-soft: #282d52; --lit: #ffe14d; --on-lit: #14183a; --review: #ffc23d; --on-review: #14183a; --review-soft: #ffeec4; --review-text: #7a5200;
   --font: 'Wanted Sans Variable', 'Wanted Sans', system-ui, sans-serif;
   --num: 'Anybody Variable', 'Wanted Sans Variable', system-ui, sans-serif;
   --s1: 0.25rem; --s2: 0.5rem; --s3: 0.75rem; --s4: 1rem; --s5: 1.5rem; --s6: 2.25rem; --s7: 3.5rem;

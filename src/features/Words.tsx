@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowRightIcon, PlusIcon, StarIcon, TrashIcon } from '@phosphor-icons/react'
+import { ArrowRightIcon, HeadphonesIcon, PlusIcon, StarIcon, TrashIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../data/db'
 import { setSetting } from '../data/store'
@@ -118,6 +118,7 @@ function Book({ track }: { track: Track }) {
         <div className="stack tight"><h1>{name}</h1><p>{due + fresh > 0 ? `새 단어 ${fresh}개, 복습 ${due}개. 약 ${Math.max(1, Math.round(fresh * 0.6 + due * 0.2))}분.` : '오늘 분량을 마쳤다. 더 하고 싶으면 이어서 한다.'}</p><p className="small">전체 {words.length}개 중 {known}개 외움</p></div>
         <a className="btn big" href={`#/words/${track}/${due + fresh > 0 ? 'study' : 'more'}`}>{due + fresh > 0 ? '시작하기' : '6개 더 하기'}<ArrowRightIcon size={20} weight="bold" aria-hidden="true" /></a>
       </header>
+      <a className="listen-link" href="#/listen"><HeadphonesIcon size={24} weight="fill" aria-hidden="true" /><span><strong>랜덤 듣기</strong><span className="small muted">단어, 숙어, 예문을 쉬지 않고 들려준다</span></span><ArrowRightIcon size={20} weight="bold" aria-hidden="true" /></a>
       <div className="row between"><Segments label="하루 새 단어 수" value={data.daily} options={[[6, '하루 6개'], [12, '12개'], [20, '20개']]} onChange={(v) => void setSetting('newWords', v)} /><p className="muted small">네 영역을 합친 새 단어 수</p></div>
       <div className="wordbook">
         <section className="stack" aria-label="단어장">

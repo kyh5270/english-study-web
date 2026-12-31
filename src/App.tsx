@@ -18,6 +18,7 @@ const Talk = lazy(() => import('./features/Talk'))
 const Writing = lazy(() => import('./features/Writing'))
 const Review = lazy(() => import('./features/Review'))
 const Words = lazy(() => import('./features/Words'))
+const Listening = lazy(() => import('./features/Listening'))
 const Calendar = lazy(() => import('./features/Calendar'))
 const Records = lazy(() => import('./features/Records'))
 
@@ -45,6 +46,7 @@ function Page({ area, rest }: { area: string; rest: string[] }) {
   if (area === 'talk') return <Talk path={rest} />
   if (area === 'writing') return <Writing path={rest} />
   if (area === 'words') return <Words path={rest} />
+  if (area === 'listen') return <Listening />
   if (area === 'review') return <Review />
   if (area === 'calendar') return <Calendar />
   if (area === 'records') return <Records />

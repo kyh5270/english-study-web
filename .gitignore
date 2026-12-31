@@ -4,3 +4,4 @@ test-results
 playwright-report
 *.local
 *.mp3.tmp
+__pycache__

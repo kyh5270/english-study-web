@@ -182,7 +182,38 @@ export const pause = (ms: number, signal: AbortSignal) =>
     signal.addEventListener('abort', () => { window.clearTimeout(timer); resolve() }, { once: true })
   })
 
-class Player {
+/** 파일로 만든 조용한 소리를 틀어 쉰다. 화면이 꺼져도 소리가 이어지고 있어야 기기가 앱을 멈추지 않는다. */
+export async function quiet(ms: number, signal: AbortSignal): Promise<void> {
+  const el = (track ??= new Audio())
+  el.src = file('voice/silent.mp3')
+  el.loop = true
+  void el.play().catch(() => undefined)
+  await pause(ms, signal)
+  el.loop = false
+  el.pause()
+}
+/** 한국어 뜻은 기기 음성으로 읽는다. 없거나 막히면 그냥 넘어간다. */
+export function sayKorean(text: string, signal: AbortSignal): Promise<void> {
+  const s = synth()
+  const voice = s?.getVoices().find((v) => v.lang.startsWith('ko'))
+  if (!s || !voice) return Promise.resolve()
+  return new Promise((resolve) => {
+    const u = new SpeechSynthesisUtterance(text)
+    const finish = () => { window.clearTimeout(limit); signal.removeEventListener('abort', stop); resolve() }
+    const stop = () => { s.cancel(); finish() }
+    let limit = window.setTimeout(stop, 1500)
+    u.voice = voice
+    u.lang = 'ko-KR'
+    u.onstart = () => { window.clearTimeout(limit); limit = window.setTimeout(stop, 3000 + text.length * 250) }
+    u.onend = finish
+    u.onerror = finish
+    signal.addEventListener('abort', stop)
+    s.speak(u)
+  })
+}
+export const speedNow = () => speed
+
+export class Player {
   static speaking: Player | null = null
   control: AbortController | null = null
   begin(): AbortSignal {
