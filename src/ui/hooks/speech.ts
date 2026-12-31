@@ -112,6 +112,8 @@ const watch = (tell: () => void) => {
 export const useDeviceVoice = (lines: readonly Line[]) => useSyncExternalStore(watch, () => recorded !== null && navigator.onLine && lines.some((l) => !hasFile(pickLine(l))))
 const LOAD_LIMIT = 5000
 const file = (path: string) => `${import.meta.env.BASE_URL}${path}`
+/** 따로 둔 음성도 같은 주소 아래에 있어 앱의 보안 규칙을 바꾸지 않아도 된다. */
+const fileOf = (line: Line) => (recorded?.[accent].get(voiceName(line).slice(0, 8)) === 'more' ? `/english-study-voice/${voicePath(line, accent)}` : file(voicePath(line, accent)))
 /** 미리 만들어 둔 음성 파일을 읽는다. 파일이 없거나 연결이 끊겨 소리가 시작되지 않으면 silent다. */
 function playFile(line: Line, rate: number, signal: AbortSignal, onSpot?: OnSpot): Promise<Heard> {
   const el = (track ??= new Audio())
@@ -140,7 +142,7 @@ function playFile(line: Line, rate: number, signal: AbortSignal, onSpot?: OnSpot
     el.addEventListener('error', failed, on)
     el.addEventListener('pause', () => { if (!el.ended) failed() }, on)
     signal.addEventListener('abort', failed, on)
-    el.src = file(voicePath(line, accent))
+    el.src = fileOf(line)
     el.defaultPlaybackRate = rate
     el.playbackRate = rate
     el.play().catch(failed)

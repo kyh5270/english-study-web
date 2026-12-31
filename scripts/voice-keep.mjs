@@ -1,15 +1,14 @@
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 
-/** 만든 음성 가운데 이름이 맞는 mp3만 public에 넣고, 잰 쉼을 tools/voice/rhythm.json에 합친다. 사용법: voice-keep.mjs 폴더 */
-const from = process.argv[2]
-const file = 'tools/voice/rhythm.json'
+/** 만든 음성 가운데 이름이 맞는 mp3만 넣고, 잰 쉼을 합친다. 사용법: voice-keep.mjs 만든폴더 [넣을폴더 쉼기록파일] */
+const [from, root = 'public', file = 'tools/voice/rhythm.json'] = process.argv.slice(2)
 const rhythm = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : { us: {}, gb: {} }
 let kept = 0
 for (const name of readdirSync(from, { recursive: true, encoding: 'utf8' })) {
   if (/^voice(-gb)?\/[0-9a-f]{2}\/[0-9a-f]{14}\.mp3$/.test(name)) {
-    mkdirSync(dirname(join('public', name)), { recursive: true })
-    copyFileSync(join(from, name), join('public', name))
+    mkdirSync(dirname(join(root, name)), { recursive: true })
+    copyFileSync(join(from, name), join(root, name))
     kept++
   } else if (/^rhythm-\d+\.json$/.test(name)) {
     const part = JSON.parse(readFileSync(join(from, name), 'utf8'))

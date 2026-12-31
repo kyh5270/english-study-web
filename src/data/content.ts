@@ -48,10 +48,13 @@ export const loadExampleKo = {
   speaking: table(() => import('../../content/words/ko-speaking.json')), teps: table(() => import('../../content/words/ko-teps.json')),
 }
 const voiceSet = (names: string) => new Set(Array.from({ length: names.length / 8 }, (_, i) => names.slice(i * 8, i * 8 + 8)))
-/** 미리 만든 음성 파일이 있는 말의 목록 */
-export const loadVoiceNames = async (): Promise<Record<Accent, ReadonlySet<string>>> => {
+/** 음성 파일이 있는 곳. app은 이 앱 안, more는 용량 때문에 따로 둔 음성 저장소다. */
+export type VoiceHome = 'app' | 'more'
+const voiceHomes = (f: { names: string; more: string }): ReadonlyMap<string, VoiceHome> => new Map([...[...voiceSet(f.names)].map((n) => [n, 'app'] as const), ...[...voiceSet(f.more)].map((n) => [n, 'more'] as const)])
+/** 미리 만든 음성 파일이 있는 말과 그 파일이 있는 곳 */
+export const loadVoiceNames = async (): Promise<Record<Accent, ReadonlyMap<string, VoiceHome>>> => {
   const [us, gb] = await Promise.all([import('../../content/voice/us.json'), import('../../content/voice/gb.json')])
-  return { us: voiceSet(us.default.names), gb: voiceSet(gb.default.names) }
+  return { us: voiceHomes(us.default), gb: voiceHomes(gb.default) }
 }
 let pauses: Promise<Map<string, number[]>> | null = null
 export const loadPauses = () => (pauses ??= import('../../content/words/pauses.json').then((f) => readPauses(f.default)))

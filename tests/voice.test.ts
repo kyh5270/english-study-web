@@ -13,14 +13,18 @@ it.each(['us', 'gb'] as const)('%s: 음성 목록과 실제 파일이 같고, �
   if (process.env['VOICE_LIST']) writeFileSync(process.env['VOICE_LIST'], JSON.stringify([...lines.values()].map((l) => ({ who: l.who ?? 'W', text: spoken(l.text), file: voicePath(l, accent) }))))
   const wanted = new Set([...lines.values()].map((l) => voicePath(l, accent)))
   const names = (await loadVoiceNames())[accent]
-  const listed = [...lines.values()].filter((l) => names.has(voiceName(l).slice(0, 8)))
+  const listed = [...lines.values()].filter((l) => names.get(voiceName(l).slice(0, 8)) === 'app')
   expect(listed.filter((l) => !existsSync(`public/${voicePath(l, accent)}`)).map((l) => l.text)).toEqual([])
   const kept = readdirSync(`public/${root}`, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.mp3') && f !== 'silent.mp3').map((f) => `${root}/${f}`)
   expect(kept.filter((f) => !wanted.has(f))).toEqual([])
-  expect(names.size).toBe(kept.length)
+  expect([...names.values()].filter((home) => home === 'app').length).toBe(kept.length)
+  /** 따로 둔 음성은 파일 대신 목록으로 본다. 목록은 그 저장소의 파일에서 만든다. */
+  const known = new Set([...lines.values()].map((l) => voiceName(l).slice(0, 8)))
+  expect([...names.keys()].filter((n) => !known.has(n))).toEqual([])
 }, 30_000)
 it.each(['us', 'gb'] as const)('%s: 앱이 읽는 모든 말에 녹음이 있다', async (accent) => {
-  expect([...(await everyLine()).values()].filter((l) => !existsSync(`public/${voicePath(l, accent)}`)).map((l) => l.text)).toEqual([])
+  const names = (await loadVoiceNames())[accent]
+  expect([...(await everyLine()).values()].filter((l) => !names.has(voiceName(l).slice(0, 8))).map((l) => l.text)).toEqual([])
 }, 30_000)
 it('숙어의 물결표와 줄임표는 읽지 않는다', () => {
   expect([spoken('Would you be up for ...ing?'), spoken('be short (two people)'), spoken("What's the point of ~?")]).toEqual(['Would you be up for?', 'be short', "What's the point of?"])
