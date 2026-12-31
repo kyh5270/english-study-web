@@ -25,7 +25,7 @@
 "expressions":[{"en":"in front of the blackboard","ko":"칠판 앞에"},{"en":"raise one's hand","ko":"손을 들다"},{"en":"sit at a desk","ko":"책상에 앉다"}]},
 {"id":"picture-kitchen","part":"picture","mock":4,"scene":"kitchen","title":"함께 요리하기",
 "points":["장소: 가정의 부엌","중심 인물: 도마에서 채소를 써는 여자, 냄비를 젓는 남자","주변: 벽 선반의 접시와 병, 창문","느낌: 함께 식사를 준비하는 따뜻함"],
-"sample":"This picture shows a kitchen. A woman is chopping vegetables on a cutting board. Next to her, or nearby, a man is stirring a pot on the stove. On the wall, there is a shelf with some plates and bottles, and I can see a window too. It looks like they are preparing a meal together, which feels warm.",
+"sample":"This picture shows a kitchen. A woman is chopping vegetables on a cutting board. Near her, a man is stirring a pot on the stove. On the wall, there is a shelf with some plates and bottles, and I can see a window too. It looks like they are preparing a meal together, which feels warm.",
 "expressions":[{"en":"chop vegetables","ko":"채소를 썰다"},{"en":"stir a pot","ko":"냄비를 젓다"},{"en":"cutting board","ko":"도마"}]},
 {"id":"picture-crossing","part":"picture","mock":4,"scene":"crossing","title":"횡단보도",
 "points":["장소: 도심 거리의 횡단보도","중심 인물: 길을 건너는 네 사람","주변: 멈춘 자동차 한 대, 신호등, 뒤의 상점 건물","느낌: 질서 있는 도시 풍경"],

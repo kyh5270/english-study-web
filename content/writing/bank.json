@@ -1,1 +1,1894 @@
-[]
+[
+ {
+  "id": "daily-11",
+  "category": "daily",
+  "title": "식당 예약 인원 변경하기",
+  "brief": "이번 금요일 저녁에 4명으로 예약한 식당에 메시지를 보낸다. 인원이 6명으로 늘었고 일행 중 한 명은 땅콩 알레르기가 있다. 바꿀 수 있는지 묻고 안 될 때의 대안도 확인한다.",
+  "requirements": [
+   "기존 예약 정보",
+   "바뀐 인원",
+   "알레르기 안내",
+   "가능 여부와 대안 문의"
+  ],
+  "minWords": 50,
+  "sample": "Hello, I have a reservation for four this Friday at 7 p.m. under the name Minji Han. Two more friends are joining us, so could we change it to six people? Also, one of us has a peanut allergy. Could you let us know which dishes are safe for her? If a table for six isn't available at seven, would a later time work?",
+  "expressions": [
+   {
+    "en": "under the name Minji Han",
+    "ko": "~라는 이름으로 (예약한)"
+   },
+   {
+    "en": "Two more friends are joining us",
+    "ko": "친구 두 명이 더 온다"
+   },
+   {
+    "en": "has a peanut allergy",
+    "ko": "땅콩 알레르기가 있다"
+   },
+   {
+    "en": "isn't available",
+    "ko": "자리가 없다, 이용할 수 없다"
+   }
+  ],
+  "watch": [
+   "'4명 예약'은 a reservation for four라고 쓴다: a reservation of four people → a reservation for four",
+   "'알레르기가 있다'는 have an allergy나 be allergic to다: She has allergy to peanut. → She is allergic to peanuts.",
+   "if절에서는 미래의 일도 현재형으로 쓴다: If a table will not be available, → If a table isn't available,"
+  ]
+ },
+ {
+  "id": "daily-12",
+  "category": "daily",
+  "title": "빌린 물건을 망가뜨렸다고 알리기",
+  "brief": "친구 Daniel에게 빌린 캠핑 의자의 다리 하나가 부러졌다. 솔직하게 알리고 사과한다. 어떻게 보상할지 제안하고 친구의 의견을 묻는다.",
+  "requirements": [
+   "일어난 일",
+   "사과",
+   "보상 방법 제안",
+   "친구의 의견 묻기"
+  ],
+  "minWords": 60,
+  "sample": "Hey Daniel, I have some bad news. One of the legs on the camping chair I borrowed from you broke last night when I was folding it up. I'm really sorry. I should have been more careful. I can either take it to a repair shop or buy you a new one, whichever you prefer. I found the same model online, and it could arrive by Wednesday. Just tell me what works best for you.",
+  "expressions": [
+   {
+    "en": "I have some bad news",
+    "ko": "안 좋은 소식이 있어"
+   },
+   {
+    "en": "when I was folding it up",
+    "ko": "그것을 접다가"
+   },
+   {
+    "en": "I should have been more careful",
+    "ko": "더 조심했어야 했다"
+   },
+   {
+    "en": "whichever you prefer",
+    "ko": "네가 원하는 쪽으로"
+   }
+  ],
+  "watch": [
+   "'빌리다'는 borrow, '빌려주다'는 lend다: the chair you borrowed me → the chair you lent me 또는 the chair I borrowed from you",
+   "'~했어야 했다'는 should have p.p.다: I should be more careful last night. → I should have been more careful last night.",
+   "news는 셀 수 없는 명사다: a bad news → some bad news"
+  ]
+ },
+ {
+  "id": "daily-13",
+  "category": "daily",
+  "title": "독서 모임에 첫 인사 남기기",
+  "brief": "동네 영어 독서 모임의 단체 대화방에 새로 들어갔다. 자신을 소개하고 모임에 들어온 이유를 쓴다. 좋아하는 책 종류를 알리고 다음 모임에 관해 하나를 묻는다.",
+  "requirements": [
+   "자기소개",
+   "가입한 이유",
+   "좋아하는 책",
+   "다음 모임에 관한 질문"
+  ],
+  "minWords": 60,
+  "sample": "Hi everyone, I'm Sujin, and I moved to this neighborhood two months ago. I work as a nurse, so my schedule changes quite often. I joined this group because I want to read more and get to know people nearby. I'm really into mystery novels, but I'm happy to try something new. I'm looking forward to meeting you all. By the way, which book are we discussing next time, and should I finish it beforehand?",
+  "expressions": [
+   {
+    "en": "get to know people nearby",
+    "ko": "근처 사람들과 알고 지내다"
+   },
+   {
+    "en": "I'm really into mystery novels",
+    "ko": "추리소설을 정말 좋아한다"
+   },
+   {
+    "en": "I'm looking forward to meeting you all",
+    "ko": "모두 만나기를 기대한다"
+   },
+   {
+    "en": "beforehand",
+    "ko": "미리, 사전에"
+   }
+  ],
+  "watch": [
+   "look forward to 뒤에는 동명사를 쓴다: I'm looking forward to meet you. → I'm looking forward to meeting you.",
+   "'두 달 전에 이사 왔다'는 과거 시제다: I have moved here two months ago. → I moved here two months ago.",
+   "discuss에는 about을 붙이지 않는다: discuss about the book → discuss the book"
+  ]
+ },
+ {
+  "id": "daily-14",
+  "category": "daily",
+  "title": "중고 책상 가격 흥정하기",
+  "brief": "중고 거래 앱에서 80달러에 올라온 책상을 사고 싶다. 상태를 확인하고 가격을 조금 깎아 달라고 정중히 부탁한다. 직접 가져갈 수 있는 때도 알린다.",
+  "requirements": [
+   "관심 표현",
+   "상태 질문",
+   "희망 가격 제시",
+   "가져갈 수 있는 때"
+  ],
+  "minWords": 50,
+  "sample": "Hi, I'm interested in the desk you posted. Is it still available? Could you tell me if there are any scratches or loose parts? Would you be willing to take 65 dollars for it? I can pick it up myself this Saturday morning, so you won't have to deliver it. I can pay in cash on the spot. Let me know what you think.",
+  "expressions": [
+   {
+    "en": "Is it still available?",
+    "ko": "아직 거래 가능한가?"
+   },
+   {
+    "en": "Would you be willing to take 65 dollars",
+    "ko": "65달러에 주실 수 있는지"
+   },
+   {
+    "en": "pick it up myself",
+    "ko": "직접 가지러 가다"
+   },
+   {
+    "en": "pay in cash on the spot",
+    "ko": "현장에서 현금으로 내다"
+   }
+  ],
+  "watch": [
+   "'깎아 주세요'를 직역해 Please cut the price.라고 하면 무례하게 들린다: Would you be willing to take 65 dollars?",
+   "'관심 있다'는 interested in이다: I'm interesting in the desk. → I'm interested in the desk.",
+   "cash 앞의 전치사는 in이다: pay by the cash → pay in cash"
+  ]
+ },
+ {
+  "id": "daily-15",
+  "category": "daily",
+  "title": "병원 진료 예약 문의하기",
+  "brief": "며칠째 기침이 계속되어 동네 병원에 메시지를 보낸다. 증상과 시작한 때를 알리고 평일 저녁이나 토요일 예약이 가능한지 묻는다. 처음 방문이므로 준비물도 확인한다.",
+  "requirements": [
+   "증상과 기간",
+   "원하는 시간대",
+   "처음 방문임을 알리기",
+   "준비물 문의"
+  ],
+  "minWords": 60,
+  "sample": "Hello, I'd like to make an appointment with a doctor. I've had a dry cough and a sore throat for about five days, and it gets worse at night. I don't have a fever. Do you have any openings on a weekday after 6 p.m. or on Saturday? This will be my first visit to your clinic. Is there anything I should bring, such as an ID or a list of my medicines?",
+  "expressions": [
+   {
+    "en": "make an appointment",
+    "ko": "(병원 등에) 예약하다"
+   },
+   {
+    "en": "I've had a dry cough",
+    "ko": "마른기침을 해 왔다"
+   },
+   {
+    "en": "it gets worse at night",
+    "ko": "밤에 더 심해진다"
+   },
+   {
+    "en": "Do you have any openings",
+    "ko": "빈 예약 시간이 있는가"
+   }
+  ],
+  "watch": [
+   "병원 예약은 appointment, 식당과 숙소 예약은 reservation이다: make a reservation with a doctor → make an appointment with a doctor",
+   "지금까지 계속된 증상은 현재완료로 쓴다: I have a cough since five days. → I've had a cough for five days.",
+   "'약을 먹다'는 take medicine이다: eat medicine → take medicine"
+  ]
+ },
+ {
+  "id": "daily-16",
+  "category": "daily",
+  "title": "개를 맡길 때 남기는 메모",
+  "brief": "주말에 반려견 Bori를 친구 Emma에게 맡긴다. 밥, 산책, 주의할 점을 정리한 메모를 남긴다. 급한 일이 생기면 어떻게 할지도 적는다.",
+  "requirements": [
+   "밥 주는 시간과 양",
+   "산책 방법",
+   "주의할 점",
+   "비상 연락"
+  ],
+  "minWords": 70,
+  "sample": "Hi Emma, thank you again for looking after Bori this weekend. Please feed him twice a day, at 8 a.m. and 7 p.m., with one cup of dry food each time. He needs a short walk in the morning and a longer one after dinner. Keep him on a leash because he tends to chase bicycles. Please don't give him any grapes or chocolate, even if he begs. If anything seems wrong, call me right away. The vet's number is on the fridge.",
+  "expressions": [
+   {
+    "en": "looking after Bori",
+    "ko": "Bori를 돌보다"
+   },
+   {
+    "en": "Keep him on a leash",
+    "ko": "목줄을 매 두다"
+   },
+   {
+    "en": "he tends to chase bicycles",
+    "ko": "자전거를 쫓아가는 경향이 있다"
+   },
+   {
+    "en": "If anything seems wrong",
+    "ko": "뭔가 이상해 보이면"
+   }
+  ],
+  "watch": [
+   "'하루에 두 번'은 twice a day다: two times in a day → twice a day",
+   "'돌보다'는 look after나 take care of다: Thank you for caring my dog. → Thank you for looking after my dog.",
+   "tend 뒤에는 to부정사를 쓴다: He tends chasing bikes. → He tends to chase bikes."
+  ]
+ },
+ {
+  "id": "daily-17",
+  "category": "daily",
+  "title": "숙소에 늦은 도착 알리기",
+  "brief": "예약한 게스트하우스에 메시지를 보낸다. 비행기가 지연되어 자정 무렵에야 도착할 것 같다. 늦게 들어가는 방법을 묻고 예약을 유지해 달라고 부탁한다.",
+  "requirements": [
+   "예약 정보",
+   "지연 사실과 예상 도착 시간",
+   "입실 방법 문의",
+   "예약 유지 요청"
+  ],
+  "minWords": 60,
+  "sample": "Hello, my name is Kyungho Lee, and I have a booking for two nights starting today. My flight has been delayed by three hours, so I probably won't arrive until around midnight. Will someone be at the front desk at that time? If not, could you tell me how to get my key? Please hold my room, as I will definitely be there tonight. Sorry for any trouble this may cause.",
+  "expressions": [
+   {
+    "en": "a booking for two nights",
+    "ko": "2박 예약"
+   },
+   {
+    "en": "has been delayed by three hours",
+    "ko": "세 시간 지연되었다"
+   },
+   {
+    "en": "won't arrive until around midnight",
+    "ko": "자정 무렵에야 도착한다"
+   },
+   {
+    "en": "Please hold my room",
+    "ko": "방을 잡아 두어 달라"
+   }
+  ],
+  "watch": [
+   "'자정이 되어야 도착한다'는 not ... until로 쓴다: I will arrive until midnight. → I won't arrive until midnight.",
+   "'세 시간 지연'의 차이를 나타낼 때는 by를 쓴다: delayed for three hours late → delayed by three hours",
+   "비행기가 지연되는 것은 수동태다: My flight delayed. → My flight has been delayed."
+  ]
+ },
+ {
+  "id": "daily-18",
+  "category": "daily",
+  "title": "생일 모임에 못 간다고 답하기",
+  "brief": "친구 Olivia가 토요일 생일 저녁에 초대했지만 그날은 사촌의 결혼식이 있다. 서운하지 않게 거절한다. 축하 인사를 전하고 따로 만날 날을 제안한다.",
+  "requirements": [
+   "초대에 대한 감사",
+   "못 가는 이유",
+   "축하 인사",
+   "따로 만날 제안"
+  ],
+  "minWords": 50,
+  "sample": "Hi Olivia, thanks so much for inviting me! I wish I could come, but my cousin is getting married on Saturday, and I'll be in Daejeon all day. Happy early birthday! I hope you have a wonderful night. Can I make it up to you by taking you out for lunch next week? My treat. Are you free on Wednesday or Friday?",
+  "expressions": [
+   {
+    "en": "I wish I could come",
+    "ko": "갈 수 있으면 좋을 텐데"
+   },
+   {
+    "en": "Happy early birthday",
+    "ko": "미리 생일 축하해"
+   },
+   {
+    "en": "make it up to you",
+    "ko": "(못 간 것을) 보답하다, 만회하다"
+   },
+   {
+    "en": "My treat",
+    "ko": "내가 살게"
+   }
+  ],
+  "watch": [
+   "이룰 수 없는 바람은 I wish I could로 쓴다: I wish I can come. → I wish I could come.",
+   "'결혼하다'는 get married to다: get married with him → get married to him",
+   "'내가 살게'는 It's my treat나 I'll treat you다: I will shoot. → It's my treat."
+  ]
+ },
+ {
+  "id": "daily-19",
+  "category": "daily",
+  "title": "룸메이트에게 집안일 분담 제안하기",
+  "brief": "함께 사는 룸메이트 Alex에게 메모를 남긴다. 요즘 청소와 설거지를 거의 혼자 하고 있다. 탓하는 말투를 피하고 나누는 방법을 제안한 뒤 생각을 묻는다.",
+  "requirements": [
+   "상황 설명",
+   "비난하지 않는 말투",
+   "구체적인 분담안",
+   "의견 묻기"
+  ],
+  "minWords": 70,
+  "sample": "Hey Alex, I know we've both been busy lately, but I wanted to talk about the housework. I've been doing most of the dishes and cleaning, and it's getting a bit hard to keep up. How about we take turns? For example, I could clean the bathroom on even weeks, and you could do it on odd weeks. Also, whoever cooks doesn't have to wash up. Does that sound fair to you? I'm open to other ideas, too.",
+  "expressions": [
+   {
+    "en": "it's getting a bit hard to keep up",
+    "ko": "감당하기 조금 벅차지고 있다"
+   },
+   {
+    "en": "How about we take turns?",
+    "ko": "번갈아 하는 건 어때?"
+   },
+   {
+    "en": "whoever cooks",
+    "ko": "요리한 사람은 누구든"
+   },
+   {
+    "en": "Does that sound fair to you?",
+    "ko": "공평한 것 같아?"
+   },
+   {
+    "en": "I'm open to other ideas",
+    "ko": "다른 의견도 환영한다"
+   }
+  ],
+  "watch": [
+   "You never clean.처럼 you로 시작하면 비난으로 들린다: I've been doing most of the cleaning.처럼 내 상황을 말한다",
+   "'설거지하다'는 do the dishes나 wash up이다: wash the dish work → do the dishes",
+   "homework는 학교 숙제다. 집안일은 housework다: divide the homework → divide the housework"
+  ]
+ },
+ {
+  "id": "daily-20",
+  "category": "daily",
+  "title": "친구에게 당일치기 코스 추천하기",
+  "brief": "외국인 친구 Lucas가 다음 달 서울에 와서 하루 비는 날이 있다고 한다. 하루 코스를 시간 순서대로 추천한다. 이유와 준비할 것도 덧붙인다.",
+  "requirements": [
+   "오전 일정",
+   "오후와 저녁 일정",
+   "추천 이유",
+   "준비할 것"
+  ],
+  "minWords": 70,
+  "sample": "Hi Lucas, here's my plan for your free day. In the morning, start at one of the old palaces, since it's much quieter before the tour groups arrive. After that, walk to a nearby market and try some mung bean pancakes for lunch. In the afternoon, explore the narrow streets with traditional houses, and then take a bus up to Namsan to watch the sunset. The view is totally worth it. Wear comfortable shoes because you'll be walking a lot.",
+  "expressions": [
+   {
+    "en": "before the tour groups arrive",
+    "ko": "단체 관광객이 오기 전에"
+   },
+   {
+    "en": "take a bus up to Namsan",
+    "ko": "버스를 타고 남산에 올라가다"
+   },
+   {
+    "en": "totally worth it",
+    "ko": "그럴 만한 가치가 충분하다"
+   },
+   {
+    "en": "Wear comfortable shoes",
+    "ko": "편한 신발을 신어라"
+   }
+  ],
+  "watch": [
+   "worth 뒤에는 명사나 동명사를 쓴다: It is worth to visit. → It is worth visiting.",
+   "'구경하다'를 모두 watch로 쓰지 않는다: watch the palace → see the palace, explore the palace",
+   "장소 방문에 go를 쓸 때는 to가 필요하다: go the market → go to the market"
+  ]
+ },
+ {
+  "id": "daily-21",
+  "category": "daily",
+  "title": "도서관에 대출 연장 요청하기",
+  "brief": "빌린 책 두 권의 반납일이 내일인데 감기에 걸려 다 읽지 못했고 갈 수도 없다. 도서관에 메일로 연장을 요청한다. 연장이 안 될 때 다른 방법이 있는지도 묻는다.",
+  "requirements": [
+   "빌린 책과 반납일",
+   "연장이 필요한 이유",
+   "원하는 연장 기간",
+   "다른 방법 문의"
+  ],
+  "minWords": 50,
+  "sample": "Hello, I borrowed two books on gardening, and they are due tomorrow. I've come down with a bad cold, so I haven't finished them, and I can't go out either. Would it be possible to renew them for one more week? My card number ends in 4821. If someone else has requested them, could a family member return them for me the day after tomorrow without a late fee?",
+  "expressions": [
+   {
+    "en": "they are due tomorrow",
+    "ko": "반납일이 내일이다"
+   },
+   {
+    "en": "come down with a bad cold",
+    "ko": "심한 감기에 걸리다"
+   },
+   {
+    "en": "renew them for one more week",
+    "ko": "일주일 더 연장하다"
+   },
+   {
+    "en": "ends in 4821",
+    "ko": "끝자리가 4821이다"
+   }
+  ],
+  "watch": [
+   "'대출을 연장하다'는 renew를 쓴다: extend the books → renew the books",
+   "부정문 뒤의 '~도'는 either다: I can't go out too. → I can't go out either.",
+   "'감기에 걸리다'는 catch a cold나 come down with a cold다: I've caught by a cold. → I've caught a cold."
+  ]
+ },
+ {
+  "id": "daily-22",
+  "category": "daily",
+  "title": "새해 목표를 쓰는 일기",
+  "brief": "올해 이루고 싶은 목표를 영어 일기로 쓴다. 목표와 그 이유, 구체적인 실천 방법을 담는다. 지난해에 실패한 경험에서 배운 점도 넣는다.",
+  "requirements": [
+   "올해의 목표",
+   "목표를 정한 이유",
+   "실천 방법",
+   "지난 경험에서 배운 점"
+  ],
+  "minWords": 70,
+  "sample": "This year, I want to learn how to swim. I've always been afraid of deep water, and I'm tired of just sitting on the beach while my friends have fun. I've signed up for a beginner class that meets every Tuesday and Thursday before work. Last year, I planned to go jogging every single day and gave up after two weeks. I learned that a goal that is too ambitious doesn't last, so this time I'm starting small.",
+  "expressions": [
+   {
+    "en": "I'm tired of just sitting",
+    "ko": "앉아만 있는 것에 질렸다"
+   },
+   {
+    "en": "I've signed up for",
+    "ko": "~에 등록했다"
+   },
+   {
+    "en": "gave up after two weeks",
+    "ko": "2주 만에 포기했다"
+   },
+   {
+    "en": "starting small",
+    "ko": "작게 시작하다"
+   }
+  ],
+  "watch": [
+   "'수영하는 법'은 how to swim이다: learn swimming method → learn how to swim",
+   "be afraid of 뒤에는 명사나 동명사를 쓴다: afraid of swim → afraid of swimming",
+   "every day는 '매일', everyday는 '일상적인'이라는 형용사다: I jog everyday. → I jog every day."
+  ]
+ },
+ {
+  "id": "email-11",
+  "category": "email",
+  "title": "계약 단가 인하 협상",
+  "brief": "거래처 담당자 Mr. Bennett이 보낸 연간 유지보수 견적이 작년보다 12% 올랐다. 관계를 해치지 않으면서 인상 폭을 낮춰 달라고 요청한다. 계약 기간을 2년으로 늘리는 조건을 제시한다.",
+  "requirements": [
+   "견적에 대한 감사",
+   "인상 폭에 대한 우려",
+   "조건부 제안",
+   "회신 요청"
+  ],
+  "minWords": 80,
+  "sample": "Subject: Your Maintenance Quote for Next Year\n\nDear Mr. Bennett,\n\nThank you for sending the quote. We have been very satisfied with your team's support over the past year.\n\nHowever, a 12 percent increase is more than we had budgeted for. We understand that your costs have gone up, but we would find it difficult to approve the quote as it stands.\n\nWould you consider limiting the increase to 5 percent if we signed a two-year contract instead of a one-year one? We believe this would give both sides more stability.\n\nI look forward to hearing your thoughts.\n\nBest regards,\nHyejin Choi",
+  "expressions": [
+   {
+    "en": "more than we had budgeted for",
+    "ko": "예산으로 잡은 것보다 많다"
+   },
+   {
+    "en": "as it stands",
+    "ko": "지금 상태 그대로는"
+   },
+   {
+    "en": "Would you consider limiting",
+    "ko": "~로 제한하는 것을 검토해 주시겠는가"
+   },
+   {
+    "en": "instead of a one-year one",
+    "ko": "1년 계약 대신"
+   },
+   {
+    "en": "I look forward to hearing your thoughts",
+    "ko": "의견을 기다린다"
+   }
+  ],
+  "watch": [
+   "'12% 인상'에서 percent에는 -s를 붙이지 않는다: 12 percents increase → a 12 percent increase",
+   "consider 뒤에는 동명사를 쓴다: consider to lower the price → consider lowering the price",
+   "Please discount.는 요구처럼 들린다: Would you consider limiting the increase to 5 percent?"
+  ]
+ },
+ {
+  "id": "email-12",
+  "category": "email",
+  "title": "추가 업무 요청 정중히 거절하기",
+  "brief": "다른 팀의 Laura가 이번 주 금요일까지 발표 자료를 만들어 달라고 부탁했다. 지금 마감이 겹쳐 맡을 수 없다. 거절하되 도울 수 있는 다른 방법을 제안한다.",
+  "requirements": [
+   "요청에 대한 답",
+   "거절 이유",
+   "대안 제시",
+   "상대를 배려하는 마무리"
+  ],
+  "minWords": 70,
+  "sample": "Subject: Re: Presentation Slides for Friday\n\nHi Laura,\n\nThank you for thinking of me. Unfortunately, I won't be able to put the slides together by Friday. I'm working on two reports that are both due this week, and I don't want to rush your presentation.\n\nThat said, I'd be happy to share the template I used last quarter, which should save you some time. I could also spend half an hour on Thursday looking over your draft.\n\nI hope this helps, and good luck with the presentation.\n\nBest,\nMinseok",
+  "expressions": [
+   {
+    "en": "Thank you for thinking of me",
+    "ko": "나를 떠올려 줘서 고맙다"
+   },
+   {
+    "en": "I won't be able to",
+    "ko": "~할 수 없을 것 같다"
+   },
+   {
+    "en": "put the slides together",
+    "ko": "슬라이드를 만들다"
+   },
+   {
+    "en": "That said",
+    "ko": "그렇기는 하지만"
+   },
+   {
+    "en": "I'd be happy to share",
+    "ko": "기꺼이 공유하겠다"
+   }
+  ],
+  "watch": [
+   "'금요일까지' 완료는 by, 계속은 until이다: finish it until Friday → finish it by Friday",
+   "I can't. I'm busy.만 쓰면 차갑게 들린다: Unfortunately, I won't be able to help this week.처럼 완곡하게 쓴다",
+   "'발표 자료'는 presentation slides가 자연스럽다: make the presentation data → make the presentation slides"
+  ]
+ },
+ {
+  "id": "email-13",
+  "category": "email",
+  "title": "파손된 납품에 대해 항의하기",
+  "brief": "납품업체 담당자 Mr. Ortiz에게서 주문한 사무용 모니터 20대 중 4대가 화면이 깨진 채 도착했다. 감정적인 표현 없이 문제를 알리고 교체와 기한을 요구한다. 같은 일이 반복되지 않도록 요청한다.",
+  "requirements": [
+   "주문과 문제 상황",
+   "원하는 조치와 기한",
+   "증빙 자료 안내",
+   "재발 방지 요청"
+  ],
+  "minWords": 80,
+  "sample": "Subject: Damaged Monitors in Order 3158\n\nDear Mr. Ortiz,\n\nWe received our order of 20 monitors yesterday, but I'm afraid four of them arrived with cracked screens. The outer boxes were also badly dented. I have attached photos for your reference.\n\nAs we need these for new staff starting on the 15th, could you send replacements by the 12th? Please also let us know how you would like us to return the damaged units.\n\nThis is the second time we have had a problem with packaging, so we would appreciate it if you could look into how your shipments are handled.\n\nSincerely,\nDayoung Kim",
+  "expressions": [
+   {
+    "en": "I'm afraid",
+    "ko": "유감스럽게도"
+   },
+   {
+    "en": "arrived with cracked screens",
+    "ko": "화면이 깨진 채 도착했다"
+   },
+   {
+    "en": "for your reference",
+    "ko": "참고하시도록"
+   },
+   {
+    "en": "we would appreciate it if",
+    "ko": "~해 주시면 감사하겠다"
+   },
+   {
+    "en": "look into",
+    "ko": "조사하다, 살펴보다"
+   }
+  ],
+  "watch": [
+   "appreciate 뒤에는 목적어 it이 필요하다: We would appreciate if you could. → We would appreciate it if you could.",
+   "'첨부합니다'는 I have attached로 쓴다: I attach to you the photos. → I have attached the photos.",
+   "damage는 '피해'의 뜻일 때 셀 수 없다: many damages → a lot of damage (damages는 손해배상금)"
+  ]
+ },
+ {
+  "id": "email-14",
+  "category": "email",
+  "title": "잘못 보낸 첨부 파일 사과하기",
+  "brief": "협력사 Ms. Evans에게 회의 자료를 보내면서 내부 검토용 초안을 잘못 첨부했다. 실수를 인정하고 사과한다. 파일 삭제를 부탁하고 올바른 파일을 다시 보낸다.",
+  "requirements": [
+   "실수 인정",
+   "삭제 요청",
+   "올바른 파일 안내",
+   "사과와 재발 방지"
+  ],
+  "minWords": 70,
+  "sample": "Subject: Correct File Attached: Meeting Materials\n\nDear Ms. Evans,\n\nI'm writing to correct an error in my previous email. I mistakenly attached an internal draft instead of the final meeting materials.\n\nCould you please delete that file without opening or forwarding it? The correct version, dated May 8, is attached to this message.\n\nI apologize for any confusion this may have caused. From now on, I will double-check all attachments before sending them.\n\nKind regards,\nSeoyeon Jung",
+  "expressions": [
+   {
+    "en": "I mistakenly attached",
+    "ko": "실수로 첨부했다"
+   },
+   {
+    "en": "instead of the final meeting materials",
+    "ko": "최종 회의 자료 대신"
+   },
+   {
+    "en": "without opening or forwarding it",
+    "ko": "열거나 전달하지 말고"
+   },
+   {
+    "en": "any confusion this may have caused",
+    "ko": "이로 인해 생겼을 수 있는 혼란"
+   },
+   {
+    "en": "double-check",
+    "ko": "다시 한번 확인하다"
+   }
+  ],
+  "watch": [
+   "'실수로'는 by mistake나 mistakenly다: I sent it by my mistake. → I sent it by mistake.",
+   "attach의 대상은 to로 잇는다: attached in this email → attached to this email",
+   "confusion은 셀 수 없는 명사다: many confusions → a lot of confusion"
+  ]
+ },
+ {
+  "id": "email-15",
+  "category": "email",
+  "title": "보고서 마감 연장 협상하기",
+  "brief": "상사 Mr. Grant가 금요일까지 시장 조사 보고서를 요청했다. 필요한 자료가 다음 주 월요일에야 들어온다. 연장을 요청하면서 금요일에 먼저 낼 수 있는 것을 제안한다.",
+  "requirements": [
+   "마감 연장 요청",
+   "지연 사유",
+   "금요일에 제출할 부분",
+   "새 마감일 제안"
+  ],
+  "minWords": 70,
+  "sample": "Subject: Deadline for the Market Research Report\n\nDear Mr. Grant,\n\nI wanted to ask whether there is any flexibility on Friday's deadline for the market research report. The survey agency has just told me that the final data won't arrive until Monday.\n\nI could send you a draft on Friday that covers everything except the survey results. I would then submit the complete report by Wednesday.\n\nWould that work for you? If Friday is firm, I can prepare a shorter version based on last month's figures.\n\nThank you,\nJunho",
+  "expressions": [
+   {
+    "en": "whether there is any flexibility on",
+    "ko": "~에 조정 여지가 있는지"
+   },
+   {
+    "en": "won't arrive until Monday",
+    "ko": "월요일에야 도착한다"
+   },
+   {
+    "en": "everything except the survey results",
+    "ko": "설문 결과를 뺀 전부"
+   },
+   {
+    "en": "If Friday is firm",
+    "ko": "금요일을 바꿀 수 없다면"
+   }
+  ],
+  "watch": [
+   "'마감을 늘리다'는 extend the deadline이다. delay the deadline보다 자연스럽다: increase the deadline → extend the deadline",
+   "'~까지 제출'은 by를 쓴다: I will submit it until Wednesday. → I will submit it by Wednesday.",
+   "all, everything 같은 말 뒤에는 except만 써도 되지만(everything except the data), 문장 맨 앞에서는 Except for를 쓴다: Except the data, the report is done. → Except for the data, the report is done."
+  ]
+ },
+ {
+  "id": "email-16",
+  "category": "email",
+  "title": "놓친 회의에 대해 사과하기",
+  "brief": "일정을 착각해 고객 Ms. Reyes와의 화상 회의에 들어가지 못했다. 변명 없이 사과하고 다시 만날 시간을 제안한다. 상대의 시간을 낭비한 점을 인정한다.",
+  "requirements": [
+   "분명한 사과",
+   "간단한 경위",
+   "새 일정 제안",
+   "상대의 편의 배려"
+  ],
+  "minWords": 70,
+  "sample": "Subject: My Apologies for Missing Our Call\n\nDear Ms. Reyes,\n\nI am very sorry for missing our video call this morning. I had entered the wrong date in my calendar, and the mistake is entirely mine. I realize that I wasted your valuable time.\n\nIf you are still willing to meet, I am available any time on Thursday or Friday afternoon. Please choose whatever suits you best, and I will send the invitation right away.\n\nThank you for your understanding.\n\nSincerely,\nTaewoo Shin",
+  "expressions": [
+   {
+    "en": "I am very sorry for missing",
+    "ko": "놓쳐서 정말 죄송하다"
+   },
+   {
+    "en": "the mistake is entirely mine",
+    "ko": "전적으로 내 잘못이다"
+   },
+   {
+    "en": "I am available any time",
+    "ko": "언제든 시간이 된다"
+   },
+   {
+    "en": "whatever suits you best",
+    "ko": "가장 편하신 것"
+   },
+   {
+    "en": "right away",
+    "ko": "바로"
+   }
+  ],
+  "watch": [
+   "sorry for 뒤에는 동명사를 쓴다: sorry for miss the meeting → sorry for missing the meeting",
+   "'회의에 참석하다'는 attend 뒤에 전치사를 쓰지 않는다: attend to the meeting → attend the meeting",
+   "Sorry for late.는 틀린 표현이다: Sorry for being late. 또는 Sorry I'm late."
+  ]
+ },
+ {
+  "id": "email-17",
+  "category": "email",
+  "title": "지원자에게 불합격 알리기",
+  "brief": "면접을 본 지원자 Mr. Coleman에게 이번에는 채용하지 않기로 했음을 알린다. 감사를 전하고 결과를 분명하게 쓴다. 장점을 언급하고 앞날을 응원한다.",
+  "requirements": [
+   "지원과 면접에 대한 감사",
+   "분명한 결과 안내",
+   "긍정적인 평가",
+   "향후 응원"
+  ],
+  "minWords": 60,
+  "sample": "Subject: Your Application for the Designer Position\n\nDear Mr. Coleman,\n\nThank you for taking the time to interview with us last week. After careful consideration, we have decided to move forward with another candidate.\n\nThis was not an easy decision. We were impressed by your portfolio and the thoughtful way you explained your work. We would be glad to hear from you if a suitable position opens up in the future.\n\nWe wish you every success in your job search.\n\nSincerely,\nHuman Resources Team",
+  "expressions": [
+   {
+    "en": "After careful consideration",
+    "ko": "신중히 검토한 끝에"
+   },
+   {
+    "en": "move forward with another candidate",
+    "ko": "다른 지원자로 진행하다"
+   },
+   {
+    "en": "We were impressed by",
+    "ko": "~에 깊은 인상을 받았다"
+   },
+   {
+    "en": "opens up",
+    "ko": "(자리가) 나다"
+   },
+   {
+    "en": "We wish you every success",
+    "ko": "성공을 기원한다"
+   }
+  ],
+  "watch": [
+   "'지원자'는 applicant나 candidate다. supporter는 '후원자'라는 뜻이다",
+   "You failed.처럼 직접 말하지 않는다: we have decided to move forward with another candidate로 완곡하게 쓴다",
+   "impressed 뒤에는 by나 with를 쓴다: We were impressive by your work. → We were impressed by your work."
+  ]
+ },
+ {
+  "id": "email-18",
+  "category": "email",
+  "title": "납기를 앞당겨 달라고 요청하기",
+  "brief": "행사가 일주일 앞당겨져 인쇄업체 Ms. Turner에게 맡긴 안내 책자를 더 빨리 받아야 한다. 무리한 부탁임을 인정하면서 가능한지 묻는다. 추가 비용과 부분 납품 가능성도 확인한다.",
+  "requirements": [
+   "일정 변경 사유",
+   "원하는 납품일",
+   "추가 비용 문의",
+   "부분 납품 대안"
+  ],
+  "minWords": 80,
+  "sample": "Subject: Possible Earlier Delivery of Our Brochures\n\nDear Ms. Turner,\n\nI hope you are doing well. Our event has been moved up by a week, so we now need the brochures by March 6 rather than March 13.\n\nI realize this is short notice. Is there any chance you could meet the new date? If a rush fee applies, please let me know the amount so that I can get it approved.\n\nShould the full order not be possible by then, would you be able to deliver 200 copies first and the rest later?\n\nI would be grateful for a reply by tomorrow.\n\nBest regards,\nEunji Oh",
+  "expressions": [
+   {
+    "en": "has been moved up by a week",
+    "ko": "일주일 앞당겨졌다"
+   },
+   {
+    "en": "this is short notice",
+    "ko": "촉박한 부탁이다"
+   },
+   {
+    "en": "Is there any chance you could",
+    "ko": "혹시 ~해 주실 수 있는가"
+   },
+   {
+    "en": "If a rush fee applies",
+    "ko": "급행 비용이 붙는다면"
+   },
+   {
+    "en": "Should the full order not be possible",
+    "ko": "전체 수량이 어렵다면"
+   }
+  ],
+  "watch": [
+   "'일정을 앞당기다'는 move up이나 bring forward다: pull the schedule → move up the schedule",
+   "'A가 아니라 B'는 B rather than A 또는 B instead of A다: by March 6 than March 13 → by March 6 rather than March 13",
+   "copy는 책자를 셀 때 쓴다: 200 brochures papers → 200 copies of the brochure"
+  ]
+ },
+ {
+  "id": "email-19",
+  "category": "email",
+  "title": "답이 없는 자료 요청 다시 보내기",
+  "brief": "지난주 재무팀 Nathan에게 분기 비용 자료를 요청했지만 답이 없다. 재촉하는 느낌을 줄이면서 다시 요청한다. 언제까지 왜 필요한지 밝힌다.",
+  "requirements": [
+   "지난 요청 언급",
+   "필요한 자료",
+   "기한과 이유",
+   "도움 제안"
+  ],
+  "minWords": 60,
+  "sample": "Subject: Following Up: Quarterly Expense Figures\n\nHi Nathan,\n\nI just wanted to follow up on my email from last Tuesday about the quarterly expense figures for our team.\n\nCould you send them over by this Thursday? I need to include them in the budget plan that goes to our manager on Friday.\n\nIf someone else is handling this now, just point me in the right direction. I'm also happy to help if anything is unclear.\n\nThanks,\nJiwon",
+  "expressions": [
+   {
+    "en": "follow up on",
+    "ko": "~에 관해 다시 확인하다"
+   },
+   {
+    "en": "send them over",
+    "ko": "보내 주다"
+   },
+   {
+    "en": "that goes to our manager",
+    "ko": "관리자에게 올라가는"
+   },
+   {
+    "en": "point me in the right direction",
+    "ko": "누구에게 물어야 할지 알려 주다"
+   }
+  ],
+  "watch": [
+   "'지난 메일 건을 다시 확인하다'는 follow up on이다: remind you my email → follow up on my email",
+   "remind는 사람을 목적어로 쓰고 of나 to를 잇는다: I remind the deadline. → I'd like to remind you of the deadline.",
+   "Why don't you reply?는 따지는 말로 들린다: I just wanted to follow up으로 시작한다"
+  ]
+ },
+ {
+  "id": "email-20",
+  "category": "email",
+  "title": "신입 사원 환영 메일 보내기",
+  "brief": "다음 주 월요일에 팀에 합류하는 신입 사원 Grace에게 메일을 보낸다. 환영 인사와 첫날 출근 정보를 알린다. 준비물과 담당 멘토도 안내한다.",
+  "requirements": [
+   "환영 인사",
+   "첫날 시간과 장소",
+   "가져올 것",
+   "멘토 안내"
+  ],
+  "minWords": 70,
+  "sample": "Subject: Welcome to the Team, Grace!\n\nDear Grace,\n\nWelcome aboard! We are all excited to have you join us next Monday.\n\nOn your first day, please come to the reception desk on the third floor at 9:30 a.m. Don't forget to bring your ID and a copy of your bank details.\n\nBrian will be your mentor for the first month. He will show you around the office and help you set up your computer. We have also planned a team lunch so that you can meet everyone.\n\nSee you soon,\nSora",
+  "expressions": [
+   {
+    "en": "Welcome aboard",
+    "ko": "합류를 환영한다"
+   },
+   {
+    "en": "excited to have you join us",
+    "ko": "함께하게 되어 기쁘다"
+   },
+   {
+    "en": "Don't forget to bring",
+    "ko": "꼭 가져오라"
+   },
+   {
+    "en": "show you around",
+    "ko": "안내하며 둘러보게 해 주다"
+   },
+   {
+    "en": "set up your computer",
+    "ko": "컴퓨터를 설정하다"
+   }
+  ],
+  "watch": [
+   "forget 뒤의 to부정사는 앞으로 할 일, 동명사는 지난 일이다: Don't forget bringing your ID. → Don't forget to bring your ID.",
+   "'소개해 주다(구경시켜 주다)'는 show around다: introduce you the office → show you around the office",
+   "join은 타동사라 to를 붙이지 않는다: join to our team → join our team"
+  ]
+ },
+ {
+  "id": "email-21",
+  "category": "email",
+  "title": "부재 기간 업무 인계 알리기",
+  "brief": "다음 주에 휴가를 가게 되어 협력사 담당자들에게 메일을 보낸다. 부재 기간과 대신 연락받을 사람을 알린다. 진행 중인 일의 상태도 짧게 정리한다.",
+  "requirements": [
+   "부재 기간",
+   "대리 담당자",
+   "진행 중인 업무 상태",
+   "복귀 후 안내"
+  ],
+  "minWords": 70,
+  "sample": "Subject: Out of Office From June 3 to 10\n\nDear all,\n\nI will be on leave from June 3 to June 10. While I'm away, Hannah Ford will be covering for me, so please send any urgent questions to her.\n\nAs for our current work, the sample designs were sent out on Friday, and we are waiting for your feedback. Hannah has all the files and can make minor changes if needed.\n\nI will be back on June 11 and will catch up on any remaining emails then.\n\nBest regards,\nDoyun",
+  "expressions": [
+   {
+    "en": "I will be on leave",
+    "ko": "휴가 중일 것이다"
+   },
+   {
+    "en": "will be covering for me",
+    "ko": "내 업무를 대신 볼 것이다"
+   },
+   {
+    "en": "As for our current work",
+    "ko": "진행 중인 일에 관해서는"
+   },
+   {
+    "en": "catch up on",
+    "ko": "밀린 것을 처리하다"
+   }
+  ],
+  "watch": [
+   "'휴가 중'은 on leave나 on vacation이다: in vacation → on vacation",
+   "while 뒤에는 절, during 뒤에는 명사를 쓴다: during I'm away → while I'm away",
+   "'연락해 주세요'의 contact에는 to를 붙이지 않는다: contact to Hannah → contact Hannah"
+  ]
+ },
+ {
+  "id": "email-22",
+  "category": "email",
+  "title": "퇴사하며 감사 인사 전하기",
+  "brief": "다음 주 금요일을 끝으로 회사를 떠난다. 함께 일한 동료들에게 감사 메일을 보낸다. 기억에 남는 일 하나와 앞으로 연락할 방법을 담는다.",
+  "requirements": [
+   "마지막 근무일 안내",
+   "감사 인사",
+   "기억에 남는 일",
+   "연락 방법"
+  ],
+  "minWords": 80,
+  "sample": "Subject: Saying Goodbye\n\nDear colleagues,\n\nAfter four years here, I have decided to move on, and next Friday will be my last day.\n\nI am truly grateful for everything you have taught me. I will especially remember the week we stayed late to prepare for the spring launch and survived on cold pizza. It was exhausting, but I have never felt more like part of a team.\n\nI will hand over my projects to Kevin by Wednesday. If you would like to keep in touch, you can reach me at my personal email address, which is in my signature.\n\nWith warm wishes,\nNayeon",
+  "expressions": [
+   {
+    "en": "move on",
+    "ko": "(다음 단계로) 옮겨 가다"
+   },
+   {
+    "en": "I am truly grateful for",
+    "ko": "~에 진심으로 감사한다"
+   },
+   {
+    "en": "hand over my projects",
+    "ko": "프로젝트를 인계하다"
+   },
+   {
+    "en": "keep in touch",
+    "ko": "연락하고 지내다"
+   },
+   {
+    "en": "you can reach me",
+    "ko": "나에게 연락할 수 있다"
+   }
+  ],
+  "watch": [
+   "'인수인계하다'는 hand over다: take over는 '넘겨받다'라는 뜻이다",
+   "'4년 근무 후'는 after four years로 쓴다: after four years passing → after four years",
+   "'연락하고 지내다'는 in을 넣는다: Let's keep touch. → Let's keep in touch."
+  ]
+ },
+ {
+  "id": "report-11",
+  "category": "report",
+  "title": "직원 설문 결과 요약",
+  "brief": "구내식당에 관한 직원 설문 결과를 총무팀장에게 보고한다. 120명이 응답했고 맛은 대체로 만족하지만 대기 시간이 문제다. 개선안을 제안한다.",
+  "requirements": [
+   "조사 개요",
+   "긍정적인 결과",
+   "문제점",
+   "개선 제안"
+  ],
+  "minWords": 70,
+  "sample": "Cafeteria Survey Summary\n\nA total of 120 employees took part in last week's survey. Overall, most respondents said they were satisfied with the taste and price of the food.\n\nThe main complaint was waiting time. More than half reported waiting over fifteen minutes between noon and 12:30.\n\nI recommend staggering lunch breaks by department. We could try this for just one month and then ask employees whether the lines have become shorter. Posting the daily menu online might also help people choose faster.",
+  "expressions": [
+   {
+    "en": "took part in",
+    "ko": "~에 참여했다"
+   },
+   {
+    "en": "Overall",
+    "ko": "전반적으로"
+   },
+   {
+    "en": "The main complaint was",
+    "ko": "가장 큰 불만은 ~였다"
+   },
+   {
+    "en": "staggering lunch breaks",
+    "ko": "점심시간을 시차를 두어 나누다"
+   }
+  ],
+  "watch": [
+   "'~에 만족하다'는 satisfied with다: satisfied about the food → satisfied with the food",
+   "recommend 뒤에는 동명사나 that절을 쓴다: recommend to change → recommend changing",
+   "'과반'은 more than half다: over the half of people → more than half of the people"
+  ]
+ },
+ {
+  "id": "report-12",
+  "category": "report",
+  "title": "재고 실사 결과 보고",
+  "brief": "창고 재고 실사를 마치고 결과를 관리자에게 보고한다. 전산 수량과 실제 수량이 일부 품목에서 달랐다. 원인 추정과 후속 조치를 쓴다.",
+  "requirements": [
+   "실사 범위와 일시",
+   "발견한 차이",
+   "추정 원인",
+   "후속 조치"
+  ],
+  "minWords": 80,
+  "sample": "Inventory Count Results\n\nWe counted all items in Warehouse B on Saturday. For most products, the actual quantity matched the figure in our system.\n\nHowever, there were discrepancies in three items. The largest one was for printer toner, where we found 14 fewer boxes than recorded. The most likely cause is that some boxes were taken out without being scanned during the busy season.\n\nAs a next step, we will check the delivery records for the past two months. We also suggest requiring staff to scan every item before it leaves the warehouse.",
+  "expressions": [
+   {
+    "en": "matched the figure",
+    "ko": "수치와 일치했다"
+   },
+   {
+    "en": "there were discrepancies",
+    "ko": "(수치에) 불일치가 있었다"
+   },
+   {
+    "en": "14 fewer boxes than recorded",
+    "ko": "기록보다 14상자 적게"
+   },
+   {
+    "en": "The most likely cause is",
+    "ko": "가장 유력한 원인은"
+   },
+   {
+    "en": "As a next step",
+    "ko": "다음 단계로"
+   }
+  ],
+  "watch": [
+   "셀 수 있는 명사에는 fewer를 쓴다: less boxes → fewer boxes",
+   "stock과 inventory는 대개 셀 수 없이 쓴다: many inventories → a large inventory, a lot of stock",
+   "'~와 일치하다'의 match는 전치사 없이 쓴다: match with the system figure → match the system figure"
+  ]
+ },
+ {
+  "id": "report-13",
+  "category": "report",
+  "title": "사무실 안전 점검 결과",
+  "brief": "분기 안전 점검에서 발견한 사항을 시설 책임자에게 보고한다. 비상구 앞 상자 적치와 느슨한 전선이 문제였다. 조치한 것과 남은 것을 구분한다.",
+  "requirements": [
+   "점검 일시와 범위",
+   "발견한 위험",
+   "이미 조치한 사항",
+   "남은 조치와 기한"
+  ],
+  "minWords": 80,
+  "sample": "Quarterly Safety Inspection\n\nI inspected all four floors on March 12 and found two issues that need attention.\n\nFirst, several boxes were blocking the emergency exit on the second floor. These have already been moved to the storage room. Second, there are loose cables running across the walkway near the design team, which could easily cause someone to trip.\n\nThe cables have been temporarily taped down, but they should be properly covered. I have asked the maintenance company to install cable covers by the end of next week. I will check the area again afterward.",
+  "expressions": [
+   {
+    "en": "need attention",
+    "ko": "조치가 필요하다"
+   },
+   {
+    "en": "blocking the emergency exit",
+    "ko": "비상구를 막고 있는"
+   },
+   {
+    "en": "cause someone to trip",
+    "ko": "누군가 걸려 넘어지게 하다"
+   },
+   {
+    "en": "taped down",
+    "ko": "테이프로 고정한"
+   },
+   {
+    "en": "by the end of next week",
+    "ko": "다음 주 말까지"
+   }
+  ],
+  "watch": [
+   "cause는 '목적어 + to부정사' 형태로 쓴다: cause someone trip → cause someone to trip",
+   "'걸려 넘어지다'는 trip over다: trip to the cable → trip over the cable",
+   "'조치하다'를 do an action으로 직역하지 않는다: do an action → take action"
+  ]
+ },
+ {
+  "id": "report-14",
+  "category": "report",
+  "title": "채용 진행 현황 보고",
+  "brief": "영업 직원 2명 채용의 진행 상황을 부서장에게 보고한다. 지원자 45명 중 6명이 면접 대상이다. 일정 지연 가능성과 필요한 결정을 알린다.",
+  "requirements": [
+   "지원 현황",
+   "현재 단계",
+   "남은 일정",
+   "필요한 결정"
+  ],
+  "minWords": 70,
+  "sample": "Hiring Update: Two Sales Positions\n\nWe received 45 applications, and six candidates have been shortlisted for interviews.\n\nSo far, we have interviewed three of them. The remaining interviews are scheduled for next Tuesday and Wednesday. We expect to make offers by the end of the month.\n\nOne possible delay is that a strong candidate cannot start until May. Could you let me know by Friday whether that start date is acceptable? If it is not, we will need to consider the next person on the list.",
+  "expressions": [
+   {
+    "en": "have been shortlisted for",
+    "ko": "~의 1차 선발 명단에 올랐다"
+   },
+   {
+    "en": "So far",
+    "ko": "지금까지"
+   },
+   {
+    "en": "are scheduled for",
+    "ko": "~로 예정되어 있다"
+   },
+   {
+    "en": "make offers",
+    "ko": "채용을 제안하다"
+   }
+  ],
+  "watch": [
+   "'~까지는 시작할 수 없다'는 cannot start until이다: can start until May → cannot start until May",
+   "interview는 사람을 바로 목적어로 쓴다: interview with three candidates(면접관 입장) → interview three candidates",
+   "so far는 현재완료와 함께 쓴다: So far we interviewed three. → So far we have interviewed three."
+  ]
+ },
+ {
+  "id": "report-15",
+  "category": "report",
+  "title": "홍보 캠페인 성과 보고",
+  "brief": "한 달간 진행한 온라인 홍보 캠페인 결과를 팀장에게 보고한다. 방문자는 늘었지만 구매 전환은 기대에 못 미쳤다. 원인 분석과 다음 시도를 쓴다.",
+  "requirements": [
+   "캠페인 개요",
+   "성과",
+   "기대에 못 미친 점",
+   "다음 계획"
+  ],
+  "minWords": 80,
+  "sample": "Spring Campaign Results\n\nWe ran the online campaign for four weeks in April. It brought in considerably more traffic, with daily visitors rising from about 800 to 1,300.\n\nSales, however, fell short of our target. Orders increased by only 4 percent, compared with the 15 percent we had hoped for. Many visitors left when they reached the payment page, possibly because the shipping fee appeared only at the last step.\n\nFor the next campaign, I propose showing the fee on the product page. We can then compare the results to see whether it makes a difference.",
+  "expressions": [
+   {
+    "en": "brought in considerably more traffic",
+    "ko": "방문자를 상당히 더 끌어왔다"
+   },
+   {
+    "en": "rising from about 800 to 1,300",
+    "ko": "약 800명에서 1,300명으로 늘며"
+   },
+   {
+    "en": "fell short of our target",
+    "ko": "목표에 못 미쳤다"
+   },
+   {
+    "en": "compared with",
+    "ko": "~와 비교해"
+   },
+   {
+    "en": "makes a difference",
+    "ko": "차이를 만들다, 효과가 있다"
+   }
+  ],
+  "watch": [
+   "증감의 폭은 by(생략 가능), 도달한 수치는 to로 쓴다: Orders increased to 4 percent. → Orders increased by 4 percent.",
+   "rise는 자동사, raise는 타동사다: Visitors raised. → Visitors rose.",
+   "'홈페이지 방문자'의 traffic은 셀 수 없다: many traffics → a lot of traffic"
+  ]
+ },
+ {
+  "id": "report-16",
+  "category": "report",
+  "title": "노후 장비 교체 제안",
+  "brief": "팀에서 쓰는 노트북이 5년이 넘어 업무에 지장을 준다. 관리자에게 현재 문제, 비용, 기대 효과를 정리해 교체를 제안한다. 비용을 나누는 방안도 넣는다.",
+  "requirements": [
+   "현재 문제",
+   "교체 대상과 비용",
+   "기대 효과",
+   "진행 방안"
+  ],
+  "minWords": 80,
+  "sample": "Proposal: Replacing Team Laptops\n\nOur eight laptops are more than five years old and are slowing down our work. Video editing often freezes, and two batteries last less than an hour.\n\nReplacing all of them would cost about 9,600 dollars. To spread out the expense, we could buy four this quarter and the other four next quarter, starting with the worst ones.\n\nNew equipment would reduce lost time and repair costs. If you approve the plan in principle, I will collect quotes from three vendors by next Monday.",
+  "expressions": [
+   {
+    "en": "are slowing down our work",
+    "ko": "업무를 느리게 만들고 있다"
+   },
+   {
+    "en": "last less than an hour",
+    "ko": "한 시간도 못 간다"
+   },
+   {
+    "en": "To spread out the expense",
+    "ko": "비용을 분산하기 위해"
+   },
+   {
+    "en": "in principle",
+    "ko": "원칙적으로"
+   },
+   {
+    "en": "collect quotes",
+    "ko": "견적을 받다"
+   }
+  ],
+  "watch": [
+   "'노트북'은 영어로 laptop이다. notebook은 대개 공책을 뜻한다",
+   "'5년 넘은'은 more than five years old다: passed five years → more than five years old",
+   "equipment는 셀 수 없다: new equipments → new equipment"
+  ]
+ },
+ {
+  "id": "report-17",
+  "category": "report",
+  "title": "회의실 사용 현황 보고",
+  "brief": "회의실이 부족하다는 불만이 있어 2주간 사용 현황을 조사했다. 예약만 하고 쓰지 않는 경우가 많았다. 총무팀에 결과와 대책을 보고한다.",
+  "requirements": [
+   "조사 방법",
+   "주요 결과",
+   "원인",
+   "제안하는 대책"
+  ],
+  "minWords": 70,
+  "sample": "Meeting Room Usage Review\n\nFor two weeks, I compared the booking records with actual use of our five meeting rooms.\n\nAlthough the rooms were almost fully booked, about one in four reservations went unused. In most cases, a meeting had been canceled, but nobody removed the booking. Some teams also reserve rooms weekly just in case.\n\nI suggest releasing a room automatically if no one checks in within ten minutes. This would free up space without any construction costs.",
+  "expressions": [
+   {
+    "en": "one in four",
+    "ko": "넷 중 하나"
+   },
+   {
+    "en": "went unused",
+    "ko": "사용되지 않은 채 남았다"
+   },
+   {
+    "en": "just in case",
+    "ko": "혹시 몰라서"
+   },
+   {
+    "en": "checks in within ten minutes",
+    "ko": "10분 안에 입실 확인을 하다"
+   },
+   {
+    "en": "free up space",
+    "ko": "공간을 확보하다"
+   }
+  ],
+  "watch": [
+   "although와 but은 함께 쓰지 않는다: Although rooms were booked, but they were empty. → but을 뺀다",
+   "'10분 이내'는 within이다: in ten minutes는 '10분 뒤'로 읽힐 수 있다",
+   "'취소되었다'는 수동태다: The meeting canceled. → The meeting was canceled."
+  ]
+ },
+ {
+  "id": "report-18",
+  "category": "report",
+  "title": "신입 온보딩 개선안 보고",
+  "brief": "최근 입사자 면담 결과 첫 주에 무엇을 해야 할지 몰라 어려웠다는 의견이 많았다. 인사팀장에게 문제와 개선안 두 가지를 보고한다. 효과를 확인할 방법도 쓴다.",
+  "requirements": [
+   "배경",
+   "확인한 문제",
+   "개선안 두 가지",
+   "효과 확인 방법"
+  ],
+  "minWords": 80,
+  "sample": "Improving New Employee Onboarding\n\nI spoke with seven employees who joined in the past six months. Most of them said they were unsure what to do during their first week.\n\nThe information they needed was scattered across different folders, and their managers were often too busy to answer questions.\n\nI suggest two changes. First, we should create a one-page checklist for the first five days. Second, each newcomer should be paired with a colleague from the same team. To measure the effect, we can ask the next group to rate their first week.",
+  "expressions": [
+   {
+    "en": "were unsure what to do",
+    "ko": "무엇을 해야 할지 몰랐다"
+   },
+   {
+    "en": "was scattered across",
+    "ko": "~에 흩어져 있었다"
+   },
+   {
+    "en": "be paired with",
+    "ko": "~와 짝을 이루다"
+   },
+   {
+    "en": "To measure the effect",
+    "ko": "효과를 측정하기 위해"
+   }
+  ],
+  "watch": [
+   "information은 셀 수 없다: many informations were → a lot of information was",
+   "'~와 이야기했다'에서 discuss with만 쓰면 목적어가 빠진다: I discussed with them. → I spoke with them.",
+   "'무엇을 해야 할지'는 what to do다. how to do는 뒤에 목적어가 필요하다(how to do it): I didn't know how to do. → I didn't know what to do."
+  ]
+ },
+ {
+  "id": "report-19",
+  "category": "report",
+  "title": "박람회 참가 결과 보고",
+  "brief": "이틀간의 산업 박람회에 부스를 운영하고 돌아왔다. 방문객 반응과 확보한 연락처를 상사에게 보고한다. 내년 참가 여부에 대한 의견을 낸다.",
+  "requirements": [
+   "행사 개요",
+   "성과",
+   "아쉬운 점",
+   "내년 참가에 대한 의견"
+  ],
+  "minWords": 80,
+  "sample": "Trade Show Report\n\nOur team ran a booth at the two-day packaging show in Busan. About 300 people stopped by, and we collected contact details from 62 of them.\n\nThe recyclable box samples drew the most interest, and five companies asked for quotes. On the other hand, our booth was in a corner, so traffic was light on the first morning.\n\nI believe we should attend again next year, provided that we book early enough to get a spot near the entrance. I will follow up with all five companies this week.",
+  "expressions": [
+   {
+    "en": "stopped by",
+    "ko": "들렀다"
+   },
+   {
+    "en": "drew the most interest",
+    "ko": "가장 큰 관심을 끌었다"
+   },
+   {
+    "en": "On the other hand",
+    "ko": "반면에"
+   },
+   {
+    "en": "provided that",
+    "ko": "~한다면, ~을 조건으로"
+   },
+   {
+    "en": "follow up with",
+    "ko": "~에게 후속 연락을 하다"
+   }
+  ],
+  "watch": [
+   "'연락처'는 contact details나 contact information이다: phone numbers and contacts informations → contact information",
+   "attend에는 to를 붙이지 않는다: attend to the show(→ 다른 뜻) → attend the show",
+   "'관심을 끌다'는 draw나 attract interest다: pull the interest → draw interest"
+  ]
+ },
+ {
+  "id": "report-20",
+  "category": "report",
+  "title": "불량 발생 원인 보고",
+  "brief": "이번 달 조립 라인에서 불량률이 평소보다 높았다. 원인을 조사해 공장 관리자에게 보고한다. 즉시 조치와 재발 방지책을 구분한다.",
+  "requirements": [
+   "불량 현황",
+   "조사한 원인",
+   "즉시 취한 조치",
+   "재발 방지 대책"
+  ],
+  "minWords": 80,
+  "sample": "Defect Report: Assembly Line 2\n\nThe defect rate on Line 2 rose to 5.1 percent this month, well above the usual 1.5 percent. Most of the faulty chairs had loose screws.\n\nWe traced the problem to an electric screwdriver that had not been adjusted after maintenance. As soon as we found this, we stopped the line, reset the tool, and rechecked all chairs still in the warehouse.\n\nTo prevent this from happening again, operators will test each tool at the start of every shift and record the result on a checklist.",
+  "expressions": [
+   {
+    "en": "well above the usual 1.5 percent",
+    "ko": "평소 1.5%를 훨씬 웃도는"
+   },
+   {
+    "en": "We traced the problem to",
+    "ko": "문제의 원인이 ~임을 밝혔다"
+   },
+   {
+    "en": "To prevent this from happening again",
+    "ko": "재발을 막기 위해"
+   },
+   {
+    "en": "at the start of every shift",
+    "ko": "매 근무조 시작 때"
+   }
+  ],
+  "watch": [
+   "prevent는 'from + 동명사'를 쓴다: prevent this to happen → prevent this from happening",
+   "'불량률'은 defect rate다: inferior rate → defect rate",
+   "'나사가 헐겁다'는 loose다. lose(잃다)와 혼동하지 않는다: lose screws → loose screws"
+  ]
+ },
+ {
+  "id": "report-21",
+  "category": "report",
+  "title": "상담 전화 대기 시간 보고",
+  "brief": "고객 상담팀의 평균 대기 시간이 석 달 사이에 길어졌다. 수치와 원인을 분석해 운영 책임자에게 보고한다. 비용이 적은 대책을 먼저 제안한다.",
+  "requirements": [
+   "수치 변화",
+   "원인 분석",
+   "단기 대책",
+   "장기 대책"
+  ],
+  "minWords": 80,
+  "sample": "Call Waiting Time Report\n\nThe average waiting time for customer calls has gone up from two minutes in September to nearly five minutes in November.\n\nThis is mainly due to a sharp increase in questions about the new billing system. At the same time, two experienced agents left the team.\n\nIn the short term, we can post a clear billing guide on our website and add a recorded message pointing callers to it. In the long term, we will need to hire at least one more agent, as the current team cannot keep up with demand.",
+  "expressions": [
+   {
+    "en": "has gone up from",
+    "ko": "~에서 올랐다"
+   },
+   {
+    "en": "is mainly due to",
+    "ko": "주로 ~ 때문이다"
+   },
+   {
+    "en": "a sharp increase in",
+    "ko": "~의 급격한 증가"
+   },
+   {
+    "en": "In the short term",
+    "ko": "단기적으로"
+   },
+   {
+    "en": "keep up with demand",
+    "ko": "수요를 감당하다"
+   }
+  ],
+  "watch": [
+   "'~의 증가'는 an increase in이다: increase of questions → an increase in questions",
+   "due to 뒤에는 명사를 쓴다: due to customers asked → because customers asked",
+   "staff는 집합명사라 two staffs라고 쓰지 않는다: two staffs left → two staff members left"
+  ]
+ },
+ {
+  "id": "report-22",
+  "category": "report",
+  "title": "업무 시스템 전환 진행 보고",
+  "brief": "새 회계 프로그램으로 옮기는 작업의 진행 상황을 책임자에게 보고한다. 데이터 이전은 끝났고 직원 교육이 남았다. 전환일을 지킬 수 있는지 분명히 밝힌다.",
+  "requirements": [
+   "완료한 작업",
+   "남은 작업",
+   "위험 요소",
+   "전환일 전망"
+  ],
+  "minWords": 70,
+  "sample": "Accounting Software Migration: Progress Report\n\nThe data transfer is now complete, and we have confirmed that last year's records appear correctly in the new system.\n\nStaff training is still to be done. Sessions are planned for next week, but two team members will be away then. We will record the training so that they can watch it later.\n\nAt this point, we are on track to switch over on July 1. The old system will remain available for reference until the end of July.",
+  "expressions": [
+   {
+    "en": "is still to be done",
+    "ko": "아직 해야 할 일로 남아 있다"
+   },
+   {
+    "en": "we are on track to",
+    "ko": "~할 수 있게 순조롭게 진행 중이다"
+   },
+   {
+    "en": "switch over",
+    "ko": "(새 시스템으로) 전환하다"
+   },
+   {
+    "en": "for reference",
+    "ko": "참고용으로"
+   }
+  ],
+  "watch": [
+   "'완료되었다'는 be complete나 have been completed다: The transfer completed. → The transfer is complete.",
+   "so that 뒤에는 주어와 동사를 쓴다: so that to watch it → so that they can watch it",
+   "training은 셀 수 없다: two trainings → two training sessions"
+  ]
+ },
+ {
+  "id": "opinion-11",
+  "category": "opinion",
+  "title": "출퇴근 시간 자율 선택제",
+  "brief": "회사가 직원이 출근 시간을 고르는 제도를 도입할지 의견을 모은다. 찬성 또는 반대 입장을 정해 제안 게시판에 글을 쓴다. 우려되는 점에 대한 답도 넣는다.",
+  "requirements": [
+   "분명한 입장",
+   "이유와 예",
+   "반대 의견에 대한 답",
+   "결론"
+  ],
+  "minWords": 100,
+  "sample": "I strongly support letting employees choose when they start work.\n\nThe biggest advantage is that people can avoid rush hour. My commute takes seventy minutes at eight o'clock but only forty at ten. That saved time could be used for sleep or exercise, which would probably make me more focused at my desk.\n\nIt also helps parents who have to drop their children off at school before coming in.\n\nSome may worry that it will be harder to schedule meetings. However, this can be solved by setting core hours, for instance from eleven to three, when everyone is expected to be available.\n\nFor these reasons, I believe flexible hours are worth trying.",
+  "expressions": [
+   {
+    "en": "I strongly support",
+    "ko": "강력히 찬성한다"
+   },
+   {
+    "en": "avoid rush hour",
+    "ko": "출퇴근 혼잡 시간을 피하다"
+   },
+   {
+    "en": "drop their children off",
+    "ko": "아이를 내려 주다"
+   },
+   {
+    "en": "core hours",
+    "ko": "핵심 근무 시간"
+   },
+   {
+    "en": "worth trying",
+    "ko": "시도해 볼 만한"
+   }
+  ],
+  "watch": [
+   "'출근하다'는 go to work나 get to work다: I go to the company. → I go to work.",
+   "동사 support 뒤에는 전치사 없이 목적어를 쓴다: I support for flexible hours. → I support flexible hours.",
+   "'유연 근무제'는 flexible hours나 flextime이다: free working time system → flexible working hours"
+  ]
+ },
+ {
+  "id": "opinion-12",
+  "category": "opinion",
+  "title": "반려동물 동반 출근",
+  "brief": "사무실에 반려동물을 데려오게 하자는 제안이 나왔다. 동료에게 공유할 글에 찬반 의견을 밝힌다. 모든 직원을 고려한 근거를 든다.",
+  "requirements": [
+   "분명한 입장",
+   "이유 두 가지",
+   "예상 반론 검토",
+   "결론"
+  ],
+  "minWords": 100,
+  "sample": "Although I love animals, I don't think pets should be allowed in our office.\n\nTo begin with, some coworkers are allergic to fur or are afraid of dogs. They should not have to choose between their health and their job. One of my former classmates could not stay in a room with a cat for more than a few minutes.\n\nIn addition, pets can be distracting. A barking dog during a phone call with a client would be embarrassing for everyone.\n\nSupporters argue that animals reduce stress. That may be true, but there are other ways to relax, such as short walks or a quiet break room.\n\nTherefore, I think it is better to keep pets at home.",
+  "expressions": [
+   {
+    "en": "To begin with",
+    "ko": "우선"
+   },
+   {
+    "en": "are allergic to",
+    "ko": "~에 알레르기가 있다"
+   },
+   {
+    "en": "should not have to choose between",
+    "ko": "둘 중 하나를 고르도록 강요받아선 안 된다"
+   },
+   {
+    "en": "can be distracting",
+    "ko": "집중을 방해할 수 있다"
+   },
+   {
+    "en": "Supporters argue that",
+    "ko": "찬성하는 쪽은 ~라고 주장한다"
+   }
+  ],
+  "watch": [
+   "'반려동물'은 pet이다. companion animal도 되지만 일상 글에서는 pet이 자연스럽다: partner animal → pet",
+   "'허용되지 않는다'는 수동태로 쓴다: Pets should not allow in the office. → Pets should not be allowed in the office.",
+   "'방해가 되는'은 distracting, '산만해진'은 distracted다: I am distracting by the dog. → I am distracted by the dog."
+  ]
+ },
+ {
+  "id": "opinion-13",
+  "category": "opinion",
+  "title": "현금 없는 매장",
+  "brief": "동네에 카드와 휴대전화 결제만 받는 가게가 늘고 있다. 지역 영어 신문 독자란에 의견을 보낸다. 편리함과 불편을 겪는 사람을 함께 따진다.",
+  "requirements": [
+   "분명한 입장",
+   "이유와 예",
+   "다른 관점 인정",
+   "제안이나 결론"
+  ],
+  "minWords": 110,
+  "sample": "In my view, shops should continue to accept cash, even though paying by card or phone is convenient.\n\nThe main reason is fairness. Not everyone has a bank card or a smartphone. My grandmother, for example, still pays for almost everything with coins and bills. If stores refuse her money, she cannot buy a simple cup of coffee on her own.\n\nCash is also useful when technology fails. Last winter, a network problem stopped card payments at my local supermarket, and only customers with cash could shop.\n\nI understand that handling cash takes time and carries a risk of theft. Still, those problems are smaller than the problem of shutting people out. A good solution would be to offer both options.",
+  "expressions": [
+   {
+    "en": "accept cash",
+    "ko": "현금을 받다"
+   },
+   {
+    "en": "on her own",
+    "ko": "혼자 힘으로"
+   },
+   {
+    "en": "when technology fails",
+    "ko": "기술이 먹통이 될 때"
+   },
+   {
+    "en": "carries a risk of theft",
+    "ko": "도난 위험이 따른다"
+   },
+   {
+    "en": "shutting people out",
+    "ko": "사람들을 배제하는 것"
+   }
+  ],
+  "watch": [
+   "'카드로 결제하다'는 pay by card, '현금으로'는 pay in cash나 pay with cash다: pay with by card → pay by card",
+   "not everyone은 '모두가 ~인 것은 아니다'다: Everyone does not have a smartphone. → Not everyone has a smartphone.",
+   "'동전과 지폐'의 지폐는 bill이나 note다: papers money → bills"
+  ]
+ },
+ {
+  "id": "opinion-14",
+  "category": "opinion",
+  "title": "온라인 강의와 교실 수업",
+  "brief": "자격증을 준비하는 모임에서 어떤 수업 방식이 나은지 묻는다. 온라인 강의와 교실 수업 중 하나를 골라 글을 쓴다. 자신의 학습 습관을 예로 든다.",
+  "requirements": [
+   "선택한 방식",
+   "이유 두 가지",
+   "개인 경험",
+   "결론"
+  ],
+  "minWords": 100,
+  "sample": "If you ask me, classroom lessons are better than online lectures for most people who are studying for a certificate.\n\nThe first reason is that a fixed schedule keeps you on track. When I took an online course, I kept putting off the videos until the weekend, and eventually I stopped watching them altogether.\n\nThe second reason is that you can ask questions right away. In class, a teacher can notice that you look confused and explain the point again.\n\nOnline lectures certainly save travel time and can be replayed. But these benefits mean little if you never finish the course. That is why I would recommend attending in person.",
+  "expressions": [
+   {
+    "en": "If you ask me",
+    "ko": "내 생각에는"
+   },
+   {
+    "en": "keeps you on track",
+    "ko": "계획대로 가게 해 준다"
+   },
+   {
+    "en": "kept putting off",
+    "ko": "계속 미뤘다"
+   },
+   {
+    "en": "stopped watching them altogether",
+    "ko": "아예 보지 않게 되었다"
+   },
+   {
+    "en": "attending in person",
+    "ko": "직접 출석하는 것"
+   }
+  ],
+  "watch": [
+   "'미루다'의 put off 뒤에는 명사나 동명사를 쓴다: put off to watch → put off watching",
+   "stop + 동명사는 '그만두다', stop + to부정사는 '~하려고 멈추다'다: I stopped to watch the videos. → I stopped watching the videos.",
+   "'인강'은 online lectures나 online courses다: internet lecture → online lecture"
+  ]
+ },
+ {
+  "id": "opinion-15",
+  "category": "opinion",
+  "title": "대도시 생활과 소도시 생활",
+  "brief": "언어 교환 모임에서 살기 좋은 곳을 주제로 글을 쓴다. 대도시와 소도시 중 선호하는 쪽을 밝힌다. 비교를 통해 이유를 설명한다.",
+  "requirements": [
+   "선호하는 곳",
+   "두 곳의 비교",
+   "구체적인 예",
+   "결론"
+  ],
+  "minWords": 100,
+  "sample": "I would much rather live in a small city than in a huge one.\n\nOne reason is the cost of housing. For the rent of a tiny studio in the capital, you can often get a two-bedroom apartment in a smaller town. That extra space makes daily life far more comfortable.\n\nAnother reason is time. My friend in a small city gets to work in fifteen minutes by bike, whereas I spend more than an hour on a crowded subway.\n\nIt is true that big cities offer more jobs and cultural events. However, I only go to a concert a few times a year, while I commute every day. So for me, a quieter place is the better choice.",
+  "expressions": [
+   {
+    "en": "I would much rather",
+    "ko": "차라리 ~하는 편이 훨씬 낫다"
+   },
+   {
+    "en": "For the rent of",
+    "ko": "~의 집세면"
+   },
+   {
+    "en": "far more comfortable",
+    "ko": "훨씬 더 편안한"
+   },
+   {
+    "en": "whereas",
+    "ko": "반면에"
+   },
+   {
+    "en": "It is true that",
+    "ko": "~인 것은 사실이다"
+   }
+  ],
+  "watch": [
+   "would rather 뒤에는 동사원형을 쓰고 than으로 비교한다: I would rather to live there. → I would rather live there.",
+   "'원룸'은 영어에서 studio나 studio apartment다: one room → studio apartment",
+   "비교급 강조는 much나 far다: very more comfortable → much more comfortable"
+  ]
+ },
+ {
+  "id": "opinion-16",
+  "category": "opinion",
+  "title": "직장의 복장 규정",
+  "brief": "회사에서 정장 착용 규정을 없애는 방안을 논의한다. 의견서를 작성해 찬성 또는 반대를 밝힌다. 고객을 만나는 경우를 어떻게 할지도 다룬다.",
+  "requirements": [
+   "분명한 입장",
+   "이유 두 가지",
+   "예외 상황 처리",
+   "결론"
+  ],
+  "minWords": 100,
+  "sample": "I am in favor of dropping the formal dress code in our company.\n\nFirst of all, comfortable clothes help people concentrate. It is hard to think clearly in a tight jacket on a hot August afternoon.\n\nSecondly, employees would save money. Suits and dress shoes are expensive to buy and to clean, which is a real burden for new staff.\n\nOf course, appearance matters when we meet clients. In those situations, we could simply ask people to dress formally for the day. Many of us already keep a jacket in the office for that purpose.\n\nIn short, we should trust adults to choose suitable clothing. A simple rule asking everyone to look neat would be enough.",
+  "expressions": [
+   {
+    "en": "I am in favor of",
+    "ko": "~에 찬성한다"
+   },
+   {
+    "en": "First of all",
+    "ko": "무엇보다 먼저"
+   },
+   {
+    "en": "a real burden",
+    "ko": "상당한 부담"
+   },
+   {
+    "en": "appearance matters",
+    "ko": "겉모습이 중요하다"
+   },
+   {
+    "en": "In short",
+    "ko": "요컨대"
+   }
+  ],
+  "watch": [
+   "'정장'은 suit, '복장 규정'은 dress code다: suit rule → dress code",
+   "clothes는 복수, clothing은 셀 수 없는 명사다: a comfortable clothes → comfortable clothes",
+   "in favor of 뒤에는 동명사를 쓴다: in favor of drop it → in favor of dropping it"
+  ]
+ },
+ {
+  "id": "opinion-17",
+  "category": "opinion",
+  "title": "퇴근 후 업무 연락",
+  "brief": "퇴근 후와 주말에 업무 메시지를 보내지 말자는 규칙이 제안되었다. 팀 게시판에 의견을 쓴다. 급한 상황을 어떻게 다룰지도 제시한다.",
+  "requirements": [
+   "분명한 입장",
+   "이유와 예",
+   "급한 경우의 처리",
+   "결론"
+  ],
+  "minWords": 110,
+  "sample": "I believe our team should agree not to send work messages after hours.\n\nPeople need time to recover. Even a short message at nine in the evening can pull your mind back to the office. I once received a question about a spreadsheet during dinner, and I kept thinking about it until I went to bed, although it could easily have waited until morning.\n\nA clear rule would also push us to plan ahead instead of leaving requests to the last minute.\n\nNaturally, real emergencies happen. For those, we should make a phone call, so that everyone knows a ringing phone means something truly urgent. Messages can be written at any time but should be scheduled to arrive the next workday.\n\nThis small change would cost nothing and benefit us all.",
+  "expressions": [
+   {
+    "en": "after hours",
+    "ko": "근무 시간 이후에"
+   },
+   {
+    "en": "pull your mind back to",
+    "ko": "생각을 ~로 다시 끌고 가다"
+   },
+   {
+    "en": "it could easily have waited",
+    "ko": "충분히 기다려도 됐다"
+   },
+   {
+    "en": "plan ahead",
+    "ko": "미리 계획하다"
+   },
+   {
+    "en": "leaving requests to the last minute",
+    "ko": "요청을 막판까지 미루는 것"
+   }
+  ],
+  "watch": [
+   "'야근하다'는 직역하지 않고 work late나 work overtime으로 쓴다: do night work → work late",
+   "agree 뒤의 부정은 not to다: agree to not sending → agree not to send",
+   "'연락을 보내다'를 send a contact로 직역하지 않는다: send a contact → send a message"
+  ]
+ },
+ {
+  "id": "opinion-18",
+  "category": "opinion",
+  "title": "무인 주문기 확대",
+  "brief": "식당들이 직원 대신 무인 주문기를 두는 일이 늘고 있다. 소비자 의견 게시판에 생각을 쓴다. 손님과 가게 양쪽의 입장을 고려한다.",
+  "requirements": [
+   "분명한 입장",
+   "장점 또는 단점의 근거",
+   "상대 입장 고려",
+   "개선 제안"
+  ],
+  "minWords": 100,
+  "sample": "Self-order kiosks are useful, but restaurants should not rely on them completely.\n\nOn the positive side, they shorten lines and reduce mistakes. Customers can take their time, look at pictures, and check their orders before paying. Owners can also save on labor costs.\n\nThe problem is that not everyone finds them easy to use. I often see older customers staring at the screen while a line builds up behind them. Some give up and leave.\n\nInstead of removing staff from the counter entirely, restaurants could keep at least one person there to take orders or offer help. They could also use larger letters and simpler menus.\n\nTechnology should make eating out easier for everyone, not just for some.",
+  "expressions": [
+   {
+    "en": "rely on them completely",
+    "ko": "전적으로 의존하다"
+   },
+   {
+    "en": "take their time",
+    "ko": "천천히 하다"
+   },
+   {
+    "en": "save on labor costs",
+    "ko": "인건비를 아끼다"
+   },
+   {
+    "en": "a line builds up",
+    "ko": "줄이 길어지다"
+   },
+   {
+    "en": "eating out",
+    "ko": "외식"
+   }
+  ],
+  "watch": [
+   "영어 kiosk는 신문이나 음료를 파는 작은 가판대를 뜻하기도 한다. 무인 주문기는 self-order kiosk처럼 분명히 쓴다: unmanned orderer → self-order kiosk",
+   "'인건비'는 labor costs다: human costs → labor costs",
+   "find 뒤에는 '목적어 + 형용사'를 쓴다: find it easily to use → find it easy to use"
+  ]
+ },
+ {
+  "id": "opinion-19",
+  "category": "opinion",
+  "title": "아침 운동과 저녁 운동",
+  "brief": "운동 동호회 소식지에 언제 운동하는 것이 좋은지 글을 싣는다. 아침과 저녁 중 하나를 권한다. 개인 경험을 근거로 쓰되 단정하지 않는다.",
+  "requirements": [
+   "권하는 시간대",
+   "이유 두 가지",
+   "개인 경험",
+   "예외를 인정하는 결론"
+  ],
+  "minWords": 100,
+  "sample": "For busy office workers, I recommend exercising in the morning.\n\nThe main advantage is that nothing gets in the way. In the evening, I used to skip the gym because of overtime, dinner plans, or simple tiredness. Since I switched to mornings six months ago, I have rarely missed a session.\n\nAnother benefit is how it affects the rest of the day. After a half-hour jog, I feel wide awake and ready to tackle difficult tasks.\n\nThat said, this may not suit everyone. Some people feel stiff when they first get up, and others work night shifts. The best time is ultimately the one you can stick to. Still, if you keep giving up, try setting your alarm a bit earlier.",
+  "expressions": [
+   {
+    "en": "nothing gets in the way",
+    "ko": "방해하는 것이 없다"
+   },
+   {
+    "en": "I used to skip the gym",
+    "ko": "헬스장을 빼먹곤 했다"
+   },
+   {
+    "en": "feel wide awake",
+    "ko": "정신이 말짱하다"
+   },
+   {
+    "en": "tackle difficult tasks",
+    "ko": "어려운 일에 착수하다"
+   },
+   {
+    "en": "you can stick to",
+    "ko": "꾸준히 지킬 수 있는"
+   }
+  ],
+  "watch": [
+   "'~하곤 했다'는 used to + 동사원형, '~에 익숙하다'는 be used to + 동명사다: I was used to skip → I used to skip",
+   "'헬스하다'는 health를 쓰지 않는다: do health → work out, go to the gym",
+   "since와 함께 현재까지의 일은 현재완료로 쓴다: Since I switched, I rarely missed a session. → I have rarely missed a session."
+  ]
+ },
+ {
+  "id": "opinion-20",
+  "category": "opinion",
+  "title": "중고 물건을 사는 습관",
+  "brief": "환경 동아리 게시판에서 새 물건 대신 중고품을 사자는 주제로 글을 모은다. 자신의 의견을 쓴다. 중고 구매의 한계도 언급한다.",
+  "requirements": [
+   "분명한 입장",
+   "이유 두 가지",
+   "한계 인정",
+   "실천 제안"
+  ],
+  "minWords": 100,
+  "sample": "I think more of us should buy secondhand whenever we can.\n\nTo start with, it is good for the environment. Making a new table or coat uses materials and energy, while reusing an old one keeps it out of the trash.\n\nIt is also easy on the wallet. I furnished most of my apartment with used items and spent less than half of what I would have paid in stores.\n\nThere are limits, of course. I would not buy a used mattress or a bicycle helmet, because you cannot tell whether they are still clean or safe. Electronics can be risky too without a warranty.\n\nA good first step is to check the secondhand market before ordering books or furniture.",
+  "expressions": [
+   {
+    "en": "buy secondhand",
+    "ko": "중고로 사다"
+   },
+   {
+    "en": "keeps it out of the trash",
+    "ko": "버려지지 않게 한다"
+   },
+   {
+    "en": "easy on the wallet",
+    "ko": "주머니 사정에 부담이 적은"
+   },
+   {
+    "en": "I furnished most of my apartment",
+    "ko": "집의 가구 대부분을 갖췄다"
+   },
+   {
+    "en": "without a warranty",
+    "ko": "품질 보증 없이"
+   }
+  ],
+  "watch": [
+   "'중고'는 used나 secondhand다: middle old things → secondhand items",
+   "furniture는 셀 수 없다: used furnitures → used furniture",
+   "'~의 절반도 안 되는'은 less than half다: under half than the price → less than half the price"
+  ]
+ },
+ {
+  "id": "opinion-21",
+  "category": "opinion",
+  "title": "전자책과 종이책",
+  "brief": "직장 독서 모임에서 다음 달부터 전자책을 함께 쓸지 정한다. 전자책과 종이책 중 선호를 밝히는 글을 쓴다. 모임 운영에 대한 제안을 덧붙인다.",
+  "requirements": [
+   "선호하는 형태",
+   "이유 두 가지",
+   "다른 형태의 장점 인정",
+   "모임을 위한 제안"
+  ],
+  "minWords": 100,
+  "sample": "Personally, I prefer paper books to e-books.\n\nFor one thing, I remember what I read better on paper. I can recall that a certain line was near the bottom of a left-hand page, which helps me find it again during our discussions.\n\nFor another, reading a printed book gives my eyes a break. After staring at a monitor all day, the last thing I want is another screen.\n\nI admit that e-books are lighter and cheaper, and they let you enlarge the text. Some members with long commutes may find them much more practical.\n\nMy suggestion is that we let everyone read in whichever format they like, as long as we all finish the same book.",
+  "expressions": [
+   {
+    "en": "I prefer paper books to e-books",
+    "ko": "전자책보다 종이책을 선호한다"
+   },
+   {
+    "en": "For one thing",
+    "ko": "우선 한 가지 이유는"
+   },
+   {
+    "en": "the last thing I want",
+    "ko": "가장 원하지 않는 것"
+   },
+   {
+    "en": "in whichever format they like",
+    "ko": "각자 원하는 형태로"
+   },
+   {
+    "en": "as long as",
+    "ko": "~하기만 하면"
+   }
+  ],
+  "watch": [
+   "prefer A to B에서는 than이 아니라 to를 쓴다: prefer paper books than e-books → prefer paper books to e-books",
+   "'눈을 쉬게 하다'는 rest my eyes나 give my eyes a break다: make my eyes rest → rest my eyes",
+   "In my personal opinion, I think는 뜻이 겹친다. Personally, I prefer처럼 한 번만 쓴다: In my personal opinion, I think paper is better. → Personally, I think paper is better."
+  ]
+ },
+ {
+  "id": "opinion-22",
+  "category": "opinion",
+  "title": "대중교통 요금 무료화",
+  "brief": "시에서 버스와 지하철을 무료로 만들자는 의견이 나와 시민 게시판에서 토론한다. 찬성 또는 반대 글을 쓴다. 비용 문제를 반드시 다룬다.",
+  "requirements": [
+   "분명한 입장",
+   "이유 두 가지",
+   "비용 문제 검토",
+   "대안이나 결론"
+  ],
+  "minWords": 120,
+  "sample": "I am against making buses and subways completely free, although I understand why the idea is popular.\n\nThe first problem is money. Fares pay for part of the drivers' salaries and the repair of vehicles. Without that income, the city would have to raise taxes or cut services, and crowded buses that come less often would help no one.\n\nThe second problem is that free rides may not get many people out of their cars. In my case, I drive because the bus takes twice as long, not because the ticket costs too much.\n\nA better use of public funds would be to add more routes and run buses more frequently. Discounts could still be offered to students, seniors and low-income residents, who need the help most.\n\nIn short, improving the service matters more than removing the fare.",
+  "expressions": [
+   {
+    "en": "I am against",
+    "ko": "~에 반대한다"
+   },
+   {
+    "en": "raise taxes or cut services",
+    "ko": "세금을 올리거나 서비스를 줄이다"
+   },
+   {
+    "en": "get many people out of their cars",
+    "ko": "많은 사람이 차를 두고 다니게 하다"
+   },
+   {
+    "en": "takes twice as long",
+    "ko": "시간이 두 배 걸린다"
+   },
+   {
+    "en": "low-income residents",
+    "ko": "저소득 주민"
+   }
+  ],
+  "watch": [
+   "'요금'은 교통에서는 fare다. fee(수수료), charge(청구액)와 구분한다: bus fee → bus fare",
+   "'두 배 오래'는 twice as long이다: two times longer than → twice as long as",
+   "'세금을 올리다'는 raise다: rise taxes → raise taxes"
+  ]
+ }
+]

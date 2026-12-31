@@ -5199,5 +5199,131 @@
    }
   ],
   "vocab": []
+ },
+ {
+  "id": "g3-b02-10",
+  "part": "G3",
+  "set": 0,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "The mountain railway was completed after twelve years of work.",
+     "Despite it is slow, the train is popular with tourists.",
+     "It climbs so steeply that special wheels are needed.",
+     "Seats on the left side offer the best view of the valley."
+    ],
+    "answer": 1,
+    "explain": "despite는 전치사라 절을 이끌 수 없다. Although it is slow로 고친다.",
+    "tag": "접속사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-b02-07",
+  "part": "G3",
+  "set": 0,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "Users of online banking are advised changing their passwords regularly.",
+     "The service lets them transfer funds in a matter of seconds.",
+     "This convenience, however, has also attracted criminals.",
+     "A strong password is therefore one of the simplest defenses."
+    ],
+    "answer": 0,
+    "explain": "be advised 뒤에는 to부정사가 온다. users are advised to change their passwords regularly로 고친다.",
+    "tag": "준동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-b02-06",
+  "part": "G3",
+  "set": 0,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "A: Did you get your luggage back from the airline?",
+     "B: Not yet, and my camera, that I had saved up for nearly a year, is in it.",
+     "A: That's awful. Where do they think the bag went?",
+     "B: They say it was sent to the wrong city."
+    ],
+    "answer": 1,
+    "explain": "선행사 My camera를 계속적 용법으로 설명하고 save up for의 목적어가 되므로 that 대신 which를 쓴다. My camera, which I had saved up for nearly a year로 고친다.",
+    "tag": "관계사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-b02-05",
+  "part": "G3",
+  "set": 0,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "Comparing the price per gram take only a few seconds.",
+     "Yet many shoppers simply assume that a larger package is cheaper.",
+     "This is not necessarily true, especially during promotions.",
+     "Over a year, checking can save a household a surprising amount."
+    ],
+    "answer": 0,
+    "explain": "동명사구 Comparing the price per gram이 주어이므로 단수 동사 takes로 고친다.",
+    "tag": "수 일치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-b02-03",
+  "part": "G3",
+  "set": 0,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "A: Our new neighbors moved in over the weekend.",
+     "B: Let's invite them for dinner when they will have settled in.",
+     "A: Good idea. They seemed friendly when I said hello.",
+     "B: Then I'll look up a few easy recipes."
+    ],
+    "answer": 1,
+    "explain": "때를 나타내는 부사절에서는 미래완료 대신 현재완료를 쓴다. when they have settled in으로 고친다.",
+    "tag": "시제"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-b02-01",
+  "part": "G3",
+  "set": 0,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "A: How was your trip to the old capital?",
+     "B: Wonderful. The guide explained us the history of every gate.",
+     "A: So you joined one of the guided tours?",
+     "B: Yes, and it was well worth the money."
+    ],
+    "answer": 1,
+    "explain": "explain은 사람을 바로 목적어로 취하지 않는다. the guide explained the history of every gate to us로 고친다.",
+    "tag": "전치사"
+   }
+  ],
+  "vocab": []
  }
 ]
