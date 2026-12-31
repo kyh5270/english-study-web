@@ -10,7 +10,7 @@ import { wordCount, wordDiff } from '../domain/diff'
 import { FeedbackBox } from '../ui/FeedbackBox'
 import { Browse } from '../ui/Browse'
 import { NextPlan } from '../ui/Finish'
-import { Bar, Head, Loading, Pair } from '../ui/kit'
+import { Bar, Head, Loading } from '../ui/kit'
 import { Phrases } from '../ui/parts'
 
 const CATEGORY = { daily: '일상', email: '메일', report: '보고', opinion: '의견' } as const
@@ -25,7 +25,6 @@ export default function Writing({ path }: { path: string[] }) {
   if (task) return <Task key={path.join('/')} first={task} saved={drafts.get(task.id)} blank={next !== undefined} />
   return (
     <div className="stack wide">
-      <Pair here="writing" />
       <Head title="작문">초안을 쓰고, 예시와 견준 뒤, 내 글을 직접 고친다.</Head>
       <Browse categories={CATEGORY} items={tasks.map((t) => { const d = drafts.get(t.id); return { id: t.id, category: t.category, title: t.title, detail: d && !d.done ? '쓰는 중' : `${t.minWords}단어 이상`, done: d?.done ?? false, href: `#/writing/${t.id}` } })} />
     </div>

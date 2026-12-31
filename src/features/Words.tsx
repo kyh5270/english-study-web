@@ -6,6 +6,7 @@ import { setSetting } from '../data/store'
 import { addMyWord, loadWords, removeMyWord, toggleStar } from '../data/words'
 import { dayKey, daysBetween } from '../domain/day'
 import { WORD_TOPIC, type WordTopic } from '../domain/content'
+import { inFilter, type Filter } from '../domain/cover'
 import type { Track } from '../domain/progress'
 import type { ReviewCard } from '../domain/srs'
 import { isKnown, withMine, wordKey, type Word } from '../domain/words'
@@ -14,10 +15,10 @@ import { Loading, WORD_AREAS } from '../ui/kit'
 import { Listen, ReadAlong, Segments } from '../ui/parts'
 import { VoiceBar } from '../ui/VoiceBar'
 import { Slashed, SlashToggle, useSlashes } from '../ui/Slashed'
+import { WordNav } from '../ui/WordNav'
+import { Cover, FILTERS } from './Cover'
 import { WordStudy } from './WordStudy'
 
-type Filter = 'all' | 'word' | 'idiom' | 'weak' | 'star' | 'mine'
-const FILTERS: readonly (readonly [Filter, string])[] = [['all', '전체'], ['word', '단어'], ['idiom', '숙어'], ['weak', '모르는 것'], ['star', '별표'], ['mine', '내 단어']]
 const PAGE = 30
 const SHORT = 5
 
@@ -100,11 +101,7 @@ function Book({ track }: { track: Track }) {
   const list = words.filter((w) => {
     if (q && !wordKey(w.en).includes(wordKey(q) || '\n') && !w.ko.includes(q)) return false
     if (topic && w.entry?.topic !== topic) return false
-    if (filter === 'word' || filter === 'idiom') return w.kind === filter
-    if (filter === 'star') return stars.has(w.id)
-    if (filter === 'mine') return w.mine
-    if (filter === 'weak') { const c = cards.get(w.id); return c !== undefined && !isKnown(c) }
-    return true
+    return inFilter(w, filter, cards.get(w.id), stars.has(w.id))
   })
   const open = list.find((w) => w.id === openId)
   const detail = (w: Word) => <><WordBody word={w} starred={stars.has(w.id)} />{w.mine && <button type="button" className="btn quiet" onClick={() => { setOpenId(null); void removeMyWord(track, w.id) }}><TrashIcon size={18} weight="bold" aria-hidden="true" />내 단어에서 빼기</button>}</>
@@ -112,10 +109,10 @@ function Book({ track }: { track: Track }) {
   const name = WORD_AREAS.find((a) => a.track === track)!.label
   return (
     <div className="stack">
-      <nav className="switch" aria-label="단어 영역">{WORD_AREAS.map((a) => <a key={a.track} data-track={a.track} href={`#/words/${a.track}`} aria-current={a.track === track ? 'page' : undefined}>{a.short}</a>)}<a className="random" href="#/listen">랜덤 듣기</a></nav>
+      <WordNav here={track} due={{}} cover={`#/words/${track}/cover/${filter}${topic ? `/${topic}` : ''}`} />
       <header className="head words">
         <div className="stack tight"><h1>{name}</h1><p>{due + fresh > 0 ? `새 단어 ${fresh}개, 복습 ${due}개. 약 ${Math.max(1, Math.round(fresh * 0.6 + due * 0.2))}분.` : '오늘 분량을 마쳤다. 더 하고 싶으면 이어서 한다.'}</p><p className="small">전체 {words.length}개 중 {known}개 외움</p></div>
-        <a className="btn big" href={`#/words/${track}/${due + fresh > 0 ? 'study' : 'more'}`}>{due + fresh > 0 ? '시작하기' : '6개 더 하기'}<ArrowRightIcon size={20} weight="bold" aria-hidden="true" /></a>
+        <a className="btn main big" href={`#/words/${track}/${due + fresh > 0 ? 'study' : 'more'}`}>{due + fresh > 0 ? '시작하기' : '6개 더 하기'}<ArrowRightIcon size={20} weight="bold" aria-hidden="true" /></a>
       </header>
       <div className="row between"><Segments label="하루 새 단어 수" value={data.daily} options={[[6, '하루 6개'], [12, '12개'], [20, '20개']]} onChange={(v) => void setSetting('newWords', v)} /><p className="muted small">네 영역을 합친 새 단어 수</p></div>
       <div className="wordbook">
@@ -144,6 +141,7 @@ function Book({ track }: { track: Track }) {
 export default function Words({ path }: { path: string[] }) {
   const last = useLiveQuery(async () => ({ track: (await db.settings.get('wordTrack'))?.value as Track | undefined }), [])
   const asked = WORD_AREAS.find((a) => a.track === path[0])?.track
+  if (path[1] === 'cover') return <Cover key={path.join('/')} track={asked} picked={{ filter: FILTERS.find(([f]) => f === path[2])?.[0] ?? 'all', topic: path[3] && path[3] in WORD_TOPIC ? path[3] as WordTopic : null }} />
   if (!asked && !last) return <Loading />
   const track = asked ?? last?.track ?? 'talk'
   if (path[1]) return <div className="reader center">{path[1] === 'short' ? <WordStudy track={track} extra={SHORT} most={SHORT} /> : <WordStudy track={track} extra={path[1] === 'more' ? 6 : 0} />}</div>

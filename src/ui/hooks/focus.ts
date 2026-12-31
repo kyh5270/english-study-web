@@ -2,3 +2,6 @@
 export const focusHere = (el: HTMLElement | null) => {
   if (el && !el.contains(document.activeElement)) el.focus({ preventScroll: true })
 }
+/** 글을 쓸 칸은 자판에 가리지 않게 브라우저가 보이는 곳으로 옮기게 둔다. */
+export const focusField = (el: HTMLElement | null) => el?.focus()
+export const showHere = (el: HTMLElement | null) => el?.scrollIntoView({ block: 'nearest' })

@@ -62,7 +62,7 @@ for (const height of [660, 874]) {
 test('공부하는 화면마다 나가는 길이 있다', async ({ page }) => {
   await page.setViewportSize({ width: 402, height: 660 })
   const out = page.getByRole('link', { name: '나가기' })
-  for (const path of ['teps/drill/G1', 'teps/drill/L1', 'teps/more/G1', 'words/talk/study', 'words/talk/short', 'talk/daily-01', 'writing/daily-01', 'listen', 'speaking/drill/read']) {
+  for (const path of ['teps/drill/G1', 'teps/drill/L1', 'teps/more/G1', 'words/talk/study', 'words/talk/short', 'talk/daily-01', 'writing/daily-01', 'words/talk/cover', 'speaking/drill/read']) {
     await page.goto(`#/${path}`)
     await expect(out, path).toBeInViewport({ ratio: 1 })
   }

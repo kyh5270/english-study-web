@@ -10,7 +10,7 @@ import { useRecorder, type Take } from '../ui/hooks/recorder'
 import { Browse } from '../ui/Browse'
 import { useLevelBars } from '../ui/hooks/timing'
 import { Finish, PlanLeft } from '../ui/Finish'
-import { Bar, Bars, Head, Loading, Marks, Pair } from '../ui/kit'
+import { Bar, Bars, Head, Loading, Marks } from '../ui/kit'
 import { Choice, ReadAlong, Phrases, Playback } from '../ui/parts'
 import { Slashed } from '../ui/Slashed'
 import { VoiceBar } from '../ui/VoiceBar'
@@ -34,7 +34,6 @@ export default function Talk({ path }: { path: string[] }) {
   if (scene) return <Scene key={path.join('/')} first={scene} />
   return (
     <div className="stack wide">
-      <Pair here="talk" />
       <Head title="회화">한국어 지시를 보고 먼저 말한다. 예시는 그 뒤에 나온다.</Head>
       <Browse categories={CATEGORY} items={scenes.map((s) => ({ id: s.id, category: s.category, title: s.title, detail: s.goal, done: last.has(s.id), href: `#/talk/${s.id}` }))} />
     </div>

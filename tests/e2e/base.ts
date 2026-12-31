@@ -10,7 +10,7 @@ export async function openLock(page: Page) {
   await page.evaluate((hex) => { crypto.subtle.deriveBits = () => Promise.resolve(Uint8Array.from(hex.match(/../g)!, (h) => parseInt(h, 16)).buffer) }, hash)
   await page.getByLabel('비밀번호 입력').fill('test')
   await page.getByRole('button', { name: '열기' }).click()
-  await expect(page.getByRole('navigation', { name: '학습 영역' })).toBeVisible()
+  await expect(page.getByRole('navigation', { name: /^(학습 영역|메뉴)$/ })).toBeVisible()
 }
 
 /** 일부러 끊은 음성 요청과, 다음 화면으로 넘어가며 파이어폭스가 스스로 멈춘 글꼴 받기 */

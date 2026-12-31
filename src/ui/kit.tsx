@@ -34,8 +34,6 @@ export const Back = ({ to, children }: { to: string; children: ReactNode }) => <
 export function Bar({ to, title, children, heading: Name = 'h1' }: { to: string; title: string; children?: ReactNode; heading?: 'h1' | 'p' }) {
   return <div className="bar"><a className="leave" href={to} aria-label="나가기"><XIcon size={26} weight="bold" aria-hidden="true" /></a><Name className="title">{title}</Name>{children}</div>
 }
-/** 아이폰에서는 회화와 작문이 한 탭에 있어 여기서 오간다. */
-export const Pair = ({ here }: { here: 'talk' | 'writing' }) => <nav className="pair" aria-label="회화와 작문">{(['talk', 'writing'] as const).map((t) => <a key={t} href={`#/${t}`} aria-current={here === t ? 'page' : undefined}>{TRACK[t].label}</a>)}</nav>
 export const Loading = () => <p className="muted" role="status">불러오는 중</p>
 export function Head({ title, children }: { title: string; children: ReactNode }) {
   return <header className="head"><div className="stack tight"><h1>{title}</h1><p>{children}</p></div><Bars /></header>

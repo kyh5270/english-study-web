@@ -6,6 +6,7 @@ import { minutesLeft, type Goal, type Minutes, type PlanStep } from '../domain/p
 import { minutesByDay, type Attempt } from '../domain/progress'
 import { linkOf, shortOf } from '../ui/Finish'
 import { usePlan } from '../ui/hooks/plan'
+import { WordNav } from '../ui/WordNav'
 import { Loading, TRACK, VOICE, WORD_AREAS } from '../ui/kit'
 
 const TOTAL = 40
@@ -65,7 +66,7 @@ export function Today() {
           <label className="length">하루 <select value={goal.minutes} aria-label="하루 학습 시간" onChange={(e) => void setSetting('goal', { ...goal, minutes: Number(e.target.value) as Minutes })}>{LENGTHS.map((n) => <option key={n} value={n}>{n}분</option>)}</select></label>
         </div>
       </section>
-      <nav className="switch solid" aria-label="단어">{WORD_AREAS.map((a) => <a key={a.track} data-track={a.track} className={dueWords[a.track] ? 'due' : undefined} href={`#/words/${a.track}`}><span>{a.short}</span> <span>단어</span>{dueWords[a.track] ? <span className="sr">복습 {dueWords[a.track]}개 밀림</span> : null}</a>)}<a className="random" href="#/listen"><span>랜덤</span> <span>듣기</span></a></nav>
+      <WordNav due={dueWords} cover="#/words/last/cover" />
       <div className="home">
         <section className="hero" data-track={main.track}>
           <div className="row between"><p className="kind">{areaOf(main)}</p><p className="small">{next ? `${main.minutes}분` : '끝냄'}</p></div>
