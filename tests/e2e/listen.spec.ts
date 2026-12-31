@@ -42,14 +42,17 @@ test('랜덤 듣기는 멈출 때까지 다음 말로 넘어가고, 고른 영�
   await expect(page.locator('.car')).toHaveCount(0)
 })
 
-test('녹음이 없는 말에만 기기 음성이라고 표시한다', async ({ page }) => {
-  const index = /\/assets\/us-[^/]*\.js/
-  await page.goto('#/words/talk')
-  await page.locator('.entries button').first().click()
-  await expect(page.getByRole('button', { name: /^발음 듣기/ }).first()).toBeVisible()
-  await expect(page.getByRole('button', { name: /^발음 듣기/ }).first()).not.toContainText('기기 음성')
-  await page.route(index, (route) => route.fulfill({ contentType: 'text/javascript', body: "export const names = ''; export default { names }" }))
-  await page.reload()
-  await page.locator('.entries button').first().click()
-  await expect(page.locator('.device-voice:visible').first()).toBeVisible()
+test.describe('녹음 목록을 바꿔 끼울 때', () => {
+  test.use({ serviceWorkers: 'block' })
+  test('녹음이 없는 말에만 기기 음성이라고 표시한다', async ({ page }) => {
+    const index = /\/assets\/us-[^/]*\.js/
+    await page.goto('#/words/talk')
+    await page.locator('.entries button').first().click()
+    await expect(page.getByRole('button', { name: /^발음 듣기/ }).first()).toBeVisible()
+    await expect(page.getByRole('button', { name: /^발음 듣기/ }).first()).not.toContainText('기기 음성')
+    await page.route(index, (route) => route.fulfill({ contentType: 'text/javascript', body: "export const names = ''; export default { names }" }))
+    await page.reload()
+    await page.locator('.entries button').first().click()
+    await expect(page.locator('.device-voice:visible').first()).toBeVisible()
+  })
 })
