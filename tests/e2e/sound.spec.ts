@@ -68,6 +68,7 @@ test.describe('녹음된 음성', () => {
     const accent = card.getByRole('group', { name: '영어 발음' })
     await expect(accent.getByRole('button', { name: '미국' })).toHaveAttribute('aria-pressed', 'true')
     await accent.getByRole('button', { name: '영국' }).click()
+    await expect(now).toContainText('영국')
     await page.reload()
     await expect(now).toContainText('영국')
     await card.getByRole('button', { name: '발음 듣기' }).click()
