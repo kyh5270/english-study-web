@@ -5,10 +5,10 @@ import { TEPS_SECTIONS, type TepsSectionId } from './exam-spec'
 export interface TepsItem { unit: TepsUnit; question: number; number: number; key: string }
 
 const LETTERS = 'ABCD'
-/** 한 문항을 들려줄 순서. 짧은 대화는 질문 없이, 긴 담화는 두 번 읽는다. */
-export function listeningLines(item: TepsItem, withOptions: boolean): Line[] {
+/** 한 문항을 들려줄 순서. 짧은 대화는 질문 없이, 긴 담화는 두 번 읽는다. 따로 떼어 물을 때(alone)는 둘째 문항에도 담화를 들려준다. */
+export function listeningLines(item: TepsItem, withOptions: boolean, alone = false): Line[] {
   const q = item.unit.questions[item.question]!
-  const script = item.question === 0 ? (item.unit.script ?? []) : []
+  const script = alone || item.question === 0 ? (item.unit.script ?? []) : []
   const { part } = item.unit
   return [
     ...script,

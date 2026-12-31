@@ -25,7 +25,8 @@ async function call(token: string, path: string, init: { method?: string; body?:
     throw new SyncError('offline')
   }
   if (res.status === 401) throw new SyncError('key')
-  if (res.status >= 500 || res.status === 429) throw new SyncError('server')
+  const busy = res.status === 403 && (res.headers.get('x-ratelimit-remaining') === '0' || res.headers.has('retry-after'))
+  if (busy || res.status >= 500 || res.status === 429) throw new SyncError('server')
   return res
 }
 const base = (a: Account) => `/repos/${encodeURIComponent(a.owner)}/${RECORDS}`
@@ -41,11 +42,13 @@ export async function whoOwns(token: string): Promise<string> {
   if (!res.ok) throw new SyncError('key')
   return ((await res.json()) as { login: string }).login
 }
-export async function readRecords(a: Account): Promise<Remote | null> {
-  const res = await call(a.token, `${base(a)}/contents/${FILE}`)
+/** 지난번에 받은 것(known)과 같으면 내용을 다시 받지 않는다. 1MB가 넘는 파일은 object 형식으로 물어야 이름표를 준다. */
+export async function readRecords(a: Account, known: string | null = null): Promise<Remote | 'same' | null> {
+  const res = await call(a.token, `${base(a)}/contents/${FILE}`, { accept: 'application/vnd.github.object+json' })
   if (res.status === 404) return null
   if (!res.ok) throw new SyncError('readonly')
   const { sha } = (await res.json()) as { sha: string }
+  if (sha === known) return 'same'
   const blob = await call(a.token, `${base(a)}/git/blobs/${sha}`, { accept: 'application/vnd.github.raw+json' })
   if (!blob.ok) throw new SyncError('server')
   return { sha, text: await blob.text() }

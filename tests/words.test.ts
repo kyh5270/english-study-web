@@ -38,6 +38,8 @@ it.each(['talk', 'writing', 'speaking', 'teps'] as const)('%s 단어마다 뜻�
     expect(list.filter((x) => x.id === w.id)).toHaveLength(1)
     expect(new Set(list.map((x) => x.ko)).size).toBe(4)
   }
+  const places = new Set(Array.from({ length: 20 }, (_, i) => choices(words[0]!, words, String(i)).findIndex((x) => x.id === words[0]!.id)))
+  expect(places.size).toBe(4)
 })
 
 it.each(['talk', 'writing', 'speaking', 'teps'] as const)('%s: 모든 예문에 해석이, 모든 단어와 숙어에 발음기호가 있다', async (track) => {

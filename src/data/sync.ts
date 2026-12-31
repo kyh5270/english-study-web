@@ -44,7 +44,7 @@ export async function mergeIn(text: string | null): Promise<string> {
       throw new SyncError('newer')
     }
   }
-  return db.transaction('rw', [db.attempts, db.cards, db.voices, db.drafts, db.settings, db.extra, db.myWords, db.stars, db.marks, db.gone], async () => {
+  await db.transaction('rw', [db.attempts, db.cards, db.voices, db.drafts, db.settings, db.extra, db.myWords, db.stars, db.marks, db.gone], async () => {
     if (theirs) {
       const mine = await snapshot()
       await take(db.gone, mine.gone, theirs.gone, (r) => r.id, (r) => r.at)
@@ -63,16 +63,22 @@ export async function mergeIn(text: string | null): Promise<string> {
       await db.myWords.filter(isGone(gone, (r) => goneId.myWords(r), (r) => r.at)).delete()
       await db.marks.filter(isGone(gone, (r) => goneId.marks(r), (r) => r.at ?? 0)).delete()
     }
-    return JSON.stringify(await snapshot())
   })
+  return JSON.stringify(await snapshot())
 }
 
-async function exchange(account: { token: string; owner: string }): Promise<void> {
+let lastSha: string | null = null
+/** 이 기기에서 바뀐 것이 없고(changed) 저장소도 그대로면 받거나 합치지 않는다. */
+async function exchange(account: { token: string; owner: string }, changed: boolean): Promise<void> {
   await checkPrivate(account)
+  const known = changed ? null : lastSha
+  lastSha = null
   for (let i = 0; i < TRIES; i += 1) {
-    const remote = await readRecords(account)
+    const remote = await readRecords(account, known)
+    if (remote === 'same') { lastSha = known; return }
     const all = await mergeIn(remote?.text ?? null)
-    if (all === remote?.text || (await writeRecords(account, all, remote?.sha ?? null))) return
+    if (remote && all === remote.text) { lastSha = remote.sha; return }
+    if (await writeRecords(account, all, remote?.sha ?? null)) return
   }
   throw new SyncError('server')
 }
@@ -81,11 +87,11 @@ const problemOf = (e: unknown): Problem => {
   throw e
 }
 /** 여러 창이 한꺼번에 올리지 않게 하나씩 한다. 연결하지 않았으면 아무 데도 보내지 않는다. */
-export const sync = (now = Date.now()): Promise<void> => navigator.locks.request('english-study-sync', async () => {
+export const sync = (now = Date.now(), changed = true): Promise<void> => navigator.locks.request('english-study-sync', async () => {
   const link = await db.link.get('main')
   if (!link) return
   try {
-    await exchange(link)
+    await exchange(link, changed)
     await db.link.update('main', { syncedAt: now, problem: null })
   } catch (e) {
     await db.link.update('main', { problem: problemOf(e) })
@@ -96,7 +102,7 @@ export async function connect(raw: string, now = Date.now()): Promise<Problem | 
   if (!/^github_pat_\w+$/.test(token)) return 'key'
   try {
     const owner = await whoOwns(token)
-    await exchange({ token, owner })
+    await exchange({ token, owner }, true)
     await db.link.put({ id: 'main', token, owner, syncedAt: now, problem: null })
     return null
   } catch (e) {

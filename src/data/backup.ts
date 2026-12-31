@@ -33,9 +33,9 @@ export const backupSchema = z.object({
 export type Backup = z.infer<typeof backupSchema>
 
 export async function exportBackup(now = Date.now()): Promise<string> {
-  const [attempts, cards, voices, drafts, settings, extra, myWords, stars, marks, gone] = await Promise.all([
+  const [attempts, cards, voices, drafts, settings, extra, myWords, stars, marks, gone] = await db.transaction('r', [db.attempts, db.cards, db.voices, db.drafts, db.settings, db.extra, db.myWords, db.stars, db.marks, db.gone], () => Promise.all([
     db.attempts.toArray(), db.cards.toArray(), db.voices.toArray(), db.drafts.toArray(), db.settings.where('key').notEqual('unlocked').toArray(), db.extra.toArray(), db.myWords.toArray(), db.stars.toArray(), db.marks.toArray(), db.gone.toArray(),
-  ])
+  ]))
   return JSON.stringify({ app: 'english-study-web', version: 1, exportedAt: now, attempts, cards, voices, drafts, settings, extra, myWords, stars, marks, gone })
 }
 

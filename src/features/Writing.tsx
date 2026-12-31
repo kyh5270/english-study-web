@@ -4,6 +4,8 @@ import { loadWriting } from '../data/content'
 import { db, type Draft } from '../data/db'
 import { saveAttempts } from '../data/store'
 import type { WritingTask } from '../domain/content'
+import { useOnMount } from '../ui/hooks/timing'
+import { useOnce } from '../ui/hooks/once'
 import { wordCount, wordDiff } from '../domain/diff'
 import { FeedbackBox } from '../ui/FeedbackBox'
 import { Browse } from '../ui/Browse'
@@ -20,7 +22,7 @@ export default function Writing({ path }: { path: string[] }) {
   const seen = (t: WritingTask) => { const d = drafts.get(t.id); return !d ? 1 : d.done ? 1 + d.at : 0 }
   const next = path[0] === 'next' ? tasks.filter((t) => t.category === path[1]).sort((a, b) => seen(a) - seen(b))[0] : undefined
   const task = next ?? tasks.find((t) => t.id === path[0])
-  if (task) return <Task key={path.join('/')} first={task} saved={drafts.get(task.id)} />
+  if (task) return <Task key={path.join('/')} first={task} saved={drafts.get(task.id)} blank={next !== undefined} />
   return (
     <div className="stack wide">
       <Pair here="writing" />
@@ -30,16 +32,31 @@ export default function Writing({ path }: { path: string[] }) {
   )
 }
 
-function Task({ first: initial, saved }: { first: WritingTask; saved: Draft | undefined }) {
+const BLANK = { first: '', revised: '', done: false, at: 0 }
+function Task({ first: initial, saved, blank }: { first: WritingTask; saved: Draft | undefined; blank: boolean }) {
   const [task] = useState(initial)
-  const [draft, setDraft] = useState<Draft>(saved ?? { taskId: task.id, first: '', revised: '', done: false, at: 0 })
+  /** 계획에서 다시 만난 과제는 지난 글과 예시를 가리고 새로 쓴다. 지난 글은 따로 남긴다. */
+  const [old] = useState(blank && saved?.done ? saved : null)
+  const [draft, setDraft] = useState<Draft>(saved && !old ? saved : { ...BLANK, taskId: task.id })
+  const [known, setKnown] = useState(saved?.at ?? 0)
+  const [taken, setTaken] = useState(false)
+  const once = useOnce()
   const [stage, setStage] = useState<'draft' | 'revise' | 'done'>(draft.done ? 'done' : draft.revised ? 'revise' : 'draft')
   const [met, setMet] = useState<ReadonlySet<number>>(new Set())
   const [startedAt, setStartedAt] = useState(() => Date.now())
-  const [past, setPast] = useState(Boolean(saved?.done))
+  const [past, setPast] = useState(draft.done)
+  const archive = (d: Draft) => db.drafts.put({ ...d, taskId: `${task.id}@${d.at}` })
+  useOnMount(() => { if (old) void archive(old) })
+  if (saved && saved.at > known) {
+    setKnown(saved.at)
+    if (saved.at > draft.at) {
+      setDraft(saved)
+      setTaken(true)
+    }
+  }
   const again = async () => {
-    await db.drafts.put({ ...draft, taskId: `${task.id}@${draft.at}` })
-    setDraft({ taskId: task.id, first: '', revised: '', done: false, at: 0 })
+    await archive(draft)
+    setDraft({ ...BLANK, taskId: task.id })
     setMet(new Set())
     setStartedAt(Date.now())
     setPast(false)
@@ -51,11 +68,11 @@ function Task({ first: initial, saved }: { first: WritingTask; saved: Draft | un
     void db.drafts.put(next)
   }
   const words = wordCount(stage === 'draft' ? draft.first : draft.revised)
-  const finish = async () => {
+  const finish = () => once(startedAt, async () => {
     save({ ...draft, done: true })
     await saveAttempts([{ track: 'writing', part: task.category, unitId: task.id, question: 0, score: met.size / task.requirements.length, seconds: Math.min(3600, Math.round((Date.now() - startedAt) / 1000)), tag: '', mode: 'drill' }])
     setStage('done')
-  }
+  })
   const taskText = `${task.brief}\n조건: ${task.requirements.join(' / ')}`
   return (
     <div className="stack">
@@ -63,6 +80,7 @@ function Task({ first: initial, saved }: { first: WritingTask; saved: Draft | un
       <div className="cols">
         <div className="stack">
           <p>{task.brief}</p>
+          {taken && <p className="note" role="status">다른 창이나 기기에서 더 나중에 쓴 글을 불러왔다.</p>}
           {stage === 'draft' && (
             <>
               <label className="field">초안<textarea lang="en" spellCheck={false} value={draft.first} onChange={(e) => save({ ...draft, first: e.target.value })} /></label>

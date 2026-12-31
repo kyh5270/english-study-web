@@ -39,7 +39,7 @@ function Question({ quiz, pool, onDone }: { quiz: Quiz; pool: readonly Word[]; o
   const starred = useLiveQuery(async () => (await db.stars.get(word.id)) !== undefined, [word.id]) ?? false
   const ms = useCountdown(result === null ? deadline : null, LIMIT * 1000, () => setResult(false))
   const pick = step === 'meaning' || step === 'listen' || step === 'context'
-  const [options] = useState(() => (pick ? choices(word, pool) : []))
+  const [options] = useState(() => (pick ? choices(word, pool, String(Date.now())) : []))
   const judge = (right: boolean) => { cue(right); setResult(right) }
   const choose = (w: Word) => { if (result === null) { setPicked(w.id); judge(w.id === word.id) } }
   const settle = () => onDone(result ? Rating.Good : Rating.Again)

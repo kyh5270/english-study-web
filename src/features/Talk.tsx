@@ -1,9 +1,10 @@
 import { use, useRef, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { loadTalk } from '../data/content'
-import { db } from '../data/db'
-import { addCards, saveAttempts, saveRecording } from '../data/store'
+import { addCards, attemptsOf, saveAttempts, saveRecording } from '../data/store'
 import type { TalkScene } from '../domain/content'
+import type { Attempt } from '../domain/progress'
+import { useOnce } from '../ui/hooks/once'
 import { useRecorder, type Take } from '../ui/hooks/recorder'
 import { Browse } from '../ui/Browse'
 import { useLevelBars } from '../ui/hooks/timing'
@@ -15,14 +16,18 @@ import { VoiceBar } from '../ui/VoiceBar'
 
 const CATEGORY = { daily: '일상', travel: '여행', work: '회사' } as const
 
-function useLast(track: 'talk' | 'writing') {
-  return useLiveQuery(async () => new Map((await db.attempts.filter((a) => a.track === track).toArray()).sort((a, b) => a.at - b.at).map((a) => [a.unitId, a.at])), [track])
+/** 내 차례를 모두 해 본 상황만 해 본 것으로 센다. */
+function lastDone(scenes: readonly TalkScene[], attempts: readonly Attempt[]): Map<string, number> {
+  const said = new Map<string, Map<number, number>>()
+  for (const a of attempts) said.set(a.unitId, (said.get(a.unitId) ?? new Map<number, number>()).set(a.question, a.at))
+  return new Map(scenes.flatMap((s) => { const own = said.get(s.id); return own && s.turns.every((t, i) => t.who !== 'me' || own.has(i)) ? [[s.id, Math.max(...own.values())] as const] : [] }))
 }
 
 export default function Talk({ path }: { path: string[] }) {
   const scenes = use(loadTalk())
-  const last = useLast('talk')
-  if (!last) return <Loading />
+  const attempts = useLiveQuery(() => attemptsOf('talk'), [])
+  if (!attempts) return <Loading />
+  const last = lastDone(scenes, attempts)
   const next = path[0] === 'next' ? scenes.filter((s) => s.category === path[1]).sort((a, b) => (last.get(a.id) ?? 0) - (last.get(b.id) ?? 0))[0] : undefined
   const scene = next ?? scenes.find((s) => s.id === path[0])
   if (scene) return <Scene key={path.join('/')} first={scene} />
@@ -50,17 +55,19 @@ function Scene({ first }: { first: TalkScene }) {
   const [startedAt, setStartedAt] = useState(() => Date.now())
   const [scores, setScores] = useState<number[]>([])
   const mic = useRecorder()
+  const once = useOnce()
+  const [unsaved, setUnsaved] = useState(false)
   const turn = scene.turns[at]
   const speak = async () => {
     if (mic.recording) {
       const result = await mic.stop()
       mic.close()
       setTake(result)
-      if (result) await saveRecording({ unitId: scene.id, question: at, ...result })
       setShown(true)
+      if (result) await saveRecording({ unitId: scene.id, question: at, ...result }).catch(() => setUnsaved(true))
     } else if (await mic.open()) mic.start()
   }
-  const rate = async (score: number) => {
+  const rate = (score: number) => once(at, async () => {
     if (turn?.who !== 'me') return
     await saveAttempts([{ track: 'talk', part: scene.category, unitId: scene.id, question: at, score, seconds: Math.min(180, Math.round((Date.now() - startedAt) / 1000)), tag: '', mode: 'drill' }])
     if (score < 1) await addCards([{ id: `talk:${scene.id}:${at}`, source: 'talk', front: `${scene.title}\n${turn.cue}`, back: turn.sample, note: `더 쉽게: ${turn.simpler}` }], true)
@@ -69,7 +76,7 @@ function Scene({ first }: { first: TalkScene }) {
     setShown(false)
     setStartedAt(Date.now())
     setAt(at + 1)
-  }
+  })
   const stuck = scores.filter((s) => s < 1).length
   if (!turn)
     return (
@@ -105,6 +112,7 @@ function Scene({ first }: { first: TalkScene }) {
                 <p className="sheet"><strong>{turn.cue}</strong></p>
                 {mic.recording && <div className="stack tight" style={{ color: 'var(--f-text)' }}><p className="rec" role="status">녹음 중</p><Live level={mic.level} /></div>}
                 {mic.state === 'blocked' && <p className="note">마이크를 쓸 수 없다. 소리 내어 말한 뒤 예시를 본다.</p>}
+                {unsaved && <p className="note" role="alert">저장 공간이 모자라 녹음을 기기에 남기지 못했다. 이 화면에서는 들을 수 있다.</p>}
                 {take && <Playback blob={take.blob} peaks={take.peaks} seconds={take.seconds} label="내 답변" />}
                 {shown ? (
                   <>

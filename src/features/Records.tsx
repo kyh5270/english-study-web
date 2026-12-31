@@ -80,7 +80,10 @@ function Weak({ attempts }: { attempts: readonly Attempt[] }) {
   )
 }
 
+const OLD = 30
 export default function Records() {
+  const [asking, setAsking] = useState(false)
+  const [openedAt] = useState(() => Date.now())
   const [message, setMessage] = useState('')
   const [few, setFew] = useState(3)
   const data = useLiveQuery(async () => {
@@ -91,6 +94,7 @@ export default function Records() {
   const { attempts, voices, recordings, known } = data
   const today = dayKey(new Date())
   const mocks = mockPairs(attempts)
+  const old = recordings.filter((r) => r.at < openedAt - OLD * 86_400_000).length
   const size = recordings.reduce((s, r) => s + r.blob.size, 0) / 1_048_576
   return (
     <div className="stack">
@@ -113,7 +117,8 @@ export default function Records() {
             {recordings.slice(0, few).map((r) => <div key={r.id} className="stack tight"><p><strong>{recordingName(r.unitId)}</strong> <span className="small muted">{dateText(r.at)}</span></p><Playback blob={r.blob} peaks={r.peaks} seconds={r.seconds} label={`${recordingName(r.unitId)} 녹음`} /></div>)}
             {recordings.length > few && <button type="button" className="btn quiet" onClick={() => setFew(few + 10)}>{recordings.length - few}개 더 보기</button>}
             <p className="muted small">녹음은 이 기기에만 저장된다.{recordings.length > 0 && ` 지금 ${recordings.length}개, ${size.toFixed(1)}MB다.`}</p>
-            {recordings.length > 0 && <button type="button" className="btn" onClick={() => void removeOldRecordings(30).then((n) => setMessage(`30일 지난 녹음 ${n}개를 지웠다.`))}>30일 지난 녹음 지우기</button>}
+            {old > 0 && !asking && <button type="button" className="btn" onClick={() => setAsking(true)}>30일 지난 녹음 {old}개 지우기</button>}
+            {asking && <div className="note stack tight" role="alert"><p>녹음 {old}개를 지운다. 백업에도 없어 되돌릴 수 없다.</p><div className="row"><button type="button" className="btn" onClick={() => { setAsking(false); void removeOldRecordings(OLD).then((n) => setMessage(`녹음 ${n}개를 지웠다.`)) }}>지우기</button><button type="button" className="btn quiet" onClick={() => setAsking(false)}>취소</button></div></div>}
             {message && <p role="status">{message}</p>}
           </section>
         </div>

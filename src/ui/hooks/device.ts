@@ -30,6 +30,13 @@ export function useExamScreen(active: boolean): number {
   return left
 }
 
+/** 브라우저가 기록을 함부로 지우지 않게, 공부한 기록이 생기면 한 번 부탁한다. */
+export function useKeepData(studied: boolean): void {
+  useEffect(() => {
+    if (studied) void navigator.storage?.persist?.().catch(() => false)
+  }, [studied])
+}
+
 export interface Check { name: string; ok: boolean; help: string }
 const standalone = () => window.matchMedia('(display-mode: standalone)').matches || (navigator as { standalone?: boolean }).standalone === true
 

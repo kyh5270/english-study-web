@@ -9,7 +9,7 @@ import { Lock } from './features/Lock'
 import { Today } from './features/Today'
 import { useRoute, useVisit } from './ui/hooks/route'
 import { Loading } from './ui/kit'
-import { useSaveFailure } from './ui/hooks/device'
+import { useKeepData, useSaveFailure } from './ui/hooks/device'
 import { useSync } from './ui/hooks/sync'
 import { useDayStart } from './ui/hooks/plan'
 import { useMinute } from './ui/hooks/timing'
@@ -81,6 +81,7 @@ function Shell() {
   const cut = useLiveQuery(async () => ['key', 'repo', 'public', 'readonly', 'newer'].includes((await db.link.get('main'))?.problem ?? ''), []) ?? false
   useSync()
   useDayStart()
+  useKeepData(useLiveQuery(async () => (await db.attempts.count()) > 0, []) ?? false)
   const [replaced, setReplaced] = useState(false)
   const { needRefresh: [stale], updateServiceWorker } = useRegisterSW({ onNeedReload: () => setReplaced(true) })
   const reopen = () => { if (replaced) window.location.reload(); else void updateServiceWorker(true) }

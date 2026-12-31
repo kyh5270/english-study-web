@@ -127,11 +127,11 @@ export function advance(queue: readonly Quiz[], again: boolean): Quiz[] {
 }
 
 const tokens = (ko: string) => new Set(ko.split(/[^가-힣A-Za-z]+/).filter((t) => t.length > 1))
-/** 뜻이 겹치는 단어는 정답이 둘이 될 수 있어 오답 후보에서 뺀다. */
-export function choices(word: Word, pool: readonly Word[]): Word[] {
+/** 뜻이 겹치는 단어는 정답이 둘이 될 수 있어 오답 후보에서 뺀다. 자리와 보기를 외워 맞히지 않게 물을 때마다(salt) 섞는다. */
+export function choices(word: Word, pool: readonly Word[], salt = ''): Word[] {
   const mine = tokens(word.ko)
   const wrong: Word[] = []
-  const start = hash(word.id) % Math.max(1, pool.length)
+  const start = hash(word.id + salt) % Math.max(1, pool.length)
   for (const kind of [true, false])
     for (let i = 0; i < pool.length && wrong.length < 3; i++) {
       const w = pool[(start + i) % pool.length]!
@@ -140,7 +140,7 @@ export function choices(word: Word, pool: readonly Word[]): Word[] {
       wrong.push(w)
     }
   const out = [...wrong]
-  out.splice(hash(`${word.id}?`) % (wrong.length + 1), 0, word)
+  out.splice(hash(`${word.id}?${salt}`) % (wrong.length + 1), 0, word)
   return out
 }
 /** `~ing`처럼 자리만 나타내는 표시는 쓰지 않아도 맞다. */

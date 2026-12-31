@@ -45,3 +45,12 @@ export function sampleText(unit: SpeakingUnit, question: number): string {
   if (unit.part === 'respond' || unit.part === 'info') return unit.questions[question]?.sample ?? ''
   return unit.part === 'read' ? unit.text : unit.sample
 }
+
+/** 문항만 따로 다시 볼 때 필요한 상황과 표를 질문 앞에 붙인 글 */
+export function promptText(unit: SpeakingUnit, question: number): string {
+  const ask = questionText(unit, question)
+  if (unit.part === 'respond') return `${unit.intro}\n\n${ask}`
+  if (unit.part !== 'info') return ask
+  const t = unit.table
+  return [t.heading, ...t.details, '', ...t.rows.map((r) => r.join(' | ')), ...(t.notes.length ? ['', ...t.notes] : []), '', ask].join('\n')
+}

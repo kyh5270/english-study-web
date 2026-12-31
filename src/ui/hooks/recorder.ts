@@ -24,12 +24,23 @@ class Mic {
   context: AudioContext | null = null
   analyser: AnalyserNode | null = null
   allowed = false
-  async open(): Promise<boolean> {
-    if (this.stream?.active) return true
+  opening: Promise<boolean> | null = null
+  turn = 0
+  open(): Promise<boolean> {
+    if (this.stream?.active) return Promise.resolve(true)
+    return (this.opening ??= this.ask(this.turn).finally(() => { this.opening = null }))
+  }
+  /** 권한을 묻는 사이 화면을 떠났으면 받은 마이크를 바로 끈다. */
+  async ask(turn: number): Promise<boolean> {
     void this.context?.close()
     try {
-      this.stream = await navigator.mediaDevices.getUserMedia({ audio: true })
-      this.listen(this.stream)
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+      if (turn !== this.turn) {
+        stream.getTracks().forEach((t) => t.stop())
+        return false
+      }
+      this.stream = stream
+      this.listen(stream)
       this.allowed = true
       return true
     } catch {
@@ -54,6 +65,7 @@ class Mic {
   }
   start(): boolean {
     if (!this.stream?.active) return false
+    if (this.recorder?.state === 'recording') return true
     try {
       this.chunks = []
       const recorder = new MediaRecorder(this.stream)
@@ -77,6 +89,8 @@ class Mic {
     })
   }
   close() {
+    this.turn += 1
+    this.opening = null
     void this.stop()
     this.stream?.getTracks().forEach((t) => t.stop())
     this.stream = null

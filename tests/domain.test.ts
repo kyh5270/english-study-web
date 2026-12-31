@@ -94,6 +94,15 @@ describe('계획', () => {
     const empty = planProgress(plan, [], day, { cards: 0, words: 0 })
     expect(empty.filter((i) => i.done).map((i) => i.part)).toEqual(['', 'word'])
   })
+  it('밀린 단어 복습이 가장 많은 영역을 오늘 하고, 다 해야 끝난다', () => {
+    const plan = planDay(goal, [], 0, '2027-01-06', 12, { teps: 3, writing: 30 })
+    const word = plan.find((i) => i.part === 'word')!
+    expect(word).toMatchObject({ track: 'writing', label: '새 단어 12개와 복습' })
+    expect(plan.reduce((n, i) => n + i.minutes, 0)).toBe(goal.minutes)
+    const done = (dueWords: { writing?: number }) => planProgress(plan, [], '2027-01-06', { cards: 0, words: 0, dueWords }).find((i) => i.part === 'word')!.done
+    expect([done({ writing: 5 }), done({})]).toEqual([false, true])
+    expect(planDay(goal, [], 0, '2027-01-06', 0, { teps: 3 }).find((i) => i.part === 'word')).toMatchObject({ track: 'teps', label: '단어 복습' })
+  })
   it('풀어 본 약한 파트가 먼저, 안 풀어 본 파트가 뒤에 온다', () => {
     const list = [...Array.from({ length: 10 }, () => attempt({ part: 'V1', score: 0 })), ...Array.from({ length: 10 }, () => attempt({ part: 'R1' }))]
     expect(weakFirst(partStats(list)).slice(0, 2).map((s) => s.part)).toEqual(['V1', 'R1'])

@@ -22,8 +22,8 @@ function trackWeights(goal: Goal, today: string): Record<Track, number> {
 }
 
 const WORD_ORDER: readonly Track[] = ['talk', 'teps', 'speaking', 'writing']
-/** 최근 2주에 쓴 시간이 목표 비중보다 가장 적은 영역부터 고른다. 새 단어는 날마다 영역을 돌아간다. */
-export function planDay(goal: Goal, attempts: readonly Attempt[], dueCards: number, today: string, words = 0): PlanItem[] {
+/** 최근 2주에 쓴 시간이 목표 비중보다 가장 적은 영역부터 고른다. 단어는 복습이 가장 많이 밀린 영역을, 밀린 것이 없으면 날마다 다음 영역을 고른다. */
+export function planDay(goal: Goal, attempts: readonly Attempt[], dueCards: number, today: string, words = 0, dueWords: Partial<Record<Track, number>> = {}): PlanItem[] {
   const weights = trackWeights(goal, today)
   const total = Object.values(weights).reduce((a, b) => a + b, 0)
   const recent = attempts.filter((a) => a.day !== today && daysBetween(a.day, today) <= 14)
@@ -37,7 +37,10 @@ export function planDay(goal: Goal, attempts: readonly Attempt[], dueCards: numb
     left -= minutes
   }
   const offset = daysBetween('2027-01-01', today)
-  const wordMinutes = Math.min(Math.ceil(words * 0.6), Math.round(goal.minutes * 0.35))
+  const rotated = WORD_ORDER.map((_, i) => WORD_ORDER[(((offset + i) % 4) + 4) % 4]!)
+  const wordTrack = rotated.reduce((best, t) => ((dueWords[t] ?? 0) > (dueWords[best] ?? 0) ? t : best))
+  const again = dueWords[wordTrack] ?? 0
+  const wordMinutes = Math.min(Math.ceil(words * 0.6 + again * 0.2), Math.round(goal.minutes * 0.35))
   left -= wordMinutes
   const stats = partStats(attempts.filter((a) => a.day !== today))
   const slots = goal.minutes === 20 ? 1 : goal.minutes === 40 ? 2 : 3
@@ -68,19 +71,19 @@ export function planDay(goal: Goal, attempts: readonly Attempt[], dueCards: numb
         : '최근 성과와 속도를 합쳐 가장 약한 파트다'
     items.push({ track, part: target.part, label: target.label, minutes, reason })
   })
-  if (words > 0) items.push({ track: WORD_ORDER[((offset % 4) + 4) % 4]!, part: 'word', label: `새 단어 ${words}개`, minutes: wordMinutes, reason: '배운 단어의 복습도 함께 나온다' })
+  if (words + again > 0) items.push({ track: wordTrack, part: 'word', label: again === 0 ? `새 단어 ${words}개` : words === 0 ? '단어 복습' : `새 단어 ${words}개와 복습`, minutes: wordMinutes, reason: again > 0 ? '이 영역의 단어 복습이 가장 많이 밀렸다' : '배운 단어의 복습도 함께 나온다' })
   return items
 }
 
 export interface PlanStep extends PlanItem { spent: number; done: boolean }
 /** 기록에는 푸는 시간만 남고 해설을 읽은 시간은 빠지므로, 계획의 70%를 채우면 끝낸 것으로 본다. */
 const ENOUGH = 0.7
-export function planProgress(plan: readonly PlanItem[], attempts: readonly Attempt[], today: string, left: { cards: number; words: number }): PlanStep[] {
+export function planProgress(plan: readonly PlanItem[], attempts: readonly Attempt[], today: string, left: { cards: number; words: number; dueWords?: Partial<Record<Track, number>> }): PlanStep[] {
   const mine = attempts.filter((a) => a.day === today)
   return plan.map((i) => {
     const own = mine.filter((a) => (i.track === 'review' ? a.part === 'review' : i.part === 'word' ? a.part === 'word' : a.track === i.track && a.part === i.part))
     const spent = own.reduce((sum, a) => sum + a.seconds, 0) / 60
-    const empty = i.track === 'review' ? left.cards === 0 : i.part === 'word' && left.words <= 0
+    const empty = i.track === 'review' ? left.cards === 0 : i.part === 'word' && left.words <= 0 && !left.dueWords?.[i.track]
     return { ...i, spent, done: empty || spent >= i.minutes * ENOUGH }
   })
 }

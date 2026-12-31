@@ -60,11 +60,11 @@ export default function Calendar() {
   const [only, setOnly] = useState<Activity | null>(null)
   const loaded = useLiveQuery(async () => {
     const [attempts, marks, goal, exams] = await Promise.all([db.attempts.toArray(), db.marks.toArray(), db.settings.get('goal'), Dexie.waitFor(loadExams())])
-    return { days: byDay(attempts, marks), goal: (goal?.value as Goal | undefined) ?? DEFAULT_GOAL, exams: Map.groupBy(exams, (e) => e.day), all: exams }
+    return { days: byDay(attempts, marks), goal: (goal?.value as Goal | undefined) ?? DEFAULT_GOAL, all: exams }
   }, [])
   if (!loaded) return <Loading />
-  const { days: data, goal, exams, all } = loaded
-  const examsOn = (c: string): readonly Exam[] => exams.get(c) ?? []
+  const { days: data, goal, all } = loaded
+  const examsOn = (c: string): readonly Exam[] => all.filter((e) => e.day === c)
   const cells = monthCells(month)
   const inMonth = cells.filter((c): c is string => c !== null && data.has(c))
   const move = (by: number) => { const next = shiftMonth(month, by); setMonth(next); setDay(next === today.slice(0, 7) ? today : `${next}-01`) }

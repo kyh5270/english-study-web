@@ -9,13 +9,15 @@ import { connect, sync } from '../src/data/sync'
 import { addMyWord, removeMyWord, toggleStar } from '../src/data/words'
 
 const TOKEN = 'github_pat_test123'
-const github = { file: null as string | null, sha: 0, private: true, status: 0, online: true, puts: 0, onRead: null as (() => void) | null }
+const limits = new Headers({ 'x-ratelimit-remaining': '0' })
+const github = { file: null as string | null, sha: 0, private: true, status: 0, limited: false, online: true, puts: 0, onRead: null as (() => void) | null }
 const urls: string[] = []
 const reply = (body: unknown, status = 200) => new Response(typeof body === 'string' ? body : JSON.stringify(body), { status })
 vi.stubGlobal('navigator', { locks: { request: (_: string, run: () => Promise<void>) => run() } })
 vi.stubGlobal('fetch', async (url: string, init: RequestInit) => {
   urls.push(url)
   if (!github.online) throw new TypeError('offline')
+  if (github.limited) return new Response('{}', { status: 403, headers: limits })
   if (github.status) return reply({}, github.status)
   if ((init.headers as Record<string, string>)['Authorization'] !== `Bearer ${TOKEN}`) return reply({}, 401)
   const path = url.replace('https://api.github.com', '')
@@ -51,7 +53,7 @@ beforeEach(async () => {
   await Promise.all(db.tables.map((t) => t.clear()))
   devices.clear()
   here = 'phone'
-  Object.assign(github, { file: null, sha: 0, private: true, status: 0, online: true, puts: 0, onRead: null })
+  Object.assign(github, { file: null, sha: 0, private: true, status: 0, limited: false, online: true, puts: 0, onRead: null })
   urls.length = 0
 })
 const study = (unitId: string, at: number) => saveAttempts([{ track: 'teps', part: 'G1', unitId, question: 0, score: 1, seconds: 20, tag: '', mode: 'drill' }], new Date(at))
@@ -124,6 +126,24 @@ it('다시 틀려 날짜를 당긴 카드는 다른 기기에서도 당겨진다
   await use('phone')
   await sync()
   expect((await db.cards.get('c'))!.due).toBe(T + 1000)
+})
+it('이 기기도 저장소도 그대로면 기록을 다시 받지 않고, 다른 기기가 올리면 받는다', async () => {
+  await study('a', T)
+  await connect(TOKEN, T)
+  await sync(T)
+  urls.length = 0
+  await sync(T, false)
+  expect(urls.some((u) => u.includes('/git/blobs/'))).toBe(false)
+  github.file = github.file!.replace('"unitId":"a"', '"unitId":"b"')
+  github.sha += 1
+  await sync(T, false)
+  expect(await units()).toEqual(['a', 'b'])
+})
+it('GitHub가 잠시 쉬라고 하면 키 문제로 알리지 않는다', async () => {
+  await connect(TOKEN, T)
+  github.limited = true
+  await sync(T)
+  expect((await db.link.get('main'))?.problem).toBe('server')
 })
 it('시각을 모르는 옛 설정이 서로 달라도 두 기기가 같은 값을 고르고, 번갈아 덮어쓰지 않는다', async () => {
   await db.settings.put({ key: 'newWords', value: 6 })

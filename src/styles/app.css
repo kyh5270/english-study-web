@@ -142,7 +142,7 @@ textarea.short { min-height: 7rem; }
 .dday b { color: var(--ink); }
 .plan-line { margin-top: var(--s1); }
 .length { display: inline-flex; align-items: center; gap: var(--s1); color: var(--muted); font-weight: 650; }
-.length select { min-height: 44px; padding: 0 var(--s2); border: 0; border-radius: var(--r-s); background: transparent; color: var(--ink); font-weight: 700; cursor: pointer; }
+.length select { min-height: 44px; padding: 0 var(--s2); border: 0; border-radius: var(--r-s); background: transparent; color: var(--ink); font-size: 1rem; font-weight: 700; cursor: pointer; }
 .home { display: grid; gap: var(--s4); align-items: stretch; }
 .hero { display: grid; gap: var(--s4); align-content: space-between; padding: clamp(1.2rem, 3vw, 2rem); border-radius: var(--r-l); background: var(--f); color: var(--on-f); }
 .hero h2 { font-size: clamp(2.1rem, 1.6rem + 2.4vw, 3.4rem); line-height: 1.08; letter-spacing: -0.05em; font-weight: 850; text-wrap: balance; }
@@ -268,6 +268,8 @@ summary { cursor: pointer; font-weight: 700; padding: var(--s3) 0; }
 .acts li > span:nth-child(2) { display: grid; line-height: 1.35; }
 .switch { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--s2); }
 .switch a { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 0 0.3em; min-height: 48px; padding: var(--s2); border-radius: var(--r-s); background: var(--f-soft); color: var(--f-text); font-weight: 700; text-decoration: none; touch-action: manipulation; }
+.switch a.due { position: relative; }
+.switch a.due::after { content: ''; position: absolute; top: 7px; right: 7px; width: 9px; height: 9px; border-radius: 50%; background: var(--f); }
 .switch a[aria-current] { background: var(--f); color: var(--on-f); }
 .head.words .btn { background: var(--cta); color: var(--on-cta); }
 .wordbook { display: grid; gap: var(--s5); align-items: start; }

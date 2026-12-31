@@ -1,10 +1,12 @@
 import { useRef, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Rating, type Grade } from 'ts-fsrs'
+import { cardFace } from '../data/cards'
 import { db } from '../data/db'
 import { dueCards, gradeCard } from '../data/store'
 import { isWordCard } from '../domain/words'
 import { intervalLabel, type CardSource } from '../domain/srs'
+import { useOnce } from '../ui/hooks/once'
 import { useKeys, useMinute, useOnMount } from '../ui/hooks/timing'
 import { Finish, PlanLeft } from '../ui/Finish'
 import { Loading, Marks } from '../ui/kit'
@@ -28,15 +30,18 @@ export default function Review({ path }: { path: string[] }) {
   const card = stopped ? undefined : data?.due[0]
   const open = card !== undefined && openId === card.id
   const shownAt = useRef(0)
+  const once = useOnce()
+  const loaded = useLiveQuery(async () => (card ? cardFace(card) : null), [card?.id])
+  const face = loaded && loaded.id === card?.id ? loaded : null
   useOnMount(() => { shownAt.current = Date.now() })
-  const grade = async (g: Grade) => {
+  const grade = (g: Grade) => once(`${card?.id}:${done}`, async () => {
     if (!card) return
     const seconds = Math.min(90, (Date.now() - shownAt.current) / 1000)
     shownAt.current = Date.now()
     await gradeCard(card, g, seconds)
     setOpenId(null)
     setScores((s) => [...s, g === Rating.Again ? 0 : 1])
-  }
+  })
   useKeys((key) => {
     if (!card) return false
     if (!open && (key === ' ' || key === 'Enter')) { setOpenId(card.id); return true }
@@ -59,7 +64,8 @@ export default function Review({ path }: { path: string[] }) {
       <Marks scores={scores} total={done + (path[0] === 'short' ? Math.min(SHORT - done, data.due.length) : data.due.length)} />
       <div className="panel flash">
         <p className="small muted">{SOURCE[card.source]}</p>
-        <p className="pre">{card.front}</p>
+        {face?.sound && <><p>{open ? '들려준 말' : '다시 듣고 답을 고른다.'}</p><div><Listen key={card.id} lines={face.sound} label="문제 듣기" /></div></>}
+        {face && (open || !face.sound) && <p className="pre">{face.front}</p>}
         {open && <>{back}{card.note && <p className="muted small pre">{card.note}</p>}</>}
       </div>
       {open

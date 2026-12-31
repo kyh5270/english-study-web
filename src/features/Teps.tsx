@@ -3,7 +3,7 @@ import { CheckIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { loadTeps, loadTepsAll } from '../data/content'
 import { db } from '../data/db'
-import { addCards, saveAttempts } from '../data/store'
+import { addCards, attemptsOf, saveAttempts } from '../data/store'
 import type { TepsPart, TepsUnit } from '../domain/content'
 import { paceSeconds, sectionOf, TEPS_PART, TEPS_PARTS_LIST, TEPS_SECTIONS, type TepsSectionId } from '../domain/exam-spec'
 import { eul } from '../domain/particle'
@@ -23,7 +23,7 @@ const SECTIONS = Object.keys(TEPS_SECTIONS) as TepsSectionId[]
 const LETTERS = ['A', 'B', 'C', 'D'] as const
 
 export default function Teps({ path }: { path: string[] }) {
-  const attempts = useLiveQuery(() => db.attempts.filter((a) => a.track === 'teps').toArray(), [])
+  const attempts = useLiveQuery(() => attemptsOf('teps'), [])
   const sessions = useLiveQuery(async () => new Set((await db.sessions.toArray()).map((s) => s.id)), [])
   const extra = useLiveQuery(() => db.extra.toArray(), [])
   if (!attempts || !sessions || !extra) return <Loading />
@@ -65,7 +65,8 @@ function Tray({ on, children }: { on: boolean; children: ReactNode }) {
     </div>
   )
 }
-function Listening({ item, revealed }: { item: TepsItem; revealed: boolean }) {
+/** 실제 시험처럼 질문과 보기도 소리로만 낸다. 답을 확인했거나 대본을 열면 글이 보인다. */
+function Listening({ item, revealed, children }: { item: TepsItem; revealed: boolean; children: (shown: boolean) => ReactNode }) {
   const { state, play, stop } = useSay()
   const [script, setScript] = useState(false)
   useOnMount(() => { void play(listeningLines(item, true)) })
@@ -76,6 +77,7 @@ function Listening({ item, revealed }: { item: TepsItem; revealed: boolean }) {
       {state === 'cut' && <p className="note">음성이 중간에 끊겼다. 다시 듣는다.</p>}
       {state === 'unavailable' && <p className="note">소리를 내지 못해 대본으로 푼다. 인터넷 연결을 확인한다.</p>}
       {show && <div className="panel stack tight en" lang="en">{(item.unit.script ?? []).map((l, i) => <p key={i}>{l.who === 'N' ? '' : <strong>{l.who}: </strong>}{l.text}</p>)}</div>}
+      {children(show)}
     </div>
   )
 }
@@ -161,6 +163,12 @@ function Drill({ part, last, extra, count }: { part: TepsPart; last: ReadonlyMap
     )
   const q = item.unit.questions[item.question]!
   const audio = sectionOf(part) === 'listening'
+  const ask = (shown: boolean) => (
+    <>
+      {shown ? <h2 className="en ask" lang="en">{q.prompt}</h2> : <h2 className="ask">듣고 답을 고른다</h2>}
+      <Options item={item} chosen={chosen} revealed={revealed} hideText={!shown} onPick={setChosen} />
+    </>
+  )
   const reading = item.unit.passage !== undefined && sectionOf(part) === 'reading'
   return (
     <div className="stack">
@@ -169,9 +177,7 @@ function Drill({ part, last, extra, count }: { part: TepsPart; last: ReadonlyMap
       <div className={reading ? 'split two' : item.unit.passage ? 'split reader center duo' : 'split reader center'}>
         <Passage unit={item.unit} />
         <Tray key={item.key} on={reading && !revealed}>
-          {audio && <Listening key={item.key} item={item} revealed={revealed} />}
-          <h2 className="en ask" lang="en">{q.prompt}</h2>
-          <Options item={item} chosen={chosen} revealed={revealed} hideText={false} onPick={setChosen} />
+          {audio ? <Listening key={item.key} item={item} revealed={revealed}>{ask}</Listening> : ask(true)}
           {revealed
             ? <><Phrases items={item.unit.vocab} source="teps" scope={item.unit.id} />
               <Verdict ok={chosen === q.answer} title={chosen === q.answer ? '맞았다' : `정답은 ${LETTERS[q.answer]}`} onNext={next}><p>{q.explain}</p>{pace && <p className="small">{took}초 걸렸다. 실전 기준은 {pace}초다.</p>}</Verdict></>
@@ -196,7 +202,7 @@ const fresh = (): Saved => ({ section: 0, at: 0, remaining: TEPS_SECTIONS.listen
 function Mock({ set }: { set: number }) {
   const all = use(loadTepsAll())
   const id = `teps-${set}`
-  const saved = useLiveQuery(async () => ({ value: (await db.sessions.get(id))?.data as Saved | undefined }), [id])
+  const saved = useLiveQuery(async () => ({ value: (await db.sessions.get(id))?.data as Saved | undefined, past: await db.sessions.get(`${id}-result`) }), [id])
   const [state, setState] = useState<Saved | null>(null)
   const [stage, setStage] = useState<'ready' | 'run' | 'done'>('ready')
   const [result, setResult] = useState<{ item: TepsItem; answer: number | undefined }[]>([])
@@ -205,13 +211,21 @@ function Mock({ set }: { set: number }) {
   if (!saved) return <Loading />
   const current = state ?? saved.value ?? fresh()
   const section = SECTIONS[current.section]!
-  const submit = async (final: Saved) => {
-    const items = SECTIONS.flatMap((s) => sectionItems(all[s], s, set))
-    await saveAttempts(items.map((i) => ({ ...attemptOf(i, final.answers[i.key], Math.round((final.spent[i.key] ?? 0) / 1000)), mode: 'mock', mock: set })))
-    await addCards(items.filter((i) => final.answers[i.key] !== i.unit.questions[i.question]!.answer).slice(0, 40).map(wrongCard), true)
-    await db.sessions.delete(id)
-    setResult(items.map((item) => ({ item, answer: final.answers[item.key] })))
+  const items = SECTIONS.flatMap((s) => sectionItems(all[s], s, set))
+  const show = (answers: Saved['answers']) => {
+    setResult(items.map((item) => ({ item, answer: answers[item.key] })))
     setStage('done')
+  }
+  /** 풀던 답을 지우는 일까지 한 번에 저장해, 중간에 끊겨도 기록이 겹치거나 빠지지 않는다. */
+  const submit = async (final: Saved) => {
+    await db.transaction('rw', db.attempts, db.cards, db.sessions, async () => {
+      if (!(await db.sessions.get(id))) return
+      await saveAttempts(items.map((i) => ({ ...attemptOf(i, final.answers[i.key], Math.round((final.spent[i.key] ?? 0) / 1000)), mode: 'mock', mock: set })))
+      await addCards(items.filter((i) => final.answers[i.key] !== i.unit.questions[i.question]!.answer).slice(0, 40).map(wrongCard), true)
+      await db.sessions.delete(id)
+      await db.sessions.put({ id: `${id}-result`, data: final.answers, at: Date.now() })
+    })
+    show(final.answers)
   }
   if (stage === 'done') return <Result set={set} result={result} left={left} />
   if (stage === 'ready')
@@ -222,6 +236,7 @@ function Mock({ set }: { set: number }) {
         <p>{TEPS_SECTIONS[section].questions}문항, 남은 시간 {Math.ceil(current.remaining / 60_000)}분.{section === 'listening' ? ' 질문과 보기는 음성으로만 나온다.' : ''}</p>
         <div className="dock"><button type="button" className="btn main" onClick={() => { unlockAudio(); setState(current); setStage('run') }}>{saved.value ? '이어 풀기' : '시작'}</button>
           {saved.value && !resetting && <button type="button" className="btn quiet" onClick={() => setResetting(true)}>처음부터</button>}</div>
+        {saved.past && <button type="button" className="btn" onClick={() => show(saved.past!.data as Saved['answers'])}>{new Date(saved.past.at).toLocaleDateString('ko-KR', { month: 'long', day: 'numeric' })} 결과와 해설 보기</button>}
         {resetting && saved.value && <div className="note stack tight" role="alert"><p>지금까지 고른 답과 남은 시간을 지운다.</p><div className="row"><button type="button" className="btn" onClick={() => { void db.sessions.delete(id); setState(fresh()); setResetting(false) }}>지우고 처음부터</button><button type="button" className="btn quiet" onClick={() => setResetting(false)}>취소</button></div></div>}
       </div>
     )
@@ -318,6 +333,7 @@ function Result({ set, result, left }: { set: number; result: { item: TepsItem; 
   const wrong = result.filter((r) => !ok(r))
   return (
     <div className="stack wide reader">
+      <Back to="#/teps">TEPS</Back>
       <div className="stack tight"><h1>TEPS 모의 {set} 결과</h1><p className="muted">정답 수다. 공식 점수는 문항 난도를 반영하므로 여기서 환산하지 않는다.</p></div>
       {left > 0 && <p className="note">시험 중 화면을 {left}번 벗어났다.</p>}
       <ul className="list panel">{SECTIONS.map((s) => { const own = result.filter((r) => sectionOf(r.item.unit.part) === s); const n = own.filter(ok).length; return <li key={s}><div className="line"><strong>{TEPS_SECTIONS[s].label}</strong><strong className="num">{n} / {own.length}</strong><Meter value={n / Math.max(1, own.length)} /></div></li> })}</ul>
