@@ -13,6 +13,7 @@ import { Finish, NextPlan, PlanLeft } from '../ui/Finish'
 import { cue } from '../ui/hooks/cue'
 import { focusHere } from '../ui/hooks/focus'
 import { useExamScreen } from '../ui/hooks/device'
+import { useLatch } from '../ui/hooks/once'
 import { unlockAudio, useSay } from '../ui/hooks/speech'
 import { useCountdown, useEvery, useKeys, useOnMount } from '../ui/hooks/timing'
 import { Clock, Phrases, Verdict } from '../ui/parts'
@@ -260,27 +261,29 @@ function Section({ set, items, section, initial, onSave, onEnd }: { set: number;
   const [state, setState] = useState(initial)
   const [since, setSince] = useState(() => Date.now())
   const [asking, setAsking] = useState(false)
+  const over = useLatch()
   const item = items[state.at]!
   const q = item.unit.questions[item.question]!
   const audio = section === 'listening'
   const snapshot = (s: Saved): Saved => {
-    const now = Date.now()
-    return { ...s, remaining: Math.max(0, (deadline ?? now) - now), spent: { ...s.spent, [item.key]: (s.spent[item.key] ?? 0) + now - since } }
+    const now = Math.min(Date.now(), deadline ?? Infinity)
+    return { ...s, remaining: Math.max(0, (deadline ?? now) - now), spent: { ...s.spent, [item.key]: (s.spent[item.key] ?? 0) + Math.max(0, now - since) } }
   }
   const commit = (change: Partial<Saved>) => {
+    if (over.shut) return
     const next = { ...snapshot(state), ...change }
     setState(next)
     setSince(Date.now())
     onSave(next)
   }
   const end = () => {
-    if (deadline === null) return
+    if (!over.close()) return
     const final = snapshot(state)
     setDeadline(null)
     void onEnd(final)
   }
   const remaining = useCountdown(deadline, initial.remaining, end)
-  useEvery(5000, () => { if (deadline !== null) commit({}) })
+  useEvery(5000, () => commit({}))
   const move = (at: number) => { if (at >= 0 && at < items.length) { window.scrollTo(0, 0); setAsking(false); commit({ at }) } }
   const pick = (n: number) => commit({ answers: { ...state.answers, [item.key]: n } })
   useKeys((key) => {
@@ -307,7 +310,7 @@ function Section({ set, items, section, initial, onSave, onEnd }: { set: number;
         </Tray>
       </div>
       {!audio && <details><summary>문항 목록, 빈 문항 {blank}개</summary><div className="dots">{items.map((i, n) => <button type="button" key={i.key} className={state.answers[i.key] === undefined ? '' : 'done'} aria-current={n === state.at ? 'true' : undefined} aria-label={`${i.number}번${state.answers[i.key] === undefined ? ' 비어 있음' : ''}`} onClick={() => move(n)}>{i.number}</button>)}</div></details>}
-      <p><a href="#/teps" onClick={() => onSave(snapshot(state))}>저장하고 나가기</a></p>
+      <p><a href="#/teps" onClick={() => { if (!over.shut) onSave(snapshot(state)) }}>저장하고 나가기</a></p>
     </div>
   )
 }
