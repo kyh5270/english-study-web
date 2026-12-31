@@ -1,3 +1,4 @@
+import { focusHere } from './hooks/focus'
 import { useRef, useState, type ReactNode } from 'react'
 import { BookmarkSimpleIcon, CheckCircleIcon, PauseIcon, PlayIcon, SpeakerHighIcon, StopIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
@@ -80,7 +81,7 @@ export function Phrases({ items, source, scope }: { items: readonly Phrase[]; so
 export function Verdict({ ok, title, onNext, children }: { ok: boolean; title: string; onNext: () => void; children?: ReactNode }) {
   return (
     <div className={ok ? 'verdict ok' : 'verdict'}>
-      <div className="stack tight" role="status"><h2>{ok && <CheckCircleIcon size={28} weight="fill" aria-hidden="true" />}{title}</h2>{children}</div>
+      <div className="stack tight" role="status"><h2 ref={focusHere} tabIndex={-1}>{ok && <CheckCircleIcon size={28} weight="fill" aria-hidden="true" />}{title}</h2>{children}</div>
       <button type="button" className="btn" onClick={onNext}>다음</button>
     </div>
   )

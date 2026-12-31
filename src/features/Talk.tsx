@@ -4,6 +4,7 @@ import { loadTalk } from '../data/content'
 import { addCards, attemptsOf, saveAttempts, saveRecording } from '../data/store'
 import type { TalkScene } from '../domain/content'
 import type { Attempt } from '../domain/progress'
+import { focusHere } from '../ui/hooks/focus'
 import { useOnce } from '../ui/hooks/once'
 import { useRecorder, type Take } from '../ui/hooks/recorder'
 import { Browse } from '../ui/Browse'
@@ -96,7 +97,7 @@ function Scene({ first }: { first: TalkScene }) {
       <VoiceBar />
       <ol className="stack">
         {scene.turns.slice(0, at).map((t, i) => <li key={i} className={t.who === 'me' ? 'turn me' : 'turn'}><p className="en" lang="en">{t.who === 'me' ? t.sample : t.en}</p></li>)}
-          <li key={at} className={turn.who === 'me' ? 'turn now me stack' : 'turn now stack'}>
+          <li key={at} ref={at > 0 ? focusHere : undefined} tabIndex={-1} className={turn.who === 'me' ? 'turn now me stack' : 'turn now stack'}>
             {turn.who === 'partner' ? (
               <ReadAlong key={at} line={{ other: true, text: turn.en }}>{(lit, button) => <>
                 <p className="en sheet" lang="en"><Slashed text={turn.en} lit={lit} /></p>

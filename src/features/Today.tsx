@@ -61,7 +61,7 @@ export function Today() {
       <section aria-label="오늘 계획">
         <DayWave steps={steps} next={next} goal={goal.minutes} />
         <div className="row between small plan-line">
-          <p className="muted"><strong className="ink">{planned}분</strong> 했다. {left > 0 ? `${left}분 남았다` : '계획을 마쳤다'}{extra > 0 && `. 따로 ${extra}분`}</p>
+          <p className="muted"><strong className="ink">{planned}분</strong> 했다. {left > 0 ? `${left}분 남았다` : '계획을 마쳤다'}{extra > 0 && `. 계획 밖에서 ${extra}분 더 했다`}</p>
           <label className="length">하루 <select value={goal.minutes} aria-label="하루 학습 시간" onChange={(e) => void setSetting('goal', { ...goal, minutes: Number(e.target.value) as Minutes })}>{LENGTHS.map((n) => <option key={n} value={n}>{n}분</option>)}</select></label>
         </div>
       </section>

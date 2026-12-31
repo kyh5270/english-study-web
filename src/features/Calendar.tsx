@@ -75,7 +75,7 @@ export default function Calendar() {
       <div className="row between"><h1>달력</h1><p className="muted">{run > 0 ? `${run}일째 이어서 하는 중` : '오늘 하나만 해도 이어지기 시작한다'}</p></div>
       <div className="cal-page">
         <section ref={top} className="panel stack" aria-label="한 달">
-          <div className="row between">
+          <div className="month">
             <button type="button" className="btn quiet" aria-label="이전 달" onClick={() => move(-1)}><CaretLeftIcon size={20} weight="bold" aria-hidden="true" /></button>
             <h2 aria-live="polite">{y}년 {m}월 <span className="muted small">{inMonth.length}일 공부</span></h2>
             <button type="button" className="btn quiet" aria-label="다음 달" onClick={() => move(1)}><CaretRightIcon size={20} weight="bold" aria-hidden="true" /></button>

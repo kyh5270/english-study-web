@@ -10,6 +10,7 @@ import { Today } from './features/Today'
 import { useRoute, useVisit } from './ui/hooks/route'
 import { Loading } from './ui/kit'
 import { useKeepData, useSaveFailure } from './ui/hooks/device'
+import { focusHere } from './ui/hooks/focus'
 import { useSync } from './ui/hooks/sync'
 import { useDayStart } from './ui/hooks/plan'
 import { useMinute } from './ui/hooks/timing'
@@ -38,7 +39,7 @@ class Boundary extends Component<{ children: ReactNode }, { failed: boolean }> {
     return (
       <div className="stack reader" role="alert">
         <h1>화면을 열지 못했다</h1>
-        <p>저장된 학습 기록은 지우지 않았다. 다시 불러와도 같으면 비공개 창인지, 브라우저 설정에서 이 사이트의 저장을 막았는지 확인한다.</p>
+        <p>인터넷 연결을 확인하고 다시 불러온다. 저장된 학습 기록은 지우지 않았다. 연결됐는데도 같으면 비공개 창인지, 브라우저 설정에서 이 사이트의 저장을 막았는지 확인한다.</p>
         <div className="row"><button type="button" className="btn main" onClick={() => window.location.reload()}>다시 불러오기</button></div>
       </div>
     )
@@ -74,7 +75,7 @@ function Shell() {
   const inExam = rest[0] === 'mock' && rest.length > 1
   const words = area === 'words'
   const listen = area === 'listen'
-  const focus = listen || (area !== 'review' && rest.length > (words ? 1 : 0))
+  const focus = listen || area === 'review' || (rest.length > (words ? 1 : 0))
   const minute = useMinute()
   const due = useLiveQuery(() => dueCards().count(), [minute]) ?? 0
   const failed = useSaveFailure()
@@ -106,7 +107,7 @@ function Shell() {
         {(stale || replaced) && !focus && <p className="note row between">새 버전이 준비됐다.<button type="button" className="btn" onClick={reopen}>새 버전 열기</button></p>}
         <Boundary key={[area, ...rest, visit].join('/')}>
           <Suspense fallback={<Loading />}>
-            <div className="page"><Page area={area} rest={rest} /></div>
+            <div className="page" ref={focusHere} tabIndex={-1}><Page area={area} rest={rest} /></div>
           </Suspense>
         </Boundary>
       </main>

@@ -10,7 +10,7 @@ import { useExamScreen } from '../ui/hooks/device'
 import { useListen } from '../ui/hooks/listen'
 import { Bar, Loading, WORD_AREAS } from '../ui/kit'
 import { DeviceVoice, Segments } from '../ui/parts'
-import { Slashed, useSlashes } from '../ui/Slashed'
+import { Slashed, SlashToggle, useSlashes } from '../ui/Slashed'
 import { VoiceSettings } from '../ui/VoiceBar'
 
 interface Choice { tracks: Track[]; kind: 'all' | Word['kind']; example: boolean; meaning: boolean }
@@ -49,6 +49,7 @@ function Deck({ pool, choice, car, onCar }: { pool: readonly Word[]; choice: Cho
 
 export default function Listening() {
   const [open, setOpen] = useState(false)
+  const slashes = useSlashes()
   const [car, setCar] = useState(false)
   const data = useLiveQuery(async () => {
     const saved = (await db.settings.get('listen'))?.value as Partial<Choice> | undefined
@@ -71,6 +72,7 @@ export default function Listening() {
           <Segments label="예문" value={choice.example ? 1 : 0} options={[[1, '예문까지'], [0, '예문 없이']]} onChange={(v) => set({ example: v === 1 })} />
           <Segments label="한국어 뜻" value={choice.meaning ? 1 : 0} options={[[0, '영어만'], [1, '한국어 뜻도 읽기']]} onChange={(v) => set({ meaning: v === 1 })} />
           <VoiceSettings />
+          <div><SlashToggle on={slashes} /></div>
           <p className="small muted">모두 {pool.length}개다. 한국어 뜻은 기기 음성으로 읽어서, 화면을 끄면 안 들릴 수 있다. 차의 재생, 이전, 다음 단추와 잠금 화면에서도 조작한다. 운전 중에는 화면을 보지 않는다.</p>
         </section>
       )}

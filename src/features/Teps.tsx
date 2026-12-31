@@ -1,5 +1,5 @@
 import { use, useState, type ReactNode } from 'react'
-import { CheckIcon } from '@phosphor-icons/react'
+import { CheckIcon, SpeakerHighIcon, StopIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { loadTeps, loadTepsAll } from '../data/content'
 import { db } from '../data/db'
@@ -11,6 +11,7 @@ import { partStats, rawRate } from '../domain/progress'
 import { drillItems, listeningLines, sectionItems, type TepsItem } from '../domain/teps'
 import { Finish, NextPlan, PlanLeft } from '../ui/Finish'
 import { cue } from '../ui/hooks/cue'
+import { focusHere } from '../ui/hooks/focus'
 import { useExamScreen } from '../ui/hooks/device'
 import { unlockAudio, useSay } from '../ui/hooks/speech'
 import { useCountdown, useEvery, useKeys, useOnMount } from '../ui/hooks/timing'
@@ -73,7 +74,7 @@ function Listening({ item, revealed, children }: { item: TepsItem; revealed: boo
   const show = revealed || script || state === 'unavailable'
   return (
     <div className="stack">
-      <VoiceBar><button type="button" className="btn" onClick={() => (state === 'playing' ? stop() : void play(listeningLines(item, true)))}>{state === 'playing' ? '멈추기' : '다시 듣기'}</button>{!show && <button type="button" className="btn quiet" onClick={() => setScript(true)}>대본 보기</button>}</VoiceBar>
+      <VoiceBar><button type="button" className="btn quiet" onClick={() => (state === 'playing' ? stop() : void play(listeningLines(item, true)))}>{state === 'playing' ? <StopIcon size={20} weight="fill" aria-hidden="true" /> : <SpeakerHighIcon size={20} weight="fill" aria-hidden="true" />}{state === 'playing' ? '멈추기' : '다시 듣기'}</button>{!show && <button type="button" className="btn quiet" onClick={() => setScript(true)}>대본 보기</button>}</VoiceBar>
       {state === 'cut' && <p className="note">음성이 중간에 끊겼다. 다시 듣는다.</p>}
       {state === 'unavailable' && <p className="note">소리를 내지 못해 대본으로 푼다. 인터넷 연결을 확인한다.</p>}
       {show && <div className="panel stack tight en" lang="en">{(item.unit.script ?? []).map((l, i) => <p key={i}>{l.who === 'N' ? '' : <strong>{l.who}: </strong>}{l.text}</p>)}</div>}
@@ -165,7 +166,7 @@ function Drill({ part, last, extra, count }: { part: TepsPart; last: ReadonlyMap
   const audio = sectionOf(part) === 'listening'
   const ask = (shown: boolean) => (
     <>
-      {shown ? <h2 className="en ask" lang="en">{q.prompt}</h2> : <h2 className="ask">듣고 답을 고른다</h2>}
+      {shown ? <h2 key={item.key} ref={focusHere} tabIndex={-1} className="en ask" lang="en">{q.prompt}</h2> : <h2 key={item.key} ref={focusHere} tabIndex={-1} className="ask">듣고 답을 고른다</h2>}
       <Options item={item} chosen={chosen} revealed={revealed} hideText={!shown} onPick={setChosen} />
     </>
   )

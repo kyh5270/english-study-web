@@ -53,6 +53,7 @@ export default function Settings() {
             <label className="field">TEPS<input type="date" value={goal.tepsDate ?? ''} onChange={(e) => void setSetting('goal', { ...goal, tepsDate: e.target.value || null })} /></label>
           </section>
           <DeviceCheck />
+          <p className="small muted">버전 {import.meta.env.VITE_APP_VERSION}</p>
         </div>
         <div className="stack">
           <SyncBox />

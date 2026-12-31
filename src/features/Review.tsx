@@ -9,7 +9,7 @@ import { intervalLabel, type CardSource } from '../domain/srs'
 import { useOnce } from '../ui/hooks/once'
 import { useKeys, useMinute, useOnMount } from '../ui/hooks/timing'
 import { Finish, PlanLeft } from '../ui/Finish'
-import { Loading, Marks } from '../ui/kit'
+import { Bar, Loading, Marks } from '../ui/kit'
 import { Listen } from '../ui/parts'
 
 const GRADES: readonly (readonly [Grade, string])[] = [[Rating.Again, '모름'], [Rating.Hard, '어려움'], [Rating.Good, '맞음'], [Rating.Easy, '쉬움']]
@@ -60,7 +60,7 @@ export default function Review({ path }: { path: string[] }) {
   const back = <p className="en pre" lang="en"><strong>{card.back}</strong></p>
   return (
     <div className="stack reader center">
-      <div className="row between"><h1>복습</h1><p className="muted"><span className="num">{data.due.length}</span>장 남음</p></div>
+      <Bar to="#/" title="복습"><p className="muted"><span className="num">{data.due.length}</span>장 남음</p></Bar>
       <Marks scores={scores} total={done + (path[0] === 'short' ? Math.min(SHORT - done, data.due.length) : data.due.length)} />
       <div className="panel flash">
         <p className="small muted">{SOURCE[card.source]}</p>
@@ -69,8 +69,8 @@ export default function Review({ path }: { path: string[] }) {
         {open && <>{back}{card.note && <p className="muted small pre">{card.note}</p>}</>}
       </div>
       {open
-        ? <><div className="grades">{GRADES.map(([g, label], i) => <button type="button" key={label} className="btn" onClick={() => void grade(g)}><span>{i + 1}. {label}</span><span className="small muted">{intervalLabel(card, g, now)}</span></button>)}</div>{card.source !== 'teps' && <Listen lines={[{ text: card.back }]} />}</>
-        : <button type="button" className="btn main big" onClick={() => setOpenId(card.id)}>{card.source === 'teps' ? '답 보기' : '말해 본 뒤 답 보기'}</button>}
+        ? <>{card.source !== 'teps' && <Listen lines={[{ text: card.back }]} />}<div className="dock"><div className="grades">{GRADES.map(([g, label], i) => <button type="button" key={label} className="btn" onClick={() => void grade(g)}><span>{i + 1}. {label}</span><span className="small muted">{intervalLabel(card, g, now)}</span></button>)}</div></div></>
+        : <div className="dock"><button type="button" className="btn main big" onClick={() => setOpenId(card.id)}>{card.source === 'teps' ? '답 보기' : '말해 본 뒤 답 보기'}</button></div>}
     </div>
   )
 }
