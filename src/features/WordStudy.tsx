@@ -7,7 +7,7 @@ import { loadWords } from '../data/words'
 import { dayKey } from '../domain/day'
 import type { Track } from '../domain/progress'
 import { advance, buildSession, choices, spellHint, spelledRight, withMine, type Quiz, type Step, type Word } from '../domain/words'
-import { hasEnglishVoice } from '../ui/hooks/speech'
+import { canSpeak } from '../ui/hooks/speech'
 import { useCountdown, useKeys, useOnMount } from '../ui/hooks/timing'
 import { Loading } from '../ui/kit'
 import { Clock, Listen } from '../ui/parts'
@@ -21,7 +21,7 @@ interface Ready { queue: Quiz[]; words: Word[] }
 async function prepare(track: Track, extra: number): Promise<Ready> {
   const [words, mine, cards, stars, today, daily, hasVoice] = await Promise.all([
     loadWords(track), db.myWords.where('track').equals(track).toArray(), db.cards.where('id').startsWith('word:').toArray(), db.stars.toArray(),
-    db.attempts.where('day').equals(dayKey(new Date())).toArray(), db.settings.get('newWords'), hasEnglishVoice(),
+    db.attempts.where('day').equals(dayKey(new Date())).toArray(), db.settings.get('newWords'), canSpeak(),
   ])
   const all = withMine(words, mine)
   const left = Math.max(0, ((daily?.value as number | undefined) ?? 12) - today.filter((a) => a.tag === '새 단어').length)

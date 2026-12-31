@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
+import { spoken, voicePath, type Line } from '../../domain/voice'
 
-export interface Line { who?: 'M' | 'W' | 'N'; text: string }
+export type { Line }
 const MALE = /\b(guy|david|mark|daniel|alex|aaron|arthur|male|tom|ryan|andrew|brian|evan|nathan)\b/i
 const FEMALE = /\b(jenny|aria|zira|samantha|karen|moira|female|google us english|victoria|susan|emma|ava|allison|zoe|joelle)\b/i
 /** 애플 기기에 섞여 있는 장난감 소리와 기계음 */
@@ -45,7 +46,7 @@ let held: SpeechSynthesisUtterance | null = null
 function utter(line: Line, voice: SpeechSynthesisVoice | null, rate: number, signal: AbortSignal): Promise<Heard> {
   return new Promise((resolve) => {
     const s = synth()!
-    const u = new SpeechSynthesisUtterance(line.text)
+    const u = new SpeechSynthesisUtterance(spoken(line.text))
     held = u
     if (voice) u.voice = voice
     u.lang = voice?.lang ?? 'en-US'
@@ -71,6 +72,37 @@ function utter(line: Line, voice: SpeechSynthesisVoice | null, rate: number, sig
   })
 }
 
+/** 요소 하나를 계속 쓴다. iOS는 손으로 한 번 재생한 요소만 이어서 소리를 내게 한다. */
+let track: HTMLAudioElement | null = null
+const LOAD_LIMIT = 5000
+const file = (path: string) => `${import.meta.env.BASE_URL}${path}`
+/** 미리 만들어 둔 음성 파일을 읽는다. 파일이 없거나 연결이 끊겨 소리가 시작되지 않으면 silent다. */
+function playFile(line: Line, rate: number, signal: AbortSignal): Promise<Heard> {
+  const el = (track ??= new Audio())
+  return new Promise((resolve) => {
+    const life = new AbortController()
+    let started = false
+    const finish = (heard: Heard) => {
+      if (life.signal.aborted) return
+      life.abort()
+      window.clearTimeout(late)
+      if (heard !== 'done') el.pause()
+      resolve(heard)
+    }
+    const failed = () => finish(signal.aborted || started ? 'cut' : 'silent')
+    const late = window.setTimeout(failed, LOAD_LIMIT)
+    const on = { signal: life.signal }
+    el.addEventListener('playing', () => { started = true; window.clearTimeout(late) }, on)
+    el.addEventListener('ended', () => finish('done'), on)
+    el.addEventListener('error', failed, on)
+    el.addEventListener('pause', () => { if (!el.ended) failed() }, on)
+    signal.addEventListener('abort', failed, on)
+    el.src = file(voicePath(line))
+    el.playbackRate = rate
+    el.play().catch(failed)
+  })
+}
+
 export type Said = 'done' | 'missing' | 'cut'
 let dead = false
 /** 사파리는 취소한 직후의 말을 버린다. 남은 말이 있을 때만 취소하고, 그때는 잠깐 쉰 뒤 말한다. */
@@ -82,10 +114,14 @@ async function clear(signal: AbortSignal): Promise<void> {
 }
 /** 고른 음성이 조용하면 기기의 기본 영어 음성으로 다시 읽는다. 영어 음성이 없는 것과 읽다가 끊긴 것을 나눠 알린다. */
 export async function say(lines: readonly Line[], signal: AbortSignal, rate = 1): Promise<Said> {
-  if (!synth() || dead) return 'missing'
-  if (synth()!.speaking || synth()!.pending) await clear(signal)
-  for (const line of lines) {
+  if (synth()?.speaking || synth()?.pending) await clear(signal)
+  for (const [i, line] of lines.entries()) {
     if (signal.aborted) return 'cut'
+    if (i > 0) await pause(350, signal)
+    const played = await playFile(line, rate, signal)
+    if (played === 'done') continue
+    if (played === 'cut' || signal.aborted) return 'cut'
+    if (!synth() || dead) return 'missing'
     const voice = pickVoice(line)
     let heard = await utter(line, voice, rate, signal)
     if (heard === 'silent' && (voice || (await loadVoices()).length > 0)) {
@@ -120,10 +156,15 @@ class Player {
   owns(signal: AbortSignal) { return this.control?.signal === signal }
 }
 
-export const hasEnglishVoice = async () => (await loadVoices()).length > 0
+export const canSpeak = async () => navigator.onLine || (await loadVoices()).length > 0
 
 /** iOS는 손으로 누른 순간에만 소리를 허용한다. 시작 단추에서 바로 부른다. */
 export function unlockAudio() {
+  track ??= new Audio()
+  if (track.paused) {
+    track.src = file('voice/silent.mp3')
+    void track.play().catch(() => undefined)
+  }
   const s = synth()
   if (s && !s.speaking) {
     const silent = new SpeechSynthesisUtterance('.')

@@ -6,9 +6,9 @@ import { addCards, saveAttempts } from '../data/store'
 import type { TepsPart, TepsUnit } from '../domain/content'
 import { paceSeconds, sectionOf, TEPS_PART, TEPS_PARTS_LIST, TEPS_SECTIONS, type TepsSectionId } from '../domain/exam-spec'
 import { partStats } from '../domain/progress'
-import { drillItems, sectionItems, type TepsItem } from '../domain/teps'
+import { drillItems, listeningLines, sectionItems, type TepsItem } from '../domain/teps'
 import { useExamScreen } from '../ui/hooks/device'
-import { unlockAudio, useSay, type Line } from '../ui/hooks/speech'
+import { unlockAudio, useSay } from '../ui/hooks/speech'
 import { useCountdown, useEvery, useKeys, useOnMount } from '../ui/hooks/timing'
 import { Clock, Phrases } from '../ui/parts'
 import { Back, Bars, Head, Loading, Meter, PartIcon, Ring } from '../ui/kit'
@@ -48,29 +48,16 @@ export default function Teps({ path }: { path: string[] }) {
 }
 
 const intoView = (el: HTMLElement | null) => el?.scrollIntoView({ block: 'nearest' })
-const lines = (item: TepsItem, withOptions: boolean): Line[] => {
-  const q = item.unit.questions[item.question]!
-  const first = item.unit.part === 'L1' || item.unit.part === 'L2'
-  const script = item.unit.script ?? []
-  const twice = item.unit.part === 'L4' || item.unit.part === 'L5'
-  return [
-    ...(item.question === 0 ? script : []),
-    ...(first ? [] : [{ who: 'N' as const, text: q.prompt }]),
-    ...(twice && item.question === 0 ? script : []),
-    ...(withOptions ? q.options.map((o, i) => ({ who: 'N' as const, text: `${LETTERS[i]}. ${o}` })) : []),
-  ]
-}
-
 function Listening({ item, revealed }: { item: TepsItem; revealed: boolean }) {
   const { state, play, stop } = useSay()
   const [script, setScript] = useState(false)
-  useOnMount(() => { void play(lines(item, true)) })
+  useOnMount(() => { void play(listeningLines(item, true)) })
   const show = revealed || script || state === 'unavailable'
   return (
     <div className="stack">
-      <div className="row"><button type="button" className="btn" onClick={() => (state === 'playing' ? stop() : void play(lines(item, true)))}>{state === 'playing' ? '멈추기' : '다시 듣기'}</button>{!show && <button type="button" className="btn quiet" onClick={() => setScript(true)}>대본 보기</button>}</div>
+      <div className="row"><button type="button" className="btn" onClick={() => (state === 'playing' ? stop() : void play(listeningLines(item, true)))}>{state === 'playing' ? '멈추기' : '다시 듣기'}</button>{!show && <button type="button" className="btn quiet" onClick={() => setScript(true)}>대본 보기</button>}</div>
       {state === 'cut' && <p className="note">음성이 중간에 끊겼다. 다시 듣는다.</p>}
-      {state === 'unavailable' && <p className="note">이 기기에 영어 음성이 없어 대본으로 푼다.</p>}
+      {state === 'unavailable' && <p className="note">소리를 내지 못해 대본으로 푼다. 인터넷 연결을 확인한다.</p>}
       {show && <div className="panel stack tight en" lang="en">{(item.unit.script ?? []).map((l, i) => <p key={i}>{l.who === 'N' ? '' : <strong>{l.who}: </strong>}{l.text}</p>)}</div>}
     </div>
   )
@@ -288,13 +275,13 @@ function Section({ set, items, section, initial, onSave, onEnd }: { set: number;
 /** 실전처럼 한 번만 들려준다. 음성이 없는 기기에서는 글로 보여 준다. */
 function ExamAudio({ item, chosen, onPick }: { item: TepsItem; chosen: number | undefined; onPick: (n: number) => void }) {
   const { state, play } = useSay()
-  useOnMount(() => { void play(lines(item, true)) })
+  useOnMount(() => { void play(listeningLines(item, true)) })
   const q = item.unit.questions[item.question]!
   const text = state === 'unavailable'
   return (
     <div className="stack">
       <h1 style={{ fontSize: '1.15rem' }}>{text ? <span className="en" lang="en">{q.prompt}</span> : state === 'playing' ? '음성이 나오고 있다' : state === 'cut' ? '음성이 끊겼다' : '답을 고른다'}</h1>
-      {state === 'cut' && <div className="row"><button type="button" className="btn" onClick={() => void play(lines(item, true))}>끊긴 음성 다시 듣기</button></div>}
+      {state === 'cut' && <div className="row"><button type="button" className="btn" onClick={() => void play(listeningLines(item, true))}>끊긴 음성 다시 듣기</button></div>}
       {!text && <div className="panel" style={{ height: '7rem', color: state === 'playing' ? 'var(--f-text)' : 'var(--line)' }}><Bars /></div>}
       {text && <div className="panel stack tight en" lang="en">{(item.unit.script ?? []).map((l, i) => <p key={i}>{l.who === 'N' ? '' : <strong>{l.who}: </strong>}{l.text}</p>)}</div>}
       <Options item={item} chosen={chosen} revealed={false} hideText={!text} onPick={onPick} />

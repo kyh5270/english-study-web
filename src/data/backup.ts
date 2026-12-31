@@ -26,7 +26,7 @@ const backupSchema = z.object({
   myWords: z.array(z.object({ id: z.string(), track: z.enum(['speaking', 'teps', 'talk', 'writing']), en: z.string(), ko: z.string(), at: z.number() })).default([]),
   stars: z.array(z.object({ id: z.string(), at: z.number() })).default([]),
   marks: z.array(z.object({ day: z.string(), activity: z.enum(ACTIVITIES) })).default([]),
-  settings: z.array(z.object({ key: z.enum(['goal', 'theme', 'lastBackup', 'newWords', 'wordTrack']), value: z.unknown() })),
+  settings: z.array(z.object({ key: z.enum(['goal', 'theme', 'lastBackup', 'newWords', 'wordTrack', 'slashes']), value: z.unknown() })),
 })
 
 export async function exportBackup(now = Date.now()): Promise<string> {

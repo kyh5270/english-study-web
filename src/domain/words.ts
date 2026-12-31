@@ -3,7 +3,7 @@ import type { Track } from './progress'
 import type { ReviewCard } from './srs'
 
 export interface Example { before: string; hit: string; after: string }
-export interface Word { id: string; en: string; ko: string; kind: 'word' | 'idiom'; example: Example | null; mine: boolean; entry?: WordEntry; ipa?: string; exampleKo?: string }
+export interface Word { id: string; en: string; ko: string; kind: 'word' | 'idiom'; example: Example | null; mine: boolean; entry?: WordEntry; ipa?: string; exampleKo?: string; cuts?: readonly number[]; exampleCuts?: readonly number[] }
 export interface MyWord { id: string; track: Track; en: string; ko: string; at: number }
 
 const HANGUL = /[가-힣]/
@@ -79,13 +79,22 @@ export function withEntries(words: readonly Word[], entries: readonly WordEntry[
   const taken = new Set(full.map((w) => w.id))
   return inOrder([...full, ...words.filter((w) => !taken.has(w.id))])
 }
-const pickKnown = (w: Word | undefined) => w && { example: w.example, ...(w.ipa ? { ipa: w.ipa } : {}), ...(w.exampleKo ? { exampleKo: w.exampleKo } : {}) }
+const pickKnown = (w: Word | undefined) => w && { example: w.example, ...(w.ipa ? { ipa: w.ipa } : {}), ...(w.exampleKo ? { exampleKo: w.exampleKo } : {}), ...(w.cuts ? { cuts: w.cuts } : {}), ...(w.exampleCuts ? { exampleCuts: w.exampleCuts } : {}) }
+/** ` / `로 끊은 문장을 원래 문장과 끊는 자리(원래 문장에서 빈칸의 위치)로 바꾼다. */
+export function readPauses(marked: readonly string[]): Map<string, number[]> {
+  return new Map(marked.map((m) => {
+    const parts = m.split(' / ')
+    return [parts.join(' '), parts.slice(0, -1).map((_, i) => parts.slice(0, i + 1).join(' ').length)]
+  }))
+}
 /** 발음기호와 예문 해석을 붙인다. 해석은 영어 문장 자체로 찾으므로 예문이 바뀌면 엉뚱한 해석이 붙지 않는다. */
-export function withHelp(words: readonly Word[], ipa: Readonly<Record<string, string>>, ko: Readonly<Record<string, string>>): Word[] {
+export function withHelp(words: readonly Word[], ipa: Readonly<Record<string, string>>, ko: Readonly<Record<string, string>>, pauses: ReadonlyMap<string, readonly number[]>): Word[] {
   return words.map((w) => {
     const sound = ipa[w.en.toLowerCase()]
     const meaning = w.entry?.exKo ?? (w.example ? ko[sentenceOf(w.example)] : undefined)
-    return { ...w, ...(sound ? { ipa: sound } : {}), ...(meaning ? { exampleKo: meaning } : {}) }
+    const cuts = pauses.get(w.en)
+    const exampleCuts = w.example ? pauses.get(sentenceOf(w.example)) : undefined
+    return { ...w, ...(sound ? { ipa: sound } : {}), ...(meaning ? { exampleKo: meaning } : {}), ...(cuts ? { cuts } : {}), ...(exampleCuts ? { exampleCuts } : {}) }
   })
 }
 export function withMine(words: readonly Word[], mine: readonly MyWord[]): Word[] {

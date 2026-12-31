@@ -32,3 +32,23 @@ for (const broken of [false, true])
     await button.click()
     await expect.poll(said, { timeout: 8000 }).toBe(2)
   })
+
+test.describe('녹음된 음성', () => {
+  test.use({ voice: true })
+  test('단어와 예문을 미리 만든 음성으로 읽고, 중간에 멈출 수 있다', async ({ page }) => {
+    const files: string[] = []
+    page.on('response', (r) => { if (r.url().includes('/voice/')) files.push(`${r.status()}`) })
+    await page.addInitScript(fakeSynth, { broken: false })
+    await page.goto('#/words/talk')
+    const card = page.getByRole('complementary', { name: '고른 단어' })
+    await card.getByRole('button', { name: '발음 듣기' }).click()
+    await expect(card.getByRole('button', { name: '멈추기' })).toBeVisible()
+    await expect(card.getByRole('button', { name: '발음 듣기' })).toBeVisible({ timeout: 8000 })
+    await card.getByRole('button', { name: '예문 듣기' }).click()
+    await card.getByRole('button', { name: '멈추기' }).click()
+    await expect(card.getByRole('button', { name: '예문 듣기' })).toBeVisible()
+    expect(files.length).toBeGreaterThanOrEqual(2)
+    expect(files.every((f) => f === '200' || f === '206')).toBe(true)
+    expect(await page.evaluate(() => (window as unknown as { said: string[] }).said)).toEqual([])
+  })
+})

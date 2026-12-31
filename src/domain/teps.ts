@@ -1,8 +1,22 @@
+import type { Line } from './voice'
 import type { TepsPart, TepsUnit } from './content'
 import { TEPS_SECTIONS, type TepsSectionId } from './exam-spec'
 
 export interface TepsItem { unit: TepsUnit; question: number; number: number; key: string }
 
+const LETTERS = 'ABCD'
+/** 한 문항을 들려줄 순서. 짧은 대화는 질문 없이, 긴 담화는 두 번 읽는다. */
+export function listeningLines(item: TepsItem, withOptions: boolean): Line[] {
+  const q = item.unit.questions[item.question]!
+  const script = item.question === 0 ? (item.unit.script ?? []) : []
+  const { part } = item.unit
+  return [
+    ...script,
+    ...(part === 'L1' || part === 'L2' ? [] : [{ who: 'N' as const, text: q.prompt }]),
+    ...(part === 'L4' || part === 'L5' ? script : []),
+    ...(withOptions ? q.options.map((o, i) => ({ who: 'N' as const, text: `${LETTERS[i]}. ${o}` })) : []),
+  ]
+}
 export function toItems(units: readonly TepsUnit[]): TepsItem[] {
   let number = 0
   return units.flatMap((unit) => unit.questions.map((_, question) => ({ unit, question, number: ++number, key: `${unit.id}:${question}` })))

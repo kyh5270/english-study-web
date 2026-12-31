@@ -1,0 +1,18 @@
+export type Speaker = 'M' | 'W' | 'N'
+export interface Line { who?: Speaker; text: string }
+
+/** 화면 표기를 읽을 말로 바꾼다. 물결표와 줄임표 자리는 읽지 않는다. */
+export const spoken = (text: string): string => text.replace(/\([^)]*\)/g, ' ').replace(/(^|\s)-ing\b/g, ' ').replace(/~|\.{3}(?:ing\b)?|…/g, ' ').replace(/\s+/g, ' ').replace(/ ([,.?!])/g, '$1').trim()
+/** 읽을 말과 목소리로 정해지는 음성 파일 이름(FNV-1a 두 벌, 64비트). */
+export function voiceName({ who = 'W', text }: Line): string {
+  const s = `${who}|${spoken(text)}`
+  let a = 0x811c9dc5
+  let b = 0x9e3779b9
+  for (let i = 0; i < s.length; i++) {
+    a = Math.imul(a ^ s.charCodeAt(i), 0x01000193)
+    b = Math.imul(b ^ s.charCodeAt(i), 0x5bd1e995) ^ (b >>> 13)
+  }
+  const hex = (n: number) => (n >>> 0).toString(16).padStart(8, '0')
+  return hex(a) + hex(b)
+}
+export const voicePath = (line: Line): string => { const n = voiceName(line); return `voice/${n.slice(0, 2)}/${n.slice(2)}.mp3` }

@@ -1,3 +1,4 @@
+import { readPauses } from '../domain/words'
 import type { SpeakingUnit, TalkScene, TepsUnit, WordEntry, WritingTask } from '../domain/content'
 import type { TepsSectionId } from '../domain/exam-spec'
 
@@ -31,6 +32,8 @@ export const loadExampleKo = {
   talk: table(() => import('../../content/words/ko-talk.json')), writing: table(() => import('../../content/words/ko-writing.json')),
   speaking: table(() => import('../../content/words/ko-speaking.json')), teps: table(() => import('../../content/words/ko-teps.json')),
 }
+let pauses: Promise<Map<string, number[]>> | null = null
+export const loadPauses = () => (pauses ??= import('../../content/words/pauses.json').then((f) => readPauses(f.default)))
 export const loadTeps: Record<TepsSectionId, () => Promise<TepsUnit[]>> = {
   listening: once<TepsUnit>(() => Promise.all([import('../../content/teps/listening-1.json'), import('../../content/teps/listening-2.json'), import('../../content/teps/bank-listening.json')])),
   language: once<TepsUnit>(() => Promise.all([

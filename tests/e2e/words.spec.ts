@@ -54,3 +54,18 @@ test('개별 단어는 주제로 고를 수 있고 품사, 해석, 함께 쓰는
   await expect(detail).toContainText('예기치 못한 사정으로 워크숍이 취소되었습니다.')
   await expect(detail).toContainText('unforeseen circumstances')
 })
+
+test('끊어 읽기 표시를 끄면 다시 열어도 꺼져 있다', async ({ page }) => {
+  await page.goto('#/words/talk')
+  await page.getByLabel('단어 찾기').fill('eventually')
+  await page.locator('.entries li button').first().click()
+  const card = page.getByRole('complementary', { name: '고른 단어' })
+  await expect(card.locator('.slash').first()).toBeVisible()
+  await card.getByRole('button', { name: '끊어 읽기' }).click()
+  await expect(card.locator('.slash')).toHaveCount(0)
+  await page.reload()
+  await page.getByLabel('단어 찾기').fill('eventually')
+  await page.locator('.entries li button').first().click()
+  await expect(card.getByRole('button', { name: '끊어 읽기' })).toHaveAttribute('aria-pressed', 'false')
+  await expect(card.locator('.slash')).toHaveCount(0)
+})
