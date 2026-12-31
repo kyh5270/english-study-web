@@ -3,6 +3,7 @@ on:
   push:
     branches: [claude/gifted-johnson-xq480h]
     paths: ['content/**', '!content/voice/**', 'tools/voice/**', '.github/workflows/voice.yml']
+  workflow_dispatch:
 permissions:
   contents: read
 concurrency: { group: voice }
