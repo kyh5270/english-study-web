@@ -13,6 +13,12 @@ export async function openLock(page: Page) {
   await expect(page.getByRole('navigation', { name: '학습 영역' })).toBeVisible()
 }
 
+/** 일부러 끊은 음성 요청과, 다음 화면으로 넘어가며 파이어폭스가 스스로 멈춘 글꼴 받기 */
+const STOPPED = /ERR_INTERNET_DISCONNECTED|downloadable font: download failed.*status=2152398850/
+
+/** 화면이 바뀌는 순간에는 새 화면이 그려진 뒤에야 단축키를 받는다. 사람처럼 화면을 본 다음 누른다. */
+export const painted = (page: Page) => page.evaluate(() => new Promise((done) => { requestAnimationFrame(() => requestAnimationFrame(done)) }))
+
 /** 음성 파일은 실제 시간으로 재생되므로 따로 켠 테스트에서만 쓴다. */
 /** 모든 테스트에서 외부 요청과 화면 오류를 함께 감시한다. */
 export const test = base.extend<{ voice: boolean; watch: null }>({
@@ -23,7 +29,7 @@ export const test = base.extend<{ voice: boolean; watch: null }>({
     const errors: string[] = []
     page.on('request', (r) => { if (!/^(blob:|data:|http:\/\/localhost:4173\/)/.test(r.url())) outside.push(r.url()) })
     page.on('pageerror', (e) => errors.push(e.message))
-    page.on('console', (m) => { if (m.type() === 'error' && !m.text().includes('ERR_INTERNET_DISCONNECTED')) errors.push(m.text()) })
+    page.on('console', (m) => { if (m.type() === 'error' && !STOPPED.test(m.text())) errors.push(m.text()) })
     await openLock(page)
     await page.goto('about:blank')
     await use(null)

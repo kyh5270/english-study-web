@@ -6,7 +6,7 @@ test('랜덤 듣기는 멈출 때까지 다음 말로 넘어가고, 고른 영�
     HTMLMediaElement.prototype.play = function () { setTimeout(() => this.dispatchEvent(new Event('playing')), 0); if (!this.loop) setTimeout(() => this.dispatchEvent(new Event('ended')), 60); return Promise.resolve() }
   })
   await page.goto('#/words/talk')
-  await page.getByRole('navigation', { name: '단어 영역 메뉴' }).getByRole('link', { name: '랜덤 듣기' }).click()
+  await page.getByRole('link', { name: '랜덤 듣기' }).filter({ visible: true }).first().click()
   await page.getByRole('button', { name: '듣기 설정' }).click()
   const areas = page.getByRole('group', { name: '들을 영역' })
   for (const name of ['회화', '작문', '토스']) await areas.getByRole('button', { name }).click()

@@ -1,8 +1,9 @@
-import { expect, test } from './base'
+import { expect, painted, test } from './base'
 
 test('키보드만으로 파트 훈련 10문항을 풀고 틀린 문항을 복습한다', async ({ page }) => {
   await page.goto('#/teps/drill/G2')
   await expect(page.getByRole('button', { name: '정답 확인' })).toBeVisible()
+  await painted(page)
   let wrong = 0
   for (let i = 0; i < 10; i++) {
     await expect(page.getByText(`${i + 1} / 10`)).toBeVisible()
