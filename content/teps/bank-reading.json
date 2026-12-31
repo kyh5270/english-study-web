@@ -4024,5 +4024,1921 @@
     "ko": "이의를 제기하다"
    }
   ]
+ },
+ {
+  "id": "r1-b03-01",
+  "part": "R1",
+  "set": 0,
+  "passage": "People often say that a strawberry candy tastes like strawberry, but the tongue itself can tell us surprisingly little about that. It picks up a few basic qualities, such as sweetness and sourness. Much of what we call flavor comes from odor molecules that travel from the mouth up to the nose while we chew. You can test this by pinching your nose as you eat a fruit candy: it will still seem sweet, but naming the fruit becomes much harder. In other words, ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "the tongue stops working when breathing is interrupted",
+     "candy makers rely on color more than on ingredients",
+     "sweetness is the quality that people notice last",
+     "what seems to be tasting is partly a matter of smelling"
+    ],
+    "answer": 3,
+    "explain": "코를 막으면 단맛은 남지만 과일 종류를 알기 어렵다는 실험은 풍미의 상당 부분이 냄새에서 온다는 뜻이다. 혀가 작동을 멈춘다는 설명은 단맛이 남는다는 내용과 어긋난다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "odor",
+    "ko": "냄새"
+   },
+   {
+    "en": "pinch",
+    "ko": "꼬집어 막다"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-02",
+  "part": "R1",
+  "set": 0,
+  "passage": "Two villages can lie only a short drive apart and yet receive very different amounts of rain. The reason is often a mountain range between them. Which village gets more depends largely on the side it is on. Moist wind arriving from the sea is forced upward, cools, and drops much of its water on the slopes that face it. By the time the air sinks down the other side, it has become warmer and drier. Farmers on that far side may therefore need irrigation, even though ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "the sea lies much closer to them than to anyone else",
+     "the wind in their valley blows from a different season",
+     "clouds heavy with rain can be seen not far away",
+     "their soil holds more water than that of their neighbors"
+    ],
+    "answer": 2,
+    "explain": "바다에서 온 습한 공기가 산 앞쪽에 비를 뿌리므로 가까운 곳에는 비구름이 있어도 뒤쪽은 건조하다. 바다가 뒤쪽 마을에 더 가깝다는 내용은 바람이 산을 넘어 도달한다는 설명과 맞지 않는다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "irrigation",
+    "ko": "관개"
+   },
+   {
+    "en": "slope",
+    "ko": "비탈"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-03",
+  "part": "R1",
+  "set": 0,
+  "passage": "Before music could be written down with any precision, a singer learned a melody by hearing it from someone else, again and again. Such learning took years, and tunes could drift as they passed along. Early written signs in medieval Europe mostly showed whether the voice should rise or fall, not exactly how far. They were useful to someone who already knew the tune, but of little help to a stranger. When pitches came to be placed on ruled lines, this changed. A choir could now attempt a song that ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "its oldest singers knew best of all",
+     "had no fixed pitches of any kind",
+     "required no reading of the page",
+     "none of its members had ever heard"
+    ],
+    "answer": 3,
+    "explain": "선 위에 음높이를 적게 되면서 처음 보는 사람도 선율을 알 수 있게 되었다. 나이 든 가수가 가장 잘 아는 노래는 기존의 귀로 배우는 방식으로도 가능했다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "precision",
+    "ko": "정확성"
+   },
+   {
+    "en": "pitch",
+    "ko": "음높이"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-04",
+  "part": "R1",
+  "set": 0,
+  "passage": "Sociologists use the term “self-fulfilling prophecy” for a belief that helps to bring about the very thing it predicts. Imagine that customers hear an unfounded rumor that a small, healthy bank is about to fail. The story spreads quickly from neighbor to neighbor. Worried, they line up to withdraw their savings. No bank keeps all of its deposits as cash, so the sudden demand may really push it into trouble. The rumor was false when it began; it came closer to being true because ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "the bank had secretly lost money for years",
+     "officials confirmed it in a public statement",
+     "customers decided to wait for more information",
+     "people acted as though it already were"
+    ],
+    "answer": 3,
+    "explain": "소문을 사실처럼 믿고 예금을 인출한 행동이 실제 위기를 만든다. 은행이 몰래 손실을 냈다는 것은 건전한 은행에 근거 없는 소문이 돌았다는 전제와 어긋난다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "unfounded",
+    "ko": "근거 없는"
+   },
+   {
+    "en": "withdraw",
+    "ko": "인출하다"
+   },
+   {
+    "en": "prophecy",
+    "ko": "예언"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-05",
+  "part": "R1",
+  "set": 0,
+  "passage": "The length of the marathon may look as if it were chosen for some scientific reason, such as the limit of human endurance. It was not. Early Olympic marathons were run over distances of roughly forty kilometers that varied from one Games to another. The figure of 42.195 kilometers comes from the course laid out for the London Games of 1908, and it was adopted as the standard more than a decade later. Had another route been drawn that summer, the figure might well be different. The number that runners now train for is thus ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "the average of every course used before that time",
+     "more an accident of history than a law of nature",
+     "a distance that officials still change at each Games",
+     "a measure of the longest run a person can survive"
+    ],
+    "answer": 1,
+    "explain": "거리는 1908년 런던 코스에서 왔고 과학적 이유로 정한 것이 아니므로 역사적 우연에 가깝다. 이전 코스들의 평균이라는 말은 지문에 근거가 없고, 표준으로 채택된 뒤이므로 대회마다 바뀌지 않는다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "endurance",
+    "ko": "지구력"
+   },
+   {
+    "en": "adopt",
+    "ko": "채택하다"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-06",
+  "part": "R1",
+  "set": 0,
+  "passage": "A company reports that the average yearly pay of its ten workers is high, and a job seeker is impressed. Yet suppose nine of them earn modest salaries while the owner, counted among the ten, earns many times more than any of them. The company has added up every salary and divided by ten. The figure is arithmetically correct, but it describes almost no one in the building. In such a case the median, the middle value when salaries are lined up in order, is more informative, because it ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "leaves out everyone who earns a modest amount",
+     "adds the owner's income to the total twice",
+     "is hardly moved by one extremely large number",
+     "rises whenever the highest salary rises"
+    ],
+    "answer": 2,
+    "explain": "중앙값은 순서상 가운데 값이므로 한 사람의 극단적으로 큰 급여에 거의 영향받지 않는다. 최고 급여가 오를 때 함께 오르는 것은 평균의 특징이다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "median",
+    "ko": "중앙값"
+   },
+   {
+    "en": "modest",
+    "ko": "그리 많지 않은"
+   },
+   {
+    "en": "informative",
+    "ko": "유용한 정보를 주는"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-07",
+  "part": "R1",
+  "set": 0,
+  "passage": "Dear Councillor, the bus stop on Orchard Road serves a clinic and a residence for older people, yet it offers nowhere to sit. I have watched passengers lean against the fence or lower themselves onto the curb while waiting. Buses on this route come only twice an hour, so the wait can be long, especially on winter mornings. I am not asking for an expensive shelter with lights and screens. A plain bench would be enough, and for some of my neighbors it could decide ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "which driver is assigned to the route",
+     "how often the clinic updates its records",
+     "whether they make the trip at all",
+     "how much they pay for their tickets"
+    ],
+    "answer": 2,
+    "explain": "노인과 환자에게 앉을 곳이 있는지는 외출 자체를 할 수 있느냐에 영향을 준다. 요금이나 운전기사 배정은 벤치와 무관하다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "curb",
+    "ko": "연석"
+   },
+   {
+    "en": "shelter",
+    "ko": "대기소"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-08",
+  "part": "R1",
+  "set": 0,
+  "passage": "Important notice for owners of the Ventro countertop blender, model B2, sold between March and June. We have found that the blade assembly in a small number of units can come loose during use. Please stop using your blender even if it has worked normally so far, because ____. Contact our service line with the serial number printed under the base. A loose blade could damage the jug or injure the person using it. We will send a replacement assembly free of charge, along with fitting instructions. No receipt is needed.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "the serial number changes each time it is used",
+     "units bought in March are known to be unaffected",
+     "replacement parts are sold only with a receipt",
+     "the fault may not show any warning signs beforehand"
+    ],
+    "answer": 3,
+    "explain": "지금까지 정상 작동해도 사용을 멈추라는 말의 이유는 결함이 사전 징후 없이 나타날 수 있다는 것이다. 영수증은 필요 없다고 했고 3월 판매분도 대상 기간에 들어간다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "assembly",
+    "ko": "조립 부품"
+   },
+   {
+    "en": "replacement",
+    "ko": "교체품"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-09",
+  "part": "R1",
+  "set": 0,
+  "passage": "Walking tour guides wanted for the summer season in the old harbor district. You will lead groups of up to twenty visitors on a two-hour route, four days a week. Previous guiding experience is welcome but not required, since all new staff complete a week of paid training on local history. Some visitors ask many questions, while others need to be drawn into the conversation. What we cannot teach so quickly is ease with strangers. We are therefore looking above all for people who ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "have already memorized the history of the district",
+     "can offer to train other guides in their first week",
+     "prefer to work quietly and without interruption",
+     "enjoy talking with those they have only just met"
+    ],
+    "answer": 3,
+    "explain": "빨리 가르칠 수 없는 것이 낯선 사람을 편하게 대하는 태도라고 했으므로 처음 만난 사람과 대화를 즐기는 사람을 찾는다. 역사 지식은 유급 교육에서 가르친다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "district",
+    "ko": "구역"
+   },
+   {
+    "en": "ease",
+    "ko": "편안함"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-10",
+  "part": "R1",
+  "set": 0,
+  "passage": "Members of Northfield Sports Hall are advised that the wooden floor of the main court will be sanded and recoated from August 3 to August 14. The new coating needs time to harden even after it feels dry to the touch. Walking on it too early leaves marks that can be removed only by sanding again. During this period the badminton and volleyball evenings will not take place. For this reason the court will remain locked until the 17th, although ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "the changing rooms will need a new wooden floor",
+     "it may look ready for use several days earlier",
+     "the work has been postponed until the following year",
+     "members are welcome to test the surface in sports shoes"
+    ],
+    "answer": 1,
+    "explain": "코팅은 만지면 말라 보여도 굳는 시간이 필요하므로 며칠 먼저 사용할 수 있어 보여도 잠가 둔다. 신발로 시험해 보라는 것은 일찍 밟으면 자국이 남는다는 말과 모순된다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "coating",
+    "ko": "도장"
+   },
+   {
+    "en": "harden",
+    "ko": "굳다"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-11",
+  "part": "R1",
+  "set": 0,
+  "passage": "After a long bath, the skin on our fingertips folds into ridges. It is tempting to suppose that the skin has simply soaked up water and swollen. That cannot be the whole story, however. Doctors have long observed that fingers with certain kinds of nerve damage stay smooth even after a long soak. Surgeons have even used a soak in warm water as a simple test of whether those nerves are working. The wrinkling depends largely on nerves that signal small blood vessels under the skin to narrow. The familiar ridges are therefore ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "found only on fingers that have lost all feeling",
+     "an active response of the body rather than mere soaking",
+     "caused by blood vessels that grow wider in cold water",
+     "a sign that the nerves in the hand have stopped working"
+    ],
+    "answer": 1,
+    "explain": "신경이 손상된 손가락은 주름이 생기지 않으므로 주름은 신경이 관여하는 신체의 능동적 반응이다. 신경이 멈춘 신호라는 것은 정반대 설명이고, 혈관은 넓어지지 않고 좁아진다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "ridge",
+    "ko": "주름, 이랑"
+   },
+   {
+    "en": "swell",
+    "ko": "부풀다"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-12",
+  "part": "R1",
+  "set": 0,
+  "passage": "Cities on a western coast and cities deep inside a continent may sit at the same distance from the equator, yet their years feel quite unlike. Water warms and cools far more slowly than land. A nearby ocean that has stored heat all summer releases it gradually during autumn and winter, and in spring it stays cool while the land heats up. The sea therefore acts as a kind of slow store of warmth for the towns beside it. As a result, people by such a coast tend to experience ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "a narrower gap between their warmest and coldest months",
+     "the same temperature on every day of the year",
+     "a spring that arrives with sudden and intense heat",
+     "hotter summers and colder winters than people inland"
+    ],
+    "answer": 0,
+    "explain": "바다는 천천히 데워지고 식으므로 해안은 연교차가 작다. 여름이 더 덥고 겨울이 더 춥다는 것은 내륙의 특징이고, 연중 기온이 똑같다는 것은 지나친 말이다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "equator",
+    "ko": "적도"
+   },
+   {
+    "en": "release",
+    "ko": "방출하다"
+   },
+   {
+    "en": "gradually",
+    "ko": "서서히"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-13",
+  "part": "R1",
+  "set": 0,
+  "passage": "A shop raises the price of a coat by fifty percent and later announces a fifty percent discount. Many shoppers assume that the coat is back to what it used to cost. It is in fact cheaper than it was at the start. A coat that began at one hundred dollars rose to one hundred and fifty, and half of that is seventy-five. The second change was larger in money than the first, although both were described in the same words. The puzzle disappears once we notice that the two percentages ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "cancel each other out exactly in every case",
+     "apply only to goods priced under a hundred dollars",
+     "are taken from two different starting amounts",
+     "were calculated by the shop before the coat was made"
+    ],
+    "answer": 2,
+    "explain": "인상은 100달러를 기준으로, 할인은 150달러를 기준으로 계산하므로 금액이 다르다. 정확히 상쇄된다는 말은 75달러가 된 결과와 어긋난다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "discount",
+    "ko": "할인"
+   },
+   {
+    "en": "percentage",
+    "ko": "백분율"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-14",
+  "part": "R1",
+  "set": 0,
+  "passage": "Before sound could be recorded, a family that wanted to hear a popular song at home generally had to perform it. Publishers sold printed copies by the thousand, and a piano in the front room was a source of evening entertainment. Records and radio later brought skilled performances into the same room at the turn of a knob. People could now hear singers and orchestras they would never have met. Music became easier to enjoy than ever, though for many households it also became something ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "that could be heard only in concert halls",
+     "known only to trained publishers",
+     "to listen to rather than to make",
+     "too costly to hear more than once"
+    ],
+    "answer": 2,
+    "explain": "녹음과 라디오로 직접 연주하지 않아도 되면서 음악은 만드는 것에서 듣는 것으로 바뀌었다. 음악회장에서만 들을 수 있다는 것은 집 안에서 들을 수 있게 되었다는 내용과 반대이다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "publisher",
+    "ko": "출판업자"
+   },
+   {
+    "en": "entertainment",
+    "ko": "오락"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-15",
+  "part": "R1",
+  "set": 0,
+  "passage": "Some sociologists speak of “third places”: settings, apart from home and work, where people drop in and talk. A barber's shop, a corner pub, or a bench where retired neighbors gather can serve this purpose. What matters is not how handsome the place is. It is that people can come without an invitation, stay as briefly or as long as they like, and meet others they did not arrange to see. A private dinner club with a fixed guest list, however pleasant, ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "counts as a second home for its members' work",
+     "would be the clearest example of the idea",
+     "is what these writers mainly wish to protect",
+     "would not fit the description very well"
+    ],
+    "answer": 3,
+    "explain": "제3의 장소는 초대 없이 오가며 약속하지 않은 사람을 만나는 곳이다. 손님 명단이 고정된 사교 모임은 이 조건에 맞지 않는다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "setting",
+    "ko": "장소, 환경"
+   },
+   {
+    "en": "invitation",
+    "ko": "초대"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-16",
+  "part": "R1",
+  "set": 0,
+  "passage": "Close your eyes and touch the tip of your nose with a finger. Most people manage this easily, although they can see neither the finger nor the nose. The task stays easy even in a completely dark room. They succeed because sensors in the muscles and joints report continually on the position and movement of the body. This sense receives little attention, perhaps because it works so quietly. Only when it is damaged does it become clear how much ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "people had been aware of it all along",
+     "ordinary movement had depended on it",
+     "the nose contributes to our balance",
+     "the eyes can learn to feel temperature"
+    ],
+    "answer": 1,
+    "explain": "평소에는 조용히 작동해 눈에 띄지 않다가 손상되면 일상 동작이 그 감각에 얼마나 의존했는지 드러난다. 늘 의식하고 있었다는 것은 주목받지 못한다는 말과 반대이다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "joint",
+    "ko": "관절"
+   },
+   {
+    "en": "continually",
+    "ko": "계속해서"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-17",
+  "part": "R1",
+  "set": 0,
+  "passage": "The body has several ways of holding its temperature steady in the cold. Blood vessels near the surface narrow, so that less heat escapes through the skin. The skin may turn pale as a result. This saves warmth but creates none. ____, shivering actually produces heat: muscles tighten and relax rapidly, and the energy they use is largely released as warmth. The two responses thus work on different sides of the same account, one reducing losses and the other adding to income.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "For instance",
+     "By contrast",
+     "Otherwise",
+     "In short"
+    ],
+    "answer": 1,
+    "explain": "앞은 열을 만들지 않고 아끼는 반응, 뒤는 열을 만드는 반응이므로 대조의 연결어가 필요하다. 떨림은 혈관 수축의 예가 아니다.",
+    "tag": "연결어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "shiver",
+    "ko": "떨다"
+   },
+   {
+    "en": "account",
+    "ko": "계정, 계좌"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-18",
+  "part": "R1",
+  "set": 0,
+  "passage": "Many people picture the tropics as uniformly hot, and along the coasts this is often a fair description. Temperatures there may vary little from one month to the next. Height, however, changes matters considerably. Air generally grows cooler as one climbs, so a town high in the mountains can have mild days and chilly nights even close to the equator. ____, a few equatorial peaks are tall enough to carry ice throughout the year, a sight that surprises travelers who came expecting nothing but jungle and heat.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "Nevertheless",
+     "Instead",
+     "Indeed",
+     "Likewise"
+    ],
+    "answer": 2,
+    "explain": "높을수록 서늘하다는 내용을 더 강한 사례(일 년 내내 얼음이 있는 봉우리)로 밀고 나가므로 '실제로'에 해당하는 말이 맞다. 앞 내용과 대립하지 않아 양보의 연결어는 맞지 않는다.",
+    "tag": "연결어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "uniformly",
+    "ko": "한결같이"
+   },
+   {
+    "en": "peak",
+    "ko": "봉우리"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-19",
+  "part": "R1",
+  "set": 0,
+  "passage": "Basketball was devised in the winter of 1891 by a physical education teacher who needed an activity that students could play indoors. The winter weather had driven his class inside. He wanted the new game to involve less rough contact than football, which would be dangerous on a hard floor. ____, he placed the goal high above the players' heads. A target up there could not be attacked by throwing the ball with full force; it called for a softer, arching shot.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "Even so",
+     "On the contrary",
+     "Accordingly",
+     "Meanwhile"
+    ],
+    "answer": 2,
+    "explain": "거친 플레이를 줄이려는 목적 때문에 골대를 높이 달았으므로 인과의 연결어가 필요하다. 목적을 거스르는 조치가 아니어서 양보나 반대의 말은 맞지 않는다.",
+    "tag": "연결어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "devise",
+    "ko": "고안하다"
+   },
+   {
+    "en": "contact",
+    "ko": "신체 접촉"
+   }
+  ]
+ },
+ {
+  "id": "r1-b03-20",
+  "part": "R1",
+  "set": 0,
+  "passage": "After a coin has landed heads five times in a row, many people feel that tails is now due. A fair coin, however, has no record of what it did before. On the sixth toss the chance of tails is still one half, just as it was on the first. ____, a deck of cards from which several red cards have been removed and not returned really is more likely to produce a black card next. The difference is that the deck has changed, while the coin has not.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "For this reason",
+     "On the other hand",
+     "Similarly",
+     "That is"
+    ],
+    "answer": 1,
+    "explain": "동전은 과거의 영향이 없지만 카드 묶음은 뽑은 카드만큼 확률이 달라지므로 대조이다. 비슷하다는 연결어는 마지막 문장의 '차이'와 어긋난다.",
+    "tag": "연결어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "toss",
+    "ko": "던지기"
+   },
+   {
+    "en": "due",
+    "ko": "나올 차례인"
+   }
+  ]
+ },
+ {
+  "id": "r2-b03-01",
+  "part": "R2",
+  "set": 0,
+  "passage": "Regular endurance training changes the way the heart does its work.",
+  "questions": [
+   {
+    "prompt": "Identify the sentence that does not belong.",
+    "options": [
+     "With training, the heart muscle can push out more blood with each beat.",
+     "As a result, many trained runners have a lower resting pulse than people who seldom exercise.",
+     "Running shoes are now produced in a far wider range of colors than a generation ago.",
+     "During exercise, this larger output per beat helps deliver oxygen to the working muscles."
+    ],
+    "answer": 2,
+    "explain": "지구력 훈련이 심장에 주는 변화를 설명하는 흐름이다. 운동화 색상이 다양해졌다는 문장은 심장과 무관하다.",
+    "tag": "흐름"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "endurance",
+    "ko": "지구력"
+   },
+   {
+    "en": "pulse",
+    "ko": "맥박"
+   }
+  ]
+ },
+ {
+  "id": "r2-b03-02",
+  "part": "R2",
+  "set": 0,
+  "passage": "A desert is defined by how little water it receives, not by how hot it is.",
+  "questions": [
+   {
+    "prompt": "Identify the sentence that does not belong.",
+    "options": [
+     "Some deserts are bitterly cold for much of the year.",
+     "Large parts of Antarctica, for example, get so little snowfall that they qualify as desert.",
+     "The ice that covers these regions has built up over an extremely long time because so little of it melts.",
+     "Sand is an important material in the making of concrete for roads and buildings."
+    ],
+    "answer": 3,
+    "explain": "사막은 더위가 아니라 강수량으로 정의된다는 흐름이다. 모래가 콘크리트 재료라는 문장은 사막의 정의와 무관하다. 남극의 얼음 문장은 강수가 적어도 얼음이 쌓인 이유를 설명해 이어진다.",
+    "tag": "흐름"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "qualify",
+    "ko": "자격을 갖추다"
+   },
+   {
+    "en": "melt",
+    "ko": "녹다"
+   }
+  ]
+ },
+ {
+  "id": "r2-b03-03",
+  "part": "R2",
+  "set": 0,
+  "passage": "The piano offered keyboard players something that the harpsichord could not easily provide.",
+  "questions": [
+   {
+    "prompt": "Identify the sentence that does not belong.",
+    "options": [
+     "Many homes today have little room for large pieces of furniture of any kind.",
+     "A harpsichord plucks its strings, so pressing a key harder makes little difference to the loudness.",
+     "A piano strikes its strings with hammers, and the force of the finger changes the volume.",
+     "Composers gradually made use of this by writing music full of contrasts between soft and loud."
+    ],
+    "answer": 0,
+    "explain": "피아노가 하프시코드와 달리 셈여림을 조절할 수 있다는 흐름이다. 오늘날 집에 큰 가구를 둘 공간이 없다는 문장은 무관하다.",
+    "tag": "흐름"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "pluck",
+    "ko": "뜯다"
+   },
+   {
+    "en": "strike",
+    "ko": "치다"
+   }
+  ]
+ },
+ {
+  "id": "r2-b03-04",
+  "part": "R2",
+  "set": 0,
+  "passage": "Sociologists distinguish between the roles we play and the status we hold.",
+  "questions": [
+   {
+    "prompt": "Identify the sentence that does not belong.",
+    "options": [
+     "A status is a position, such as teacher, parent, or tenant.",
+     "A role is the behavior that others expect from someone in that position.",
+     "The oldest school buildings in many towns are expensive to heat in winter.",
+     "A single person holds several positions at once, and the expectations attached to them may collide."
+    ],
+    "answer": 2,
+    "explain": "지위와 역할의 구분을 설명하는 흐름이다. 오래된 학교 건물의 난방비는 'teacher'와 연상만 있을 뿐 무관하다.",
+    "tag": "흐름"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "status",
+    "ko": "지위"
+   },
+   {
+    "en": "collide",
+    "ko": "충돌하다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-01",
+  "part": "R3",
+  "set": 0,
+  "passage": "Standing on a moving bus without falling seems to require no thought, yet it draws on several sources of information at once. Fluid-filled structures in the inner ear register turns and changes of speed. The eyes report how the surroundings are shifting, and sensors in the feet and legs tell how weight is distributed. The brain compares these reports and adjusts the muscles accordingly. Trouble arises when the sources disagree. A passenger reading a book below deck on a rolling ship, for instance, has eyes that see a steady page while the inner ear insists that everything is moving. Many people respond to this conflict by feeling sick.",
+  "questions": [
+   {
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     "How the body combines different signals to keep its balance",
+     "Why reading is harmful to the health of the eyes",
+     "Why the inner ear is more reliable than the eyes",
+     "How passengers can train themselves to stand on buses"
+    ],
+    "answer": 0,
+    "explain": "내이, 눈, 발의 정보를 뇌가 종합해 균형을 잡고, 정보가 어긋나면 멀미가 난다는 내용이다. 내이가 눈보다 믿을 만하다는 비교는 없다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "register",
+    "ko": "감지하다"
+   },
+   {
+    "en": "distribute",
+    "ko": "분배하다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-02",
+  "part": "R3",
+  "set": 0,
+  "passage": "In much of South Asia, the calendar of farming is tied to a seasonal reversal of the winds. During the warm months the land heats up faster than the surrounding ocean, and moist air flows inland from the sea, bringing heavy rain. In winter the pattern turns around, and drier air moves from the land toward the water. Planting is timed to the arrival of the rains, so a delay of even a few weeks can reduce a harvest. Too much rain in too short a time brings its own damage, washing away soil and flooding fields. A good year depends not only on how much water falls but on when it does.",
+  "questions": [
+   {
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     "The way seasonal winds shape the fortunes of agriculture",
+     "The gradual disappearance of seasonal winds from Asia",
+     "The methods farmers use to stop soil from washing away",
+     "The reasons winter rain is more valuable than summer rain"
+    ],
+    "answer": 0,
+    "explain": "계절풍의 방향 전환과 비의 양, 시기가 농사에 미치는 영향을 다룬다. 토양 유실은 과다한 비의 피해로 언급될 뿐 방지법은 나오지 않는다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "reversal",
+    "ko": "역전"
+   },
+   {
+    "en": "inland",
+    "ko": "내륙으로"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-03",
+  "part": "R3",
+  "set": 0,
+  "passage": "A modern piano is not tuned in the purest possible way. Intervals whose frequencies form simple ratios sound especially smooth, but if a keyboard is tuned to make them perfect in one key, some chords in other keys become harsh. Over the centuries, musicians tried various compromises. The system now usual divides the octave into twelve equal steps. No interval except the octave is quite pure under this arrangement, but the errors are small and spread evenly, so a piece can move from one key to any other without unpleasant surprises. What players gained in freedom, they paid for with a slight loss of sweetness everywhere.",
+  "questions": [
+   {
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     "The reason pianos go out of tune over the years",
+     "The difficulty of composing music in a single key",
+     "The superiority of early tuning over modern tuning",
+     "The trade-off behind a common method of tuning"
+    ],
+    "answer": 3,
+    "explain": "모든 조를 자유롭게 쓰는 대신 순정함을 조금 잃는 평균율의 타협을 설명한다. 옛 조율이 더 우월하다는 평가는 하지 않는다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "interval",
+    "ko": "음정"
+   },
+   {
+    "en": "compromise",
+    "ko": "절충"
+   },
+   {
+    "en": "ratio",
+    "ko": "비율"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-04",
+  "part": "R3",
+  "set": 0,
+  "passage": "A nurse who has just been promoted to run a ward may find that her new position pulls her in opposite directions. Her managers expect her to keep costs down and to enforce the schedule. The nurses she supervises, many of them old friends, expect her to protect them and to understand when they need a day off. Both sets of expectations are reasonable, and both are attached to the same job. Sociologists call this kind of pressure role strain. It differs from the familiar clash between work and family, in which the competing demands come from two separate positions. Here a single position contains the conflict within itself.",
+  "questions": [
+   {
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     "Ways in which family duties interfere with hospital work",
+     "The benefits of promoting nurses who are popular with colleagues",
+     "The reasons managers and staff should avoid being friends",
+     "Pressure that arises from conflicting expectations within one position"
+    ],
+    "answer": 3,
+    "explain": "하나의 지위 안에서 상충하는 기대 때문에 생기는 역할 긴장을 설명한다. 일과 가정의 충돌은 이와 다르다고 대비하는 예일 뿐이다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "supervise",
+    "ko": "감독하다"
+   },
+   {
+    "en": "strain",
+    "ko": "긴장, 부담"
+   },
+   {
+    "en": "enforce",
+    "ko": "시행하다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-05",
+  "part": "R3",
+  "set": 0,
+  "passage": "When a town notices that children who eat breakfast score higher on tests, it is natural to conclude that serving breakfast will raise scores. It might, but the observation alone cannot show this. Families that provide a regular breakfast may also be better able to offer a quiet place to study, help with homework, or a steady routine. Any of these could account for part of the difference. To learn what breakfast itself does, researchers would need to compare groups that differ in that respect but are alike in others, for example by deciding by lottery which classes receive a free morning meal first.",
+  "questions": [
+   {
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     "How schools can pay for free meals without raising local taxes",
+     "How parents can create a quiet place for their children to study",
+     "Why a link between two things need not mean causation",
+     "Why children's test scores are an unreliable measure of learning"
+    ],
+    "answer": 2,
+    "explain": "아침 식사와 성적의 상관만으로 인과를 말할 수 없고 비교 실험이 필요하다는 내용이다. 조용한 공부 공간은 다른 원인의 예로만 나온다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "account for",
+    "ko": "설명하다"
+   },
+   {
+    "en": "lottery",
+    "ko": "추첨"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-06",
+  "part": "R3",
+  "set": 0,
+  "passage": "Anyone who grew up with a certain style of classroom map may believe that Greenland is about as large as Africa. In reality Africa is roughly fourteen times bigger. The error comes from the difficulty of showing a round surface on a flat sheet. The familiar projection was designed to help navigators, since it lets a line of constant compass direction be drawn as a straight line. To achieve this, it stretches areas more and more as they lie farther from the equator. A tool that serves one purpose well can thus give a misleading picture when it is hung on a wall to answer a different question.",
+  "questions": [
+   {
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     "How a map made for one use can mislead in another",
+     "How navigators first measured the size of Greenland",
+     "Why Africa has often been left off older world maps",
+     "Why flat maps have been abandoned in most classrooms"
+    ],
+    "answer": 0,
+    "explain": "항해용 투영법이 벽지도로 쓰이면 면적을 왜곡한다는 내용이다. 평면 지도가 교실에서 폐기되었다거나 아프리카가 빠졌다는 말은 없다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "projection",
+    "ko": "투영법"
+   },
+   {
+    "en": "misleading",
+    "ko": "오해를 부르는"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-07",
+  "part": "R3",
+  "set": 0,
+  "passage": "To the editor: The crossing outside Elmwood Station allows fourteen seconds for people to get from one side to the other. I timed it on three mornings. A brisk walker makes it with a little to spare. My father, who uses a cane, is still in the middle of the road when the light changes, and he is far from the only one. Drivers are mostly patient, but he should not have to rely on their patience. The traffic office has said that a longer signal would slow cars during the busy hour. Perhaps so. A delay of a few seconds for drivers seems a small price for letting people finish crossing.",
+  "questions": [
+   {
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     "A proposal to close a road to cars in the busy hour",
+     "A request to give pedestrians more time at a crossing",
+     "A complaint that drivers ignore red lights near a station",
+     "A call to move a crossing farther from a station"
+    ],
+    "answer": 1,
+    "explain": "횡단 신호 시간이 짧아 걸음이 느린 사람이 다 건너지 못하므로 늘려야 한다는 투고이다. 운전자들은 대체로 참을성이 있다고 했다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "brisk",
+    "ko": "활기찬"
+   },
+   {
+    "en": "cane",
+    "ko": "지팡이"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-08",
+  "part": "R3",
+  "set": 0,
+  "passage": "Early forms of football in English villages could involve crowds of players, goals a long distance apart, and very few restrictions. As schools and clubs took up the game in the nineteenth century, each tended to follow its own customs. This mattered little as long as a school played only against itself. It became a serious nuisance when teams from different places met, since one side might handle the ball while the other considered that cheating. Written codes were drawn up to settle such disputes, and the differences between them eventually hardened into separate sports. The need to play against strangers did much to turn local habits into rules.",
+  "questions": [
+   {
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     "Why handling the ball came to be forbidden in every code",
+     "How competition between groups led to written rules in football",
+     "How schools tried to ban football during the nineteenth century",
+     "Why village football was safer than the games played in schools"
+    ],
+    "answer": 1,
+    "explain": "다른 지역 팀끼리 경기하면서 성문 규칙이 필요해졌고 종목이 갈라졌다는 내용이다. 모든 규칙에서 손 사용이 금지되었다는 말은 별개 종목으로 갈라졌다는 내용과 맞지 않는다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "nuisance",
+    "ko": "성가신 일"
+   },
+   {
+    "en": "dispute",
+    "ko": "분쟁"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-09",
+  "part": "R3",
+  "set": 0,
+  "passage": "The Seaview Aquarium will introduce timed entry from July 1. Visitors choose a half-hour arrival window when buying a ticket and may then stay as long as they wish until closing. Annual members do not need to reserve a time; they simply show their cards at the side entrance. Children under three are admitted free but must be included in the booking. Tickets can be changed to another date up to 24 hours before the chosen window, though refunds are not offered. The touch pool will close for twenty minutes every two hours so that the animals can rest. Feeding talks remain free with admission, and no separate reservation is required for them.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the notice?",
+    "options": [
+     "Feeding talks have to be booked in advance.",
+     "Visitors must leave half an hour after they arrive.",
+     "Members can enter without choosing an arrival time.",
+     "Tickets are fully refunded if canceled a day ahead."
+    ],
+    "answer": 2,
+    "explain": "연간 회원은 시간 예약 없이 옆 출입구로 들어간다. 30분은 도착 시간대이고, 날짜 변경은 가능하지만 환불은 없으며, 먹이 설명회는 예약이 필요 없다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "admit",
+    "ko": "입장시키다"
+   },
+   {
+    "en": "refund",
+    "ko": "환불"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-10",
+  "part": "R3",
+  "set": 0,
+  "passage": "Bayside Recreation is hiring seasonal lifeguards for its two outdoor pools. Applicants must be at least seventeen on their first day of work and able to swim 300 meters without stopping. A current lifeguard certificate is required by the start date, but not at the time of applying. Those who still need one may join our five-day course in May; we pay the course fee back after the employee has completed six weeks of work. Shifts run from morning to early evening, and every lifeguard works at least one weekend day. Returning staff receive a higher hourly rate. To apply, send the online form by April 15. Interviews include a short swimming test.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true about the position?",
+    "options": [
+     "Weekend work is left to the choice of each employee.",
+     "Only returning staff are asked to take a swimming test.",
+     "The course fee is paid back on the first day of work.",
+     "A certificate is not needed when the application is sent."
+    ],
+    "answer": 3,
+    "explain": "자격증은 근무 시작일까지면 되고 지원 시점에는 필요 없다. 수강료는 6주 근무 후 돌려주며 주말 하루는 필수이다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "certificate",
+    "ko": "자격증"
+   },
+   {
+    "en": "applicant",
+    "ko": "지원자"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-11",
+  "part": "R3",
+  "set": 0,
+  "passage": "Thank you for subscribing to the Harvest Crate vegetable box. Your first delivery arrives on Friday, and boxes then come every other week. You may skip any delivery by changing your settings before midnight on the Monday of that week; skipped boxes are not charged. Payment is taken on Wednesday, once the contents have been confirmed. If an item arrives damaged, send us a photograph within 48 hours and we will add credit to your account. We do not collect or replace individual items. You can end your subscription at any time without a fee, although a box that has already been paid for will still be delivered.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the message?",
+    "options": [
+     "A damaged item is replaced by a new one the next day.",
+     "Ending the subscription costs a small fee.",
+     "Boxes are delivered each week unless they are cancelled.",
+     "A customer skipping a box must act before payment day."
+    ],
+    "answer": 3,
+    "explain": "건너뛰려면 월요일 자정 전에 설정을 바꿔야 하고 결제는 수요일이므로 결제일 전이다. 배송은 격주이고 손상품은 교환 없이 적립금으로 처리하며 해지 수수료는 없다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "subscribe",
+    "ko": "구독하다"
+   },
+   {
+    "en": "credit",
+    "ko": "적립금"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-12",
+  "part": "R3",
+  "set": 0,
+  "passage": "A small museum of maritime history seeks a part-time translator to prepare its exhibit labels in Spanish. The work consists of about eighty short texts and an audio script, to be completed between September and December. Most of it can be done from home, but the translator will be expected to attend a meeting at the museum every other Thursday to discuss terms with the curators. Candidates should be native or near-native speakers of Spanish. A background in history is helpful but not essential. Payment is made per word, with half due after the labels are approved and half after the audio script. Please send two samples of earlier translations with your application.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true about the job?",
+    "options": [
+     "The whole fee is paid after the audio script is done.",
+     "Applicants must hold a qualification in history.",
+     "All of the work has to be done on the museum's premises.",
+     "The translator will need to visit the museum regularly."
+    ],
+    "answer": 3,
+    "explain": "격주 목요일 회의에 참석해야 한다. 역사 배경은 필수가 아니고 보수는 절반씩 나눠 주며 대부분 재택이 가능하다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "curator",
+    "ko": "학예사"
+   },
+   {
+    "en": "premises",
+    "ko": "구내"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-13",
+  "part": "R3",
+  "set": 0,
+  "passage": "Welcome to Granite Point Climbing Center. All first-time visitors must complete a safety briefing, which lasts about twenty minutes and is offered on the hour. Climbers aged fourteen to seventeen may use the bouldering area on their own once a parent has signed a consent form at the desk; younger children must be accompanied by an adult at all times. Climbing shoes can be rented, but socks must be worn with rented pairs. Chalk is permitted only in liquid form on weekends, when the hall is crowded and dust builds up. The upper training room is reserved for members. Lockers are free, though you will need to bring your own padlock.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the information?",
+    "options": [
+     "On Saturdays, climbers may not use loose chalk powder.",
+     "The safety briefing is offered only to members.",
+     "Padlocks for the lockers are lent out at no cost.",
+     "Teenagers of fifteen need an adult beside them while bouldering."
+    ],
+    "answer": 0,
+    "explain": "주말에는 액체 초크만 허용되므로 토요일에 가루 초크는 쓸 수 없다. 14~17세는 동의서가 있으면 혼자 이용할 수 있고 자물쇠는 직접 가져와야 한다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "consent",
+    "ko": "동의"
+   },
+   {
+    "en": "accompany",
+    "ko": "동행하다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-14",
+  "part": "R3",
+  "set": 0,
+  "passage": "To the Parks Committee: I visit the fenced dog area in Lowell Park most evenings, and I want to thank you for opening it. Before raising a problem, I should say that the surface has drained far better than many of us expected, and the double gate works well. The difficulty is the lack of light. From November it is dark by five o'clock, when most owners arrive after work, and people lose sight of their animals at the far end. Some have started carrying flashlights, which helps only a little. I understand that lamps were left out to avoid disturbing residents on Ash Street. Low lights on the park side might answer both concerns.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the letter?",
+    "options": [
+     "Residents of Ash Street have asked for brighter lamps.",
+     "The writer wants the area to be closed after five o'clock.",
+     "The double gate has failed to keep the dogs inside.",
+     "The writer is pleased with how water drains from the ground."
+    ],
+    "answer": 3,
+    "explain": "배수가 예상보다 훨씬 잘된다고 칭찬했다. 폐쇄를 요구하지 않고 낮은 조명을 제안했으며 이중문은 잘 작동한다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "drain",
+    "ko": "배수되다"
+   },
+   {
+    "en": "disturb",
+    "ko": "방해하다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-15",
+  "part": "R3",
+  "set": 0,
+  "passage": "Red blood cells carry oxygen from the lungs to the rest of the body. In adults they are produced in the marrow of certain bones, and each one circulates for about four months before being removed, mainly by the spleen and liver. Unlike most cells, a mature red blood cell in humans has no nucleus, which leaves more room for hemoglobin, the protein that binds oxygen. It also means that the cell cannot divide or carry out major repairs. The iron released when old cells are broken down is not simply thrown away. Much of it is returned to the marrow and used again in new cells, so the body needs to absorb only a small amount of iron each day.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true about human red blood cells?",
+    "options": [
+     "Much of the iron in worn-out cells is reused.",
+     "They are made mainly in the spleen in healthy adults.",
+     "Mature ones multiply by dividing in the bloodstream.",
+     "Each one survives for roughly four weeks."
+    ],
+    "answer": 0,
+    "explain": "분해된 세포의 철분 상당량이 골수로 돌아가 재사용된다. 성숙 세포는 분열하지 못하고 골수에서 만들어지며 수명은 약 4개월이다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "marrow",
+    "ko": "골수"
+   },
+   {
+    "en": "nucleus",
+    "ko": "핵"
+   },
+   {
+    "en": "circulate",
+    "ko": "순환하다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-16",
+  "part": "R3",
+  "set": 0,
+  "passage": "When a river reaches a lake or the sea, its current slows, and it can no longer carry all the material it has picked up along the way. Sand tends to settle first, while finer particles drift farther before sinking. Over many years the deposits may build a low, fan-shaped plain known as a delta. Such land is often very fertile, which explains why large populations have gathered on deltas. It is not permanent, however. The soft sediment gradually packs down under its own weight, and unless fresh layers arrive, the surface sinks. Dams upstream can therefore affect a coast hundreds of kilometers away by trapping material that would otherwise have replaced what was lost.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "Deltas form where a river's current suddenly speeds up.",
+     "The finest particles are the first to settle at a river mouth.",
+     "A dam far inland can contribute to the sinking of a delta.",
+     "Delta land stays at the same height once it has formed."
+    ],
+    "answer": 2,
+    "explain": "상류 댐이 퇴적물을 가두면 삼각주가 보충되지 못해 가라앉는다. 모래가 먼저 가라앉고, 지표는 침하할 수 있으며, 유속이 느려지는 곳에 생긴다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "sediment",
+    "ko": "퇴적물"
+   },
+   {
+    "en": "fertile",
+    "ko": "비옥한"
+   },
+   {
+    "en": "deposit",
+    "ko": "퇴적층"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-17",
+  "part": "R3",
+  "set": 0,
+  "passage": "The first modern Olympic Games were held in Athens in 1896. Compared with today's event, they were a modest affair: fewer than three hundred athletes took part, all of them men, and most came from the host country. Women first competed four years later in Paris. Those early Paris Games were spread over several months and attached to a world's fair, so that some participants were reportedly unsure whether they had been in the Olympics at all. Separate Winter Games did not begin until 1924. The familiar torch relay is later still; although it recalls ancient Greek ceremonies, it was introduced for the Berlin Games of 1936.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "The Paris Games of 1900 lasted only a few days.",
+     "Most athletes in 1896 traveled from outside Greece.",
+     "The torch relay began after the Winter Games.",
+     "Women took part in the Games held in Athens in 1896."
+    ],
+    "answer": 2,
+    "explain": "성화 봉송은 1936년, 첫 동계 대회는 1924년이므로 성화 봉송이 더 나중이다. 1896년에는 남성만 참가했고 대부분 개최국 선수였으며 파리 대회는 수개월에 걸쳤다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "modest",
+    "ko": "소박한"
+   },
+   {
+    "en": "relay",
+    "ko": "릴레이"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-18",
+  "part": "R3",
+  "set": 0,
+  "passage": "Ridgeline School District is looking for a school bus driver for a rural route beginning in January. The route runs on school days only, with one trip in the early morning and another in the afternoon, leaving the middle of the day free. Applicants need at least three years of driving experience, but they do not need to hold a bus license already. The district will arrange training and pay the testing fee for the successful candidate, who must pass the test before driving students. The bus may be kept overnight at the driver's home if it can be parked off the road. A background check and a yearly medical examination are required.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true about the position?",
+    "options": [
+     "The driver is on duty continuously from morning to afternoon.",
+     "The bus has to be returned to a district depot every night.",
+     "The person hired may obtain the bus license after being chosen.",
+     "The medical examination is needed only once, before hiring."
+    ],
+    "answer": 2,
+    "explain": "버스 면허가 없어도 지원할 수 있고 채용 후 교육과 시험을 거친다. 낮 시간은 비고, 조건이 되면 집에 주차할 수 있으며 건강검진은 매년이다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "rural",
+    "ko": "시골의"
+   },
+   {
+    "en": "license",
+    "ko": "면허"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-19",
+  "part": "R3",
+  "set": 0,
+  "passage": "Gregorian chant and other medieval church music was copied by hand, and the way it was written changed slowly. In the earliest surviving signs, small marks above the words suggest the shape of a melody without fixing its pitches. Later scribes drew a line to stand for one particular note and placed the marks above or below it. An eleventh-century Italian monk is credited with promoting a system of several lines and spaces, along with syllables that helped singers find intervals. Showing how long each note should last took longer still; clear systems for rhythm developed mainly from the thirteenth century onward. The five-line staff familiar today became standard much later.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "The earliest marks told singers the exact pitch of every note.",
+     "Pitch was shown clearly before rhythm was.",
+     "Lines were added to notation mainly to separate the words.",
+     "The five-line staff was already standard in the eleventh century."
+    ],
+    "answer": 1,
+    "explain": "음높이를 선으로 나타내는 방법이 먼저 나왔고 리듬 표기는 13세기 이후에 발달했다. 초기 기호는 음높이를 고정하지 않았고 오선은 훨씬 뒤에 표준이 되었다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "scribe",
+    "ko": "필경사"
+   },
+   {
+    "en": "syllable",
+    "ko": "음절"
+   },
+   {
+    "en": "credit",
+    "ko": "공을 돌리다"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-20",
+  "part": "R3",
+  "set": 0,
+  "passage": "The Hollis Science Center's planetarium will reopen on May 4 with a new projection system. Shows begin at the times printed on the ticket, and because the dome is completely dark, latecomers cannot be let in; their tickets may be exchanged for a later show the same day if seats remain. The front two rows have been removed to make space for wheelchairs. Programs for young children run on weekday mornings and include a ten-minute question period. Photography is not permitted during any performance. Admission to the planetarium is sold separately from entry to the exhibition halls, though holders of a combined ticket pay less than they would for the two bought individually.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true according to the announcement?",
+    "options": [
+     "Someone who arrives late might still see a show that day.",
+     "The new front rows are intended for families with children.",
+     "Pictures may be taken during programs for young children.",
+     "A ticket to the exhibition halls includes a planetarium show."
+    ],
+    "answer": 0,
+    "explain": "늦은 사람은 자리가 있으면 같은 날 다음 회차로 바꿀 수 있다. 전시관 입장권과 별도이고 공연 중 촬영은 모두 금지이며 앞 두 줄은 없앴다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "latecomer",
+    "ko": "지각자"
+   },
+   {
+    "en": "dome",
+    "ko": "돔"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-21",
+  "part": "R3",
+  "set": 0,
+  "passage": "A magazine once invited its readers to mail in a card saying how satisfied they were with their marriages, jobs, and homes. Thousands replied, and the editors announced that the nation was far unhappier than anyone had supposed. The number of replies sounded impressive, but size was not the main question. Readers of one magazine are not a cross-section of a country, and among those readers, people with a grievance may well have been more eager to find a stamp than people who were content. A few hundred households chosen at random, and followed up until most of them answered, would probably have told the editors more.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "Surveys sent by mail cannot be used for any serious purpose.",
+     "A large sample can still give a distorted picture of a population.",
+     "The editors deliberately altered the answers they received.",
+     "Readers of magazines are usually unhappier than other people."
+    ],
+    "answer": 1,
+    "explain": "수천 명이 응답했어도 표본이 치우치면 왜곡된다는 것을 추론할 수 있다. 잡지 독자가 더 불행하다는 것은 확인되지 않으며 우편 조사 전체를 부정하지도 않는다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "cross-section",
+    "ko": "단면, 대표 표본"
+   },
+   {
+    "en": "grievance",
+    "ko": "불만"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-22",
+  "part": "R3",
+  "set": 0,
+  "passage": "When people looking for work are asked how they found their present job, a familiar answer is that someone told them about it. What is less obvious is who that someone tends to be. In one well-known line of research, job changers had often heard of openings from acquaintances they saw only occasionally. The explanation offered was that close friends usually move in the same circles as we do and hear the same news. A former classmate or a neighbor of a cousin is more likely to be connected to places we know nothing about, and so can pass along something we had not already heard.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "People should stop spending time with their closest friends.",
+     "Less close contacts can be useful sources.",
+     "Close friends are generally unwilling to help with a job search.",
+     "Acquaintances know more about our abilities than friends do."
+    ],
+    "answer": 1,
+    "explain": "가끔 보는 지인이 새 정보를 줄 수 있으므로 정보원으로서의 가치는 친밀도만으로 정해지지 않는다. 친한 친구가 도우려 하지 않는다는 말은 없다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "acquaintance",
+    "ko": "아는 사람"
+   },
+   {
+    "en": "opening",
+    "ko": "일자리"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-23",
+  "part": "R3",
+  "set": 0,
+  "passage": "Our design studio is looking for a junior illustrator. We should be frank about the work. Most of your week will go into revising drawings in response to clients' comments, sometimes for the third or fourth time, and keeping to a shared visual style that is not your own. There will be chances to propose original ideas, particularly after your first year, but they will not fill your days. Send us a portfolio of no more than ten pieces. We would be glad to see at least one that shows the same drawing before and after you changed it at someone else's request. A degree is not necessary.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the advertisement?",
+    "options": [
+     "The studio values an applicant's ability to work with feedback.",
+     "Junior illustrators are barred from suggesting their own ideas.",
+     "Applicants without formal training are likely to be rejected.",
+     "The studio expects new staff to set its visual style."
+    ],
+    "answer": 0,
+    "explain": "주 업무가 수정 작업이고 요청에 따라 고친 전후 작품을 보고 싶다고 했으므로 피드백 반영 능력을 중시한다. 아이디어 제안 기회는 있고 학위는 필요 없다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "frank",
+    "ko": "솔직한"
+   },
+   {
+    "en": "portfolio",
+    "ko": "작품집"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-24",
+  "part": "R3",
+  "set": 0,
+  "passage": "To the editor: The festival organizers report that last month's concerts in Kettle Square drew record crowds, and they count this as proof that the event should double in length next year. I enjoyed the music. I also live above the square. For four nights the windows shook until well past eleven, and the family downstairs, whose baby is five months old, went to stay with relatives. None of this appears in the attendance figures, since people who left the neighborhood to escape the noise were not there to be counted. Before anyone decides on eight nights, I would ask the council to hear from those who live within earshot.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the letter?",
+    "options": [
+     "Crowd figures miss some of the festival's effects.",
+     "The writer's family moved away while the concerts were on.",
+     "The writer doubts that the concerts were well attended.",
+     "The writer wants the festival to be abolished entirely."
+    ],
+    "answer": 0,
+    "explain": "관객 수에는 소음 때문에 떠난 주민의 피해가 잡히지 않는다고 본다. 음악을 즐겼다고 하므로 폐지를 원한다고 볼 수 없고, 떠난 것은 아래층 가족이다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "attendance",
+    "ko": "참석자 수"
+   },
+   {
+    "en": "within earshot",
+    "ko": "소리가 들리는 곳에"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-25",
+  "part": "R3",
+  "set": 0,
+  "passage": "London lies farther north than Toronto or Sapporo, both of which have long, snowy winters, yet snow in London is often slight and short-lived. Part of the reason is the Atlantic. Winds in the middle latitudes blow mostly from the west, so air reaching Britain has usually crossed a great stretch of ocean that gives up heat during winter. Warm currents add to that supply. Eastern North America, by contrast, often receives air that has traveled over a cold continent, although it too borders the Atlantic. Where a place sits in relation to the prevailing wind can matter as much as its distance from the sea.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "Warm currents have little to do with the weather in Britain.",
+     "A coast facing the wind off the sea tends to have milder winters.",
+     "Every city on the Atlantic has a climate much like London's.",
+     "Toronto's winters are cold mainly because it lies north of London."
+    ],
+    "answer": 1,
+    "explain": "바다에서 불어오는 바람을 맞는 해안은 겨울이 온화하고, 대륙을 지난 바람을 받는 동쪽 해안은 그렇지 않다. 토론토는 런던보다 남쪽이다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "latitude",
+    "ko": "위도"
+   },
+   {
+    "en": "prevailing wind",
+    "ko": "탁월풍"
+   }
+  ]
+ },
+ {
+  "id": "r3-b03-26",
+  "part": "R3",
+  "set": 0,
+  "passage": "The management of Orchid Court apartments regrets to report that the shared laundry room was again left with standing water on two occasions this month. In both cases a drum had been packed so full that the door seal gave way. Beginning next week, a chart showing the maximum load for each machine will be posted above it, and a hanging scale will be available by the door. We would rather not limit the hours during which the room is open, as several of you work late shifts. If flooding continues, however, we may have to lock it overnight, when no one is nearby to shut off the water.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the notice?",
+    "options": [
+     "The room has been closed at night since the first flood.",
+     "Residents who work late are thought to have caused the damage.",
+     "The laundry machines will be replaced with larger ones.",
+     "Management believes overloading has been causing the leaks."
+    ],
+    "answer": 3,
+    "explain": "드럼 과적으로 문 패킹이 벌어졌고 최대 적재량 안내와 저울을 두므로 과적이 원인이라고 본다. 야간 잠금은 앞으로의 가능성이고 야간 근무자를 탓하지 않는다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "standing water",
+    "ko": "고인 물"
+   },
+   {
+    "en": "seal",
+    "ko": "밀폐 패킹"
+   }
+  ]
+ },
+ {
+  "id": "r4-b03-01",
+  "part": "R4",
+  "set": 0,
+  "passage": "Living with Thin Air\n\nA traveler who flies from sea level to a city high in the mountains often notices the difference within hours. Climbing a single flight of stairs leaves him out of breath, and a headache may set in by evening. The air there contains the same proportion of oxygen as air anywhere else, about one fifth. What has changed is the pressure. With lower pressure, each breath delivers fewer oxygen molecules to the lungs.\n\nThe body answers in stages. Almost at once, breathing deepens and the heart beats faster. These measures help, but they are tiring to maintain. Over the following days and weeks a slower adjustment takes over, as the blood comes to carry more red cells for each liter, and so more oxygen. This is why athletes and mountaineers often spend time at altitude before a major effort.\n\nPatience is not merely a matter of comfort. People who climb very high too quickly risk a dangerous buildup of fluid in the lungs or brain. The usual advice is to gain height gradually and to descend if serious symptoms appear. Fitness at sea level, unfortunately, offers no reliable protection; strong young hikers can fall ill while slower companions feel well.",
+  "questions": [
+   {
+    "prompt": "Why is it harder to get oxygen at high altitude, according to the passage?",
+    "options": [
+     "Oxygen makes up a much smaller share of the air there.",
+     "The heart slows down as soon as a traveler arrives.",
+     "The blood loses red cells during the first few days.",
+     "Each breath takes in fewer oxygen molecules."
+    ],
+    "answer": 3,
+    "explain": "산소 비율은 같지만 기압이 낮아 한 번의 호흡에 들어오는 산소 분자가 적다. 심장은 오히려 빨라진다.",
+    "tag": "세부"
+   },
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "Faster breathing alone is enough for a long stay at altitude.",
+     "A very fit hiker still has reason to climb slowly.",
+     "Headaches at altitude disappear only after returning to sea level.",
+     "Mountaineers gain nothing by arriving early before a climb."
+    ],
+    "answer": 1,
+    "explain": "평지 체력은 보호해 주지 않고 젊고 건강한 사람도 아플 수 있으므로 천천히 올라야 한다. 빠른 호흡은 유지하기 힘들어 그것만으로는 부족하다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "altitude",
+    "ko": "고도"
+   },
+   {
+    "en": "descend",
+    "ko": "내려오다"
+   },
+   {
+    "en": "proportion",
+    "ko": "비율"
+   },
+   {
+    "en": "symptom",
+    "ko": "증상"
+   }
+  ]
+ },
+ {
+  "id": "r4-b03-02",
+  "part": "R4",
+  "set": 0,
+  "passage": "A Desert beside the Sea\n\nIt seems reasonable to expect that land next to an ocean will be well watered. Parts of the Atacama, a strip along the Pacific coast of northern Chile, defeat that expectation so thoroughly that some weather stations there have gone years without recording measurable rain.\n\nSeveral influences work together. The water offshore is unusually cold for its latitude. Air passing over it is chilled from below, and cool air lying under warmer air does not rise easily. Since rain clouds form mainly when moist air is lifted, this stable arrangement discourages them. The region also lies in a zone where air high in the atmosphere tends to sink, which works against cloud formation in the same way. Finally, the Andes to the east block much of the moisture that might otherwise arrive from the interior of the continent.\n\nYet the coast is not without water of any kind. Low cloud and fog often drift in from the sea. A few plants take in this moisture directly, and some communities have hung large nets on the hillsides. Tiny droplets collect on the mesh, run down into gutters, and are stored for watering crops and for other uses. The yield is small but, in such a place, welcome.",
+  "questions": [
+   {
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     "How nets have turned a Chilean desert into rich farmland",
+     "Why the Pacific Ocean has been growing colder near Chile",
+     "How mountains bring heavy rain to the western coast of Chile",
+     "Why a coastal region is so dry and what moisture it still offers"
+    ],
+    "answer": 3,
+    "explain": "해안인데도 건조한 이유와 안개에서 얻는 물을 다룬다. 그물의 수확량은 적다고 했으므로 비옥한 농지가 되었다는 말은 틀리다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "Which of the following is true according to the passage?",
+    "options": [
+     "Water gathered by the nets is stored only for drinking.",
+     "Cold water offshore makes the air above it less likely to rise.",
+     "Rain is recorded every month at weather stations in the region.",
+     "The Andes carry moisture from the interior to the coast."
+    ],
+    "answer": 1,
+    "explain": "찬 바닷물이 아래에서 공기를 식혀 상승을 막는다. 안데스는 수분을 차단하고, 모은 물은 작물 등에 쓴다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "offshore",
+    "ko": "앞바다의"
+   },
+   {
+    "en": "stable",
+    "ko": "안정된"
+   },
+   {
+    "en": "yield",
+    "ko": "산출량"
+   },
+   {
+    "en": "thoroughly",
+    "ko": "철저히"
+   }
+  ]
+ },
+ {
+  "id": "r4-b03-03",
+  "part": "R4",
+  "set": 0,
+  "passage": "Counting the Beat\n\nFor most of musical history, a composer who wanted a piece played at a certain speed had only words to work with. Italian terms meaning quick, at a walking pace, or slow appeared at the head of the score. Such words convey a mood as much as a speed, and performers in different places could read them quite differently.\n\nThe metronome, which spread in the early nineteenth century, promised an end to the guessing. It is a device that ticks at a chosen number of beats per minute, so a composer could write a figure that meant the same thing in any city. Some seized on the idea with enthusiasm and added numbers even to works they had written earlier.\n\nThe numbers did not settle every argument. Certain markings from that period strike many musicians as startlingly fast, and scholars have debated whether the early devices were faulty, whether the figures were copied wrongly, or whether the composers simply imagined music moving faster in their heads than it sounds in a hall. Some composers later grew doubtful themselves, observing that the right speed depends on the size of the room and the number of players. A figure could record one intention precisely without guaranteeing that it suited every occasion.",
+  "questions": [
+   {
+    "prompt": "What problem with words such as “slow” is mentioned in the passage?",
+    "options": [
+     "Performers could interpret them in quite different ways.",
+     "They were written in a language no musician could read.",
+     "They appeared only at the end of a printed score.",
+     "They gave the number of beats but not the mood."
+    ],
+    "answer": 0,
+    "explain": "말은 분위기까지 담아 연주자마다 다르게 읽을 수 있었다. 박자 수는 말이 주지 못하는 정보였다.",
+    "tag": "세부"
+   },
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "Scholars have shown that all early metronomes were broken.",
+     "The metronome was rejected by composers as soon as it appeared.",
+     "Music is now played more slowly than any composer intended.",
+     "Giving an exact tempo figure did not remove the need for judgment."
+    ],
+    "answer": 3,
+    "explain": "수치가 있어도 논쟁이 남고 방 크기나 인원에 따라 적절한 속도가 달라지므로 판단은 여전히 필요하다. 기기 결함은 여러 가설 중 하나일 뿐이다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "convey",
+    "ko": "전달하다"
+   },
+   {
+    "en": "faulty",
+    "ko": "결함 있는"
+   },
+   {
+    "en": "startlingly",
+    "ko": "놀랄 만큼"
+   },
+   {
+    "en": "intention",
+    "ko": "의도"
+   }
+  ]
+ },
+ {
+  "id": "r4-b03-04",
+  "part": "R4",
+  "set": 0,
+  "passage": "Changes to Your Home Internet Plan\n\nDear Customer,\n\nWe are writing about your Brightline Home plan. From March 1, the monthly price will rise by four dollars. At the same time, the download speed included in your plan will double. You do not need to do anything to receive the faster service, although some older routers may not be able to deliver it. If yours was supplied by us more than five years ago, you may request a new one at no charge.\n\nWe understand that not everyone wants to pay more for speed they will not use. Until February 20, you may move to our Basic plan, which costs less than you pay today but offers half your current speed. You may also cancel your service altogether. Customers who are still within a minimum contract period would normally pay an early termination fee; because we are changing the price, that fee will be waived for cancellations received by February 20.\n\nRequests made after that date will be handled under the usual terms. Please note that the price of our television packages is not affected. If you receive a bundle discount for taking both services, you will keep it if you move to the Basic plan but lose it if you cancel your internet service.\n\nSincerely,\nBrightline Customer Care",
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the letter?",
+    "options": [
+     "To advertise a new television package at a reduced price",
+     "To ask customers to return routers that are more than five years old",
+     "To explain why the company is ending its Basic plan",
+     "To announce a price change and set out the customer's choices"
+    ],
+    "answer": 3,
+    "explain": "가격 인상과 속도 향상을 알리고 요금제 변경이나 해지 선택지를 안내한다. TV 상품 가격은 변하지 않는다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "Which of the following is true according to the letter?",
+    "options": [
+     "The Basic plan offers the same speed as the current plan.",
+     "A customer under contract can cancel free of charge by February 20.",
+     "Moving to the Basic plan ends the bundle discount.",
+     "Every customer must install a new router to keep the service."
+    ],
+    "answer": 1,
+    "explain": "2월 20일까지 접수된 해지는 위약금이 면제된다. 기본 요금제로 옮기면 결합 할인은 유지되고 속도는 현재의 절반이다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "waive",
+    "ko": "면제하다"
+   },
+   {
+    "en": "termination",
+    "ko": "해지"
+   },
+   {
+    "en": "bundle",
+    "ko": "결합 상품"
+   }
+  ]
+ },
+ {
+  "id": "r4-b03-05",
+  "part": "R4",
+  "set": 0,
+  "passage": "Seasonal Trail Ranger, Fernwood Forest Reserve\n\nFernwood Forest Reserve is recruiting three trail rangers to work from late April through October. Rangers walk assigned routes, clear fallen branches, repair markers, and answer visitors' questions. They also record damage that is too large to fix on the spot, so that our maintenance crew can deal with it later.\n\nThis is outdoor work in all weather. A typical day involves fifteen kilometers on uneven ground while carrying tools. Rangers usually patrol alone and stay in contact by radio, so you should be comfortable making sensible decisions without someone at your side. Weekend and holiday shifts are unavoidable, since that is when most visitors come.\n\nApplicants must be eighteen or older and hold a current first aid certificate by the first day of work. Knowledge of local plants and birds is welcome but can be learned; we run a ten-day paid orientation that covers it, along with radio procedure and map reading. Shared housing is available near the north gate for a modest weekly charge, and places are offered first to those who live more than an hour away.\n\nApply by February 28. Candidates invited to the second stage will join a half-day hike with current staff before a short interview.",
+  "questions": [
+   {
+    "prompt": "Which of the following is true about the position?",
+    "options": [
+     "A first aid certificate must be sent by February 28.",
+     "Training given by the reserve is paid.",
+     "Housing near the north gate is provided free of charge.",
+     "Rangers repair all damage on the spot by themselves."
+    ],
+    "answer": 1,
+    "explain": "10일 오리엔테이션은 유급이다. 큰 손상은 기록해 정비팀에 넘기고, 숙소는 유료이며, 자격증은 근무 첫날까지면 된다.",
+    "tag": "세부"
+   },
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "Weekends are the quietest time of the week at the reserve.",
+     "Rangers are expected to spend most of their shifts at a desk.",
+     "The hike may test how applicants cope on rough ground.",
+     "Applicants who cannot name local birds are unlikely to be considered."
+    ],
+    "answer": 2,
+    "explain": "험한 지형을 매일 15km 걷는 일이므로 2차 반나절 산행은 체력과 지형 적응을 보려는 것으로 볼 수 있다. 식물과 새 지식은 배울 수 있다고 했다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "patrol",
+    "ko": "순찰하다"
+   },
+   {
+    "en": "uneven",
+    "ko": "고르지 않은"
+   },
+   {
+    "en": "orientation",
+    "ko": "신입 교육"
+   }
+  ]
+ },
+ {
+  "id": "r4-b03-07",
+  "part": "R4",
+  "set": 0,
+  "passage": "The Clock That Saved a Game\n\nSpectators at a modern professional basketball game take for granted that a team must attempt a shot within a limited time. It was not so in the early years of the professional game. A side that had taken the lead could simply hold on to the ball, passing it about while minutes drained away. The trailing team's main remedy was to foul, hoping to regain possession after the free throws. Games could become slow, rough, and dull, with little scoring and much standing around.\n\nIn 1954 the leading American league introduced a limit of twenty-four seconds. A team that failed to shoot in time lost the ball. The figure was not handed down by science. It is said to have come from a simple calculation: the length of a game in seconds divided by the number of shots typically taken in a lively one.\n\nThe effect was quick. Scores rose sharply, and a lead was no longer something that could be frozen. Coaches had to plan attacks that produced a chance within the allotted time, and quickness gained in value. Other levels of the sport adopted limits of their own, though not all chose the same number of seconds. A small rule about time had changed what kind of player a team wanted.",
+  "questions": [
+   {
+    "prompt": "Before 1954, how did a team that was behind mainly try to get the ball back?",
+    "options": [
+     "By asking officials to stop the game clock",
+     "By waiting for the twenty-four seconds to run out",
+     "By passing the ball about until time expired",
+     "By committing fouls against the team in the lead"
+    ],
+    "answer": 3,
+    "explain": "뒤진 팀의 주된 수단은 파울을 해서 자유투 후 공을 되찾는 것이었다. 공을 돌리며 시간을 끄는 것은 앞선 팀의 행동이다.",
+    "tag": "세부"
+   },
+   {
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     "Why fouls have been removed from the modern game",
+     "Why all levels of basketball now share one set of rules",
+     "How scientists determined the ideal length of a game",
+     "How a time limit on shooting reshaped professional basketball"
+    ],
+    "answer": 3,
+    "explain": "24초 제한이 도입된 배경과 경기 양상 변화를 다룬다. 수준별 제한 시간은 서로 다르다고 했다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "trailing",
+    "ko": "뒤지고 있는"
+   },
+   {
+    "en": "remedy",
+    "ko": "해결책"
+   },
+   {
+    "en": "possession",
+    "ko": "공 소유권"
+   },
+   {
+    "en": "allot",
+    "ko": "할당하다"
+   }
+  ]
+ },
+ {
+  "id": "r4-b03-08",
+  "part": "R4",
+  "set": 0,
+  "passage": "To the Mayor and Council,\n\nI have run a hardware shop on Cooper Street for nineteen years. When the plan to bar private cars from the street on Saturdays was announced, I signed the petition against it, and I spoke against it at the March hearing. I expected to lose a fifth of weekend trade.\n\nAfter three months, I owe you an account. My Saturday takings are about the same as last year. The customers who buy a single hinge or a tin of paint still come, on foot or from the car park behind the school. Those who buy lumber or bags of cement have largely shifted to Friday, when they can stop at my door. The florist next to me says her Saturdays have never been better.\n\nI would not have you conclude that all is well. The baker at the far end, whose regulars used to pull up for two minutes on the way elsewhere, has lost trade that shows no sign of returning. A loading space at the corner of Mill Lane, open on Saturday mornings, might bring some of them back. I ask you to try that before making the arrangement permanent, and to publish the figures for the whole street rather than for its busiest shops.\n\nYours faithfully,\nMartin Okoro",
+  "questions": [
+   {
+    "prompt": "Which of the following is true about the writer's business during the trial?",
+    "options": [
+     "It has lost about a fifth of its weekend customers.",
+     "Its buyers of heavy goods now come on foot on Saturdays.",
+     "Its Saturday sales have stayed at roughly the previous level.",
+     "It has had better Saturdays than ever before."
+    ],
+    "answer": 2,
+    "explain": "토요일 매출은 작년과 비슷하다. 5분의 1 감소는 예상이었고, 무거운 물건 손님은 금요일로 옮겼으며, 가장 좋은 토요일은 꽃집 이야기이다.",
+    "tag": "세부"
+   },
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "The writer now regards the trial as a success for every shop.",
+     "The writer believes the figures should cover only struggling shops.",
+     "The writer intends to sign another petition to end the trial.",
+     "The writer now wants the plan adjusted, not dropped."
+    ],
+    "answer": 3,
+    "explain": "반대했지만 결과를 인정하고 상설화 전에 하역 공간을 시험해 달라고 하므로 조정을 원한다. 빵집의 손실을 지적해 모두의 성공은 아니라고 본다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "petition",
+    "ko": "청원"
+   },
+   {
+    "en": "takings",
+    "ko": "매출"
+   },
+   {
+    "en": "permanent",
+    "ko": "영구적인"
+   }
+  ]
+ },
+ {
+  "id": "r4-b03-09",
+  "part": "R4",
+  "set": 0,
+  "passage": "When a Positive Result Misleads\n\nSuppose a test for a rare condition is good but not perfect. It detects nearly every person who has the condition, and it wrongly raises an alarm in only five of every hundred people who do not. A patient without symptoms tests positive. How worried should she be? Many people answer that she is about ninety-five percent likely to be ill.\n\nThe answer depends on something the question has not yet mentioned: how common the condition is. Imagine that one person in a thousand has it. Among a thousand people screened, that one will probably test positive. But about five percent of the other 999, or roughly fifty people, will test positive as well. Of some fifty-one positive results, only one belongs to someone who is ill. Her chance of having the condition is therefore around two percent.\n\nA negative result is highly reassuring, and a positive one has raised her risk about twentyfold, which may well justify a second, different examination. The picture changes if the same test is given to people who already have symptoms, because the condition is far more common among them. A result cannot be read apart from the group to which the person belonged before taking the test.",
+  "questions": [
+   {
+    "prompt": "In the example of a thousand people, who makes up most of those testing positive?",
+    "options": [
+     "People who do not have the condition",
+     "People whose illness the test failed to detect",
+     "People who have already had a second examination",
+     "People who have the condition and show symptoms"
+    ],
+    "answer": 0,
+    "explain": "양성 약 51건 중 50건가량이 병이 없는 사람이다. 검사가 놓친 사람은 양성이 될 수 없다.",
+    "tag": "세부"
+   },
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "A patient with symptoms can safely ignore a positive result.",
+     "A positive result means more in some groups than others.",
+     "Rarer conditions make a positive result more trustworthy.",
+     "A test with any false alarms should not be used for screening."
+    ],
+    "answer": 1,
+    "explain": "검사 전 속한 집단의 유병률에 따라 양성의 의미가 달라진다. 증상이 있으면 오히려 양성의 신뢰도가 높고, 드문 병일수록 낮다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "screen",
+    "ko": "선별 검사하다"
+   },
+   {
+    "en": "reassuring",
+    "ko": "안심시키는"
+   },
+   {
+    "en": "justify",
+    "ko": "정당화하다"
+   }
+  ]
  }
 ]
