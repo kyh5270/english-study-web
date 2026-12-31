@@ -16235,5 +16235,2825 @@
    }
   ],
   "vocab": []
+ },
+ {
+  "id": "v1-b08-01",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: We have sixty applications for one position. Where do we even start?\nB: Let's ____ the list to those who have actually handled budgets before.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "settle down",
+     "narrow down",
+     "break down",
+     "bring down"
+    ],
+    "answer": 1,
+    "explain": "지원자 중 조건에 맞는 사람만 추린다는 말이므로 '범위를 좁히다'인 narrow down이 맞다. break down은 항목별로 나누어 분석한다는 뜻이라 뒤의 to와 함께 대상을 줄인다는 의미가 되지 않는다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "narrow down",
+    "ko": "(후보를) 좁히다"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-02",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: Are you still at the zoning hearing? It's almost nine.\nB: Yes, I had no idea these things could ____ so long over a single balcony.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "drag on",
+     "catch on",
+     "move on",
+     "hang on"
+    ],
+    "answer": 0,
+    "explain": "발코니 하나를 두고 지루하게 길어지는 상황이므로 '질질 끌다'인 drag on이 맞다. move on은 다음 안건으로 넘어간다는 뜻이라 오래 걸린다는 불평과 반대이다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "drag on",
+    "ko": "질질 끌다"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-03",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: My brother is still furious that I missed Grandma's birthday dinner.\nB: Give it a week. These things usually ____ once everyone has had a chance to cool off.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "take over",
+     "blow over",
+     "spill over",
+     "boil over"
+    ],
+    "answer": 1,
+    "explain": "시간이 지나 화가 식으면 일이 잠잠해진다는 말이므로 blow over가 맞다. boil over는 감정이 끓어 넘쳐 폭발한다는 뜻이라 진정되는 흐름과 반대이다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "blow over",
+    "ko": "(소동이) 잠잠해지다"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-04",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: Can we print the story about the council's parking deal tonight?\nB: Not until the editor ____ it. She hasn't seen the final version.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "looks up to",
+     "holds out for",
+     "checks in with",
+     "signs off on"
+    ],
+    "answer": 3,
+    "explain": "편집장이 최종본을 보고 승인해야 실을 수 있다는 말이므로 sign off on이 맞다. check in with는 연락해 상황을 알린다는 뜻이며 목적어가 기사일 때 승인의 의미가 없다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "sign off on",
+    "ko": "~을 최종 승인하다"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-05",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: The gallery offered me a small show, but it's in a town nobody visits.\nB: I wouldn't ____ it ____. Your first solo show counts wherever it is.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "pass / up",
+     "pass / out",
+     "pass / off",
+     "pass / down"
+    ],
+    "answer": 0,
+    "explain": "장소가 외져도 기회를 놓치지 말라는 조언이므로 '(기회를) 포기하다'인 pass up이 맞다. pass off는 가짜를 진짜로 속여 넘긴다는 뜻이다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "pass up",
+    "ko": "(기회를) 놓치다, 거절하다"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-06",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: What happens if the automated irrigation system loses its signal?\nB: The farmers can always ____ the old manual valves.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "fall back on",
+     "catch up on",
+     "cut back on",
+     "look back on"
+    ],
+    "answer": 0,
+    "explain": "자동 장치가 안 될 때 예비 수단에 의지한다는 말이므로 fall back on이 맞다. cut back on은 사용을 줄인다는 뜻이라 대비책이라는 맥락과 맞지 않는다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "fall back on",
+    "ko": "(대안에) 의지하다"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-07",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: The injection helped. I could jog on that knee this morning.\nB: Be careful. The pain will probably come back when the medicine ____.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "wears off",
+     "shows off",
+     "drops off",
+     "pays off"
+    ],
+    "answer": 0,
+    "explain": "약효가 사라지면 통증이 돌아온다는 말이므로 wear off가 맞다. pay off는 노력이 성과를 낸다는 뜻이고 drop off는 수량이 줄거나 잠든다는 뜻이다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "wear off",
+    "ko": "(약효가) 사라지다"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-08",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: The report blames the delays on the night drivers.\nB: It's unfair to ____ them ____ when the whole schedule was badly planned.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "single / out",
+     "sound / out",
+     "help / out",
+     "leave / out"
+    ],
+    "answer": 0,
+    "explain": "전체 일정이 문제인데 특정 집단만 콕 집어 탓하는 것이 부당하다는 말이므로 single out이 맞다. leave out은 빼놓는다는 뜻이라 비난받는 상황과 반대이다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "single out",
+    "ko": "(하나를) 지목하다"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-09",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: You seemed to know the answer in that panel discussion. Why didn't you say anything?\nB: The others were talking so fast that I never found a moment to ____.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "fill in",
+     "give in",
+     "chime in",
+     "turn in"
+    ],
+    "answer": 2,
+    "explain": "남들 말 사이에 끼어들 틈이 없었다는 말이므로 '대화에 끼어들어 한마디하다'인 chime in이 맞다. give in은 굴복한다는 뜻이다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "chime in",
+    "ko": "(대화에) 끼어들다"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-10",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: So the doctor says it definitely isn't a fracture?\nB: Not quite. She can't ____ a fracture ____ until she sees the scan.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "carry / out",
+     "rule / out",
+     "wear / out",
+     "leave / out"
+    ],
+    "answer": 1,
+    "explain": "검사 결과를 보기 전에는 골절 가능성을 배제할 수 없다는 말이므로 rule out이 맞다. leave out은 목록 등에서 빠뜨린다는 뜻이라 진단상의 가능성을 지우는 데 쓰지 않는다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "rule out",
+    "ko": "(가능성을) 배제하다"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-11",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: Have you booked the hall for the family reunion?\nB: Not yet. The date is still ____ because my aunt hasn't confirmed her flight.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "over the moon",
+     "up in the air",
+     "under the table",
+     "out of the blue"
+    ],
+    "answer": 1,
+    "explain": "항공편 확인 전이라 날짜가 정해지지 않았다는 말이므로 up in the air가 맞다. out of the blue는 '난데없이'라는 뜻이다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "up in the air",
+    "ko": "아직 미정인"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-12",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: The interview panel is finished. Should I head home now?\nB: Could you ____ for another half hour? The director may want to meet you.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "show around",
+     "get around",
+     "pass around",
+     "stick around"
+    ],
+    "answer": 3,
+    "explain": "이사가 만나고 싶어 할 수 있으니 조금 더 남아 달라는 말이므로 stick around가 맞다. get around는 돌아다니거나 문제를 피해 간다는 뜻이다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "stick around",
+    "ko": "(떠나지 않고) 남아 있다"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-13",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: My first paycheck from the newspaper doesn't arrive until the fifteenth.\nB: I can lend you something to ____ you ____ until then.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "talk / over",
+     "run / over",
+     "tide / over",
+     "turn / over"
+    ],
+    "answer": 2,
+    "explain": "월급날까지 버틸 돈을 빌려준다는 말이므로 '(어려운 시기를) 넘기게 하다'인 tide over가 맞다. talk over는 상의한다는 뜻이다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "tide over",
+    "ko": "(돈이) 당분간 버티게 하다"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-14",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: Why is Marcus limping again? I thought his ankle had healed.\nB: It had, but the old injury tends to ____ whenever he plays on hard courts.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "warm up",
+     "sum up",
+     "clear up",
+     "flare up"
+    ],
+    "answer": 3,
+    "explain": "나았던 부상이 딱딱한 코트에서 다시 도진다는 말이므로 flare up이 맞다. clear up은 증상이 낫는다는 뜻이라 다시 절뚝이는 상황과 반대이다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "flare up",
+    "ko": "(통증·증상이) 도지다"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-15",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: Didn't that harsh review of your paintings bother you?\nB: At first it did, but I've learned to ____ comments like that ____.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "set / off",
+     "call / off",
+     "buy / off",
+     "shrug / off"
+    ],
+    "answer": 3,
+    "explain": "혹평에 개의치 않게 되었다는 말이므로 '대수롭지 않게 넘기다'인 shrug off가 맞다. call off는 예정된 일을 취소한다는 뜻이다.",
+    "tag": "구동사"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "shrug off",
+    "ko": "대수롭지 않게 넘기다"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-16",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: You and your co-author argued for an hour. Is the project in trouble?\nB: No. We don't always see ____ on method, but we want the same result.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "hand in hand",
+     "head to head",
+     "face to face",
+     "eye to eye"
+    ],
+    "answer": 3,
+    "explain": "방법에서는 의견이 늘 같지 않지만 목표는 같다는 말이므로 see eye to eye(의견이 일치하다)가 맞다. face to face는 직접 대면한다는 뜻이다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "see eye to eye",
+    "ko": "의견이 일치하다"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-17",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: Can I quote what you just told me about the harbor project?\nB: Please don't. That was strictly ____.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "by the book",
+     "off the record",
+     "on the spot",
+     "in the open"
+    ],
+    "answer": 1,
+    "explain": "인용하지 말라고 하므로 '비공개를 전제로 한'인 off the record가 맞다. in the open은 공개된 상태라는 뜻이라 정반대이다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "off the record",
+    "ko": "비공개를 전제로"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-18",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: The new hire sent the client the wrong file on her second day.\nB: Cut her some ____. She's still learning how our folders are organized.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "space",
+     "slack",
+     "rope",
+     "rest"
+    ],
+    "answer": 1,
+    "explain": "아직 배우는 중이니 너그럽게 봐주라는 말이므로 cut someone some slack이 맞다. space는 give her some space처럼 혼자 둘 때 쓰며 cut과 함께 이런 뜻을 만들지 않는다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "cut someone some slack",
+    "ko": "너그럽게 봐주다"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-19",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: The vendor charged us twice for delivery. It's only a few dollars.\nB: I'll let it ____ this time, but I'll check the next invoice carefully.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "drift",
+     "float",
+     "slide",
+     "melt"
+    ],
+    "answer": 2,
+    "explain": "소액이니 이번에는 문제 삼지 않겠다는 말이므로 let it slide가 맞다. let it float나 let it drift에는 잘못을 문제 삼지 않는다는 관용 의미가 없다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "let it slide",
+    "ko": "그냥 넘어가다"
+   }
+  ]
+ },
+ {
+  "id": "v1-b08-20",
+  "part": "V1",
+  "set": 0,
+  "passage": "A: You reached the station just as the last ferry was leaving?\nB: Yes, I really cut it ____. Another minute and I'd have spent the night there.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "short",
+     "close",
+     "narrow",
+     "thin"
+    ],
+    "answer": 1,
+    "explain": "1분만 늦었어도 놓쳤을 만큼 아슬아슬했다는 말이므로 cut it close가 맞다. cut short는 중간에 끊거나 줄인다는 뜻이다.",
+    "tag": "관용 표현"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "cut it close",
+    "ko": "시간을 아슬아슬하게 맞추다"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-01",
+  "part": "V2",
+  "set": 0,
+  "passage": "Because the wreck lay beyond the country's territorial waters, its courts had no ____ over the salvage dispute.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "occupation",
+     "administration",
+     "legislation",
+     "jurisdiction"
+    ],
+    "answer": 3,
+    "explain": "영해 밖이라 법원이 분쟁을 다룰 권한이 없다는 말이므로 jurisdiction(관할권)이 맞다. legislation은 법률 제정이나 법률 자체를 뜻해 법원이 사건에 대해 갖는 권한이 아니다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "jurisdiction",
+    "ko": "관할권"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-02",
+  "part": "V2",
+  "set": 0,
+  "passage": "A town ____ passed last spring forbids new buildings taller than four stories near the old market.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "ordeal",
+     "ordination",
+     "orientation",
+     "ordinance"
+    ],
+    "answer": 3,
+    "explain": "마을에서 통과시켜 건물 높이를 금지하는 것은 ordinance(조례)이다. ordeal은 시련, ordination은 성직 임명이다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "ordinance",
+    "ko": "(지방) 조례"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-03",
+  "part": "V2",
+  "set": 0,
+  "passage": "The owner had to apply for a ____ because her proposed garage sat closer to the street than the code permits.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "variation",
+     "variety",
+     "variance",
+     "variable"
+    ],
+    "answer": 2,
+    "explain": "규정에 어긋나는 설계를 허용받으려면 예외 허가인 variance를 신청한다. variation은 단순한 변화나 차이를 뜻해 허가의 의미가 없다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "variance",
+    "ko": "(건축 규정의) 예외 허가"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-04",
+  "part": "V2",
+  "set": 0,
+  "passage": "Rather than tearing down the 1950s school, the district chose to ____ it with steel braces against earthquakes.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "retrofit",
+     "retreat",
+     "retract",
+     "retrace"
+    ],
+    "answer": 0,
+    "explain": "철거하지 않고 기존 건물에 내진 보강재를 다는 것은 retrofit이다. retract는 말이나 물건을 거두어들인다는 뜻이다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "retrofit",
+    "ko": "(기존 건물을) 보강·개조하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-05",
+  "part": "V2",
+  "set": 0,
+  "passage": "Before the sale, two specialists were hired to ____ the signature on the canvas, since forgeries of that painter are common.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "authorize",
+     "appropriate",
+     "authenticate",
+     "automate"
+    ],
+    "answer": 2,
+    "explain": "위작이 흔해 서명이 진짜인지 확인해야 하므로 authenticate(진품 감정하다)가 맞다. authorize는 권한을 주거나 허가한다는 뜻이다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "authenticate",
+    "ko": "진품임을 감정하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-06",
+  "part": "V2",
+  "set": 0,
+  "passage": "The family decided to ____ their grandfather's clock collection to an auction house, which would sell it for a commission.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "conceive",
+     "consign",
+     "consult",
+     "confine"
+    ],
+    "answer": 1,
+    "explain": "수수료를 받고 대신 팔아 줄 곳에 물건을 맡기는 것은 consign(위탁하다)이다. confine은 가두거나 제한한다는 뜻이다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "consign",
+    "ko": "(판매를) 위탁하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-07",
+  "part": "V2",
+  "set": 0,
+  "passage": "Although the vase was expected to sell for a few hundred dollars, it went on to ____ nearly forty thousand.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "fetch",
+     "afford",
+     "charge",
+     "spend"
+    ],
+    "answer": 0,
+    "explain": "물건이 주어일 때 '얼마에 팔리다'는 fetch를 쓴다. charge는 판매자가 값을 청구하는 것이라 꽃병이 주어가 될 수 없다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "fetch",
+    "ko": "(얼마에) 팔리다"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-08",
+  "part": "V2",
+  "set": 0,
+  "passage": "Critics argue that a handful of wealthy bidders have ____ prices far above what the works would otherwise bring.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "inflated",
+     "amplified",
+     "swollen",
+     "expanded"
+    ],
+    "answer": 0,
+    "explain": "가격을 실제 가치보다 부풀리는 것은 inflate prices이다. expand는 규모나 범위를 넓히는 말이고 amplify는 소리나 효과를 키우는 말이라 prices와 어울리지 않는다.",
+    "tag": "연어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "inflate",
+    "ko": "(가격을) 부풀리다"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-09",
+  "part": "V2",
+  "set": 0,
+  "passage": "The new rice variety is prized because its ____ remains high even when rainfall is low.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "wage",
+     "yield",
+     "toll",
+     "fare"
+    ],
+    "answer": 1,
+    "explain": "비가 적어도 수확량이 많다는 뜻이므로 yield가 맞다. fare는 교통 요금, toll은 통행료나 피해 규모를 뜻한다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "yield",
+    "ko": "수확량"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-10",
+  "part": "V2",
+  "set": 0,
+  "passage": "Only a tenth of the island is ____; the rest is too rocky or steep to plant.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "amiable",
+     "audible",
+     "adjustable",
+     "arable"
+    ],
+    "answer": 3,
+    "explain": "나머지는 바위가 많고 가팔라 심을 수 없다고 했으므로 arable(경작 가능한)이 맞다. 다른 말은 소리, 성격, 조절 가능성에 관한 것이다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "arable",
+    "ko": "경작할 수 있는"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-11",
+  "part": "V2",
+  "set": 0,
+  "passage": "The city hopes that charging drivers to enter the center at peak hours will reduce ____.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "congestion",
+     "compression",
+     "conviction",
+     "digestion"
+    ],
+    "answer": 0,
+    "explain": "혼잡 시간대 진입료는 교통 정체를 줄이려는 것이므로 congestion이 맞다. compression은 압축이라는 뜻이라 도로 상황에 쓰지 않는다.",
+    "tag": "연어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "congestion",
+    "ko": "(교통) 혼잡"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-12",
+  "part": "V2",
+  "set": 0,
+  "passage": "While the bridge is under repair, police will ____ heavy trucks onto the northern ring road.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "convert",
+     "invert",
+     "pervert",
+     "divert"
+    ],
+    "answer": 3,
+    "explain": "다리 수리 중에 트럭을 다른 길로 돌리는 것은 divert이다. convert는 다른 형태로 바꾼다는 뜻이다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "divert",
+    "ko": "우회시키다"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-13",
+  "part": "V2",
+  "set": 0,
+  "passage": "In the experiment, each ____ appeared on the screen for less than a second before volunteers pressed a key.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "stigma",
+     "statute",
+     "stipend",
+     "stimulus"
+    ],
+    "answer": 3,
+    "explain": "실험에서 화면에 잠깐 제시되고 참가자가 반응하는 것은 stimulus(자극)이다. stipend는 참가 수당 같은 급료이지 화면에 나타나는 대상이 아니다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "stimulus",
+    "ko": "자극"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-14",
+  "part": "V2",
+  "set": 0,
+  "passage": "The first trial was ____, so the researchers could neither confirm nor reject their idea about memory.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "incoherent",
+     "inconclusive",
+     "insensitive",
+     "inexpensive"
+    ],
+    "answer": 1,
+    "explain": "가설을 확인도 기각도 못 했으므로 '결론이 나지 않는'인 inconclusive가 맞다. incoherent는 말이나 논리가 앞뒤가 맞지 않는다는 뜻이다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "inconclusive",
+    "ko": "결론이 나지 않는"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-15",
+  "part": "V2",
+  "set": 0,
+  "passage": "Long before germs were understood, people feared ____ and avoided touching the belongings of the sick.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "contention",
+     "contagion",
+     "contraction",
+     "congregation"
+    ],
+    "answer": 1,
+    "explain": "환자의 물건을 만지지 않은 이유는 전염을 두려워해서이므로 contagion이 맞다. congregation은 모인 사람들, contention은 논쟁이다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "contagion",
+    "ko": "전염"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-16",
+  "part": "V2",
+  "set": 0,
+  "passage": "During the outbreak, ships arriving at the port were held in ____ for weeks before anyone could go ashore.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "quest",
+     "quarantine",
+     "quota",
+     "quartet"
+    ],
+    "answer": 1,
+    "explain": "전염병 때 입항한 배를 상륙 전에 몇 주 묶어 두는 것은 quarantine(격리)이다. quota는 할당량이다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "quarantine",
+    "ko": "격리"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-17",
+  "part": "V2",
+  "set": 0,
+  "passage": "Children who had never been exposed to the disease were especially ____ to it.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "susceptible",
+     "receptive",
+     "accessible",
+     "sensible"
+    ],
+    "answer": 0,
+    "explain": "한 번도 노출된 적 없는 아이는 병에 걸리기 쉬우므로 susceptible to가 맞다. receptive to는 생각이나 제안을 잘 받아들인다는 뜻이다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "susceptible",
+    "ko": "(병에) 걸리기 쉬운"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-18",
+  "part": "V2",
+  "set": 0,
+  "passage": "People who survived the fever usually gained lifelong ____, which explains why they were often asked to nurse others.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "intimacy",
+     "immensity",
+     "immunity",
+     "impunity"
+    ],
+    "answer": 2,
+    "explain": "열병을 이겨 낸 사람이 환자를 돌본 이유는 다시 걸리지 않기 때문이므로 immunity(면역)가 맞다. impunity는 처벌을 받지 않는 것이다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "immunity",
+    "ko": "면역"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-19",
+  "part": "V2",
+  "set": 0,
+  "passage": "An MRI revealed a complete ____ of the tendon, meaning it would have to be surgically reattached.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "disruption",
+     "interruption",
+     "rupture",
+     "eruption"
+    ],
+    "answer": 2,
+    "explain": "수술로 다시 붙여야 하므로 힘줄의 파열인 rupture가 맞다. disruption은 흐름이나 활동의 지장을 뜻한다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "rupture",
+    "ko": "파열"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-20",
+  "part": "V2",
+  "set": 0,
+  "passage": "Running before the muscle has healed will only ____ the injury.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "accelerate",
+     "accumulate",
+     "aggravate",
+     "agitate"
+    ],
+    "answer": 2,
+    "explain": "다 낫기 전에 뛰면 부상이 악화되므로 aggravate an injury가 맞다. accelerate는 속도를 높이는 것이라 부상을 목적어로 악화의 뜻을 만들지 않는다.",
+    "tag": "연어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "aggravate",
+    "ko": "(부상을) 악화시키다"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-21",
+  "part": "V2",
+  "set": 0,
+  "passage": "A shoulder problem has ____ the team's best pitcher for the rest of the season.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "headlined",
+     "sidelined",
+     "outlined",
+     "streamlined"
+    ],
+    "answer": 1,
+    "explain": "어깨 문제로 남은 시즌을 못 뛰게 되었으므로 sideline(출전하지 못하게 하다)이 맞다. headline은 주요 기사로 다룬다는 뜻이다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "sideline",
+    "ko": "(선수를) 결장시키다"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-22",
+  "part": "V2",
+  "set": 0,
+  "passage": "After years of silence, the two cousins used the holiday gathering to ____ their differences.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "recollect",
+     "reconcile",
+     "reconsider",
+     "recommend"
+    ],
+    "answer": 1,
+    "explain": "오랜 침묵 끝에 갈등을 풀었다는 흐름이므로 reconcile differences가 맞다. reconsider는 결정을 재고한다는 뜻이라 사이의 갈등을 해소한다는 의미가 없다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "reconcile",
+    "ko": "화해시키다, 조정하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-23",
+  "part": "V2",
+  "set": 0,
+  "passage": "He had been ____ from his parents for a decade and did not even know they had moved.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "engaged",
+     "enclosed",
+     "exchanged",
+     "estranged"
+    ],
+    "answer": 3,
+    "explain": "부모가 이사한 것도 모를 만큼 사이가 끊겼으므로 estranged(소원해진)가 맞다. engaged from이라는 표현은 쓰지 않는다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "estranged",
+    "ko": "(사이가) 소원해진"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-24",
+  "part": "V2",
+  "set": 0,
+  "passage": "The village holds a silent walk each June to ____ the sailors who never returned.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "commend",
+     "commemorate",
+     "commence",
+     "commute"
+    ],
+    "answer": 1,
+    "explain": "돌아오지 못한 선원을 해마다 기리는 것은 commemorate(추모하다)이다. commend는 살아 있는 사람의 행동 등을 칭찬한다는 뜻에 가깝다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "commemorate",
+    "ko": "추모하다, 기념하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-25",
+  "part": "V2",
+  "set": 0,
+  "passage": "If the installer damages your floor, the company is legally ____ for the cost of repairing it.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "likely",
+     "literal",
+     "liberal",
+     "liable"
+    ],
+    "answer": 3,
+    "explain": "수리비를 법적으로 책임진다는 말이므로 liable for가 맞다. likely는 for를 이끌어 책임의 뜻을 만들지 못한다.",
+    "tag": "연어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "liable",
+    "ko": "법적 책임이 있는"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-26",
+  "part": "V2",
+  "set": 0,
+  "passage": "The store agreed to replace the blender at no charge once it confirmed that the motor was ____.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "deceptive",
+     "defensive",
+     "defective",
+     "decisive"
+    ],
+    "answer": 2,
+    "explain": "무료 교환의 이유가 모터 결함이므로 defective가 맞다. deceptive는 속이는 듯하다는 뜻이다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "defective",
+    "ko": "결함이 있는"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-27",
+  "part": "V2",
+  "set": 0,
+  "passage": "The contract requires that complaints go to ____, so the customer cannot take the airline to court first.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "arrogance",
+     "arbitration",
+     "aviation",
+     "appreciation"
+    ],
+    "answer": 1,
+    "explain": "법원에 가기 전에 제3자의 판정을 거쳐야 한다는 말이므로 arbitration(중재)이 맞다. 나머지는 항공, 오만, 감사의 뜻이다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "arbitration",
+    "ko": "중재"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-28",
+  "part": "V2",
+  "set": 0,
+  "passage": "Sonar located the hull completely ____ beneath thirty meters of water and sand.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "subdued",
+     "submitted",
+     "submerged",
+     "subscribed"
+    ],
+    "answer": 2,
+    "explain": "물과 모래 아래에 완전히 잠겨 있으므로 submerged가 맞다. subdued는 가라앉은 분위기나 억제된 상태를 뜻한다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "submerged",
+    "ko": "물속에 잠긴"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-29",
+  "part": "V2",
+  "set": 0,
+  "passage": "Much of the deep ocean is still ____ territory, mapped only in the roughest detail.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "uncharged",
+     "uncounted",
+     "unchanged",
+     "uncharted"
+    ],
+    "answer": 3,
+    "explain": "대략적으로만 지도화되었다는 설명에 맞는 것은 uncharted territory(미답의 영역)이다. unchanged는 변하지 않았다는 뜻이라 뒤의 설명과 연결되지 않는다.",
+    "tag": "연어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "uncharted",
+    "ko": "지도에 없는, 미답의"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-30",
+  "part": "V2",
+  "set": 0,
+  "passage": "Engineers sent a robot with a mechanical arm to ____ the instrument that had sunk to the seabed.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "relieve",
+     "revive",
+     "retrieve",
+     "reprieve"
+    ],
+    "answer": 2,
+    "explain": "해저에 가라앉은 장비를 다시 가져오는 것은 retrieve(회수하다)이다. revive는 되살린다는 뜻이다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "retrieve",
+    "ko": "회수하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-31",
+  "part": "V2",
+  "set": 0,
+  "passage": "Applicants must attach copies of their teaching ____, such as licenses and degree certificates.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "credibility",
+     "credentials",
+     "credits",
+     "creeds"
+    ],
+    "answer": 1,
+    "explain": "면허와 학위 증명서를 예로 들었으므로 자격 증빙인 credentials가 맞다. credibility는 신뢰성이라 복사본을 첨부할 수 없다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "credentials",
+    "ko": "자격 증명"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-32",
+  "part": "V2",
+  "set": 0,
+  "passage": "The firm has not laid anyone off; it is shrinking through ____, simply not replacing people who retire or resign.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "audition",
+     "attraction",
+     "attrition",
+     "ambition"
+    ],
+    "answer": 2,
+    "explain": "퇴직자를 충원하지 않아 인원이 줄어드는 것은 attrition(자연 감원)이다. 나머지는 야망, 매력, 오디션이다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "attrition",
+    "ko": "자연 감원"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-33",
+  "part": "V2",
+  "set": 0,
+  "passage": "The town's only weekly paper is now ____, and no one covers council meetings anymore.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "defunct",
+     "deft",
+     "diligent",
+     "devout"
+    ],
+    "answer": 0,
+    "explain": "의회를 취재하는 사람이 없어졌다는 것은 신문이 폐간되었다는 뜻이므로 defunct가 맞다. 나머지는 능숙한, 독실한, 성실한이라는 뜻이다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "defunct",
+    "ko": "(지금은) 없어진, 폐간된"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-34",
+  "part": "V2",
+  "set": 0,
+  "passage": "By reselling the customer list without permission, the company committed a clear ____ of its own privacy agreement.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "bleach",
+     "brink",
+     "brunt",
+     "breach"
+    ],
+    "answer": 3,
+    "explain": "계약을 어기는 것은 a breach of an agreement이다. brink는 직전 상태, bleach는 표백제라 계약 위반의 뜻이 없다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "breach",
+    "ko": "(계약) 위반"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-35",
+  "part": "V2",
+  "set": 0,
+  "passage": "While digging the foundation for an apartment block, workers happened to ____ pieces of a centuries-old wall.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "unearth",
+     "unload",
+     "unfold",
+     "unlock"
+    ],
+    "answer": 0,
+    "explain": "땅을 파다가 옛 성벽 조각을 발견한 것이므로 unearth(발굴하다)가 맞다. unfold는 접힌 것을 펴거나 일이 전개된다는 뜻이다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "unearth",
+    "ko": "파내다, 발굴하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-36",
+  "part": "V2",
+  "set": 0,
+  "passage": "The council declared a six-month ____ on new demolition permits while it reviews the rules for historic homes.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "momentum",
+     "memorandum",
+     "monopoly",
+     "moratorium"
+    ],
+    "answer": 3,
+    "explain": "규정을 검토하는 동안 허가를 일시 중단하는 것은 moratorium이다. memorandum은 각서나 메모라 on permits와 함께 중단의 뜻이 되지 않는다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "moratorium",
+    "ko": "(일시) 유예, 중단"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-37",
+  "part": "V2",
+  "set": 0,
+  "passage": "The agency will ____ every candidate, checking past employers and references before recommending anyone.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "vent",
+     "vet",
+     "veto",
+     "void"
+    ],
+    "answer": 1,
+    "explain": "추천하기 전에 경력과 추천인을 확인하는 것은 vet(신원·경력을 심사하다)이다. veto는 거부권을 행사한다는 뜻이다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "vet",
+    "ko": "(후보를) 검증하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-38",
+  "part": "V2",
+  "set": 0,
+  "passage": "Once the session ended, the psychologist took ten minutes to ____ participants, explaining what the study had really been testing.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "debunk",
+     "debrief",
+     "debate",
+     "debut"
+    ],
+    "answer": 1,
+    "explain": "실험 뒤 참가자에게 진짜 목적을 설명하는 것은 debrief이다. debunk는 거짓 주장을 폭로한다는 뜻이다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "debrief",
+    "ko": "(실험 후) 사후 설명을 하다"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-39",
+  "part": "V2",
+  "set": 0,
+  "passage": "Of the two hundred résumés received, the committee will ____ only eight for interviews.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "shortchange",
+     "shortlist",
+     "shortcut",
+     "shorten"
+    ],
+    "answer": 1,
+    "explain": "면접 대상 여덟 명을 추리는 것은 shortlist(최종 후보로 올리다)이다. shortchange는 거스름돈을 덜 주거나 부당하게 대한다는 뜻이다.",
+    "tag": "의미 구별"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "shortlist",
+    "ko": "최종 후보로 추리다"
+   }
+  ]
+ },
+ {
+  "id": "v2-b08-40",
+  "part": "V2",
+  "set": 0,
+  "passage": "Films that always show farmers as old-fashioned may ____ a stereotype that no longer matches reality.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "perpetuate",
+     "penetrate",
+     "permeate",
+     "perforate"
+    ],
+    "answer": 0,
+    "explain": "현실에 맞지 않는 고정관념이 계속 이어지게 하는 것은 perpetuate이다. permeate는 무언가에 스며든다는 뜻이다.",
+    "tag": "학술 어휘"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "perpetuate",
+    "ko": "(고정관념을) 영속시키다"
+   }
+  ]
+ },
+ {
+  "id": "g1-b08-01",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: Why does your shoulder still hurt after all that rest?\nB: I ____ tennis for almost three hours before I noticed anything was wrong, so the damage was serious.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "am playing",
+     "had been playing",
+     "have been playing",
+     "would play"
+    ],
+    "answer": 1,
+    "explain": "이상을 알아차린 과거 시점까지 계속되던 동작이므로 과거완료 진행형 had been playing이 맞다. 현재완료 진행형은 지금까지 이어지는 일에 써서 before I noticed와 맞지 않는다.",
+    "tag": "시제"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-02",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: By the time the research ship returns, how long will the crew have been away?\nB: In May they ____ at sea for eleven months.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "would have been",
+     "will have been",
+     "have been",
+     "were"
+    ],
+    "answer": 1,
+    "explain": "미래 시점인 5월까지의 지속 기간을 말하므로 미래완료 will have been이 맞다. have been은 현재까지의 기간이라 미래의 5월과 어울리지 않는다.",
+    "tag": "시제"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-03",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: Did you get the job at the radio station?\nB: No. If I ____ the deadline, I might be working there now.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "didn't miss",
+     "wouldn't miss",
+     "hadn't missed",
+     "haven't missed"
+    ],
+    "answer": 2,
+    "explain": "과거에 마감을 놓친 일을 반대로 가정하고 현재 결과를 말하는 혼합 가정법이므로 조건절에 had p.p.를 쓴다. didn't miss는 과거의 놓친 사실을 뒤집는 가정이 되지 못한다.",
+    "tag": "가정법"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-04",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: Grandpa keeps telling the same stories at every family dinner.\nB: I don't mind. I'd rather he ____ them than sit there in silence.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "has told",
+     "tells",
+     "will tell",
+     "told"
+    ],
+    "answer": 3,
+    "explain": "would rather 뒤에 다른 주어가 오면 현재의 바람도 과거형으로 쓴다. 원형이나 현재형 tells는 주어가 달라진 이 구문에서 쓰지 않는다.",
+    "tag": "가정법"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-05",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: The auction starts in an hour and Lena still isn't here.\nB: She ____ the time. I sent her two reminders, but she may not have opened them.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "might have forgotten",
+     "must forget",
+     "can't have forgotten",
+     "should have forgotten"
+    ],
+    "answer": 0,
+    "explain": "메시지를 열지 않았을 수 있다고 했으므로 과거 일에 대한 약한 추측 might have p.p.가 맞다. can't have forgotten은 잊었을 리 없다는 강한 부정이라 뒤 말과 어긋난다.",
+    "tag": "조동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-06",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: I spent all morning copying the interview notes by hand.\nB: You ____ that. The recorder saves a written version automatically.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "mustn't do",
+     "needn't have done",
+     "can't have done",
+     "wouldn't have done"
+    ],
+    "answer": 1,
+    "explain": "이미 했지만 할 필요가 없었던 일이므로 needn't have p.p.가 맞다. can't have done은 그랬을 리 없다는 추측이라 상대가 방금 말한 사실과 충돌한다.",
+    "tag": "조동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-07",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: Is the old theater still closed?\nB: Yes. The roof ____ when I walked past yesterday, so it'll be a while.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "still repaired",
+     "was still repairing",
+     "has still repaired",
+     "was still being repaired"
+    ],
+    "answer": 3,
+    "explain": "지붕은 수리를 받는 대상이고 어제 진행 중이었으므로 과거진행 수동태가 맞다. was still repairing은 지붕이 무언가를 수리한다는 뜻이 된다.",
+    "tag": "태"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-08",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: How was your interview this morning?\nB: Strange. I ____ the same question three times by different people.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "was asking",
+     "have asked",
+     "was asked",
+     "asked"
+    ],
+    "answer": 2,
+    "explain": "질문을 받은 것이므로 수동태 was asked가 맞다. asked는 내가 질문했다는 뜻이 되어 by different people과 맞지 않는다.",
+    "tag": "태"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-09",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: Why did the farmer stop using the drone?\nB: He didn't stop. He just had the battery ____.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "replaced",
+     "replacing",
+     "to replace",
+     "replace"
+    ],
+    "answer": 0,
+    "explain": "have+목적어 뒤에서 목적어가 당하는 관계이면 과거분사를 쓰므로 배터리는 replaced이다. replace는 목적어가 직접 교체하는 뜻이 된다.",
+    "tag": "준동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-10",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: You look tired. Didn't you sleep?\nB: Not much. I couldn't help ____ about what the reporter might ask me.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "worried",
+     "worry",
+     "worrying",
+     "to worry"
+    ],
+    "answer": 2,
+    "explain": "cannot help 뒤에는 동명사를 써서 '~하지 않을 수 없다'를 나타낸다. to worry나 원형 worry는 이 구문에 쓰지 않는다.",
+    "tag": "준동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-11",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: Who's that woman talking with your uncle?\nB: That's the lawyer ____ advice saved us from signing a bad contract with the builder.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "which",
+     "who",
+     "whose",
+     "whom"
+    ],
+    "answer": 2,
+    "explain": "뒤의 advice를 소유하는 말이 필요하므로 소유격 관계대명사 whose가 맞다. who는 바로 뒤에 관사 없는 명사 advice가 와서 구조가 성립하지 않는다.",
+    "tag": "관계사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-12",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: Did the store ever refund your money?\nB: They offered a coupon instead, ____ I refused to accept.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "it",
+     "what",
+     "that",
+     "which"
+    ],
+    "answer": 3,
+    "explain": "콤마 뒤에서 앞의 coupon을 받는 계속적 용법이며 accept의 목적어이므로 which가 맞다. that은 콤마 뒤 계속적 용법에 쓰지 않고, it은 두 절을 연결하지 못한다.",
+    "tag": "관계사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-13",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: The new bus lanes seem to be working.\nB: They are. Not until last month ____ how much time I'd been wasting in traffic.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "had I realize",
+     "I did realize",
+     "did I realize",
+     "I realized"
+    ],
+    "answer": 2,
+    "explain": "Not until 부사구가 문장 앞에 오면 주절이 도치되므로 did I realize가 맞다. had I realize는 had 뒤에 과거분사가 와야 하므로 틀린 형태이다.",
+    "tag": "어순·도치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-14",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: Can you tell the committee when the report is due?\nB: Sure, but first I need to know ____.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "when the deadline is",
+     "the deadline is when",
+     "when is the deadline",
+     "when does the deadline"
+    ],
+    "answer": 0,
+    "explain": "know의 목적어인 간접의문문은 의문사+주어+동사 순서이다. when is the deadline은 직접의문문의 어순이다.",
+    "tag": "어순·도치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-15",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: Are you going to the reunion this year?\nB: I'm not sure. It depends ____ I can get time off.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "if that",
+     "whether on",
+     "on if",
+     "on whether"
+    ],
+    "answer": 3,
+    "explain": "depend on 뒤에 '~인지 아닌지'의 절을 이어 주려면 on whether를 쓴다. 전치사의 목적어로는 if절을 쓰지 않는다.",
+    "tag": "접속사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-16",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: The clinic told me to keep walking, even though my ankle's sore.\nB: That's fine, ____ you stop if it starts to swell.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "as far as",
+     "as long as",
+     "in case",
+     "as soon as"
+    ],
+    "answer": 1,
+    "explain": "부으면 멈춘다는 조건 아래 괜찮다는 말이므로 '~하는 한'인 as long as가 맞다. as far as는 범위나 정도를 말하며 조건을 나타내지 않는다.",
+    "tag": "접속사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-17",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: When will the harbor museum reopen?\nB: Not ____ next spring, I'm afraid. The new wing isn't finished.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "until",
+     "since",
+     "at",
+     "during"
+    ],
+    "answer": 0,
+    "explain": "Not until은 '~가 되어서야'를 나타내므로 다음 봄 이후에나 연다는 답이 된다. since는 과거의 어느 때부터를 뜻해 next spring과 함께 쓸 수 없다.",
+    "tag": "전치사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-18",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: Why was the hiring decision reversed?\nB: Apparently it was made ____ violation of the company's own rules.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "at",
+     "by",
+     "on",
+     "in"
+    ],
+    "answer": 3,
+    "explain": "'~을 위반하여'는 in violation of라는 굳은 표현이다. 다른 전치사는 이 표현에 쓰지 않는다.",
+    "tag": "전치사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-19",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: Did the gallery give you any advice before the sale?\nB: Just ____: don't set the starting price too high.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "one piece of advice",
+     "an advice",
+     "one advice",
+     "a few advices"
+    ],
+    "answer": 0,
+    "explain": "advice는 셀 수 없는 명사라 one piece of advice처럼 센다. an advice와 advices는 쓰지 않는다.",
+    "tag": "관사·명사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g1-b08-20",
+  "part": "G1",
+  "set": 0,
+  "passage": "A: These two proposals for the tram route look almost identical.\nB: Not quite. The cost of the first is much higher than ____ of the second.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "those",
+     "one",
+     "it",
+     "that"
+    ],
+    "answer": 3,
+    "explain": "비교 대상인 단수 명사 the cost를 되받고 뒤에 of 수식어가 오므로 that을 쓴다. it과 one은 이 자리에서 of구의 수식을 받는 대용어로 쓰지 않으며, those는 복수이다.",
+    "tag": "관사·명사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-01",
+  "part": "G2",
+  "set": 0,
+  "passage": "By the time the rescue divers reached the cave, the tide ____ already begun to rise.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "has",
+     "had",
+     "is",
+     "was"
+    ],
+    "answer": 1,
+    "explain": "도달한 과거 시점보다 먼저 물이 차기 시작했으므로 과거완료 had begun이 맞다. has begun은 현재 기준이라 과거 시점과 맞지 않는다.",
+    "tag": "시제"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-02",
+  "part": "G2",
+  "set": 0,
+  "passage": "The newspaper ____ a local column every Friday since the current editor took over.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "has run",
+     "had been running",
+     "runs",
+     "ran"
+    ],
+    "answer": 0,
+    "explain": "since가 이끄는 절의 시점부터 지금까지 이어지는 일이므로 현재완료를 쓴다. had been running은 과거의 어느 시점까지를 말해 기준이 없다.",
+    "tag": "시제"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-03",
+  "part": "G2",
+  "set": 0,
+  "passage": "The number of applicants who withdraw before the second interview ____ risen sharply this year.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "have",
+     "were",
+     "are",
+     "has"
+    ],
+    "answer": 3,
+    "explain": "The number of는 '~의 수'가 주어라 단수 동사 has를 쓴다. 바로 앞의 applicants나 interview에 맞추어 복수로 쓰면 틀린다.",
+    "tag": "수 일치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-04",
+  "part": "G2",
+  "set": 0,
+  "passage": "Neither the architect nor the two inspectors ____ aware that the plans had been changed.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "is being",
+     "were",
+     "was",
+     "has been"
+    ],
+    "answer": 1,
+    "explain": "neither A nor B는 동사를 가까운 B에 일치시키므로 the two inspectors에 맞춰 were를 쓴다. was와 has been은 단수형이다.",
+    "tag": "수 일치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-05",
+  "part": "G2",
+  "set": 0,
+  "passage": "Each of the paintings offered at last night's sale ____ a certificate tracing its previous owners.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "carries",
+     "carry",
+     "are carrying",
+     "have carried"
+    ],
+    "answer": 0,
+    "explain": "Each of+복수 명사는 단수 취급하므로 carries가 맞다. 가까운 paintings에 맞춘 carry는 틀린다.",
+    "tag": "수 일치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-06",
+  "part": "G2",
+  "set": 0,
+  "passage": "____ what the study was about, the volunteers could not deliberately change their behavior to please the researchers.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "Not to be known",
+     "Not known",
+     "Not knowing",
+     "Knowing not to"
+    ],
+    "answer": 2,
+    "explain": "주절 주어인 volunteers가 모르는 주체이므로 현재분사의 부정형 Not knowing이 맞다. Not known은 지원자들이 알려지지 않았다는 수동의 뜻이 된다.",
+    "tag": "준동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-07",
+  "part": "G2",
+  "set": 0,
+  "passage": "____ in the sediment for centuries, the anchor was so badly corroded that its shape was barely recognizable.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "To bury",
+     "Buried",
+     "Having buried",
+     "Burying"
+    ],
+    "answer": 1,
+    "explain": "닻은 묻힌 대상이므로 과거분사 Buried로 시작한다. Burying과 Having buried는 닻이 무언가를 묻는다는 뜻이 된다.",
+    "tag": "준동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-08",
+  "part": "G2",
+  "set": 0,
+  "passage": "The witness denied ____ the delivery driver on the afternoon in question.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "have seen",
+     "to have seen",
+     "to see",
+     "having seen"
+    ],
+    "answer": 3,
+    "explain": "deny는 동명사를 목적어로 취하며 과거의 일은 having p.p.로 쓴다. deny 뒤에는 to부정사를 쓰지 않는다.",
+    "tag": "준동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-09",
+  "part": "G2",
+  "set": 0,
+  "passage": "With the deadline ____ in two days, the reporter skipped lunch to finish her interviews.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "approaching",
+     "to approach it",
+     "approached",
+     "approaches"
+    ],
+    "answer": 0,
+    "explain": "with+목적어+분사 구문에서 마감이 스스로 다가오므로 현재분사 approaching이 맞다. approached는 마감이 다가옴을 당한다는 뜻이라 in two days와 맞지 않는다.",
+    "tag": "준동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-10",
+  "part": "G2",
+  "set": 0,
+  "passage": "The port town ____ the epidemic first appeared kept careful records of every death.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "whose",
+     "which",
+     "where",
+     "what"
+    ],
+    "answer": 2,
+    "explain": "뒤에 주어와 동사가 갖춰진 완전한 절이 오고 선행사가 장소이므로 관계부사 where를 쓴다. which는 뒤에 전치사 in이 있어야 한다.",
+    "tag": "관계사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-11",
+  "part": "G2",
+  "set": 0,
+  "passage": "The company interviewed five candidates, two of ____ had previously worked abroad.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "them",
+     "whom",
+     "who",
+     "which"
+    ],
+    "answer": 1,
+    "explain": "접속사 없이 두 절을 잇고 of의 목적어로 사람을 받으므로 whom이 맞다. them은 절을 연결하지 못한다.",
+    "tag": "관계사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-12",
+  "part": "G2",
+  "set": 0,
+  "passage": "____ the auctioneer said next was drowned out by the noise from the back of the room.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "Whatever thing that",
+     "Which",
+     "What",
+     "That"
+    ],
+    "answer": 2,
+    "explain": "said의 목적어가 빠진 절이 문장의 주어가 되고 '~한 것'의 뜻이므로 What을 쓴다. That은 뒤에 완전한 절이 와야 한다.",
+    "tag": "관계사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-13",
+  "part": "G2",
+  "set": 0,
+  "passage": "Were the council to ____ the height limit, several developers would submit new plans within weeks.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "have relaxing",
+     "relaxing",
+     "relaxed",
+     "relax"
+    ],
+    "answer": 3,
+    "explain": "If the council were to relax에서 if가 빠지고 were가 앞으로 나온 형태이므로 to 뒤에는 원형 relax가 온다.",
+    "tag": "가정법"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-14",
+  "part": "G2",
+  "set": 0,
+  "passage": "The inspector recommended that the stairway ____ widened before the hall is opened to the public.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "is",
+     "be",
+     "will be",
+     "was"
+    ],
+    "answer": 1,
+    "explain": "recommend 뒤의 that절에서는 (should) 원형을 쓰므로 be widened가 맞다. is나 will be는 제안의 내용을 나타내는 절에 쓰지 않는다.",
+    "tag": "가정법"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-15",
+  "part": "G2",
+  "set": 0,
+  "passage": "____ for the quick thinking of a lifeguard, the swimmer might not have survived.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "Had it not been",
+     "If it were not",
+     "Has it not been",
+     "Should it not be"
+    ],
+    "answer": 0,
+    "explain": "주절이 might not have p.p.이므로 과거 사실의 반대를 나타내는 Had it not been for가 맞다. If it were not for는 현재 가정이다.",
+    "tag": "가정법"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-16",
+  "part": "G2",
+  "set": 0,
+  "passage": "Scarcely had the guests sat down to dinner ____ the power went out.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "when",
+     "that",
+     "than",
+     "then"
+    ],
+    "answer": 0,
+    "explain": "Scarcely had ... when ...은 '~하자마자'를 나타낸다. than은 No sooner와 짝을 이룬다.",
+    "tag": "어순·도치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-17",
+  "part": "G2",
+  "set": 0,
+  "passage": "Only after the drought had lasted three years ____ to adopt drip irrigation.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "did the farmers agree",
+     "the farmers did agree",
+     "the farmers agreed",
+     "agreed the farmers did"
+    ],
+    "answer": 0,
+    "explain": "Only after 부사절이 문두에 오면 주절에서 did+주어+원형의 도치가 일어난다.",
+    "tag": "어순·도치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-18",
+  "part": "G2",
+  "set": 0,
+  "passage": "So severe ____ that the striker could not put any weight on his left foot.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "the injury was",
+     "did the injury",
+     "the injury had been",
+     "was the injury"
+    ],
+    "answer": 3,
+    "explain": "So+형용사가 문두에 오면 동사와 주어가 도치되므로 was the injury가 맞다. did the injury는 일반동사가 없어 성립하지 않는다.",
+    "tag": "어순·도치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-19",
+  "part": "G2",
+  "set": 0,
+  "passage": "The consultant found the new traffic plan ____ to explain to residents without a diagram.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "so complicated",
+     "very complication",
+     "too complicated",
+     "too much complicate"
+    ],
+    "answer": 2,
+    "explain": "뒤의 to explain과 호응해 '너무 복잡해서 설명할 수 없는'은 too+형용사+to이다. so complicated는 that절이나 as to가 필요하다.",
+    "tag": "어순·도치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-20",
+  "part": "G2",
+  "set": 0,
+  "passage": "The archivist was surprised to find ____ same list of victims in two separate parish records.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "the",
+     "a",
+     "any",
+     "every"
+    ],
+    "answer": 0,
+    "explain": "same은 '바로 그 같은 것'을 가리켜 정관사 the와 함께 쓴다. a same, any same, every same은 쓰지 않는다.",
+    "tag": "관사·명사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-21",
+  "part": "G2",
+  "set": 0,
+  "passage": "The deep-sea camera recorded ____ that no one on board could immediately identify.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "the creatures of",
+     "creature",
+     "some of creature",
+     "a creature"
+    ],
+    "answer": 3,
+    "explain": "creature는 셀 수 있는 명사이고 처음 언급되는 한 마리이므로 a creature가 맞다. 관사 없는 단수형 creature는 쓸 수 없다.",
+    "tag": "관사·명사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-22",
+  "part": "G2",
+  "set": 0,
+  "passage": "The museum's collection of farming tools is larger than ____ of any other institution in the region.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "one",
+     "it",
+     "that",
+     "those"
+    ],
+    "answer": 2,
+    "explain": "비교하는 것은 단수 명사 collection이므로 that으로 되받는다. those는 복수 tools에 이끌린 오답이다.",
+    "tag": "관사·명사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-23",
+  "part": "G2",
+  "set": 0,
+  "passage": "Anyone who wishes to bid must register ____ or her name at the front desk beforehand.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "him",
+     "their own of",
+     "hers",
+     "his"
+    ],
+    "answer": 3,
+    "explain": "뒤의 or her와 나란히 name을 수식하는 소유격 his가 필요하다. him은 목적격이고 hers는 명사 앞에 쓰지 않는다.",
+    "tag": "관사·명사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-24",
+  "part": "G2",
+  "set": 0,
+  "passage": "The hearing was postponed ____ account of the mayor's sudden illness.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "for",
+     "in",
+     "by",
+     "on"
+    ],
+    "answer": 3,
+    "explain": "'~ 때문에'는 on account of라는 굳은 표현이다. in account of는 쓰지 않는다.",
+    "tag": "전치사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-25",
+  "part": "G2",
+  "set": 0,
+  "passage": "The committee has not yet responded ____ the complaints filed by nearby shop owners.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "for",
+     "at",
+     "to",
+     "with"
+    ],
+    "answer": 2,
+    "explain": "'~에 응답하다'는 respond to이다. respond with는 뒤에 응답의 수단이나 내용이 올 때 쓴다.",
+    "tag": "전치사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-26",
+  "part": "G2",
+  "set": 0,
+  "passage": "____ the heavy rain, the organizers decided to hold the outdoor reunion as scheduled.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "Because of",
+     "Although",
+     "Despite",
+     "Unless"
+    ],
+    "answer": 2,
+    "explain": "비가 많이 왔는데도 예정대로 열었다는 양보 관계이고 뒤에 명사구가 오므로 Despite가 맞다. Although는 절을 이끈다.",
+    "tag": "접속사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-27",
+  "part": "G2",
+  "set": 0,
+  "passage": "The seller cannot keep your deposit ____ the written agreement clearly allows it.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "unless",
+     "despite",
+     "or else",
+     "in case of"
+    ],
+    "answer": 0,
+    "explain": "계약이 명확히 허용하지 않는 한 돌려줘야 한다는 뜻이며 뒤에 절이 오므로 unless가 맞다. despite와 in case of는 절을 이끌지 못한다.",
+    "tag": "접속사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-28",
+  "part": "G2",
+  "set": 0,
+  "passage": "The results of the memory test ____ until all the participants have finished.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "will not be announced",
+     "have not announced",
+     "will not announce",
+     "are not announcing"
+    ],
+    "answer": 0,
+    "explain": "결과는 발표되는 대상이므로 수동태가 필요하다. 나머지는 결과가 무언가를 발표한다는 능동 의미가 된다.",
+    "tag": "태"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-29",
+  "part": "G2",
+  "set": 0,
+  "passage": "The new intern was made ____ the entire article after the facts turned out to be wrong.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "rewritten",
+     "rewrite",
+     "to rewrite",
+     "rewriting"
+    ],
+    "answer": 2,
+    "explain": "사역동사 make가 수동태가 되면 원형이 to부정사로 바뀌므로 to rewrite가 맞다. 원형 rewrite는 능동태 make 뒤에서만 쓴다.",
+    "tag": "태"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g2-b08-30",
+  "part": "G2",
+  "set": 0,
+  "passage": "You ____ have seen Daniel at the station yesterday; he was in the hospital all day with a torn ligament.",
+  "questions": [
+   {
+    "prompt": "Choose the best answer for the blank.",
+    "options": [
+     "mustn't",
+     "needn't",
+     "can't",
+     "should"
+    ],
+    "answer": 2,
+    "explain": "종일 병원에 있었으므로 '보았을 리 없다'는 can't have p.p.가 맞다. mustn't have는 금지의 조동사라 과거 추측에 쓰지 않고, should have는 보았어야 했다는 뜻이다.",
+    "tag": "조동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-b08-01",
+  "part": "G3",
+  "set": 0,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "A: Did you hear back about the job at the port authority?",
+     "B: Yes, they want me to come in for a second interview.",
+     "A: That's great. Do you know who will you be meeting this time?",
+     "B: Probably the head of the department and one of her deputies."
+    ],
+    "answer": 2,
+    "explain": "간접의문문은 평서문 어순을 쓰므로 Do you know who you will be meeting this time?이 되어야 한다.",
+    "tag": "어순·도치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-b08-02",
+  "part": "G3",
+  "set": 0,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "A: I've been waiting for my refund since three weeks.",
+     "B: Have you tried contacting the store directly?",
+     "A: Twice. Each time they tell me it's being processed.",
+     "B: Then it might be worth filing a formal complaint."
+    ],
+    "answer": 0,
+    "explain": "기간 앞에는 since가 아니라 for를 써야 하므로 I've been waiting for my refund for three weeks.가 되어야 한다.",
+    "tag": "전치사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-b08-03",
+  "part": "G3",
+  "set": 0,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "The expedition set out to map a trench that few instruments had ever reached.",
+     "Over six weeks, the team lowered cameras to depths of several thousand meters.",
+     "Many of the animals they filmed had never been described before.",
+     "The footage, which it is now being studied, may take years to analyze fully."
+    ],
+    "answer": 3,
+    "explain": "which가 주어이므로 it은 불필요하다. The footage, which is now being studied, may take years to analyze fully.가 되어야 한다.",
+    "tag": "관계사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-b08-04",
+  "part": "G3",
+  "set": 0,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "Vertical farms grow crops in stacked trays under artificial light.",
+     "Because the environment is controlled, the amount of water needed are far lower than in open fields.",
+     "Electricity, however, remains a major expense for most operators.",
+     "Some are experimenting with solar panels to bring that cost down."
+    ],
+    "answer": 1,
+    "explain": "주어가 the amount이므로 the amount of water needed is far lower than in open fields가 되어야 한다.",
+    "tag": "수 일치"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-b08-05",
+  "part": "G3",
+  "set": 0,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "A: Your knee looks much better than it did last week.",
+     "B: It is, though I'm still not allowed to run.",
+     "A: If I were you, I will wait until the doctor gives permission.",
+     "B: Don't worry. I'm not taking any chances this time."
+    ],
+    "answer": 2,
+    "explain": "If I were you 뒤의 주절은 would를 써야 하므로 If I were you, I would wait until the doctor gives permission.이 되어야 한다.",
+    "tag": "가정법"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-b08-06",
+  "part": "G3",
+  "set": 0,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "The town's newspaper had been losing readers for almost a decade.",
+     "Its owners considered closing it at the end of last year.",
+     "A group of residents then offered to buy shares and keep it alive.",
+     "Today the paper is publishing twice a week and employs much reporters than before."
+    ],
+    "answer": 3,
+    "explain": "reporters는 셀 수 있는 명사이므로 much가 아니라 more를 써서 employs more reporters than before로 해야 한다.",
+    "tag": "관사·명사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-b08-07",
+  "part": "G3",
+  "set": 0,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "A: The bus company announced to cut the late-night route next month.",
+     "B: Again? A lot of hospital staff depend on it.",
+     "A: I know. There's a public meeting about it on Thursday.",
+     "B: I'll try to be there if my shift ends early enough."
+    ],
+    "answer": 0,
+    "explain": "announce는 to부정사를 목적어로 취하지 않으므로 The bus company announced that it will cut the late-night route next month.가 되어야 한다.",
+    "tag": "준동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-b08-08",
+  "part": "G3",
+  "set": 0,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "Researchers asked volunteers to estimate how long a short film had lasted.",
+     "Those who had watched a frightening scene tended giving longer estimates than the others.",
+     "The difference was small but appeared in several rounds of testing.",
+     "The team suggests that emotion affects how people judge time."
+    ],
+    "answer": 1,
+    "explain": "tend는 to부정사를 취하므로 Those who had watched a frightening scene tended to give longer estimates than the others.가 되어야 한다.",
+    "tag": "준동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-b08-09",
+  "part": "G3",
+  "set": 0,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "A: Is everyone coming to Grandma's on Sunday?",
+     "B: Everyone except Paul, who has to work.",
+     "A: Too bad. He hasn't missed a gathering in years.",
+     "B: I know. He said he'd rather to be with us than at the office."
+    ],
+    "answer": 3,
+    "explain": "would rather 뒤에는 원형을 쓰므로 He said he'd rather be with us than at the office.가 되어야 한다.",
+    "tag": "조동사"
+   }
+  ],
+  "vocab": []
+ },
+ {
+  "id": "g3-b08-10",
+  "part": "G3",
+  "set": 0,
+  "passage": "문법적으로 틀리거나 어색한 부분이 있는 문장을 고른다.",
+  "questions": [
+   {
+    "prompt": "Identify the option that contains a grammatical error.",
+    "options": [
+     "The auction house received the sculpture from a private owner in the spring.",
+     "Specialists spent several weeks checking records of where it had been.",
+     "No sooner the catalog had been published than a museum questioned its origin.",
+     "The sale was suspended while both sides examined the documents."
+    ],
+    "answer": 2,
+    "explain": "No sooner가 문두에 오면 도치해야 하므로 No sooner had the catalog been published than a museum questioned its origin.이 되어야 한다.",
+    "tag": "어순·도치"
+   }
+  ],
+  "vocab": []
  }
 ]
