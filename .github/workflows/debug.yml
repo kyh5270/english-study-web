@@ -11,7 +11,7 @@ jobs:
     timeout-minutes: 30
     strategy:
       fail-fast: false
-      matrix: { mode: [listen, sync, tap] }
+      matrix: { mode: [tap] }
     steps:
       - uses: actions/checkout@v7
         with: { persist-credentials: false }
@@ -20,5 +20,5 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps firefox
       - run: npm run build
-      - run: npx playwright test --trace off --project=pc-firefox --repeat-each 60 ${{ matrix.mode }}.spec
+      - run: npx playwright test --trace off --project=pc-firefox --repeat-each 200 ${{ matrix.mode }}.spec
         env: { ALL_BROWSERS: '1' }

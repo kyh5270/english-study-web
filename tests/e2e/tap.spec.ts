@@ -19,7 +19,10 @@ test('화면이 바뀌는 동안 누른 것도 사라지지 않는다', async ({
   await page.waitForTimeout(300)
   await page.mouse.click(...talk)
   await expect(page).toHaveURL(/#\/talk$/, { timeout: 1500 })
+  const card = page.locator('main a[href^="#/talk/"]').first()
+  await expect(card).toBeVisible()
   await page.waitForTimeout(300)
-  await page.locator('main a[href^="#/talk/"]').first().click({ timeout: 1500, noWaitAfter: true, force: true })
+  const box = (await card.boundingBox())!
+  await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2)
   await expect(page).toHaveURL(/#\/talk\/.+/, { timeout: 1500 })
 })
