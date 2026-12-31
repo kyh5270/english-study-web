@@ -19,7 +19,7 @@ async function everyLine(): Promise<Map<string, Line>> {
   for (const i of toItems(await loadTeps.listening())) lines.push(...listeningLines(i, true))
   return new Map(lines.filter((l) => l.text).map((l) => [voiceName(l), l]))
 }
-it.each(['us'] as const)('%s: 음성 목록과 실제 파일이 같고, 쓰지 않거나 겹치는 파일이 없다', async (accent: Accent) => {
+it.each(['us', 'gb'] as const)('%s: 음성 목록과 실제 파일이 같고, 쓰지 않거나 겹치는 파일이 없다', async (accent: Accent) => {
   const root = accent === 'gb' ? 'voice-gb' : 'voice'
   const lines = await everyLine()
   const texts = new Set([...lines.values()].map((l) => `${l.who ?? 'W'}|${spoken(l.text)}`))
