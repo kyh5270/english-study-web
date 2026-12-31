@@ -8,7 +8,7 @@ export const ACTIVITY_NAME: Record<Activity, string> = {
   talk: '회화', writing: '작문', speaking: '토스', teps: '텝스',
   'word-talk': '회화 단어', 'word-writing': '작문 단어', 'word-speaking': '토스 단어', 'word-teps': '텝스 단어', review: '복습',
 }
-export interface Mark { day: string; activity: Activity }
+export interface Mark { day: string; activity: Activity; at?: number }
 /** count는 푼 문항이나 단어 수다. 앱 밖에서 하고 직접 표시한 것은 0이다. */
 export interface Done { count: number; minutes: number; marked: boolean }
 

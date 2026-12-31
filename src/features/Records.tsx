@@ -7,6 +7,7 @@ import { dayKey } from '../domain/day'
 import { partStats, rawRate, type Attempt } from '../domain/progress'
 import type { Goal } from '../domain/planner'
 import { DeviceCheck } from '../ui/DeviceCheck'
+import { SyncBox } from '../ui/SyncBox'
 import { saveFile } from '../ui/hooks/device'
 import { Loading, Meter } from '../ui/kit'
 import { VoiceSettings } from '../ui/VoiceBar'
@@ -73,13 +74,14 @@ export default function Records() {
             <label className="field">토익 스피킹<input type="date" value={goal.speakingDate ?? ''} onChange={(e) => void setSetting('goal', { ...goal, speakingDate: e.target.value || null })} /></label>
             <label className="field">TEPS<input type="date" value={goal.tepsDate ?? ''} onChange={(e) => void setSetting('goal', { ...goal, tepsDate: e.target.value || null })} /></label>
           </section>
+          <SyncBox />
           <DeviceCheck />
           <section className="panel stack">
             <h2>백업</h2>
-            <p className="muted">기록은 지금 이 브라우저에만 있다. 사파리, 크롬, 브레이브와 홈 화면 앱은 기록을 서로 따로 보관한다. 옮길 때는 백업을 저장한 뒤 옮길 곳에서 불러온다. {lastBackup ? `마지막 백업은 ${dayKey(new Date(lastBackup))}이다.` : '아직 백업하지 않았다.'} 녹음 파일은 백업에 들어가지 않는다.</p>
+            <p className="muted">사파리, 크롬, 브레이브와 홈 화면 앱은 기록을 서로 따로 보관한다. 저장소에 연결하지 않고 옮길 때는 백업을 저장한 뒤 옮길 곳에서 불러온다. {lastBackup ? `마지막 백업은 ${dayKey(new Date(lastBackup))}이다.` : '아직 백업하지 않았다.'} 녹음 파일은 백업에 들어가지 않는다.</p>
             <button type="button" className="btn main" onClick={() => void download()}>백업 저장</button>
             <label className="field">백업 불러오기<input type="file" accept="application/json" onChange={(e) => { const input = e.target; void input.files?.[0]?.text().then((t) => { setPending(t); input.value = '' }) }} /></label>
-            {pending !== null && <div className="note stack tight" role="alert"><p>지금 기록을 지우고 파일의 기록으로 바꾼다.</p><div className="row"><button type="button" className="btn" onClick={() => void restore()}>바꾸기</button><button type="button" className="btn quiet" onClick={() => setPending(null)}>취소</button></div></div>}
+            {pending !== null && <div className="note stack tight" role="alert"><p>이 기기의 기록을 지우고 파일의 기록으로 바꾼다. 연결한 저장소가 있으면 저장소의 기록이 다시 합쳐진다.</p><div className="row"><button type="button" className="btn" onClick={() => void restore()}>바꾸기</button><button type="button" className="btn quiet" onClick={() => setPending(null)}>취소</button></div></div>}
             {message && <p role="status">{message}</p>}
           </section>
           <section className="panel stack">

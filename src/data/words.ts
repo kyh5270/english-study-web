@@ -1,7 +1,7 @@
 import type { Track } from '../domain/progress'
 import { collectWords, fromSpeaking, fromTalk, fromTeps, fromWriting, withEntries, withHelp, wordId, wordKey, type Word } from '../domain/words'
 import { loadExampleKo, loadIpa, loadPauses, loadSpeaking, loadTalk, loadTepsAll, loadWordEntries, loadWriting } from './content'
-import { db } from './db'
+import { db, goneId } from './db'
 
 const load: Record<Track, () => Promise<Word[]>> = {
   speaking: async () => collectWords((await loadSpeaking()).map(fromSpeaking)),
@@ -20,8 +20,11 @@ export function loadWords(track: Track): Promise<Word[]> {
   return found
 }
 export async function toggleStar(id: string, now = Date.now()): Promise<void> {
-  await db.transaction('rw', db.stars, async () => {
-    if (await db.stars.get(id)) await db.stars.delete(id)
+  await db.transaction('rw', db.stars, db.gone, async () => {
+    if (await db.stars.get(id)) {
+      await db.stars.delete(id)
+      await db.gone.put({ id: goneId.stars({ id }), at: now })
+    }
     else await db.stars.add({ id, at: now })
   })
 }
@@ -31,4 +34,7 @@ export async function addMyWord(track: Track, en: string, ko: string, now = Date
   return 'saved'
 }
 /** 다른 영역에서 같은 단어를 외우고 있을 수 있어 복습 이력과 별표는 남긴다. */
-export const removeMyWord = (track: Track, id: string) => db.myWords.delete([track, id])
+export const removeMyWord = (track: Track, id: string, now = Date.now()) => db.transaction('rw', db.myWords, db.gone, async () => {
+  await db.myWords.delete([track, id])
+  await db.gone.put({ id: goneId.myWords({ track, id }), at: now })
+})

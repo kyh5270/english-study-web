@@ -11,7 +11,7 @@ jobs:
     timeout-minutes: 30
     strategy:
       fail-fast: false
-      matrix: { mode: [nosw, asis] }
+      matrix: { mode: [asis, novt] }
     steps:
       - uses: actions/checkout@v7
         with: { persist-credentials: false }
@@ -20,5 +20,5 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps firefox
       - run: npm run build
-      - run: npx playwright test --trace off --project=pc-firefox debug-listen --repeat-each 100
+      - run: npx playwright test --trace off --project=pc-firefox debug-listen --repeat-each 80
         env: { ALL_BROWSERS: '1', MODE: '${{ matrix.mode }}' }

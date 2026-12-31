@@ -2,6 +2,7 @@ import { Component, lazy, Suspense, useState, ViewTransition, type ReactNode } f
 import { CalendarCheckIcon, CardsIcon, ChartBarIcon, ChatsCircleIcon, ExamIcon, HeadphonesIcon, HouseIcon, MicrophoneIcon, PencilSimpleLineIcon, TextAaIcon, WaveformIcon, XIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useRegisterSW } from 'virtual:pwa-register/react'
+import { db } from './data/db'
 import { isUnlocked } from './data/lock'
 import { dueCards } from './data/store'
 import { Lock } from './features/Lock'
@@ -9,6 +10,7 @@ import { Today } from './features/Today'
 import { useRoute } from './ui/hooks/route'
 import { Loading, WORD_AREAS } from './ui/kit'
 import { useSaveFailure } from './ui/hooks/device'
+import { useSync } from './ui/hooks/sync'
 import { useMinute } from './ui/hooks/timing'
 import { useTheme } from './ui/hooks/theme'
 
@@ -71,6 +73,8 @@ function Shell() {
   const minute = useMinute()
   const due = useLiveQuery(() => dueCards().count(), [minute]) ?? 0
   const failed = useSaveFailure()
+  const cut = useLiveQuery(async () => ['key', 'repo', 'public', 'readonly', 'newer'].includes((await db.link.get('main'))?.problem ?? ''), []) ?? false
+  useSync()
   const [replaced, setReplaced] = useState(false)
   const { needRefresh: [stale], updateServiceWorker } = useRegisterSW({ onNeedReload: () => setReplaced(true) })
   const reopen = () => { if (replaced) window.location.reload(); else void updateServiceWorker(true) }
@@ -90,6 +94,7 @@ function Shell() {
       )}
       <main>
         {failed && <p className="note" role="alert">방금 한 일을 저장하지 못했을 수 있다. 기기의 남은 공간을 확인하고, 기록 화면에서 백업을 받아 둔다.</p>}
+        {cut && !focus && area !== 'records' && <p className="note row between">기기 간 이어 하기가 멈췄다.<a className="btn" href="#/records">확인하기</a></p>}
         {(stale || replaced) && !focus && <p className="note row between">새 버전이 준비됐다.<button type="button" className="btn" onClick={reopen}>새 버전 열기</button></p>}
         {focus && !inExam && <a className="leave" href={listen ? '#/words' : `#/${words ? `${area}/${rest[0]}` : area}`} aria-label="나가기"><XIcon size={26} weight="bold" aria-hidden="true" /></a>}
         <Boundary key={[area, ...rest].join('/')}>

@@ -5,7 +5,7 @@ import type { TepsUnit } from '../domain/content'
 import type { Attempt, Track } from '../domain/progress'
 import { isWordCard, type Word } from '../domain/words'
 import { newCard, review, type ReviewCard } from '../domain/srs'
-import { db, type Setting } from './db'
+import { db, goneId, type Setting } from './db'
 
 export async function saveAttempts(list: Omit<Attempt, 'at' | 'day' | 'id'>[], now = new Date()): Promise<void> {
   await db.attempts.bulkAdd(list.map((a) => ({ ...a, at: now.getTime(), day: dayKey(now) })))
@@ -34,10 +34,12 @@ export async function gradeCard(card: ReviewCard, grade: Grade, seconds: number,
   })
 }
 /** 앱 밖에서 공부한 날을 달력에 직접 표시하거나 지운다. */
-export async function toggleMark(day: string, activity: Activity): Promise<void> {
-  await db.transaction('rw', db.marks, async () => {
-    if (await db.marks.get([day, activity])) await db.marks.delete([day, activity])
-    else await db.marks.add({ day, activity })
+export async function toggleMark(day: string, activity: Activity, now = Date.now()): Promise<void> {
+  await db.transaction('rw', db.marks, db.gone, async () => {
+    if (await db.marks.get([day, activity])) {
+      await db.marks.delete([day, activity])
+      await db.gone.put({ id: goneId.marks({ day, activity }), at: now })
+    } else await db.marks.add({ day, activity, at: now })
   })
 }
 /** 처음 채점한 순간에 카드가 생긴다. 그래서 중간에 나가도 배우지 않은 단어가 복습에 섞이지 않는다. */
@@ -59,7 +61,7 @@ export async function saveRecording(input: { unitId: string; question: number; s
     await db.voices.put({ day, peaks: peaks.length ? peaks : (before?.peaks ?? []), seconds: (before?.seconds ?? 0) + input.seconds })
   })
 }
-export const setSetting = (key: Setting['key'], value: unknown) => db.settings.put({ key, value })
+export const setSetting = (key: Setting['key'], value: unknown) => db.settings.put({ key, value, at: Date.now() })
 export async function removeOldRecordings(days: number, now = Date.now()): Promise<number> {
   return db.recordings.where('at').below(now - days * 86_400_000).delete()
 }

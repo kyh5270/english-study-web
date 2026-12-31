@@ -8,7 +8,7 @@ const fsrsState = z.object({
   due: date, stability: z.number(), difficulty: z.number(), elapsed_days: z.number(), scheduled_days: z.number(),
   learning_steps: z.number(), reps: z.number(), lapses: z.number(), state: z.number().int().min(0).max(3), last_review: date.optional(),
 })
-const backupSchema = z.object({
+export const backupSchema = z.object({
   app: z.literal('english-study-web'),
   version: z.literal(1),
   exportedAt: z.number(),
@@ -25,15 +25,18 @@ const backupSchema = z.object({
   extra: z.array(tepsUnit).default([]),
   myWords: z.array(z.object({ id: z.string(), track: z.enum(['speaking', 'teps', 'talk', 'writing']), en: z.string(), ko: z.string(), at: z.number() })).default([]),
   stars: z.array(z.object({ id: z.string(), at: z.number() })).default([]),
-  marks: z.array(z.object({ day: z.string(), activity: z.enum(ACTIVITIES) })).default([]),
-  settings: z.array(z.object({ key: z.enum(['goal', 'theme', 'lastBackup', 'newWords', 'wordTrack', 'slashes', 'accent', 'speed', 'voice', 'listen']), value: z.unknown() })),
+  marks: z.array(z.object({ day: z.string(), activity: z.enum(ACTIVITIES), at: z.number().optional() })).default([]),
+  gone: z.array(z.object({ id: z.string(), at: z.number() })).default([]),
+  settings: z.array(z.object({ key: z.enum(['goal', 'theme', 'lastBackup', 'newWords', 'wordTrack', 'slashes', 'accent', 'speed', 'voice', 'listen']), value: z.unknown(), at: z.number().optional() })),
 })
 
+export type Backup = z.infer<typeof backupSchema>
+
 export async function exportBackup(now = Date.now()): Promise<string> {
-  const [attempts, cards, voices, drafts, settings, extra, myWords, stars, marks] = await Promise.all([
-    db.attempts.toArray(), db.cards.toArray(), db.voices.toArray(), db.drafts.toArray(), db.settings.where('key').notEqual('unlocked').toArray(), db.extra.toArray(), db.myWords.toArray(), db.stars.toArray(), db.marks.toArray(),
+  const [attempts, cards, voices, drafts, settings, extra, myWords, stars, marks, gone] = await Promise.all([
+    db.attempts.toArray(), db.cards.toArray(), db.voices.toArray(), db.drafts.toArray(), db.settings.where('key').notEqual('unlocked').toArray(), db.extra.toArray(), db.myWords.toArray(), db.stars.toArray(), db.marks.toArray(), db.gone.toArray(),
   ])
-  return JSON.stringify({ app: 'english-study-web', version: 1, exportedAt: now, attempts, cards, voices, drafts, settings, extra, myWords, stars, marks })
+  return JSON.stringify({ app: 'english-study-web', version: 1, exportedAt: now, attempts, cards, voices, drafts, settings, extra, myWords, stars, marks, gone })
 }
 
 /** 전부 검사한 뒤 한 번에 바꾼다. 중간에 실패하면 원래 기록이 남는다. 풀던 모의시험은 이 기기 것을 둔다. */
@@ -48,8 +51,8 @@ export async function importBackup(raw: string): Promise<{ ok: true; attempts: n
   if (!parsed.success) return { ok: false }
   const b = parsed.data
   try {
-    await db.transaction('rw', [db.attempts, db.cards, db.voices, db.drafts, db.settings, db.extra, db.myWords, db.stars, db.marks], async () => {
-      await Promise.all([db.attempts.clear(), db.cards.clear(), db.voices.clear(), db.drafts.clear(), db.settings.where('key').notEqual('unlocked').delete(), db.extra.clear(), db.myWords.clear(), db.stars.clear(), db.marks.clear()])
+    await db.transaction('rw', [db.attempts, db.cards, db.voices, db.drafts, db.settings, db.extra, db.myWords, db.stars, db.marks, db.gone], async () => {
+      await Promise.all([db.attempts.clear(), db.cards.clear(), db.voices.clear(), db.drafts.clear(), db.settings.where('key').notEqual('unlocked').delete(), db.extra.clear(), db.myWords.clear(), db.stars.clear(), db.marks.clear(), db.gone.clear()])
       await db.attempts.bulkAdd(b.attempts)
       await db.cards.bulkAdd(b.cards)
       await db.voices.bulkAdd(b.voices)
@@ -59,6 +62,7 @@ export async function importBackup(raw: string): Promise<{ ok: true; attempts: n
       await db.myWords.bulkAdd(b.myWords)
       await db.stars.bulkAdd(b.stars)
       await db.marks.bulkAdd(b.marks)
+      await db.gone.bulkAdd(b.gone)
     })
   } catch {
     return { ok: false }
