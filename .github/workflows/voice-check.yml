@@ -16,7 +16,8 @@ jobs:
       - uses: actions/setup-node@v7
         with: { node-version: 22, cache: npm }
       - run: npm ci
-      - run: VOICE_LIST=$PWD/lines.json npx vitest run tests/voice.test.ts -t '^us: ' || test -s lines.json
+      - run: |
+          VOICE_LIST=$PWD/lines.json npx vitest run tests/voice.test.ts -t '^us: ' || test -s lines.json
       - uses: actions/upload-artifact@v5
         with: { name: lines, path: lines.json, retention-days: 2 }
   hear:
