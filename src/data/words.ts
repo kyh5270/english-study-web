@@ -1,12 +1,12 @@
 import type { Track } from '../domain/progress'
-import { collectWords, fromSpeaking, fromTalk, fromTeps, fromWriting, wordId, wordKey, type Word } from '../domain/words'
-import { loadSpeaking, loadTalk, loadTepsAll, loadWriting } from './content'
+import { collectWords, fromSpeaking, fromTalk, fromTeps, fromWriting, withEntries, wordId, wordKey, type Word } from '../domain/words'
+import { loadSpeaking, loadTalk, loadTepsAll, loadWordEntries, loadWriting } from './content'
 import { db } from './db'
 
 const load: Record<Track, () => Promise<Word[]>> = {
   speaking: async () => collectWords((await loadSpeaking()).map(fromSpeaking)),
-  talk: async () => collectWords((await loadTalk()).map(fromTalk)),
-  writing: async () => collectWords((await loadWriting()).map(fromWriting)),
+  talk: async () => withEntries(collectWords((await loadTalk()).map(fromTalk)), await loadWordEntries.talk()),
+  writing: async () => withEntries(collectWords((await loadWriting()).map(fromWriting)), await loadWordEntries.writing()),
   teps: async () => {
     const all = await loadTepsAll()
     return collectWords([...all.language, ...all.listening, ...all.reading].map(fromTeps))

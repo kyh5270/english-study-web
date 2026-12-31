@@ -1,9 +1,9 @@
-import type { SpeakingUnit, TalkScene, TepsUnit, WritingTask } from './content'
+import type { SpeakingUnit, TalkScene, TepsUnit, WordEntry, WritingTask } from './content'
 import type { Track } from './progress'
 import type { ReviewCard } from './srs'
 
 export interface Example { before: string; hit: string; after: string }
-export interface Word { id: string; en: string; ko: string; kind: 'word' | 'idiom'; example: Example | null; mine: boolean }
+export interface Word { id: string; en: string; ko: string; kind: 'word' | 'idiom'; example: Example | null; mine: boolean; entry?: WordEntry }
 export interface MyWord { id: string; track: Track; en: string; ko: string; at: number }
 
 const HANGUL = /[가-힣]/
@@ -57,6 +57,7 @@ const hash = (s: string) => {
   for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619)
   return h >>> 0
 }
+const inOrder = (words: Word[]) => words.sort((a, b) => Number(!a.example) - Number(!b.example) || hash(a.id) - hash(b.id))
 /** 숫자가 든 표현은 그 문항에서만 쓸모가 있어 뺀다. 예문이 있는 것부터, 늘 같은 순서로 섞어 비슷한 단어가 붙지 않게 한다. */
 export function collectWords(sources: readonly WordSource[]): Word[] {
   const out = new Map<string, Word>()
@@ -66,7 +67,13 @@ export function collectWords(sources: readonly WordSource[]): Word[] {
       if (/\d/.test(en) || out.get(id)?.example) continue
       out.set(id, { id, en, ko, kind: kindOf(en), example: findExample(en, texts), mine: false })
     }
-  return [...out.values()].sort((a, b) => Number(!a.example) - Number(!b.example) || hash(a.id) - hash(b.id))
+  return inOrder([...out.values()])
+}
+/** 뜻풀이를 갖춘 단어를 같은 순서 규칙으로 섞는다. 같은 단어가 문항에도 있으면 뜻풀이를 갖춘 쪽을 쓴다. */
+export function withEntries(words: readonly Word[], entries: readonly WordEntry[]): Word[] {
+  const full = entries.map((e): Word => ({ id: wordId(e.en), en: e.en, ko: e.ko, kind: 'word', example: findExample(e.en, [e.ex]), mine: false, entry: e }))
+  const taken = new Set(full.map((w) => w.id))
+  return inOrder([...full, ...words.filter((w) => !taken.has(w.id))])
 }
 export function withMine(words: readonly Word[], mine: readonly MyWord[]): Word[] {
   const own = mine.map((m) => ({ id: m.id, en: m.en, ko: m.ko, kind: kindOf(m.en), example: words.find((w) => w.id === m.id)?.example ?? null, mine: true }))

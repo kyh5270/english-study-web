@@ -43,3 +43,14 @@ test('내 단어를 넣고 찾고 별표를 하면 다음 학습에 먼저 나�
   await page.getByRole('link', { name: '시작하기' }).click()
   await expect(page.locator('.term')).toHaveText('hang tight')
 })
+
+test('개별 단어는 주제로 고를 수 있고 품사, 해석, 함께 쓰는 말이 보인다', async ({ page }) => {
+  await page.goto('#/words/writing')
+  await page.getByRole('group', { name: '주제' }).getByRole('button', { name: '메일' }).click()
+  await page.getByLabel('단어 찾기').fill('unforeseen')
+  await expect(page.locator('.entries li')).toHaveCount(1)
+  const detail = page.getByRole('complementary', { name: '고른 단어' })
+  await expect(detail).toContainText('형용사')
+  await expect(detail).toContainText('예기치 못한 사정으로 워크숍이 취소되었습니다.')
+  await expect(detail).toContainText('unforeseen circumstances')
+})

@@ -1,10 +1,11 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { z } from 'zod'
-import { SCENES, speakingUnit, talkScene, tepsUnit, writingTask } from '../src/domain/content'
+import { SCENES, speakingUnit, talkScene, talkWord, tepsUnit, writingTask, writingWord, type WordEntry } from '../src/domain/content'
 import { wordCount } from '../src/domain/diff'
 import { TEPS_PART, TEPS_PARTS_LIST, TEPS_SECTIONS, type TepsSectionId } from '../src/domain/exam-spec'
 import { sectionItems } from '../src/domain/teps'
+import { findExample } from '../src/domain/words'
 import { mockSteps } from '../src/domain/timeline'
 
 const load = <T,>(dir: string, schema: z.ZodType<T>): T[] =>
@@ -69,5 +70,18 @@ describe('회화와 작문', () => {
     unique(writing.map((t) => t.id))
     expect(writing.length).toBeGreaterThanOrEqual(40)
     for (const t of writing) expect(wordCount(t.sample), t.id).toBeGreaterThanOrEqual(t.minWords)
+  })
+})
+describe('개별 단어', () => {
+  const read = (track: string, schema: z.ZodType<WordEntry>) => z.array(schema).parse(JSON.parse(readFileSync(`content/words/${track}.json`, 'utf8')))
+  const words = [...read('talk', talkWord), ...read('writing', writingWord)]
+  it('단어가 겹치지 않고 예문에 그 단어가 그대로 나온다', () => {
+    unique(words.map((w) => w.en))
+    expect(words.length).toBeGreaterThanOrEqual(400)
+    for (const w of words) {
+      expect(findExample(w.en, [w.ex])?.hit.toLowerCase(), w.en).toBe(w.en)
+      expect(w.ex, w.en).not.toMatch(/[가-힣]/)
+      expect(`${w.ko}${w.exKo}`, w.en).toMatch(/[가-힣]/)
+    }
   })
 })

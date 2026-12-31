@@ -5,6 +5,7 @@ import { db } from '../data/db'
 import { setSetting } from '../data/store'
 import { addMyWord, loadWords, removeMyWord, toggleStar } from '../data/words'
 import { dayKey, daysBetween } from '../domain/day'
+import { WORD_TOPIC, type WordTopic } from '../domain/content'
 import type { Track } from '../domain/progress'
 import type { ReviewCard } from '../domain/srs'
 import { withMine, wordKey, type Word } from '../domain/words'
@@ -26,14 +27,20 @@ function status(card: ReviewCard | undefined, now: number): string {
   return left <= 0 ? '복습 오늘' : left === 1 ? '복습 내일' : `복습 ${left}일 뒤`
 }
 
+const Extra = ({ title, items }: { title: string; items: readonly { en: string; ko: string }[] }) => (
+  <div className="stack tight"><p className="small muted">{title}</p><ul>{items.map((i) => <li key={i.en}><strong className="en" lang="en">{i.en}</strong> <span className="muted">{i.ko}</span></li>)}</ul></div>
+)
+
 export function WordBody({ word, starred }: { word: Word; starred: boolean }) {
   return (
     <>
-      <p className="row between"><span className="chip">{word.kind === 'word' ? '단어' : '숙어·표현'}</span></p>
+      <p className="row between"><span className="chip">{word.entry?.pos ?? (word.kind === 'word' ? '단어' : '숙어·표현')}</span></p>
       <p className={word.en.length > 18 ? 'term long en' : 'term en'} lang="en">{word.en}</p>
       <p className="mean">{word.ko}</p>
       <div className="row"><Listen key={word.id} lines={[{ text: word.en }]} label="발음 듣기" /><button type="button" className="btn quiet" aria-pressed={starred} onClick={() => void toggleStar(word.id)}><StarIcon size={20} weight={starred ? 'fill' : 'bold'} aria-hidden="true" />별표</button></div>
-      {word.example && <div className="stack tight"><p className="small muted">예문</p><p className="en" lang="en">{word.example.before}<mark>{word.example.hit}</mark>{word.example.after}</p><div><Listen key={`${word.id}-s`} lines={[{ text: word.example.before + word.example.hit + word.example.after }]} label="예문 듣기" /></div></div>}
+      {word.example && <div className="stack tight"><p className="small muted">예문</p><p className="en" lang="en">{word.example.before}<mark>{word.example.hit}</mark>{word.example.after}</p>{word.entry && <p className="muted">{word.entry.exKo}</p>}<div><Listen key={`${word.id}-s`} lines={[{ text: word.example.before + word.example.hit + word.example.after }]} label="예문 듣기" /></div></div>}
+      {word.entry && <Extra title="함께 쓰는 말" items={word.entry.with} />}
+      {word.entry?.mix && <Extra title="헷갈리는 말" items={[word.entry.mix]} />}
     </>
   )
 }
@@ -64,6 +71,7 @@ function AddWord({ track }: { track: Track }) {
 
 function Book({ track }: { track: Track }) {
   const [filter, setFilter] = useState<Filter>('all')
+  const [topic, setTopic] = useState<WordTopic | null>(null)
   const [search, setSearch] = useState('')
   const [shown, setShown] = useState(PAGE)
   const [openId, setOpenId] = useState<string | null>(null)
@@ -83,8 +91,10 @@ function Book({ track }: { track: Track }) {
   const fresh = Math.min(Math.max(0, data.daily - data.learned), words.filter((w) => !cards.has(w.id)).length)
   const known = words.filter((w) => isKnown(cards.get(w.id))).length
   const q = search.trim()
+  const topics = (Object.keys(WORD_TOPIC) as WordTopic[]).filter((t) => words.some((w) => w.entry?.topic === t))
   const list = words.filter((w) => {
     if (q && !wordKey(w.en).includes(wordKey(q) || '\n') && !w.ko.includes(q)) return false
+    if (topic && w.entry?.topic !== topic) return false
     if (filter === 'word' || filter === 'idiom') return w.kind === filter
     if (filter === 'star') return stars.has(w.id)
     if (filter === 'mine') return w.mine
@@ -107,6 +117,7 @@ function Book({ track }: { track: Track }) {
         <section className="stack" aria-label="단어장">
           <label className="field"><span className="sr">단어 찾기</span><input type="search" placeholder="영어나 뜻으로 찾기" autoCapitalize="off" value={search} onChange={(e) => { setSearch(e.target.value); setShown(PAGE) }} /></label>
           <div className="chips" role="group" aria-label="골라 보기">{FILTERS.map(([key, label]) => <button type="button" key={key} aria-pressed={filter === key} onClick={() => { setFilter(key); setShown(PAGE); setOpenId(null) }}>{label}</button>)}</div>
+          {topics.length > 0 && <div className="chips" role="group" aria-label="주제">{topics.map((t) => <button type="button" key={t} aria-pressed={topic === t} onClick={() => { setTopic(topic === t ? null : t); setShown(PAGE); setOpenId(null) }}>{WORD_TOPIC[t]}</button>)}</div>}
           {list.length === 0 && <p className="muted">{q ? '찾는 단어가 없다. 아래에서 직접 넣을 수 있다.' : filter === 'weak' ? '아직 외우는 중인 단어가 없다.' : filter === 'star' ? '단어에서 별표를 누르면 여기에 모인다.' : '직접 넣은 단어가 여기에 모인다.'}</p>}
           <ul className="entries">
             {list.slice(0, shown).map((w) => (

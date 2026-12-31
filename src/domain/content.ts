@@ -81,3 +81,20 @@ export const writingTask = z.strictObject({
   watch: z.array(text).min(2).max(4),
 })
 export type WritingTask = z.infer<typeof writingTask>
+
+const TOPICS = { talk: ['daily', 'travel', 'work', 'feeling'], writing: ['daily', 'email', 'report', 'opinion'] } as const
+export const WORD_TOPIC = { daily: '일상', travel: '여행', work: '회사', feeling: '감정과 의견', email: '메일', report: '보고', opinion: '의견' } as const
+export type WordTopic = keyof typeof WORD_TOPIC
+const wordEntry = <const T extends readonly [string, ...string[]]>(topics: T) => z.strictObject({
+  en: z.string().regex(/^[a-z]+(-[a-z]+)*$/),
+  pos: z.enum(['명사', '동사', '형용사', '부사', '전치사', '접속사']),
+  topic: z.enum(topics),
+  ko: text,
+  ex: text,
+  exKo: text,
+  with: z.array(expression).length(2),
+  mix: expression.optional(),
+})
+export const talkWord = wordEntry(TOPICS.talk)
+export const writingWord = wordEntry(TOPICS.writing)
+export type WordEntry = z.infer<typeof talkWord> | z.infer<typeof writingWord>
