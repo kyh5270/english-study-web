@@ -4,7 +4,7 @@ import { Rating } from 'ts-fsrs'
 import { exportBackup, importBackup } from '../src/data/backup'
 import { db } from '../src/data/db'
 import { addMyWord, removeMyWord } from '../src/data/words'
-import { addCards, changeSetting, gradeCard, gradeWord, saveAttempts, saveRecording } from '../src/data/store'
+import { addCards, changeSetting, gradeCard, gradeWord, planDayOf, saveAttempts, saveRecording, startDay, waitingCards } from '../src/data/store'
 
 const now = new Date(2027, 0, 2, 9)
 const card = { id: 'c1', source: 'teps' as const, front: 'f', back: 'b', note: '' }
@@ -12,7 +12,7 @@ beforeEach(async () => { await Promise.all(db.tables.map((t) => t.clear())) })
 
 async function seed() {
   await saveAttempts([{ track: 'teps', part: 'G1', unitId: 'g1-1-01', question: 0, score: 1, seconds: 20, tag: '시제', mode: 'drill' }], now)
-  await addCards([card], now)
+  await addCards([card], false, now)
   await gradeCard((await db.cards.get('c1'))!, Rating.Good, 9, now)
   await db.marks.put({ day: '2027-01-01', activity: 'word-teps' })
   await db.myWords.put({ id: 'word:nap', track: 'talk', en: 'nap', ko: '낮잠', at: 1 })
@@ -36,7 +36,7 @@ it('깨진 백업은 기존 기록을 건드리지 않는다', async () => {
 it('같은 카드를 다시 넣어도 복습 이력이 남는다', async () => {
   await seed()
   const before = await db.cards.get('c1')
-  expect(await addCards([card, { ...card, id: 'c2' }, { ...card, id: 'c2' }], now)).toBe(1)
+  expect(await addCards([card, { ...card, id: 'c2' }, { ...card, id: 'c2' }], false, now)).toBe(1)
   expect(await db.cards.get('c1')).toEqual(before)
 })
 it('녹음 시간은 하루 단위로 쌓인다', async () => {
@@ -57,4 +57,26 @@ it('설정을 연달아 바꿔도 앞에 바꾼 것이 사라지지 않는다', 
   const drop = (t: string) => changeSetting<{ tracks: string[] }>('listen', (v) => ({ tracks: (v?.tracks ?? ['a', 'b', 'c']).filter((x) => x !== t) }))
   await Promise.all([drop('a'), drop('b')])
   expect((await db.settings.get('listen'))?.value).toEqual({ tracks: ['c'] })
+})
+it('다시 틀린 문항은 이력을 두고 날짜만 당기며, 이미 밀린 카드는 미루지 않는다', async () => {
+  await seed()
+  const before = (await db.cards.get('c1'))!
+  expect(before.due).toBeGreaterThan(now.getTime())
+  await addCards([card], true, now)
+  expect(await db.cards.get('c1')).toEqual({ ...before, due: now.getTime() })
+  await addCards([card], true, new Date(2027, 0, 9))
+  expect((await db.cards.get('c1'))!.due).toBe(now.getTime())
+})
+it('오늘 계획의 복습 장수는 하루 동안 그대로고 다음 날 새로 센다', async () => {
+  await addCards([card], false, new Date(2027, 0, 1, 9))
+  await startDay(now)
+  expect(await planDayOf('2027-01-02')).toBe(1)
+  await gradeCard((await db.cards.get('c1'))!, Rating.Good, 9, now)
+  await addCards([{ ...card, id: 'c2' }, { ...card, id: 'c3' }], false, now)
+  await startDay(new Date(2027, 0, 2, 20))
+  expect(await planDayOf('2027-01-02')).toBe(1)
+  expect(await waitingCards(now)).toBe(0)
+  await startDay(new Date(2027, 0, 3, 9))
+  expect(await planDayOf('2027-01-02')).toBe(0)
+  expect(await planDayOf('2027-01-03')).toBeGreaterThanOrEqual(2)
 })

@@ -96,7 +96,7 @@ it('한쪽에서 지운 별표, 내 단어, 달력 표시는 되살아나지 않
   expect(await db.stars.count()).toBe(1)
 })
 it('같은 카드는 나중에 복습한 쪽을, 목표는 나중에 바꾼 쪽을 따르고 화면 설정은 기기마다 둔다', async () => {
-  await addCards([{ id: 'c', source: 'teps', front: 'f', back: 'b', note: '' }], new Date(T))
+  await addCards([{ id: 'c', source: 'teps', front: 'f', back: 'b', note: '' }], false, new Date(T))
   await connect(TOKEN, T)
   await use('pc')
   await connect(TOKEN, T)
@@ -111,6 +111,19 @@ it('같은 카드는 나중에 복습한 쪽을, 목표는 나중에 바꾼 쪽�
   expect(await db.cards.get('c')).toEqual(latest)
   expect((await db.settings.get('goal'))?.value).toMatchObject({ minutes: 60 })
   expect(await db.settings.get('theme')).toBeUndefined()
+})
+it('다시 틀려 날짜를 당긴 카드는 다른 기기에서도 당겨진다', async () => {
+  const card = { id: 'c', source: 'teps' as const, front: 'f', back: 'b', note: '' }
+  await addCards([card], false, new Date(T))
+  await gradeCard((await db.cards.get('c'))!, Rating.Good, 3, new Date(T))
+  await connect(TOKEN, T)
+  await use('pc')
+  await connect(TOKEN, T)
+  await addCards([card], true, new Date(T + 1000))
+  await sync()
+  await use('phone')
+  await sync()
+  expect((await db.cards.get('c'))!.due).toBe(T + 1000)
 })
 it('시각을 모르는 옛 설정이 서로 달라도 두 기기가 같은 값을 고르고, 번갈아 덮어쓰지 않는다', async () => {
   await db.settings.put({ key: 'newWords', value: 6 })

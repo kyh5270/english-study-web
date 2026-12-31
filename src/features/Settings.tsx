@@ -45,7 +45,7 @@ export default function Settings() {
           <section className="panel stack">
             <h2>화면과 소리</h2>
             <Segments label="화면 밝기" value={theme} options={[['auto', '기기 설정'], ['light', '밝게'], ['dark', '어둡게']]} onChange={(v) => void setSetting('theme', v)} />
-            <Segments label="맞고 틀릴 때 소리" value={cues ? 1 : 0} options={[[1, '정답 소리 켜기'], [0, '끄기']]} onChange={(v) => void setSetting('cues', v === 1).then(() => cue(true))} />
+            <Segments label="맞고 틀릴 때 소리" value={cues ? 1 : 0} options={[[1, '정답 소리 켜기'], [0, '끄기']]} onChange={(v) => { void setSetting('cues', v === 1); if (v === 1) cue(true, true) }} />
           </section>
           <section className="panel stack">
             <h2>시험일</h2>

@@ -3,7 +3,7 @@ import type { Page } from '@playwright/test'
 
 /** 브라우저 막대를 뺀 실제 보이는 크기. 아이폰 사파리는 실제 기기 캡처에서 쟀고, 나머지는 어림한 값이다. */
 const SIZES = [
-  ['아이폰 사파리', 402, 660], ['아이폰 크롬과 브레이브', 402, 700], ['아이폰 설치형', 402, 874], ['아이폰 가로', 874, 340], ['작은 아이폰', 375, 550],
+  ['아이폰 사파리', 402, 660], ['아이폰 크롬과 브레이브', 402, 700], ['아이폰 설치형', 402, 874], ['아이폰 가로', 874, 340], ['작은 아이폰', 375, 550], ['글자를 키운 작은 아이폰', 320, 568],
   ['아이패드 세로', 834, 1100], ['아이패드 가로', 1210, 740], ['아이패드 화면 나누기', 420, 1000], ['PC', 1440, 900], ['작은 PC 창', 1100, 600],
 ] as const
 const PAGES = ['', 'speaking', 'teps', 'talk', 'writing', 'review', 'records', 'settings', 'calendar', 'listen', 'words/talk', 'words/teps/study', 'teps/drill/R4', 'talk/daily-01', 'writing/report-01']
@@ -41,10 +41,14 @@ for (const [name, width, height] of SIZES) {
     await page.emulateMedia({ reducedMotion: 'reduce' })
     for (const part of ['R4', 'G1']) {
       await page.goto(`#/teps/drill/${part}/short`)
-      await expect(page.getByRole('button', { name: '정답 확인' })).toBeVisible()
+      await expect(page.locator('.marks').first()).toBeVisible()
       const total = await page.locator('.marks i').count()
       expect(total).toBeGreaterThanOrEqual(3)
       for (let i = 0; i < total; i++) {
+        const lift = page.getByRole('button', { name: '보기 열기' })
+        if (await lift.isVisible()) await lift.click()
+        await expect(page.getByRole('button', { name: '정답 확인' })).toBeVisible()
+        for (const o of await page.locator('.option').all()) expect(await o.evaluate((el) => el.scrollHeight - el.clientHeight)).toBeLessThanOrEqual(0)
         await page.getByRole('group', { name: '보기' }).getByRole('button').nth(i).click()
         await page.getByRole('button', { name: '정답 확인' }).click()
         const next = page.getByRole('button', { name: '다음' })

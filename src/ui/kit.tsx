@@ -31,8 +31,8 @@ export function Marks({ scores, total, at = scores.length, big = false }: { scor
 export const Meter = ({ value }: { value: number }) => <span className="meter" aria-hidden="true"><i style={{ width: `${Math.round(value * 100)}%` }} /></span>
 export const Back = ({ to, children }: { to: string; children: ReactNode }) => <a className="back" href={to}><CaretLeftIcon size={18} weight="bold" aria-hidden="true" />{children}</a>
 /** 공부하는 화면의 맨 위 줄. 나가기, 제목, 진행을 한 줄에 둔다. */
-export function Bar({ to, title, children }: { to: string; title: string; children?: ReactNode }) {
-  return <div className="bar"><a className="leave" href={to} aria-label="나가기"><XIcon size={26} weight="bold" aria-hidden="true" /></a><h1>{title}</h1>{children}</div>
+export function Bar({ to, title, children, heading: Name = 'h1' }: { to: string; title: string; children?: ReactNode; heading?: 'h1' | 'p' }) {
+  return <div className="bar"><a className="leave" href={to} aria-label="나가기"><XIcon size={26} weight="bold" aria-hidden="true" /></a><Name className="title">{title}</Name>{children}</div>
 }
 /** 아이폰에서는 회화와 작문이 한 탭에 있어 여기서 오간다. */
 export const Pair = ({ here }: { here: 'talk' | 'writing' }) => <nav className="pair" aria-label="회화와 작문">{(['talk', 'writing'] as const).map((t) => <a key={t} href={`#/${t}`} aria-current={here === t ? 'page' : undefined}>{TRACK[t].label}</a>)}</nav>

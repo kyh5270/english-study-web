@@ -30,8 +30,8 @@ function settle(b: Backup): Backup {
 }
 const snapshot = async () => settle(backupSchema.parse(JSON.parse(await exportBackup(0))))
 
-async function take<T>(table: { bulkPut: (rows: T[]) => PromiseLike<unknown> }, mine: T[], theirs: T[], key: (r: T) => string, stamp: (r: T) => number): Promise<void> {
-  const rows = toTake(mine, theirs, key, stamp)
+async function take<T>(table: { bulkPut: (rows: T[]) => PromiseLike<unknown> }, mine: T[], theirs: T[], key: (r: T) => string, stamp: (r: T) => number, tie?: (r: T) => number): Promise<void> {
+  const rows = toTake(mine, theirs, key, stamp, tie)
   if (rows.length > 0) await table.bulkPut(rows)
 }
 /** 받은 기록을 이 기기의 기록에 더하고, 합친 전체를 글자로 돌려준다. 받는 사이 공부한 것도 빠지지 않게 한 번에 한다. */
@@ -51,7 +51,7 @@ export async function mergeIn(text: string | null): Promise<string> {
       await take(db.stars, mine.stars, theirs.stars, (r) => goneId.stars(r), (r) => r.at)
       await take(db.myWords, mine.myWords, theirs.myWords, (r) => goneId.myWords(r), (r) => r.at)
       await take(db.marks, mine.marks, theirs.marks, (r) => goneId.marks(r), (r) => r.at ?? 0)
-      await take(db.cards, mine.cards, theirs.cards, (r) => r.id, (r) => r.state.last_review?.getTime() ?? 0)
+      await take(db.cards, mine.cards, theirs.cards, (r) => r.id, (r) => r.state.last_review?.getTime() ?? 0, (r) => -r.due)
       await take(db.voices, mine.voices, theirs.voices, (r) => r.day, (r) => r.seconds)
       await take(db.drafts, mine.drafts, theirs.drafts, (r) => r.taskId, (r) => r.at)
       await take(db.settings, mine.settings, theirs.settings, (r) => r.key, (r) => r.at ?? 0)

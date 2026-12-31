@@ -4,6 +4,9 @@ import { expect, test } from './base'
 test('채점과 정답 화면도 접근성 기준을 지킨다', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('#/teps/drill/R3')
+  await page.getByRole('button', { name: '정답 확인' }).or(page.getByRole('button', { name: '보기 열기' })).first().waitFor()
+  const lift = page.getByRole('button', { name: '보기 열기' })
+  if (await lift.isVisible()) await lift.click()
   await page.getByRole('group', { name: '보기' }).getByRole('button').first().click()
   await page.getByRole('button', { name: '정답 확인' }).click()
   await expect(page.getByRole('button', { name: '다음' })).toBeVisible()

@@ -50,7 +50,7 @@ function Year({ attempts, known, today }: { attempts: readonly Attempt[]; known:
         <div><dd className="big-num">{known}</dd><dt>개 외움</dt></div>
       </dl>
       <div className="wave year" role="img" aria-label={`${year}년 주별 공부 시간`}>{weeks.map((n, i) => <i key={i} className={n > 0 ? 'on' : i === now ? 'at' : ''} style={{ '--v': n > 0 ? 0.12 + 0.88 * (n / most) : 0.06 } as CSSProperties} />)}</div>
-      <div className="months" aria-hidden="true">{Array.from({ length: 12 }, (_, m) => <span key={m}>{m % 3 === 0 && `${m + 1}월`}</span>)}</div>
+      <div className="months" aria-hidden="true">{Array.from({ length: 12 }, (_, m) => <span key={m}>{(m % 3 === 0 || m === 11) && `${m + 1}월`}</span>)}</div>
     </section>
   )
 }

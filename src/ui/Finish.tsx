@@ -13,7 +13,7 @@ export function NextPlan() {
   if (!plan) return null
   const { next } = plan
   return next
-    ? <><a className="btn main big" href={linkOf(next)}>이어서 {next.label}</a><a className="btn quiet" href="#/">오늘은 여기까지</a></>
+    ? <><a className="btn main big" data-again href={linkOf(next)}>이어서 {next.label}</a><a className="btn quiet" href="#/">오늘은 여기까지</a></>
     : <a className="btn main big" href="#/">오늘 계획을 모두 마쳤다</a>
 }
 export function PlanLeft() {

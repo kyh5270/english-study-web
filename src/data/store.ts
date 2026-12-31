@@ -10,12 +10,13 @@ import { db, goneId, type Setting } from './db'
 export async function saveAttempts(list: Omit<Attempt, 'at' | 'day' | 'id'>[], now = new Date()): Promise<void> {
   await db.attempts.bulkAdd(list.map((a) => ({ ...a, at: now.getTime(), day: dayKey(now) })))
 }
-/** 이미 있는 카드는 복습 이력을 지키기 위해 덮어쓰지 않는다. */
-export async function addCards(list: Pick<ReviewCard, 'id' | 'source' | 'front' | 'back' | 'note'>[], now = new Date()): Promise<number> {
+/** 이미 있는 카드는 복습 이력을 지키기 위해 덮어쓰지 않는다. 다시 틀린 것(again)은 이력은 두고 날짜만 당긴다. */
+export async function addCards(list: Pick<ReviewCard, 'id' | 'source' | 'front' | 'back' | 'note'>[], again = false, now = new Date()): Promise<number> {
   return db.transaction('rw', db.cards, async () => {
     const found = await db.cards.bulkGet(list.map((c) => c.id))
     const fresh = [...new Map(list.filter((_, i) => !found[i]).map((c) => [c.id, newCard(c, now)])).values()]
     await db.cards.bulkAdd(fresh)
+    if (again) await db.cards.bulkPut(found.filter((c) => c !== undefined && c.due > now.getTime()).map((c) => ({ ...c!, due: now.getTime() })))
     return fresh.length
   })
 }
@@ -61,6 +62,17 @@ export async function saveRecording(input: { unitId: string; question: number; s
     await db.voices.put({ day, peaks: peaks.length ? peaks : (before?.peaks ?? []), seconds: (before?.seconds ?? 0) + input.seconds })
   })
 }
+const PLAN_DAY = 'plan-day'
+export interface PlanDay { day: string; cards: number }
+const dayStart = (now: Date) => new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime()
+/** 어제까지 밀린 복습 카드. 오늘 새로 담거나 오늘 만기가 된 카드는 내일 계획에 들어간다. */
+export const waitingCards = (now: Date) => db.cards.where('due').below(dayStart(now)).filter((c) => !isWordCard(c)).count()
+export const planDayOf = async (day: string): Promise<number> => { const saved = (await db.sessions.get(PLAN_DAY))?.data as PlanDay | undefined; return saved?.day === day ? saved.cards : 0 }
+/** 공부하는 동안 오늘 계획이 바뀌지 않게, 그날 처음 연 순간의 복습 장수를 적어 둔다. */
+export const startDay = (now: Date) => db.transaction('rw', db.sessions, db.cards, async () => {
+  const day = dayKey(now)
+  if (((await db.sessions.get(PLAN_DAY))?.data as PlanDay | undefined)?.day !== day) await db.sessions.put({ id: PLAN_DAY, data: { day, cards: await waitingCards(now) } satisfies PlanDay, at: now.getTime() })
+})
 export const setSetting = (key: Setting['key'], value: unknown) => db.settings.put({ key, value, at: Date.now() })
 /** 연달아 눌러도 앞의 것을 덮어쓰지 않게, 저장된 값을 읽고 바꾸는 일을 한 번에 한다. */
 export const changeSetting = <T>(key: Setting['key'], change: (saved: Partial<T> | undefined) => T) => db.transaction('rw', db.settings, async () => {

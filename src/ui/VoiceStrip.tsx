@@ -24,7 +24,7 @@ export function VoiceStrip({ voices, today }: { voices: readonly DayVoice[]; tod
         })}
         <line className="now" x1={now} x2={now} y1="0" y2="100" />
       </svg>
-      <div className="months" aria-hidden="true">{Array.from({ length: 12 }, (_, m) => <span key={m}>{m % 3 === 0 && `${m + 1}월`}</span>)}</div>
+      <div className="months" aria-hidden="true">{Array.from({ length: 12 }, (_, m) => <span key={m}>{(m % 3 === 0 || m === 11) && `${m + 1}월`}</span>)}</div>
     </figure>
   )
 }

@@ -108,7 +108,7 @@ function Run({ steps, title, mock, recorder, left, onDone }: { steps: readonly S
   return (
     <div className="run">
       <div className="full stack tight">
-        <div className="row between"><p><strong>{title}</strong></p>{mock ? <p className="muted">{step.number} / 11번</p> : SPEAKING[step.unit.part].answers.length > 1 ? <p className="muted">{step.question + 1}번째 질문</p> : null}</div>
+        {mock ? <div className="row between"><p><strong>{title}</strong></p><p className="muted">{step.number} / 11번</p></div> : <Bar to="#/speaking" title={title} heading="p">{SPEAKING[step.unit.part].answers.length > 1 && <p className="muted">{step.question + 1}번째 질문</p>}</Bar>}
         {total > first && <div className="steps" aria-hidden="true">{Array.from({ length: total - first + 1 }, (_, i) => <i key={i} className={first + i < step.number ? 'done' : first + i === step.number ? 'now' : ''} />)}</div>}
       </div>
       <div className={`stage ${stage === 'running' ? step.kind : 'wait'}`}>
@@ -181,17 +181,15 @@ function Score({ steps, takes, mock, title, left, startedAt, scores, onScores, o
   const missing = answers.filter((s) => scores[key(s)] === undefined).length
   return (
     <div className="stack reader">
-      <h1>{title} 채점</h1>
+      <Bar to="#/speaking" title={`${title} 채점`} />
       <p className="muted">내 녹음을 먼저 듣고 고른다. 공식 점수가 아니라 다음 훈련을 정하는 기준이다.</p>
       {left > 0 && <p className="note">시험 중 화면을 {left}번 벗어났다. 이번 결과는 실전 기록으로 보기 어렵다.</p>}
       <ol className="stack wide">
         {answers.map((s) => <Answer key={key(s)} step={s} take={takes.get(key(s))} score={scores[key(s)]} numbered={Boolean(mock)} onScore={(v) => { if (!saved) onScores({ ...scores, [key(s)]: v }) }} />)}
       </ol>
-      <div className="dock">
-        {saved
-          ? <><p role="status">저장했다.</p><NextPlan />{onRetry && <button type="button" className="btn" onClick={onRetry}>바로 한 번 더</button>}</>
-          : <button type="button" className="btn main" disabled={missing > 0} onClick={() => void save()}>{missing ? `${missing}문항 더 채점하기` : '채점 저장'}</button>}
-      </div>
+      {saved
+        ? <div className="go-on"><p role="status">저장했다.</p>{onRetry && <button type="button" className="btn" onClick={onRetry}>바로 한 번 더</button>}<NextPlan /></div>
+        : <div className="dock"><button type="button" className="btn main" disabled={missing > 0} onClick={() => void save()}>{missing ? `${missing}문항 더 채점하기` : '채점 저장'}</button></div>}
     </div>
   )
 }

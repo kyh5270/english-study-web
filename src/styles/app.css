@@ -61,7 +61,7 @@ main { width: 100%; max-width: 1180px; margin: 0 auto; padding: var(--s5) var(--
 .seg button[aria-pressed='true'] { background: var(--surface); color: var(--ink); }
 
 .bar { display: flex; align-items: center; gap: var(--s2); min-height: 46px; }
-.bar h1 { flex: 1; min-width: 0; font-size: clamp(1.3rem, 1.15rem + 0.7vw, 1.75rem); line-height: 1.25; }
+.bar .title { font-weight: 800; letter-spacing: -0.035em; flex: 1; min-width: 0; font-size: clamp(1.3rem, 1.15rem + 0.7vw, 1.75rem); line-height: 1.25; }
 .bar > p { white-space: nowrap; }
 .leave { display: grid; place-items: center; flex: none; width: 46px; height: 46px; margin-inline-start: -10px; border-radius: 50%; color: var(--ink); touch-action: manipulation; }
 .leave:hover { background: var(--sunken); }
@@ -216,7 +216,7 @@ textarea.short { min-height: 7rem; }
 .option.right svg { color: var(--good); }
 .options.told { scroll-margin-block: var(--s4) 15rem; }
 .ask { font-size: 1.2rem; line-height: 1.4; letter-spacing: -0.01em; }
-.grip { display: none; }
+.grip, .lift { display: none; }
 .dots { display: flex; flex-wrap: wrap; gap: var(--s2); }
 .dots button { min-width: 38px; height: 38px; padding: 0 var(--s1); border: 0; border-radius: 12px; background: var(--sunken); font-family: var(--num); font-size: 0.9rem; cursor: pointer; }
 .dots button.done { background: var(--f-soft); color: var(--f-text); }
@@ -425,7 +425,13 @@ mark { background: var(--f-soft); color: var(--f-text); font-weight: 750; border
   .row.tight { gap: 0 var(--s3); }
   .switch a { font-size: 0.9rem; line-height: 1.25; }
   .verdict { margin-inline: calc(var(--s4) * -1); }
-  .option { min-height: 54px; padding-block: var(--s2); }
+  .option { min-height: 50px; padding-block: 6px; }
+  .options { gap: var(--s2); }
+  .focus .hold { padding: var(--s4); }
+  .focus .hold .sheet { font-size: 1.08rem; line-height: 1.55; }
+  .focus .ask { font-size: 1.1rem; }
+  .focus .stack { gap: var(--s3); }
+  .focus .stack.tight { gap: var(--s2); }
   .cols { grid-template-columns: minmax(0, 1fr); }
   .side { display: flex; align-items: center; justify-content: space-between; padding: max(var(--s3), env(safe-area-inset-top)) var(--s4) var(--s1); }
   .side .vocab { display: none; }
@@ -460,9 +466,10 @@ mark { background: var(--f-soft); color: var(--f-text); font-weight: 750; border
   .tray { position: sticky; bottom: 0; z-index: 2; gap: var(--s2); margin-inline: calc(var(--s4) * -1); padding: 0 var(--s4); border-radius: 28px 28px 0 0; background: var(--surface); box-shadow: 0 -12px 34px color-mix(in oklab, var(--ink) 16%, transparent); }
   .tray .grip { display: block; justify-self: center; width: 88px; height: 28px; border: 0; background: linear-gradient(var(--muted), var(--muted)) center / 44px 5px no-repeat; cursor: pointer; touch-action: manipulation; }
   .tray .ask { font-size: 1rem; }
-  .tray .options { gap: 6px; max-height: 44svh; overflow-y: auto; }
-  .tray .option { min-height: 46px; padding: 5px var(--s3) 5px var(--s2); font-size: 0.95rem; line-height: 1.35; }
-  .tray.low .options { display: none; }
+  .tray .options { display: flex; flex-direction: column; gap: 6px; max-height: 44svh; overflow-y: auto; }
+  .tray .option { flex: none; min-height: 46px; padding: 5px var(--s3) 5px var(--s2); font-size: 0.95rem; line-height: 1.35; }
+  .tray.low .options, .tray.low .dock { display: none; }
+  .tray .lift { display: inline-flex; min-height: 54px; margin-bottom: max(var(--s3), env(safe-area-inset-bottom)); background: var(--ink); color: var(--bg); }
   .tray .dock { padding-top: var(--s1); background: var(--surface); }
   .dock .btn.main { background: var(--ink); color: var(--bg); }
   .dock .btn:disabled { background: var(--sunken); color: var(--muted); }
@@ -480,4 +487,12 @@ mark { background: var(--f-soft); color: var(--f-text); font-weight: 750; border
 @keyframes arrive { from { transform: translateY(8px); } }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+@media (max-width: 359px) {
+  .brand small { display: none; }
+  .brand { font-size: 1.05rem; }
+  .side .tools a { width: 40px; }
+  .switch { gap: var(--s1); }
+  .switch a { padding-inline: 2px; font-size: 0.82rem; }
+  .side .areas a { font-size: 0.7rem; }
 }

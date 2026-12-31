@@ -63,7 +63,7 @@ function Scene({ first }: { first: TalkScene }) {
   const rate = async (score: number) => {
     if (turn?.who !== 'me') return
     await saveAttempts([{ track: 'talk', part: scene.category, unitId: scene.id, question: at, score, seconds: Math.min(180, Math.round((Date.now() - startedAt) / 1000)), tag: '', mode: 'drill' }])
-    if (score < 1) await addCards([{ id: `talk:${scene.id}:${at}`, source: 'talk', front: `${scene.title}\n${turn.cue}`, back: turn.sample, note: `더 쉽게: ${turn.simpler}` }])
+    if (score < 1) await addCards([{ id: `talk:${scene.id}:${at}`, source: 'talk', front: `${scene.title}\n${turn.cue}`, back: turn.sample, note: `더 쉽게: ${turn.simpler}` }], true)
     setScores([...scores, score])
     setTake(null)
     setShown(false)

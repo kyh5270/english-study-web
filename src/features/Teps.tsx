@@ -53,13 +53,15 @@ export default function Teps({ path }: { path: string[] }) {
 }
 
 const intoView = (el: HTMLElement | null) => el?.scrollIntoView({ block: 'nearest' })
-/** 아이폰에서 지문을 읽는 동안 질문과 보기를 화면 아래에 붙여 둔다. 넓은 화면에서는 지문 옆에 놓인다. */
+const ROOMY = 720
+/** 아이폰에서 지문을 읽는 동안 질문과 보기를 화면 아래에 붙여 둔다. 높이가 모자라면 지문이 먼저 보이게 내려 두고 시작한다. 넓은 화면에서는 지문 옆에 놓인다. */
 function Tray({ on, children }: { on: boolean; children: ReactNode }) {
-  const [open, setOpen] = useState(true)
+  const [open, setOpen] = useState(() => window.innerHeight >= ROOMY)
   return (
     <div className={on ? `stack tray${open ? '' : ' low'}` : 'stack'}>
       {on && <button type="button" className="grip" aria-expanded={open} aria-label={open ? '보기 내리기' : '보기 올리기'} onClick={() => setOpen(!open)} />}
       {children}
+      {on && !open && <button type="button" className="btn main lift" onClick={() => setOpen(true)}>보기 열기</button>}
     </div>
   )
 }
@@ -127,7 +129,7 @@ function Drill({ part, last, extra, count }: { part: TepsPart; last: ReadonlyMap
     setScores([...scores, attempt.score])
     cue(attempt.score === 1)
     await saveAttempts([{ ...attempt, mode: 'drill' }])
-    if (!attempt.score) await addCards([wrongCard(item)])
+    if (!attempt.score) await addCards([wrongCard(item)], true)
   }
   const next = () => {
     window.scrollTo(0, 0)
@@ -166,7 +168,7 @@ function Drill({ part, last, extra, count }: { part: TepsPart; last: ReadonlyMap
       <Marks scores={scores} total={items.length} at={at} />
       <div className={reading ? 'split two' : item.unit.passage ? 'split reader center duo' : 'split reader center'}>
         <Passage unit={item.unit} />
-        <Tray on={reading && !revealed}>
+        <Tray key={item.key} on={reading && !revealed}>
           {audio && <Listening key={item.key} item={item} revealed={revealed} />}
           <h2 className="en ask" lang="en">{q.prompt}</h2>
           <Options item={item} chosen={chosen} revealed={revealed} hideText={false} onPick={setChosen} />
@@ -206,7 +208,7 @@ function Mock({ set }: { set: number }) {
   const submit = async (final: Saved) => {
     const items = SECTIONS.flatMap((s) => sectionItems(all[s], s, set))
     await saveAttempts(items.map((i) => ({ ...attemptOf(i, final.answers[i.key], Math.round((final.spent[i.key] ?? 0) / 1000)), mode: 'mock', mock: set })))
-    await addCards(items.filter((i) => final.answers[i.key] !== i.unit.questions[i.question]!.answer).slice(0, 40).map(wrongCard))
+    await addCards(items.filter((i) => final.answers[i.key] !== i.unit.questions[i.question]!.answer).slice(0, 40).map(wrongCard), true)
     await db.sessions.delete(id)
     setResult(items.map((item) => ({ item, answer: final.answers[item.key] })))
     setStage('done')
@@ -278,7 +280,7 @@ function Section({ set, items, section, initial, onSave, onEnd }: { set: number;
       <div className="row between"><p><strong>모의 {set} {TEPS_SECTIONS[section].label}</strong> <span className="muted"><span className="num">{item.number}</span> / {items.length}</span></p><Clock ms={remaining} total={TEPS_SECTIONS[section].minutes * 60} small /></div>
       <div className={item.unit.passage && section === 'reading' ? 'split two' : 'split reader center'}>
         <Passage unit={item.unit} />
-        <Tray on={Boolean(item.unit.passage) && section === 'reading'}>
+        <Tray key={item.key} on={Boolean(item.unit.passage) && section === 'reading'}>
           {audio ? <ExamAudio key={item.key} item={item} chosen={state.answers[item.key]} onPick={pick} /> : <><h1 className="en ask" lang="en">{q.prompt}</h1><Options item={item} chosen={state.answers[item.key]} revealed={false} hideText={false} onPick={pick} /></>}
           <div className="dock">
             {!audio && <button type="button" className="btn" disabled={state.at === 0} onClick={() => move(state.at - 1)}>이전</button>}
@@ -324,7 +326,7 @@ function Result({ set, result, left }: { set: number; result: { item: TepsItem; 
         {wrong.length > 40 && <p className="muted">앞의 40개만 복습함에 담았다.</p>}
         {wrong.map(({ item, answer }) => { const q = item.unit.questions[item.question]!; return <details key={item.key}><summary>{TEPS_PART[item.unit.part].label}: {q.tag}{answer === undefined ? ' (비움)' : ''}</summary><div className="stack"><p className="en pre" lang="en">{item.unit.passage ?? (item.unit.script ?? []).map((l) => `${l.who}: ${l.text}`).join('\n')}</p><p className="en" lang="en"><strong>{q.prompt}</strong></p><Options item={item} chosen={answer} revealed hideText={false} onPick={() => undefined} /><p>{q.explain}</p></div></details> })}
       </section>
-      <div className="row"><NextPlan /></div>
+      <div className="go-on"><NextPlan /></div>
     </div>
   )
 }

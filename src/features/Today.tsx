@@ -50,7 +50,8 @@ export function Today() {
   if (!plan) return <Loading />
   const { goal, attempts, steps, next } = plan
   const today = dayKey(new Date())
-  const studied = Math.round(minutesByDay(attempts).get(today) ?? 0)
+  const planned = Math.round(steps.reduce((n, s) => n + s.spent, 0))
+  const extra = Math.round(minutesByDay(attempts).get(today) ?? 0) - planned
   const left = minutesLeft(steps)
   const main = next ?? steps.find((s) => s.track !== 'review') ?? steps[0]!
   const [, m, d] = today.split('-').map(Number)
@@ -60,7 +61,7 @@ export function Today() {
       <section aria-label="오늘 계획">
         <DayWave steps={steps} next={next} goal={goal.minutes} />
         <div className="row between small plan-line">
-          <p className="muted"><strong className="ink">{studied}분</strong> 했다. {left > 0 ? `${left}분 남았다` : '계획을 마쳤다'}</p>
+          <p className="muted"><strong className="ink">{planned}분</strong> 했다. {left > 0 ? `${left}분 남았다` : '계획을 마쳤다'}{extra > 0 && `. 따로 ${extra}분`}</p>
           <label className="length">하루 <select value={goal.minutes} aria-label="하루 학습 시간" onChange={(e) => void setSetting('goal', { ...goal, minutes: Number(e.target.value) as Minutes })}>{LENGTHS.map((n) => <option key={n} value={n}>{n}분</option>)}</select></label>
         </div>
       </section>
@@ -70,7 +71,7 @@ export function Today() {
           <div className="row between"><p className="kind">{areaOf(main)}</p><p className="small">{next ? `${main.minutes}분` : '끝냄'}</p></div>
           <h2>{main.label}</h2>
           <p>{next ? `${main.reason}.` : '오늘 계획을 모두 마쳤다. 더 하고 싶을 때만 이어서 한다.'}</p>
-          <div className="acts-row"><a className="btn main big" href={linkOf(main)}>{next ? (main.spent > 0 ? '이어서 하기' : '시작하기') : '더 하기'}<ArrowRightIcon size={20} weight="bold" aria-hidden="true" /></a><a className="btn big ghost" href={shortOf(main)}>2분만</a></div>
+          <div className="acts-row"><a className="btn main big" href={linkOf(main)}>{next ? (main.spent > 0 ? '이어서 하기' : '시작하기') : '더 하기'}<ArrowRightIcon size={20} weight="bold" aria-hidden="true" /></a><a className="btn big ghost" href={shortOf(main)}>{main.part === 'word' || main.track === 'teps' || main.track === 'review' ? '2분만' : '단어 5개만'}</a></div>
         </section>
         <ul className="then panel">
           {steps.filter((s) => s !== main).map((s) => <li key={`${s.track}${s.part}`} data-track={s.track}><a href={linkOf(s)}><i aria-hidden="true" /><span><strong>{s.label}</strong><span className="muted small">{areaOf(s)}</span></span><span className="muted small">{s.done ? <><CheckIcon size={16} weight="bold" aria-hidden="true" /> 끝냄</> : `${s.minutes}분`}</span></a></li>)}

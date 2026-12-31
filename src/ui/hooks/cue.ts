@@ -6,8 +6,8 @@ let on = true
 liveQuery(() => db.settings.get('cues')).subscribe((s) => { on = s?.value !== false })
 
 /** 맞으면 두 음이 올라가고, 틀리면 낮은 음 하나가 난다. 설정에서 끈다. */
-export function cue(right: boolean) {
-  const out = on ? context() : null
+export function cue(right: boolean, always = false) {
+  const out = on || always ? context() : null
   if (!out) return
   if (out.state !== 'running') void out.resume()
   const notes = right ? [659, 988] : [262]
