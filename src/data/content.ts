@@ -23,7 +23,10 @@ const table = (load: () => Promise<{ default: Record<string, string> }>) => {
   let cache: Promise<Record<string, string>> | null = null
   return () => (cache ??= load().then((f) => f.default))
 }
-export const loadIpa = table(() => import('../../content/words/ipa.json'))
+export const loadIpa = table(async () => {
+  const [word, phrase] = await Promise.all([import('../../content/words/ipa.json'), import('../../content/words/ipa-phrases.json')])
+  return { default: { ...phrase.default, ...word.default } }
+})
 export const loadExampleKo = {
   talk: table(() => import('../../content/words/ko-talk.json')), writing: table(() => import('../../content/words/ko-writing.json')),
   speaking: table(() => import('../../content/words/ko-speaking.json')), teps: table(() => import('../../content/words/ko-teps.json')),

@@ -83,7 +83,7 @@ const pickKnown = (w: Word | undefined) => w && { example: w.example, ...(w.ipa 
 /** 발음기호와 예문 해석을 붙인다. 해석은 영어 문장 자체로 찾으므로 예문이 바뀌면 엉뚱한 해석이 붙지 않는다. */
 export function withHelp(words: readonly Word[], ipa: Readonly<Record<string, string>>, ko: Readonly<Record<string, string>>): Word[] {
   return words.map((w) => {
-    const sound = w.kind === 'word' ? ipa[w.en.toLowerCase()] : undefined
+    const sound = ipa[w.en.toLowerCase()]
     const meaning = w.entry?.exKo ?? (w.example ? ko[sentenceOf(w.example)] : undefined)
     return { ...w, ...(sound ? { ipa: sound } : {}), ...(meaning ? { exampleKo: meaning } : {}) }
   })
