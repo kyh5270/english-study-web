@@ -2,11 +2,11 @@ import type { CSSProperties } from 'react'
 import { ArrowRightIcon, CheckIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db, DEFAULT_GOAL } from '../data/db'
-import { setSetting } from '../data/store'
+import { dueCards, setSetting } from '../data/store'
 import { minutesByDay } from '../domain/progress'
 import { dayKey, daysBetween, weekOf } from '../domain/day'
 import { planDay, type Goal, type PlanItem } from '../domain/planner'
-import { Bars, Loading, Ring, TRACK } from '../ui/kit'
+import { Bars, Loading, Ring, TRACK, WORD_AREAS } from '../ui/kit'
 import { Segments } from '../ui/parts'
 import { VoiceStrip } from '../ui/VoiceStrip'
 
@@ -32,7 +32,7 @@ function Goals({ goal, today }: { goal: Goal; today: string }) {
 export function Today() {
   const today = dayKey(new Date())
   const data = useLiveQuery(async () => {
-    const [goal, attempts, due, voices] = await Promise.all([db.settings.get('goal'), db.attempts.toArray(), db.cards.where('due').belowOrEqual(Date.now()).count(), db.voices.toArray()])
+    const [goal, attempts, due, voices] = await Promise.all([db.settings.get('goal'), db.attempts.toArray(), dueCards().count(), db.voices.toArray()])
     return { goal: (goal?.value as Goal | undefined) ?? DEFAULT_GOAL, attempts, due, voices }
   }, [])
   if (!data) return <Loading />
@@ -54,6 +54,7 @@ export function Today() {
         <h1>{m}월 {d}일 {new Date(`${today}T00:00`).toLocaleDateString('ko-KR', { weekday: 'long' })}</h1>
         <Segments label="하루 학습 시간" value={goal.minutes} options={[[20, '20분'], [40, '40분'], [60, '60분']]} onChange={(v) => void setSetting('goal', { ...goal, minutes: v })} />
       </div>
+      <nav className="switch solid" aria-label="단어">{WORD_AREAS.map((a) => <a key={a.track} data-track={a.track} href={`#/words/${a.track}`}><span>{a.short}</span> <span>단어</span></a>)}</nav>
       <div className="home">
         <section className="hero" data-track={now.track}>
           <span className="art"><Bars values={voice?.length ? voice : undefined} /></span>

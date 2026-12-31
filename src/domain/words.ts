@@ -1,0 +1,120 @@
+import type { SpeakingUnit, TalkScene, TepsUnit, WritingTask } from './content'
+import type { Track } from './progress'
+import type { ReviewCard } from './srs'
+
+export interface Example { before: string; hit: string; after: string }
+export interface Word { id: string; en: string; ko: string; kind: 'word' | 'idiom'; example: Example | null; mine: boolean }
+export interface MyWord { id: string; track: Track; en: string; ko: string; at: number }
+
+const HANGUL = /[가-힣]/
+const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+
+/** 문장 부호와 대소문자가 달라도 같은 말이면 같은 카드를 쓴다. 영역이 겹쳐도 한 번만 외운다. */
+export const wordKey = (en: string): string => en.toLowerCase().replace(/[’]/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim()
+export const wordId = (en: string): string => `word:${wordKey(en)}`
+export const isWordCard = (card: Pick<ReviewCard, 'id'>): boolean => card.id.startsWith('word:')
+export const kindOf = (en: string): Word['kind'] => (/\s/.test(en.trim()) ? 'idiom' : 'word')
+
+/** 첫 단어만 활용형을 허용한다. 뒤 단어까지 풀면 다른 표현이 섞인다. */
+function finder(en: string): RegExp {
+  const [first = '', ...rest] = en.replace(/[.?!…]+$/, '').trim().split(/\s+/)
+  const forms = /^[a-z]{3,}$/i.test(first)
+    ? `(?:${escape(first)}(?:s|es|d|ed|ing)?|${escape(first.replace(/[ey]$/i, ''))}(?:ing|ed|es|ies|ied))`
+    : escape(first)
+  return new RegExp(`(?<![A-Za-z'])${[forms, ...rest.map(escape)].join('\\s+')}(?![A-Za-z])`, 'i')
+}
+const sentences = (text: string) => text.split('\n').flatMap((l) => l.replace(/^[A-Z]:\s*/, '').split(/(?<=[.?!])\s+/)).map((s) => s.trim())
+
+export function findExample(en: string, texts: readonly string[]): Example | null {
+  const pattern = finder(en)
+  for (const s of texts.flatMap(sentences)) {
+    const found = s.length <= 220 && !HANGUL.test(s) && !s.includes('__') ? pattern.exec(s) : null
+    if (found && found[0].length < s.length - 1) return { before: s.slice(0, found.index), hit: found[0], after: s.slice(found.index + found[0].length) }
+  }
+  return null
+}
+
+const fill = (text: string, option: string) => option.split(' / ').reduce((t, part) => t.replace(/_{2,}/, part), text)
+/** 오답 선택지는 틀린 영어일 수 있어 예문으로 쓰지 않는다. */
+function tepsTexts(u: TepsUnit): string[] {
+  const right = u.questions.map((q) => q.options[q.answer]!)
+  const main = [u.passage ?? '', ...(u.script ?? []).map((l) => l.text), ...u.questions.map((q) => q.prompt)]
+  return [...main.map((t) => fill(t, right[0]!)), ...right]
+}
+function speakingTexts(u: SpeakingUnit): string[] {
+  if (u.part === 'read') return [u.text]
+  if (u.part === 'picture' || u.part === 'opinion') return [u.sample]
+  return u.questions.flatMap((q) => [q.sample, q.question])
+}
+export interface WordSource { texts: string[]; items: readonly { en: string; ko: string }[] }
+export const fromTeps = (u: TepsUnit): WordSource => ({ texts: tepsTexts(u), items: u.vocab })
+export const fromSpeaking = (u: SpeakingUnit): WordSource => ({ texts: speakingTexts(u), items: u.expressions })
+export const fromTalk = (u: TalkScene): WordSource => ({ texts: u.turns.flatMap((t) => (t.who === 'me' ? [t.sample, t.simpler] : [t.en])), items: u.expressions })
+export const fromWriting = (u: WritingTask): WordSource => ({ texts: [u.sample], items: u.expressions })
+
+const hash = (s: string) => {
+  let h = 2166136261
+  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619)
+  return h >>> 0
+}
+/** 숫자가 든 표현은 그 문항에서만 쓸모가 있어 뺀다. 예문이 있는 것부터, 늘 같은 순서로 섞어 비슷한 단어가 붙지 않게 한다. */
+export function collectWords(sources: readonly WordSource[]): Word[] {
+  const out = new Map<string, Word>()
+  for (const { texts, items } of sources)
+    for (const { en, ko } of items) {
+      const id = wordId(en)
+      if (/\d/.test(en) || out.get(id)?.example) continue
+      out.set(id, { id, en, ko, kind: kindOf(en), example: findExample(en, texts), mine: false })
+    }
+  return [...out.values()].sort((a, b) => Number(!a.example) - Number(!b.example) || hash(a.id) - hash(b.id))
+}
+export function withMine(words: readonly Word[], mine: readonly MyWord[]): Word[] {
+  const own = mine.map((m) => ({ id: m.id, en: m.en, ko: m.ko, kind: kindOf(m.en), example: words.find((w) => w.id === m.id)?.example ?? null, mine: true }))
+  const taken = new Set(own.map((w) => w.id))
+  return [...own, ...words.filter((w) => !taken.has(w.id))]
+}
+
+export type Step = 'learn' | 'meaning' | 'listen' | 'context' | 'spell' | 'say'
+export interface Quiz { word: Word; step: Step }
+
+/** 처음에는 뜻 고르기, 다음에는 듣기, 그 뒤로는 영역에서 실제로 쓰는 방식으로 떠올린다. */
+export function stepFor(track: Track, reps: number, hasVoice: boolean): Step {
+  if (reps === 0) return 'learn'
+  if (reps === 1) return hasVoice ? 'listen' : 'meaning'
+  return track === 'teps' ? 'context' : track === 'writing' ? 'spell' : 'say'
+}
+export function buildSession(track: Track, words: readonly Word[], cards: ReadonlyMap<string, ReviewCard>, options: { now: number; fresh: number; starred: ReadonlySet<string>; hasVoice: boolean }): Quiz[] {
+  const due = words.filter((w) => (cards.get(w.id)?.due ?? Infinity) <= options.now).sort((a, b) => cards.get(a.id)!.due - cards.get(b.id)!.due).slice(0, 60)
+  const unseen = words.filter((w) => !cards.has(w.id))
+  const first = (w: Word) => Number(w.mine || options.starred.has(w.id))
+  const fresh = [...unseen].sort((a, b) => first(b) - first(a)).slice(0, Math.max(0, options.fresh))
+  return [...due.map((word) => ({ word, step: stepFor(track, cards.get(word.id)!.state.reps, options.hasVoice) })), ...fresh.map((word) => ({ word, step: 'learn' as const }))]
+}
+/** 방금 배운 것과 틀린 것은 세 문제 뒤에 다시 묻는다. */
+export function advance(queue: readonly Quiz[], again: boolean): Quiz[] {
+  const [head, ...rest] = queue
+  if (!head || !again) return rest
+  return [...rest.slice(0, 3), { word: head.word, step: 'meaning' as const }, ...rest.slice(3)]
+}
+
+const tokens = (ko: string) => new Set(ko.split(/[^가-힣A-Za-z]+/).filter((t) => t.length > 1))
+/** 뜻이 겹치는 단어는 정답이 둘이 될 수 있어 오답 후보에서 뺀다. */
+export function choices(word: Word, pool: readonly Word[]): Word[] {
+  const mine = tokens(word.ko)
+  const wrong: Word[] = []
+  const start = hash(word.id) % Math.max(1, pool.length)
+  for (const kind of [true, false])
+    for (let i = 0; i < pool.length && wrong.length < 3; i++) {
+      const w = pool[(start + i) % pool.length]!
+      if ((w.kind === word.kind) !== kind || w.id === word.id || wrong.some((x) => x.ko === w.ko || x.id === w.id)) continue
+      if (w.ko === word.ko || [...tokens(w.ko)].some((t) => mine.has(t))) continue
+      wrong.push(w)
+    }
+  const out = [...wrong]
+  out.splice(hash(`${word.id}?`) % (wrong.length + 1), 0, word)
+  return out
+}
+/** `~ing`처럼 자리만 나타내는 표시는 쓰지 않아도 맞다. */
+const spoken = (en: string) => wordKey(en.replace(/(?:~|(?<=\s)-)\S*/g, ' '))
+export const spelledRight = (word: Word, typed: string): boolean => spoken(typed) === spoken(word.en)
+export const spellHint = (en: string): string => en.replace(/(?<!(?:~|\s-)[A-Za-z]*)[A-Za-z']+/g, (w) => w[0]! + '_'.repeat(w.length - 1))

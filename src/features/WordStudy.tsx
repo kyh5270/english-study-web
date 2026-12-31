@@ -1,0 +1,123 @@
+import { useRef, useState } from 'react'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { Rating, type Grade } from 'ts-fsrs'
+import { db } from '../data/db'
+import { gradeWord } from '../data/store'
+import { loadWords } from '../data/words'
+import { dayKey } from '../domain/day'
+import type { Track } from '../domain/progress'
+import { advance, buildSession, choices, spellHint, spelledRight, withMine, type Quiz, type Step, type Word } from '../domain/words'
+import { hasEnglishVoice } from '../ui/hooks/speech'
+import { useCountdown, useKeys, useOnMount } from '../ui/hooks/timing'
+import { Loading } from '../ui/kit'
+import { Clock, Listen } from '../ui/parts'
+import { WordBody } from './Words'
+
+const LIMIT = 25
+const GRADES: readonly (readonly [Grade, string])[] = [[Rating.Again, '모름'], [Rating.Hard, '어려움'], [Rating.Good, '맞음'], [Rating.Easy, '쉬움']]
+const ASK: Record<Step, string> = { learn: '새 단어', meaning: '뜻 고르기', listen: '듣고 뜻 고르기', context: '문맥에서 고르기', spell: '철자 쓰기', say: '영어로 말하기' }
+
+interface Ready { queue: Quiz[]; words: Word[] }
+async function prepare(track: Track, extra: number): Promise<Ready> {
+  const [words, mine, cards, stars, today, daily, hasVoice] = await Promise.all([
+    loadWords(track), db.myWords.where('track').equals(track).toArray(), db.cards.where('id').startsWith('word:').toArray(), db.stars.toArray(),
+    db.attempts.where('day').equals(dayKey(new Date())).toArray(), db.settings.get('newWords'), hasEnglishVoice(),
+  ])
+  const all = withMine(words, mine)
+  const left = Math.max(0, ((daily?.value as number | undefined) ?? 12) - today.filter((a) => a.tag === '새 단어').length)
+  return { words: all, queue: buildSession(track, all, new Map(cards.map((c) => [c.id, c])), { now: Date.now(), fresh: extra || left, starred: new Set(stars.map((s) => s.id)), hasVoice }) }
+}
+
+function Question({ quiz, pool, onDone }: { quiz: Quiz; pool: readonly Word[]; onDone: (grade: Grade) => void }) {
+  const { word, step } = quiz
+  const [picked, setPicked] = useState<string | null>(null)
+  const [typed, setTyped] = useState('')
+  const [result, setResult] = useState<boolean | null>(null)
+  const [deadline] = useState(() => (step === 'context' ? Date.now() + LIMIT * 1000 : null))
+  const starred = useLiveQuery(async () => (await db.stars.get(word.id)) !== undefined, [word.id]) ?? false
+  const ms = useCountdown(result === null ? deadline : null, LIMIT * 1000, () => setResult(false))
+  const pick = step === 'meaning' || step === 'listen' || step === 'context'
+  const [options] = useState(() => (pick ? choices(word, pool) : []))
+  const choose = (w: Word) => { if (result === null) { setPicked(w.id); setResult(w.id === word.id) } }
+  const settle = () => onDone(result ? Rating.Good : Rating.Again)
+  useKeys((key) => {
+    if (result !== null && step !== 'say' && (key === 'Enter' || key === ' ')) { settle(); return true }
+    if (result === null && step === 'say' && (key === 'Enter' || key === ' ')) { setResult(true); return true }
+    const g = step === 'say' && result !== null ? GRADES[Number(key) - 1] : undefined
+    if (g) { onDone(g[0]); return true }
+    const w = pick && result === null ? options[Number(key) - 1] : undefined
+    if (w) { choose(w); return true }
+    return false
+  })
+  return (
+    <>
+      {result === null && (
+        <section className="panel stack">
+          {step === 'meaning' && <><p className={word.en.length > 18 ? 'term long en' : 'term en'} lang="en">{word.en}</p><div><Listen lines={[{ text: word.en }]} label="발음 듣기" /></div></>}
+          {step === 'listen' && <><p>소리를 듣고 뜻을 고른다.</p><div><Listen lines={[{ text: word.en }]} label="단어 듣기" /></div></>}
+          {step === 'context' && <><div className="row between"><p className="mean">{word.ko}</p><Clock ms={ms} total={LIMIT} small /></div>{word.example && <p className="en" lang="en">{word.example.before}<span aria-label="빈칸">______</span>{word.example.after}</p>}</>}
+          {step === 'spell' && <><p className="mean">{word.ko}</p><p className="en num hint" aria-label="첫 글자 도움">{spellHint(word.en)}</p>
+            <form className="stack" onSubmit={(e) => { e.preventDefault(); setResult(spelledRight(word, typed)) }}>
+              <label className="field">영어로 쓰기<input lang="en" autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} value={typed} onChange={(e) => setTyped(e.target.value)} /></label>
+              <div className="row"><button type="submit" className="btn main" disabled={!typed.trim()}>확인</button><button type="button" className="btn quiet" onClick={() => setResult(false)}>모르겠다</button></div>
+            </form></>}
+          {step === 'say' && <><p className="mean">{word.ko}</p><p className="muted">영어로 소리 내어 말한 뒤 답을 본다.</p><button type="button" className="btn main big" onClick={() => setResult(true)}>말해 본 뒤 답 보기</button></>}
+        </section>
+      )}
+      {pick && <div className="options" role="group" aria-label="보기">{options.map((w, i) => <button type="button" key={w.id} className={`option${result !== null && w.id === word.id ? ' right' : ''}${result === false && w.id === picked ? ' wrong' : ''}`} disabled={result !== null} onClick={() => choose(w)}><b>{i + 1}</b><span lang={step === 'context' ? 'en' : undefined} className={step === 'context' ? 'en' : undefined}>{step === 'context' ? w.en : w.ko}</span></button>)}</div>}
+      {result !== null && (
+        <>
+          {step !== 'say' && <p className={result ? 'verdict ok' : 'verdict'} role="status"><strong>{result ? '맞았다' : step === 'context' && !picked ? '시간이 끝났다' : '조금 뒤에 다시 나온다'}</strong>{step === 'spell' && !result && typed.trim() ? <span className="en"> 쓴 답: {typed}</span> : null}</p>}
+          <section className="panel stack"><WordBody word={word} starred={starred} /></section>
+          <div className="dock">{step === 'say' ? <div className="grades wide">{GRADES.map(([g, label]) => <button type="button" className="btn" key={label} onClick={() => onDone(g)}>{label}</button>)}</div> : <button type="button" className="btn main big" onClick={settle}>다음</button>}</div>
+        </>
+      )}
+    </>
+  )
+}
+
+export function WordStudy({ track, extra }: { track: Track; extra: number }) {
+  const [ready, setReady] = useState<Ready | null>(null)
+  const [turn, setTurn] = useState(0)
+  const [count, setCount] = useState({ right: 0, all: 0, fresh: 0 })
+  const [failed, setFailed] = useState(false)
+  const started = useRef(0)
+  useOnMount((signal) => {
+    prepare(track, extra).then((r) => { if (!signal.aborted) { started.current = Date.now(); setReady(r) } }, () => { if (!signal.aborted) setFailed(true) })
+  })
+  const quiz = ready?.queue[0]
+  const starred = useLiveQuery(async () => (quiz ? (await db.stars.get(quiz.word.id)) !== undefined : false), [quiz?.word.id]) ?? false
+  const move = (again: boolean) => {
+    started.current = Date.now()
+    setReady((r) => r && { ...r, queue: advance(r.queue, again) })
+    setTurn((n) => n + 1)
+    window.scrollTo(0, 0)
+  }
+  const done = (grade: Grade) => {
+    if (!quiz) return
+    const seconds = Math.min(90, (Date.now() - started.current) / 1000)
+    void gradeWord(track, quiz.word, grade, seconds)
+    setCount((c) => ({ ...c, all: c.all + 1, right: c.right + Number(grade !== Rating.Again) }))
+    move(grade === Rating.Again)
+  }
+  const learned = () => { setCount((c) => ({ ...c, fresh: c.fresh + 1 })); move(true) }
+  useKeys((key) => { if (quiz?.step !== 'learn' || (key !== 'Enter' && key !== ' ')) return false; learned(); return true })
+  if (failed) return <p className="note bad" role="alert">단어를 불러오지 못했다. 화면을 새로 고친다.</p>
+  if (!ready) return <Loading />
+  if (!quiz)
+    return (
+      <div className="stack">
+        <h1>{count.all ? '오늘 단어를 마쳤다' : '지금 할 단어가 없다'}</h1>
+        {count.all > 0 && <p>새 단어 {count.fresh}개를 배웠고, {count.all}번 묻는 동안 {count.right}번 맞혔다.</p>}
+        <div className="row"><a className="btn main" href={`#/words/${track}`}>단어장으로</a><a className="btn" href="#/">오늘 계획으로</a></div>
+      </div>
+    )
+  return (
+    <div className="stack">
+      <div className="row between"><h1 className="step">{ASK[quiz.step]}</h1><p className="muted"><span className="num">{ready.queue.length}</span>개 남음</p></div>
+      {quiz.step === 'learn'
+        ? <><section className="panel stack"><WordBody word={quiz.word} starred={starred} /></section><div className="dock"><button type="button" className="btn main big" onClick={learned}>외웠다. 조금 뒤에 물어보기</button></div></>
+        : <Question key={turn} quiz={quiz} pool={ready.words} onDone={done} />}
+    </div>
+  )
+}

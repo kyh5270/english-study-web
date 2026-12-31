@@ -1,7 +1,8 @@
-import type { Grade } from 'ts-fsrs'
+import { Rating, type Grade } from 'ts-fsrs'
 import { dayKey } from '../domain/day'
 import type { TepsUnit } from '../domain/content'
-import type { Attempt } from '../domain/progress'
+import type { Attempt, Track } from '../domain/progress'
+import { isWordCard, type Word } from '../domain/words'
 import { newCard, review, type ReviewCard } from '../domain/srs'
 import { db, type Setting } from './db'
 
@@ -28,6 +29,16 @@ export async function addUnits(units: readonly TepsUnit[]): Promise<number> {
 export async function gradeCard(card: ReviewCard, grade: Grade, now = new Date()): Promise<void> {
   await db.cards.put(review(card, grade, now))
 }
+/** 처음 채점한 순간에 카드가 생긴다. 그래서 중간에 나가도 배우지 않은 단어가 복습에 섞이지 않는다. */
+export async function gradeWord(track: Track, word: Word, grade: Grade, seconds: number, now = new Date()): Promise<void> {
+  await db.transaction('rw', db.cards, db.attempts, async () => {
+    const before = await db.cards.get(word.id)
+    await db.cards.put(review(before ?? newCard({ id: word.id, source: track, front: word.ko, back: word.en, note: '' }, now), grade, now))
+    await saveAttempts([{ track, part: 'word', unitId: word.id, question: 0, score: grade === Rating.Again ? 0 : 1, seconds, tag: before ? '단어 복습' : '새 단어', mode: 'drill' }], now)
+  })
+}
+/** 단어는 단어 화면에서만 복습하므로 복습함에서는 뺀다. */
+export const dueCards = (now = Date.now()) => db.cards.where('due').belowOrEqual(now).filter((c) => !isWordCard(c))
 export async function saveRecording(input: { unitId: string; question: number; seconds: number; blob: Blob; peaks: number[] }, now = new Date()): Promise<void> {
   const { peaks } = input
   const day = dayKey(now)

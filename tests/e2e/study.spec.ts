@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs'
-import { expect, test } from './base'
+import { expect, openLock, test } from './base'
 
 const DRAFT = 'Dear Ms Carter, I am sorry but I have to move our meeting on Tuesday because of report to director.'
 const REPLY = JSON.stringify({ summary: '뜻이 잘 통한다', corrections: [{ original: 'because of report to director', better: 'because I have to report to the director', why: '이유는 절로 쓴다' }], upgraded: 'Dear Ms. Carter, ...', next: '관사 연습' })
@@ -52,6 +52,7 @@ test('백업을 저장하고 다른 브라우저에서 불러오면 기록이 �
   const file = await (await waiting).path()
   expect(JSON.parse(readFileSync(file, 'utf8')).attempts).toHaveLength(1)
   const other = await (await browser.newContext({ baseURL: 'http://localhost:4173/english-study-web/' })).newPage()
+  await openLock(other)
   await other.goto('#/records')
   await other.getByLabel('백업 불러오기').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{}') })
   await other.getByRole('button', { name: '바꾸기' }).click()

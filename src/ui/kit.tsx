@@ -6,6 +6,10 @@ export const TRACK: Record<PlanItem['track'], { label: string; Icon: typeof Hous
   speaking: { label: '토익 스피킹', Icon: MicrophoneIcon }, teps: { label: 'TEPS', Icon: ExamIcon }, talk: { label: '회화', Icon: ChatsCircleIcon },
   writing: { label: '작문', Icon: PencilSimpleLineIcon }, review: { label: '복습', Icon: CardsIcon },
 }
+export const WORD_AREAS = [
+  { track: 'talk', label: '회화 단어', short: '회화', Icon: ChatsCircleIcon }, { track: 'writing', label: '작문 단어', short: '작문', Icon: PencilSimpleLineIcon },
+  { track: 'speaking', label: '토스 단어', short: '토스', Icon: MicrophoneIcon }, { track: 'teps', label: '텝스 단어', short: '텝스', Icon: ExamIcon },
+] as const
 const PART_ICON: Record<string, typeof HouseIcon> = {
   read: BookOpenTextIcon, picture: ImageIcon, respond: PhoneCallIcon, info: TableIcon, opinion: ChatCenteredTextIcon, L3: ChatsCircleIcon, L4: MicrophoneIcon, L5: PresentationChartIcon, L: HeadphonesIcon, V1: ChatCenteredTextIcon, G3: ExamIcon, R4: BookOpenTextIcon, V: TextAaIcon, G: PuzzlePieceIcon, R: ArticleIcon,
   daily: HouseIcon, travel: SuitcaseRollingIcon, work: BriefcaseIcon, email: EnvelopeSimpleIcon, report: PresentationChartIcon,

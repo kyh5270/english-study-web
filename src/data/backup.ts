@@ -22,14 +22,16 @@ const backupSchema = z.object({
   voices: z.array(z.object({ day: z.string(), seconds: z.number(), peaks: z.array(z.number()) })),
   drafts: z.array(z.object({ taskId: z.string(), first: z.string(), revised: z.string(), done: z.boolean(), at: z.number() })),
   extra: z.array(tepsUnit).default([]),
-  settings: z.array(z.object({ key: z.enum(['goal', 'theme', 'lastBackup']), value: z.unknown() })),
+  myWords: z.array(z.object({ id: z.string(), track: z.enum(['speaking', 'teps', 'talk', 'writing']), en: z.string(), ko: z.string(), at: z.number() })).default([]),
+  stars: z.array(z.object({ id: z.string(), at: z.number() })).default([]),
+  settings: z.array(z.object({ key: z.enum(['goal', 'theme', 'lastBackup', 'newWords', 'wordTrack']), value: z.unknown() })),
 })
 
 export async function exportBackup(now = Date.now()): Promise<string> {
-  const [attempts, cards, voices, drafts, settings, extra] = await Promise.all([
-    db.attempts.toArray(), db.cards.toArray(), db.voices.toArray(), db.drafts.toArray(), db.settings.toArray(), db.extra.toArray(),
+  const [attempts, cards, voices, drafts, settings, extra, myWords, stars] = await Promise.all([
+    db.attempts.toArray(), db.cards.toArray(), db.voices.toArray(), db.drafts.toArray(), db.settings.where('key').notEqual('unlocked').toArray(), db.extra.toArray(), db.myWords.toArray(), db.stars.toArray(),
   ])
-  return JSON.stringify({ app: 'english-study-web', version: 1, exportedAt: now, attempts, cards, voices, drafts, settings, extra })
+  return JSON.stringify({ app: 'english-study-web', version: 1, exportedAt: now, attempts, cards, voices, drafts, settings, extra, myWords, stars })
 }
 
 /** 전부 검사한 뒤 한 번에 바꾼다. 중간에 실패하면 원래 기록이 남는다. 풀던 모의시험은 이 기기 것을 둔다. */
@@ -44,14 +46,16 @@ export async function importBackup(raw: string): Promise<{ ok: true; attempts: n
   if (!parsed.success) return { ok: false }
   const b = parsed.data
   try {
-    await db.transaction('rw', [db.attempts, db.cards, db.voices, db.drafts, db.settings, db.extra], async () => {
-      await Promise.all([db.attempts.clear(), db.cards.clear(), db.voices.clear(), db.drafts.clear(), db.settings.clear(), db.extra.clear()])
+    await db.transaction('rw', [db.attempts, db.cards, db.voices, db.drafts, db.settings, db.extra, db.myWords, db.stars], async () => {
+      await Promise.all([db.attempts.clear(), db.cards.clear(), db.voices.clear(), db.drafts.clear(), db.settings.where('key').notEqual('unlocked').delete(), db.extra.clear(), db.myWords.clear(), db.stars.clear()])
       await db.attempts.bulkAdd(b.attempts)
       await db.cards.bulkAdd(b.cards)
       await db.voices.bulkAdd(b.voices)
       await db.drafts.bulkAdd(b.drafts)
       await db.settings.bulkAdd(b.settings)
       await db.extra.bulkAdd(b.extra)
+      await db.myWords.bulkAdd(b.myWords)
+      await db.stars.bulkAdd(b.stars)
     })
   } catch {
     return { ok: false }

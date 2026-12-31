@@ -1,11 +1,13 @@
 import { Component, lazy, Suspense, useState, ViewTransition, type ReactNode } from 'react'
-import { CardsIcon, ChartBarIcon, ChatsCircleIcon, ExamIcon, HouseIcon, MicrophoneIcon, PencilSimpleLineIcon, WaveformIcon, XIcon } from '@phosphor-icons/react'
+import { CardsIcon, ChartBarIcon, ChatsCircleIcon, ExamIcon, HouseIcon, MicrophoneIcon, PencilSimpleLineIcon, TextAaIcon, WaveformIcon, XIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useRegisterSW } from 'virtual:pwa-register/react'
-import { db } from './data/db'
+import { isUnlocked } from './data/lock'
+import { dueCards } from './data/store'
+import { Lock } from './features/Lock'
 import { Today } from './features/Today'
 import { useRoute } from './ui/hooks/route'
-import { Loading } from './ui/kit'
+import { Loading, WORD_AREAS } from './ui/kit'
 import { useSaveFailure } from './ui/hooks/device'
 import { useMinute } from './ui/hooks/timing'
 import { useTheme } from './ui/hooks/theme'
@@ -15,6 +17,7 @@ const Teps = lazy(() => import('./features/Teps'))
 const Talk = lazy(() => import('./features/Talk'))
 const Writing = lazy(() => import('./features/Writing'))
 const Review = lazy(() => import('./features/Review'))
+const Words = lazy(() => import('./features/Words'))
 const Records = lazy(() => import('./features/Records'))
 
 const AREAS = [['', '오늘', HouseIcon], ['speaking', '토스', MicrophoneIcon], ['teps', '텝스', ExamIcon], ['talk', '회화', ChatsCircleIcon], ['writing', '작문', PencilSimpleLineIcon]] as const
@@ -40,41 +43,50 @@ function Page({ area, rest }: { area: string; rest: string[] }) {
   if (area === 'teps') return <Teps path={rest} />
   if (area === 'talk') return <Talk path={rest} />
   if (area === 'writing') return <Writing path={rest} />
+  if (area === 'words') return <Words path={rest} />
   if (area === 'review') return <Review />
   if (area === 'records') return <Records />
   return <Today />
 }
 
-export const App = () => <Boundary><Shell /></Boundary>
+export const App = () => <Boundary><Gate /></Boundary>
+
+function Gate() {
+  const open = useLiveQuery(isUnlocked, [])
+  useTheme()
+  if (open === undefined) return null
+  return open ? <Shell /> : <Lock />
+}
 
 function Shell() {
   const [area = '', ...rest] = useRoute()
   const inExam = rest[0] === 'mock' && rest.length > 1
-  const focus = rest.length > 0
+  const words = area === 'words'
+  const focus = rest.length > (words ? 1 : 0)
   const minute = useMinute()
-  const due = useLiveQuery(() => db.cards.where('due').belowOrEqual(Date.now()).count(), [minute]) ?? 0
+  const due = useLiveQuery(() => dueCards().count(), [minute]) ?? 0
   const failed = useSaveFailure()
   const [replaced, setReplaced] = useState(false)
   const { needRefresh: [stale], updateServiceWorker } = useRegisterSW({ onNeedReload: () => setReplaced(true) })
   const reopen = () => { if (replaced) window.location.reload(); else void updateServiceWorker(true) }
-  useTheme()
   const link = ([path, label, Icon]: (typeof AREAS)[number] | (typeof TOOLS)[number]) => {
     const here = area === path
     return <a key={path} href={`#/${path}`} aria-current={here ? 'page' : undefined}><Icon size={26} weight={here ? 'fill' : 'regular'} aria-hidden="true" /><span className="label">{label}</span>{path === 'review' && due > 0 ? <span className="due">{due > 99 ? '99+' : due}</span> : null}</a>
   }
   return (
-    <div className={`app${inExam ? '' : ' shell'}${focus && !inExam ? ' focus' : ''}`} data-track={area || undefined}>
+    <div className={`app${inExam ? '' : ' shell'}${focus && !inExam ? ' focus' : ''}`} data-track={(words ? rest[0] : area) || undefined}>
       {!inExam && (
         <header className="side">
           <a className="brand" href="#/" aria-label="English Study"><i className="logo"><WaveformIcon size={22} weight="bold" aria-hidden="true" /></i><span>English Study</span></a>
-          <nav className="nav areas" aria-label="학습 영역">{AREAS.map(link)}</nav>
+          <nav className="nav areas" aria-label="학습 영역">{AREAS.map(link)}<a className="phone" href="#/words" aria-current={words ? 'page' : undefined}><TextAaIcon size={26} weight={words ? 'fill' : 'regular'} aria-hidden="true" /><span className="label">단어</span></a></nav>
+          <nav className="nav vocab" aria-label="단어 영역 메뉴"><p>단어</p>{WORD_AREAS.map(({ track, label, short, Icon }) => { const here = words && rest[0] === track; return <a key={track} href={`#/words/${track}`} aria-label={label} aria-current={here ? 'page' : undefined}><Icon size={26} weight={here ? 'fill' : 'regular'} aria-hidden="true" /><span className="label">{short}<span className="full"> 단어</span></span></a> })}</nav>
           <nav className="nav tools" aria-label="내 학습">{TOOLS.map(link)}</nav>
         </header>
       )}
       <main>
         {failed && <p className="note" role="alert">방금 한 일을 저장하지 못했을 수 있다. 기기의 남은 공간을 확인하고, 기록 화면에서 백업을 받아 둔다.</p>}
         {(stale || replaced) && !focus && <p className="note row between">새 버전이 준비됐다.<button type="button" className="btn" onClick={reopen}>새 버전 열기</button></p>}
-        {focus && !inExam && <a className="leave" href={`#/${area}`} aria-label="나가기"><XIcon size={26} weight="bold" aria-hidden="true" /></a>}
+        {focus && !inExam && <a className="leave" href={`#/${words ? `${area}/${rest[0]}` : area}`} aria-label="나가기"><XIcon size={26} weight="bold" aria-hidden="true" /></a>}
         <Boundary key={[area, ...rest].join('/')}>
           <Suspense fallback={<Loading />}>
             <ViewTransition key={[area, ...rest].join('/')}><div><Page area={area} rest={rest} /></div></ViewTransition>

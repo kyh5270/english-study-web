@@ -21,6 +21,15 @@ npm run dev
 2. Actions 탭에서 "Pages 배포"를 직접 실행한다.
 3. `https://<계정>.github.io/english-study-web/`을 연다.
 
+## 비밀번호
+
+첫 화면에서 비밀번호를 묻는다. 저장소에는 비밀번호가 아니라 되돌릴 수 없는 확인값만 있다.
+저장소가 공개라 문항 파일 자체는 숨겨지지 않는다. 비밀번호를 바꾸려면 아래 명령이 출력한 두 줄로 `src/data/lock.ts`의 값을 바꾸고 배포한다.
+
+```bash
+node scripts/password.mjs "20자가 넘는 새 비밀번호"
+```
+
 ## 기기별 사용
 
 | 기기 | 권장 |

@@ -1,0 +1,45 @@
+import { expect, test } from './base'
+
+test('새 단어를 배우고 맞히면 단어장에 복습 날짜가 남고, 복습함에는 섞이지 않는다', async ({ page }) => {
+  await page.goto('#/words/teps')
+  await page.getByRole('button', { name: '하루 6개' }).click()
+  await expect(page.getByText('새 단어 6개, 복습 0개')).toBeVisible()
+  await page.getByRole('link', { name: '시작하기' }).click()
+  const heading = page.getByRole('heading', { level: 1 })
+  const meaning = new Map<string, string>()
+  for (let i = 0; i < 40; i++) {
+    await expect(heading).toHaveText(/새 단어|뜻 고르기|마쳤다/)
+    const kind = await heading.textContent()
+    if (kind?.includes('마쳤다')) break
+    const term = (await page.locator('.term').textContent())!
+    if (kind === '새 단어') {
+      meaning.set(term, (await page.locator('.mean').textContent())!)
+      await page.getByRole('button', { name: /외웠다/ }).click()
+    } else {
+      await page.getByRole('group', { name: '보기' }).getByRole('button', { name: meaning.get(term)! }).first().click()
+      await expect(page.getByText('맞았다')).toBeVisible()
+      await page.getByRole('button', { name: '다음' }).click()
+    }
+  }
+  await expect(page.getByText('새 단어 6개를 배웠고, 6번 묻는 동안 6번 맞혔다.')).toBeVisible()
+  await page.getByRole('link', { name: '단어장으로' }).click()
+  await expect(page.getByRole('link', { name: '6개 더 하기' })).toBeVisible()
+  await page.getByRole('button', { name: '모르는 것' }).click()
+  await expect(page.locator('.entries li')).toHaveCount(6)
+  await page.goto('#/review')
+  await expect(page.getByText('지금 복습할 카드가 없다')).toBeVisible()
+})
+
+test('내 단어를 넣고 찾고 별표를 하면 다음 학습에 먼저 나온다', async ({ page }) => {
+  await page.goto('#/words/talk')
+  await page.getByText('내 단어 넣기').click()
+  await page.getByLabel('영어', { exact: true }).fill('hang tight')
+  await page.getByLabel('뜻', { exact: true }).fill('잠깐 기다리다')
+  await page.getByRole('button', { name: '넣기', exact: true }).click()
+  await expect(page.getByRole('status')).toContainText('hang tight')
+  await page.getByLabel('단어 찾기').fill('잠깐 기다리다')
+  await expect(page.locator('.entries li')).toHaveCount(1)
+  await page.getByRole('button', { name: '별표' }).last().click()
+  await page.getByRole('link', { name: '시작하기' }).click()
+  await expect(page.locator('.term')).toHaveText('hang tight')
+})

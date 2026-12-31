@@ -2,7 +2,8 @@ import { useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Rating, type Grade } from 'ts-fsrs'
 import { db } from '../data/db'
-import { gradeCard } from '../data/store'
+import { dueCards, gradeCard } from '../data/store'
+import { isWordCard } from '../domain/words'
 import { intervalLabel, type CardSource } from '../domain/srs'
 import { useKeys, useMinute } from '../ui/hooks/timing'
 import { Bars, Loading } from '../ui/kit'
@@ -16,9 +17,9 @@ export default function Review() {
   const [done, setDone] = useState(0)
   const minute = useMinute()
   const data = useLiveQuery(async () => ({
-    due: await db.cards.where('due').belowOrEqual(Date.now()).sortBy('due'),
-    total: await db.cards.count(),
-    next: await db.cards.orderBy('due').first(),
+    due: await dueCards().sortBy('due'),
+    total: await db.cards.filter((c) => !isWordCard(c)).count(),
+    next: await db.cards.orderBy('due').filter((c) => !isWordCard(c)).first(),
   }), [done, minute])
   const card = data?.due[0]
   const open = card !== undefined && openId === card.id
