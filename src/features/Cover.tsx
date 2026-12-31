@@ -119,7 +119,7 @@ function Write({ round, side, more, onDone }: RoundProps & { onDone: (w: CoverWo
       <ul className="cover">
         {list.map((w, i) => {
           if (i !== at) return <li key={w.word.id} className={i < at ? (scores[i] ? 'hit' : 'miss') : undefined}>{i > at && side === 'en' ? <i className="lid" /> : <En w={w} />}{i > at && side === 'ko' ? <i className="lid" /> : <span>{w.word.ko}</span>}</li>
-          if (wrong) return <li key={w.word.id} ref={showHere} className="now"><En w={w} /><span>{w.word.ko}</span></li>
+          if (wrong) return <li key={w.word.id} ref={showHere} className="now"><En w={w} /><span>{w.word.ko}</span>{typed.trim() && <p className="mine" role="status"><small className="muted">내가 쓴 것</small> <span lang={side === 'en' ? 'en' : 'ko'}>{side === 'en' ? wrongWords(w.word.en, typed).map((t, n) => <span key={n}>{n > 0 && ' '}{t.wrong ? <u>{t.text}</u> : t.text}</span>) : typed}</span></p>}</li>
           return (
             <li key={w.word.id} ref={showHere} className="now write">
               {side === 'en' ? <span>{w.word.ko}</span> : <En w={w} />}
@@ -132,16 +132,10 @@ function Write({ round, side, more, onDone }: RoundProps & { onDone: (w: CoverWo
         })}
       </ul>
       {wrong && (
-        <>
-          <section className="panel stack tight" role="status">
-            <p className="small muted">{typed.trim() ? '내가 쓴 것' : '답을 보고 넘어간다'}</p>
-            {typed.trim() && <p className="mine" lang={side === 'en' ? 'en' : 'ko'}>{side === 'en' ? wrongWords(now.word.en, typed).map((t, i) => <span key={i}>{i > 0 && ' '}{t.wrong ? <u>{t.text}</u> : t.text}</span>) : typed}</p>}
-          </section>
           <div className="dock cover-dock">
             {typed.trim() && <button type="button" className="btn big" onClick={() => settle(true)}>맞은 걸로</button>}
             <button type="button" ref={focusField} className="btn main big" onClick={() => settle(false)}>다음</button>
           </div>
-        </>
       )}
     </>
   )
