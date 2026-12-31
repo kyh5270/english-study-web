@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import { expect, test } from './base'
 
 test('랜덤 듣기는 멈출 때까지 다음 말로 넘어가고, 고른 영역만 들려주며 설정을 기억한다', async ({ page }) => {
@@ -50,9 +51,19 @@ test.describe('녹음 목록을 바꿔 끼울 때', () => {
     await page.locator('.entries button').first().click()
     await expect(page.getByRole('button', { name: /^발음 듣기/ }).first()).toBeVisible()
     await expect(page.getByRole('button', { name: /^발음 듣기/ }).first()).not.toContainText('기기 음성')
-    await page.route(index, (route) => route.fulfill({ contentType: 'text/javascript', body: "export const names = ''; export default { names }" }))
+    await page.route(index, (route) => route.fulfill({ contentType: 'text/javascript', body: "export default { names: '', more: '' }" }))
     await page.reload({ waitUntil: 'domcontentloaded' })
     await page.locator('.entries button').first().click()
     await expect(page.locator('.device-voice:visible').first()).toBeVisible()
+  })
+  test('따로 둔 음성은 음성 저장소에서 가져온다', async ({ page }) => {
+    const { names } = JSON.parse(readFileSync('content/voice/us.json', 'utf8')) as { names: string }
+    await page.route(/\/assets\/us-[^/]*\.js/, (route) => route.fulfill({ contentType: 'text/javascript', body: `export default ${JSON.stringify({ names: '', more: names })}` }))
+    await page.route(/\/english-study-voice\//, (route) => route.fulfill({ path: 'public/voice/silent.mp3', contentType: 'audio/mpeg' }))
+    await page.goto('#/words/talk')
+    await page.locator('.entries button').first().click()
+    const asked = page.waitForRequest(/\/english-study-voice\/voice\/[0-9a-f]{2}\/[0-9a-f]{14}\.mp3$/)
+    await page.getByRole('button', { name: /^발음 듣기/ }).first().click()
+    await asked
   })
 })
