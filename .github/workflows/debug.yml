@@ -20,5 +20,5 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps firefox
       - run: npm run build
-      - run: npx playwright test --trace off --project=pc-firefox debug --repeat-each 60
+      - run: npx playwright test --trace off --project=pc-firefox debug-listen --repeat-each 60
         env: { ALL_BROWSERS: '1', MODE: '${{ matrix.mode }}' }
