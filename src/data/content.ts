@@ -1,3 +1,4 @@
+import type { Accent } from '../domain/voice'
 import { readPauses } from '../domain/words'
 import type { SpeakingUnit, TalkScene, TepsUnit, WordEntry, WritingTask } from '../domain/content'
 import type { TepsSectionId } from '../domain/exam-spec'
@@ -31,6 +32,12 @@ export const loadIpa = table(async () => {
 export const loadExampleKo = {
   talk: table(() => import('../../content/words/ko-talk.json')), writing: table(() => import('../../content/words/ko-writing.json')),
   speaking: table(() => import('../../content/words/ko-speaking.json')), teps: table(() => import('../../content/words/ko-teps.json')),
+}
+const voiceSet = (names: string) => new Set(Array.from({ length: names.length / 8 }, (_, i) => names.slice(i * 8, i * 8 + 8)))
+/** 미리 만든 음성 파일이 있는 말의 목록 */
+export const loadVoiceNames = async (): Promise<Record<Accent, ReadonlySet<string>>> => {
+  const [us, gb] = await Promise.all([import('../../content/voice/us.json'), import('../../content/voice/gb.json')])
+  return { us: voiceSet(us.default.names), gb: voiceSet(gb.default.names) }
 }
 let pauses: Promise<Map<string, number[]>> | null = null
 export const loadPauses = () => (pauses ??= import('../../content/words/pauses.json').then((f) => readPauses(f.default)))

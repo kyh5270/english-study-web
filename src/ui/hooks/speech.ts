@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
 import { liveQuery } from 'dexie'
+import { loadVoiceNames } from '../../data/content'
 import { db } from '../../data/db'
-import { spoken, voicePath, type Accent, type Line } from '../../domain/voice'
+import { spoken, voiceName, voicePath, type Accent, type Line } from '../../domain/voice'
 
 export type { Line }
 /** 누른 순간에 바로 소리를 내야 하므로 고른 발음을 미리 들고 있는다. */
@@ -82,6 +83,10 @@ function utter(line: Line, voice: SpeechSynthesisVoice | null, rate: number, sig
 
 /** 요소 하나를 계속 쓴다. iOS는 손으로 한 번 재생한 요소만 이어서 소리를 내게 한다. */
 let track: HTMLAudioElement | null = null
+let recorded: Awaited<ReturnType<typeof loadVoiceNames>> | null = null
+void loadVoiceNames().then((names) => { recorded = names }, () => undefined)
+/** 파일이 없는 말은 누른 순간에 바로 기기 음성으로 읽는다. 파일을 기다린 뒤에는 iOS가 소리를 막는다. */
+const hasFile = (line: Line) => navigator.onLine && (recorded?.[accent].has(voiceName(line).slice(0, 8)) ?? false)
 const LOAD_LIMIT = 5000
 const file = (path: string) => `${import.meta.env.BASE_URL}${path}`
 /** 미리 만들어 둔 음성 파일을 읽는다. 파일이 없거나 연결이 끊겨 소리가 시작되지 않으면 silent다. */
@@ -127,9 +132,11 @@ export async function say(lines: readonly Line[], signal: AbortSignal, rate = 1)
   for (const [i, line] of lines.entries()) {
     if (signal.aborted) return 'cut'
     if (i > 0) await pause(350, signal)
-    const played = await playFile(line, rate, signal)
-    if (played === 'done') continue
-    if (played === 'cut' || signal.aborted) return 'cut'
+    if (hasFile(line)) {
+      const played = await playFile(line, rate, signal)
+      if (played === 'done') continue
+      if (played === 'cut' || signal.aborted) return 'cut'
+    }
     if (!synth() || dead) return 'missing'
     const voice = pickVoice(line)
     let heard = await utter(line, voice, rate, signal)
