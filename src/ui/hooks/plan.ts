@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db, DEFAULT_GOAL } from '../../data/db'
+import { settleWords } from '../../data/words'
 import { planDayOf, startDay, waitingCards, waitingWords } from '../../data/store'
 import { dayKey } from '../../domain/day'
 import { minutesLeft, planDay, planProgress, type Goal } from '../../domain/planner'
@@ -23,8 +24,8 @@ export function usePlan() {
   }, [minute])
 }
 
-/** 앱을 열거나 날이 바뀌면 그날의 계획을 정해 둔다. */
+/** 앱을 열거나 날이 바뀌면 단어장에서 빠진 단어를 정리한 뒤 그날의 계획을 정해 둔다. */
 export function useDayStart() {
   const today = dayKey(new Date(useMinute() * 60_000))
-  useEffect(() => { if (today) void startDay(new Date()) }, [today])
+  useEffect(() => { if (today) void settleWords().catch(() => undefined).then(() => startDay(new Date())) }, [today])
 }

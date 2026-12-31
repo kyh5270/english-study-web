@@ -73,6 +73,32 @@ export function collectWords(sources: readonly WordSource[]): Word[] {
     }
   return inOrder([...out.values()])
 }
+/** 단어장 검수 결과. 문항의 어휘는 그대로 두고 단어장에서만 빼거나 고친다. 예문의 표제어 자리는 중괄호로 감싼다. */
+export interface WordEdits { drop: Readonly<Record<string, string>>; fix: Readonly<Record<string, { en?: string; ko?: string; ex?: string; exKo?: string }>> }
+const marked = (ex: string): Example | null => {
+  const [, before, hit, after] = /^(.*)\{(.+)\}(.*)$/.exec(ex) ?? []
+  return hit ? { before: before!, hit, after: after! } : null
+}
+export function withEdits(words: readonly Word[], edits: WordEdits): Word[] {
+  const drop = new Set(Object.keys(edits.drop).map(wordId))
+  const fix = new Map(Object.entries(edits.fix).map(([en, f]) => [wordId(en), f]))
+  return inOrder(words.flatMap((w) => {
+    if (drop.has(w.id)) return []
+    const f = fix.get(w.id)
+    if (!f) return [w]
+    const en = f.en ?? w.en
+    return [{ ...w, id: wordId(en), en, kind: kindOf(en), ko: f.ko ?? w.ko, ...(f.ex ? { example: marked(f.ex) } : {}), ...(f.exKo ? { exampleKo: f.exKo } : {}) }]
+  }))
+}
+/** 단어장에서 이름이 바뀌거나 빠진 단어의 옛 카드가 갈 곳. 다른 과목 단어장에 그대로 있으면 옮기지 않는다. */
+export function movedWords(edits: readonly WordEdits[], left: ReadonlySet<string>): Map<string, string | null> {
+  const out = new Map<string, string | null>()
+  for (const e of edits) {
+    for (const en of Object.keys(e.drop)) if (!left.has(wordId(en)) && !out.has(wordId(en))) out.set(wordId(en), null)
+    for (const [en, f] of Object.entries(e.fix)) if (f.en && !left.has(wordId(en))) out.set(wordId(en), wordId(f.en))
+  }
+  return out
+}
 /** 뜻풀이를 갖춘 단어를 같은 순서 규칙으로 섞는다. 같은 단어가 문항에도 있으면 뜻풀이를 갖춘 쪽을 쓴다. */
 export function withEntries(words: readonly Word[], entries: readonly WordEntry[]): Word[] {
   const full = entries.map((e): Word => ({ id: wordId(e.en), en: e.en, ko: e.ko, kind: 'word', example: findExample(e.en, [e.ex]), mine: false, entry: e }))
@@ -91,11 +117,16 @@ export function readPauses(marked: readonly string[]): Map<string, number[]> {
 export function withHelp(words: readonly Word[], ipa: Readonly<Record<string, string>>, ko: Readonly<Record<string, string>>, pauses: ReadonlyMap<string, readonly number[]>): Word[] {
   return words.map((w) => {
     const sound = ipa[w.en.toLowerCase()]
-    const meaning = w.entry?.exKo ?? (w.example ? ko[sentenceOf(w.example)] : undefined)
+    const meaning = w.exampleKo ?? w.entry?.exKo ?? (w.example ? ko[sentenceOf(w.example)] : undefined)
     const cuts = pauses.get(w.en)
     const exampleCuts = w.example ? pauses.get(sentenceOf(w.example)) : undefined
     return { ...w, ...(sound ? { ipa: sound } : {}), ...(meaning ? { exampleKo: meaning } : {}), ...(cuts ? { cuts } : {}), ...(exampleCuts ? { exampleCuts } : {}) }
   })
+}
+/** 실제 영어에서 자주 쓰이는 말부터 배우게 한다. 같은 묶음 안에서는 원래 섞은 순서를 지킨다. 숙어는 가장 드문 낱말을 기준으로 잰 값이다. */
+export function byUse(words: readonly Word[], bands: readonly (readonly string[])[]): Word[] {
+  const band = new Map<string, number>(bands.flatMap((keys, i) => keys.map((k) => [`word:${k}`, i] as const)))
+  return words.toSorted((a, b) => (band.get(a.id) ?? bands.length) - (band.get(b.id) ?? bands.length))
 }
 export function withMine(words: readonly Word[], mine: readonly MyWord[]): Word[] {
   const own = mine.map((m) => ({ id: m.id, en: m.en, ko: m.ko, kind: kindOf(m.en), example: null, ...pickKnown(words.find((w) => w.id === m.id)), mine: true }))

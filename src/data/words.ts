@@ -1,23 +1,40 @@
 import type { Track } from '../domain/progress'
-import { collectWords, fromSpeaking, fromTalk, fromTeps, fromWriting, withEntries, withHelp, wordId, wordKey, type Word } from '../domain/words'
-import { loadExampleKo, loadIpa, loadPauses, loadSpeaking, loadTalk, loadTepsAll, loadWordEntries, loadWriting } from './content'
+import { byUse, collectWords, fromSpeaking, fromTalk, fromTeps, fromWriting, isWordCard, movedWords, withEdits, withEntries, withHelp, wordId, wordKey, type Word } from '../domain/words'
+import { loadBands, loadExampleKo, loadIpa, loadPauses, loadSpeaking, loadTalk, loadTepsAll, loadWordEdits, loadWordEntries, loadWriting } from './content'
 import { db, goneId } from './db'
 
 const load: Record<Track, () => Promise<Word[]>> = {
-  speaking: async () => collectWords((await loadSpeaking()).map(fromSpeaking)),
-  talk: async () => withEntries(collectWords((await loadTalk()).map(fromTalk)), await loadWordEntries.talk()),
-  writing: async () => withEntries(collectWords((await loadWriting()).map(fromWriting)), await loadWordEntries.writing()),
+  speaking: async () => withEdits(collectWords((await loadSpeaking()).map(fromSpeaking)), (await loadWordEdits()).speaking),
+  talk: async () => withEntries(withEdits(collectWords((await loadTalk()).map(fromTalk)), (await loadWordEdits()).talk), await loadWordEntries.talk()),
+  writing: async () => withEntries(withEdits(collectWords((await loadWriting()).map(fromWriting)), (await loadWordEdits()).writing), await loadWordEntries.writing()),
   teps: async () => {
     const all = await loadTepsAll()
-    return collectWords([...all.language, ...all.listening, ...all.reading].map(fromTeps))
+    return withEdits(collectWords([...all.language, ...all.listening, ...all.reading].map(fromTeps)), (await loadWordEdits()).teps)
   },
 }
 const cache = new Map<Track, Promise<Word[]>>()
 export function loadWords(track: Track): Promise<Word[]> {
-  const found = cache.get(track) ?? Promise.all([load[track](), loadIpa(), loadExampleKo[track](), loadPauses()]).then((x) => withHelp(...x))
+  const found = cache.get(track) ?? Promise.all([load[track](), loadIpa(), loadExampleKo[track](), loadPauses(), loadBands()]).then(([words, ipa, ko, pauses, bands]) => byUse(withHelp(words, ipa, ko, pauses), bands))
   cache.set(track, found)
   found.catch(() => cache.delete(track))
   return found
+}
+/** 단어장 검수로 이름이 바뀐 단어는 복습 이력을 옮기고, 빠진 단어의 카드는 지운다. 그대로 두면 단어장에 없는 단어가 계속 밀린 것으로 보인다. */
+export async function settleWords(): Promise<void> {
+  if (!(await db.cards.filter(isWordCard).count())) return
+  const tracks = ['talk', 'writing', 'speaking', 'teps'] as const
+  const [edits, lists] = await Promise.all([loadWordEdits(), Promise.all(tracks.map(loadWords))])
+  const now = new Map(lists.flat().map((w) => [w.id, w]))
+  const moved = movedWords(tracks.map((t) => edits[t]), new Set(now.keys()))
+  await db.transaction('rw', db.cards, db.myWords, db.stars, async () => {
+    const mine = new Set((await db.myWords.toArray()).map((w) => w.id))
+    for (const card of await db.cards.where('id').anyOf([...moved.keys()].filter((id) => !mine.has(id))).toArray()) {
+      const word = now.get(moved.get(card.id) ?? '')
+      if (word && !(await db.cards.get(word.id))) await db.cards.add({ ...card, id: word.id, front: word.ko, back: word.en })
+      if (word && (await db.stars.get(card.id))) await db.stars.put({ id: word.id, at: Date.now() })
+      await db.cards.delete(card.id)
+    }
+  })
 }
 export async function toggleStar(id: string, now = Date.now()): Promise<void> {
   await db.transaction('rw', db.stars, db.gone, async () => {

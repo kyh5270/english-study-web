@@ -76,4 +76,4 @@ npm run check
 
 문항은 모두 새로 만든 연습용이다. 실제 시험의 난도와 다를 수 있고, 앱의 결과는 공식 점수가 아니다.
 TOEIC은 ETS의, TEPS는 서울대학교의 상표이며 이 프로젝트는 두 기관과 관계가 없다.
-글꼴은 Wanted Sans와 Anybody(SIL OFL 1.1), 아이콘은 Phosphor(MIT)다. 영어 음성은 Kokoro-82M(Apache 2.0)으로 미리 만든 파일이고, 미국식이 기본이고 영국식을 고를 수 있다. 파일이 없거나 인터넷이 끊기면 기기 음성으로 읽는다. 문항이나 단어를 올리면 GitHub Actions의 "음성 만들기"가 없는 말만 만들어 같은 브랜치에 넣는다. 몰아 읽는 곳과 빠진 말은 `tests/rhythm.test.ts`와 `tests/voice.test.ts`가 잡는다. 발음기호는 CMU 발음 사전(Copyright 1993-2015 Carnegie Mellon University, BSD 2-Clause)을 미국식 IPA로 바꾸고, 없거나 품사에 따라 강세가 다른 단어는 직접 적었다. 숙어는 단어별 발음을 이어 적고 관사와 전치사는 문장 속 약한 소리로 적는다. 외부 스킬 출처는 `.agents/skills/SOURCES.md`에 있다.
+글꼴은 Wanted Sans와 Anybody(SIL OFL 1.1), 아이콘은 Phosphor(MIT)다. 영어 음성은 Kokoro-82M(Apache 2.0)으로 미리 만든 파일이고, 미국식이 기본이고 영국식을 고를 수 있다. 파일이 없거나 인터넷이 끊기면 기기 음성으로 읽는다. 문항이나 단어를 올리면 GitHub Actions의 "음성 만들기"가 없는 말만 만들어 같은 브랜치에 넣는다. 몰아 읽는 곳과 빠진 말은 `tests/rhythm.test.ts`와 `tests/voice.test.ts`가 잡는다. 발음기호는 CMU 발음 사전(Copyright 1993-2015 Carnegie Mellon University, BSD 2-Clause)을 미국식 IPA로 바꾸고, 없거나 품사에 따라 강세가 다른 단어는 직접 적었다. 숙어는 단어별 발음을 이어 적고 관사와 전치사는 문장 속 약한 소리로 적는다. 새 단어가 나오는 순서는 wordfreq(CC BY-SA 4.0)의 사용 빈도로 정했다. 외부 스킬 출처는 `.agents/skills/SOURCES.md`에 있다.

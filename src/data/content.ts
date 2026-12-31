@@ -1,6 +1,7 @@
 import type { Accent } from '../domain/voice'
 import type { Exam } from '../domain/exams'
-import { readPauses } from '../domain/words'
+import type { Track } from '../domain/progress'
+import { readPauses, type WordEdits } from '../domain/words'
 import type { SpeakingUnit, TalkScene, TepsUnit, WordEntry, WritingTask } from '../domain/content'
 import type { TepsSectionId } from '../domain/exam-spec'
 
@@ -36,6 +37,10 @@ export const loadIpa = table(async () => {
   const [word, phrase] = await Promise.all([import('../../content/words/ipa.json'), import('../../content/words/ipa-phrases.json')])
   return { default: { ...phrase.default, ...word.default } }
 })
+let edits: Promise<Record<Track, WordEdits>> | null = null
+export const loadWordEdits = () => (edits ??= import('../../content/words/edits.json').then((f) => f.default as Record<Track, WordEdits>).catch(forget(() => { edits = null })))
+let bands: Promise<string[][]> | null = null
+export const loadBands = () => (bands ??= import('../../content/words/bands.json').then((f) => f.default).catch(forget(() => { bands = null })))
 export const loadExampleKo = {
   talk: table(() => import('../../content/words/ko-talk.json')), writing: table(() => import('../../content/words/ko-writing.json')),
   speaking: table(() => import('../../content/words/ko-speaking.json')), teps: table(() => import('../../content/words/ko-teps.json')),

@@ -1,6 +1,7 @@
 import { expect, it } from 'vitest'
+import { loadBands, loadWordEdits } from '../src/data/content'
 import { loadWords } from '../src/data/words'
-import { advance, buildSession, choices, findExample, spelledRight, spellHint, stepFor, wordId, type Word } from '../src/domain/words'
+import { advance, buildSession, choices, findExample, movedWords, spelledRight, spellHint, stepFor, withEdits, wordId, type Word } from '../src/domain/words'
 import { newCard } from '../src/domain/srs'
 
 const word = (en: string, ko: string): Word => ({ id: wordId(en), en, ko, kind: 'word', example: null, mine: false })
@@ -48,4 +49,26 @@ it.each(['talk', 'writing', 'speaking', 'teps'] as const)('%s: 모든 예문에 
   expect(words.filter((w) => !w.ipa).map((w) => w.en)).toEqual([])
   expect(words.filter((w) => w.ipa && /[^a-zæɑɪʊʌəɜɔðθŋʃʒɡː ˈˌ…]/.test(w.ipa)).map((w) => `${w.en} ${w.ipa}`)).toEqual([])
   expect(words.filter((w) => w.example && /\b(?:Mr|Mrs|Ms|Dr)\.$/.test(w.example.before + w.example.hit + w.example.after)).map((w) => w.en)).toEqual([])
+})
+it('검수에서 뺀 단어는 나오지 않고, 고친 단어는 새 이름과 예문으로 나온다', () => {
+  const list = [word('water', '물'), { ...word('keep me away from', '멀리하게 하다'), exampleKo: '옛 해석' }, word('budge', '움직이다')]
+  const out = withEdits(list, { drop: { water: 'easy' }, fix: { 'keep me away from': { en: 'keep someone away from', ex: 'Fences {keep dogs away from} the road.', exKo: '울타리가 개를 막는다.' } } })
+  expect(out.map((w) => w.en).sort()).toEqual(['budge', 'keep someone away from'])
+  expect(out.find((w) => w.id === wordId('keep someone away from'))).toMatchObject({ ko: '멀리하게 하다', exampleKo: '울타리가 개를 막는다.', example: { before: 'Fences ', hit: 'keep dogs away from', after: ' the road.' } })
+})
+it('빠진 단어의 카드는 지우고, 이름이 바뀐 단어는 옮기고, 다른 과목에 남은 단어는 그대로 둔다', () => {
+  const moved = movedWords([{ drop: { water: 'easy', budge: 'rare' }, fix: { doze: { en: 'doze off' }, tilt: { ko: '기울이다' } } }], new Set([wordId('budge')]))
+  expect([...moved]).toEqual([['word:water', null], ['word:doze', 'word:doze off']])
+})
+it('검수한 단어장에는 예문이 모두 있고, 고친 항목이 실제 단어와 이어진다', async () => {
+  const edits = await loadWordEdits()
+  const used = new Set((await loadBands()).flat().map((k) => `word:${k}`))
+  for (const track of ['talk', 'writing', 'speaking', 'teps'] as const) {
+    const words = await loadWords(track)
+    const ids = new Set(words.map((w) => w.id))
+    expect(words.filter((w) => !w.example).map((w) => w.en)).toEqual([])
+    expect(words.filter((w) => !used.has(w.id)).map((w) => w.en), '쓰임 순서가 없는 단어').toEqual([])
+    expect(Object.entries(edits[track].fix).filter(([en, f]) => !ids.has(wordId(f.en ?? en))).map(([en]) => en)).toEqual([])
+    expect(Object.keys(edits[track].drop).filter((en) => ids.has(wordId(en)) && !Object.values(edits[track].fix).some((f) => f.en && wordId(f.en) === wordId(en)))).toEqual([])
+  }
 })

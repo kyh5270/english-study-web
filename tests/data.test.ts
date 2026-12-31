@@ -3,7 +3,10 @@ import { beforeEach, expect, it } from 'vitest'
 import { Rating } from 'ts-fsrs'
 import { exportBackup, importBackup } from '../src/data/backup'
 import { db } from '../src/data/db'
-import { addMyWord, removeMyWord } from '../src/data/words'
+import { loadWordEdits } from '../src/data/content'
+import { addMyWord, removeMyWord, settleWords } from '../src/data/words'
+import { newCard } from '../src/domain/srs'
+import { wordId } from '../src/domain/words'
 import { addCards, changeSetting, gradeCard, gradeWord, planDayOf, saveAttempts, saveRecording, startDay, waitingCards } from '../src/data/store'
 
 const now = new Date(2027, 0, 2, 9)
@@ -79,4 +82,19 @@ it('오늘 계획의 복습 장수는 하루 동안 그대로고 다음 날 새�
   await startDay(new Date(2027, 0, 3, 9))
   expect(await planDayOf('2027-01-02')).toBeNull()
   expect((await planDayOf('2027-01-03'))?.cards).toBeGreaterThanOrEqual(2)
+})
+it('단어장에서 이름이 바뀐 단어는 복습 이력과 별표를 옮기고, 빠진 단어의 카드는 지운다', async () => {
+  const edits = (await loadWordEdits()).teps
+  const [old, next] = Object.entries(edits.fix).find(([, f]) => f.en)!
+  const gone = 'fairly easy to drop'
+  const card = (en: string) => ({ ...newCard({ id: wordId(en), source: 'teps', front: '뜻', back: en, note: '' }, new Date(0)), due: 77 })
+  const dropped = Object.keys(edits.drop)[0]!
+  await db.cards.bulkPut([card(old), card(dropped), card(gone)])
+  await db.stars.put({ id: wordId(old), at: 1 })
+  await settleWords()
+  expect(await db.cards.get(wordId(next.en!))).toMatchObject({ due: 77, back: next.en })
+  expect(await db.cards.get(wordId(old))).toBeUndefined()
+  expect(await db.cards.get(wordId(dropped))).toBeUndefined()
+  expect(await db.cards.get(wordId(gone)), '검수 목록에 없는 카드는 건드리지 않는다').toBeDefined()
+  expect(await db.stars.get(wordId(next.en!))).toBeDefined()
 })
