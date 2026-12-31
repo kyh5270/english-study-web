@@ -29,5 +29,5 @@ def breathe(text,cuts=None):
     out=[x+',' if i+1 in cut and not END.search(x) else x for i,x in enumerate(w)]
     return ' '.join(out),sum(bool(END.search(x)) and not re.fullmatch(r'(Mr|Ms|Mrs|Dr|[ap]\.m|[A-Z])\.',x) for x in out[:-1])
 def letters(text):
-    """'A. The man', 'in Hall B. The first'의 마침표를 머리글자가 아닌 끝맺음으로 읽게 떼어 놓고, 늘어난 쉼의 수와 함께 돌려준다."""
-    return re.subn(r'(?<![.\w])([A-Z])\.(?=\s)',r'\1 .',text)
+    """'A. The man', 'in Hall B. The first'의 마침표를 머리글자가 아닌 끝맺음으로 읽게 떼어 놓고, 늘어난 쉼의 수와 함께 돌려준다. A는 관사로 읽지 않게 발음을 정한다."""
+    return re.subn(r'(?<![.\w])([A-Z])\.(?=\s)',lambda m:('[A](/ˈA/)' if m[1]=='A' else m[1])+' .',text)
