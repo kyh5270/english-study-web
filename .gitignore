@@ -5,3 +5,4 @@ playwright-report
 *.local
 *.mp3.tmp
 __pycache__
+*.tsbuildinfo
