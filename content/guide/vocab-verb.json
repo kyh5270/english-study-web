@@ -1,0 +1,1252 @@
+{
+ "id": "vocab-verb",
+ "title": "글에 나오는 동사",
+ "summary": "빈칸 뒤의 목적어와 전치사를 먼저 보고, 함께 다니는 동사를 덩어리로 고른다.",
+ "steps": [
+  {
+   "do": "목적어와 전치사를 본다",
+   "seconds": 8,
+   "how": "빈칸 뒤의 명사와 on, to, off 같은 작은 말을 먼저 찾는다."
+  },
+  {
+   "do": "방향을 정한다",
+   "seconds": 7,
+   "how": "문장의 단서로 키우는지 줄이는지, 돕는지 막는지 한 낱말로 정한다."
+  },
+  {
+   "do": "덩어리를 맞춰 본다",
+   "seconds": 10,
+   "how": "남은 보기를 목적어에 붙여 읽고 익숙한 덩어리를 고른다. 모르면 방향이 틀린 것부터 지운다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "달래기 묶음",
+   "text": "{{y|After a week of complaints about the noise}}, the builder offered to end work at five, hoping to ______ {{g|the angry neighbors}}. {{p|Nothing suggests the neighbors are to blame}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "placate",
+    "thwart",
+    "berate",
+    "elucidate"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "빈칸 뒤를 본다",
+     "say": "the angry neighbors가 목적어다. 화난 사람에게 무엇을 하는지 묻는다."
+    },
+    {
+     "do": "앞의 단서를 본다",
+     "say": "불만이 쌓였고 공사를 일찍 끝내겠다고 했다. 화를 가라앉히려는 것이다."
+    },
+    {
+     "do": "묶음을 고른다",
+     "say": "달래기 묶음의 placate가 맞다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "방해",
+     "why": "thwart는 시도나 계획을 좌절시키는 말이다."
+    },
+    {
+     "at": 2,
+     "tag": "반대",
+     "why": "berate는 심하게 나무라는 말이라 양보와 어긋난다."
+    },
+    {
+     "at": 3,
+     "tag": "뜻 다름",
+     "why": "elucidate는 원리나 뜻을 해명할 때 쓴다."
+    }
+   ]
+  },
+  {
+   "title": "함께 다니는 말",
+   "text": "{{y|The store was losing money fast}}, but a new investor arrived {{g|just in time}} and helped it ______ {{g|closure}} {{p|for another year}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "stave off",
+    "give in",
+    "taper off",
+    "stem from"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "목적어를 본다",
+     "say": "closure는 폐업이다. 닥쳐오는 나쁜 일이다."
+    },
+    {
+     "do": "때를 본다",
+     "say": "제때 투자자가 와서 1년을 더 버텼다. 당분간 막았다는 뜻이다."
+    },
+    {
+     "do": "덩어리를 맞춘다",
+     "say": "stave off closure가 한 덩어리다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "반대",
+     "why": "give in은 굴복하다로 뒤에 to가 온다."
+    },
+    {
+     "at": 2,
+     "tag": "목적어",
+     "why": "taper off는 스스로 줄어드는 말이라 여기서 맞지 않는다."
+    },
+    {
+     "at": 3,
+     "tag": "방향",
+     "why": "stem from은 ~에서 비롯되다라서 뜻이 거꾸로다."
+    }
+   ]
+  },
+  {
+   "title": "닮은 철자",
+   "text": "{{y|The sign clearly bans smoking}}, yet a few guests continue to ______ {{g|the rule}} {{p|in full view of the staff}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "flout",
+    "flaunt",
+    "float",
+    "flatter"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "연결어를 본다",
+     "say": "yet 때문에 금지와 반대 행동이 온다."
+    },
+    {
+     "do": "목적어를 본다",
+     "say": "the rule을 대놓고 무시한다는 뜻이 필요하다."
+    },
+    {
+     "do": "철자를 가른다",
+     "say": "flout가 어기다, flaunt는 뽐내다이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "닮은꼴",
+     "why": "flaunt는 재산이나 솜씨를 뽐낼 때 쓴다."
+    },
+    {
+     "at": 2,
+     "tag": "닮은꼴",
+     "why": "float는 뜨다, 안을 내놓다라는 뜻이다."
+    },
+    {
+     "at": 3,
+     "tag": "닮은꼴",
+     "why": "flatter는 아첨하다라는 뜻이다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "flaunt와 flout",
+   "bad": "flaunt the law",
+   "good": "flout the law",
+   "why": "법이나 규칙을 무시할 때는 flout이다. flaunt는 뽐낸다는 뜻이다."
+  },
+  {
+   "name": "deny 뒤의 to",
+   "bad": "He denied to take it.",
+   "good": "He denied taking it.",
+   "why": "deny 뒤에는 -ing나 that절이 온다. to는 refuse 뒤에 온다."
+  },
+  {
+   "name": "comprise of",
+   "bad": "The team comprises of six people.",
+   "good": "The team comprises six people.",
+   "why": "comprise는 전치사 없이 쓰는 것이 원칙이다. of는 consist of에 붙인다."
+  },
+  {
+   "name": "lie와 lay",
+   "bad": "I will lay down for a while.",
+   "good": "I will lie down for a while.",
+   "why": "스스로 눕는 것은 lie이다. lay는 뒤에 목적어가 있어야 한다."
+  },
+  {
+   "name": "prevent와 forbid",
+   "bad": "The rule forbids us from to smoke.",
+   "good": "The rule forbids us to smoke.",
+   "why": "forbid는 주로 목적어 뒤에 to를 쓴다. prohibit는 from -ing를 쓴다."
+  },
+  {
+   "name": "prosecute와 persecute",
+   "bad": "She was persecuted for theft in court.",
+   "good": "She was prosecuted for theft in court.",
+   "why": "법정에 세우는 것은 prosecute, 괴롭혀 박해하는 것은 persecute다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "원인 돌리기",
+   "lead": "잘된 일이든 잘못된 일이든 화살표를 원인에 꽂는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "ascribe the rise to",
+     "ko": "상승을 ~ 때문으로 보다",
+     "ex": "Analysts ascribe the rise in rents to a shortage of new homes.",
+     "exKo": "분석가들은 임대료 상승을 새 주택 부족 때문으로 본다."
+    },
+    {
+     "en": "put the delay down to",
+     "ko": "지연을 ~ 탓으로 여기다",
+     "ex": "I put the delay down to bad weather until I saw the schedule.",
+     "exKo": "일정표를 보기 전에는 지연이 나쁜 날씨 탓이라 여겼다."
+    },
+    {
+     "en": "blame the outage on",
+     "ko": "정전이나 장애를 ~ 탓으로 돌리다",
+     "ex": "The firm blamed the outage on a faulty cable, not on its staff.",
+     "exKo": "회사는 장애를 직원이 아니라 불량 케이블 탓으로 돌렸다."
+    },
+    {
+     "en": "credit her with reviving",
+     "ko": "그녀가 되살렸다고 공을 인정하다",
+     "ex": "Locals credit her with reviving the market that had nearly closed.",
+     "exKo": "주민들은 문 닫을 뻔한 시장을 되살린 공을 그녀에게 돌린다."
+    },
+    {
+     "en": "be traced back to",
+     "ko": "원인이나 기원이 ~로 거슬러 올라가다",
+     "ex": "The illness was traced back to a contaminated well.",
+     "exKo": "그 병의 원인은 오염된 우물로 밝혀졌다."
+    },
+    {
+     "en": "stem from a misunderstanding",
+     "ko": "오해에서 비롯되다",
+     "ex": "Most of the quarrel stemmed from a simple misunderstanding.",
+     "exKo": "다툼 대부분은 단순한 오해에서 비롯됐다."
+    }
+   ]
+  },
+  {
+   "title": "달래기",
+   "lead": "화나거나 불안한 마음을 가라앉히는 말이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "placate angry customers",
+     "ko": "화난 고객을 달래다",
+     "ex": "The mayor promised a new park to placate angry residents.",
+     "exKo": "시장은 화난 주민을 달래려고 새 공원을 약속했다."
+    },
+    {
+     "en": "appease critics",
+     "ko": "요구를 들어주어 비판자를 무마하다",
+     "ex": "The minor changes failed to appease critics of the plan.",
+     "exKo": "사소한 수정으로는 그 계획의 비판자를 무마하지 못했다."
+    },
+    {
+     "en": "soothe frayed nerves",
+     "ko": "곤두선 신경을 가라앉히다",
+     "ex": "Soft music helped soothe frayed nerves in the waiting room.",
+     "exKo": "잔잔한 음악이 대기실의 곤두선 신경을 가라앉혔다."
+    },
+    {
+     "en": "mollify the residents",
+     "ko": "주민의 화를 누그러뜨리다",
+     "ex": "A quick apology did little to mollify the residents.",
+     "exKo": "서둘러 내놓은 사과는 주민의 화를 거의 누그러뜨리지 못했다."
+    },
+    {
+     "en": "allay fears",
+     "ko": "두려움이나 걱정을 덜어 주다",
+     "ex": "The doctor tried to allay our fears about the operation.",
+     "exKo": "의사는 수술에 대한 우리의 두려움을 덜어 주려 했다."
+    },
+    {
+     "en": "defuse the tension",
+     "ko": "긴장된 분위기를 풀다",
+     "ex": "He cracked a joke to defuse the tension in the meeting.",
+     "exKo": "그는 회의의 긴장을 풀려고 농담을 던졌다."
+    }
+   ]
+  },
+  {
+   "title": "막기: 미리 손쓰기",
+   "lead": "상대의 일이 되기 전에 앞을 가로막는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "thwart an attempt",
+     "ko": "시도를 좌절시키다",
+     "ex": "Strong winds thwarted their attempt to reach the summit.",
+     "exKo": "강풍이 정상에 오르려는 시도를 좌절시켰다."
+    },
+    {
+     "en": "foil a plot",
+     "ko": "음모나 범행을 저지하다",
+     "ex": "An alert guard foiled a plot to steal the painting.",
+     "exKo": "기민한 경비원이 그림을 훔치려는 계획을 저지했다."
+    },
+    {
+     "en": "forestall criticism",
+     "ko": "선수를 쳐서 비판을 막다",
+     "ex": "She released the figures early to forestall criticism.",
+     "exKo": "그녀는 비판을 미리 막으려고 수치를 일찍 공개했다."
+    },
+    {
+     "en": "stave off bankruptcy",
+     "ko": "파산을 당분간 막다",
+     "ex": "A last-minute loan helped the studio stave off bankruptcy.",
+     "exKo": "막판 대출 덕에 그 스튜디오는 파산을 당분간 면했다."
+    },
+    {
+     "en": "ward off infection",
+     "ko": "감염을 물리치다",
+     "ex": "Washing your hands often helps ward off infection.",
+     "exKo": "손을 자주 씻으면 감염을 막는 데 도움이 된다."
+    },
+    {
+     "en": "preclude the possibility of",
+     "ko": "~의 가능성을 아예 없애다",
+     "ex": "The lack of data precludes the possibility of a firm conclusion.",
+     "exKo": "자료가 없어 확실한 결론은 내릴 수 없다."
+    }
+   ]
+  },
+  {
+   "title": "억누르기",
+   "lead": "올라오는 것을 위에서 눌러 두는 말이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "suppress a yawn",
+     "ko": "하품을 참다",
+     "ex": "I struggled to suppress a yawn during the long speech.",
+     "exKo": "긴 연설 동안 하품을 참느라 애썼다."
+    },
+    {
+     "en": "stifle innovation",
+     "ko": "혁신의 숨통을 막다",
+     "ex": "Too many approval steps can stifle innovation.",
+     "exKo": "승인 단계가 너무 많으면 혁신이 막힐 수 있다."
+    },
+    {
+     "en": "quell the unrest",
+     "ko": "소요나 불안을 진압하다",
+     "ex": "Police were sent in to quell the unrest after the match.",
+     "exKo": "경기 뒤의 소란을 진압하려고 경찰이 투입됐다."
+    },
+    {
+     "en": "rein in spending",
+     "ko": "지출의 고삐를 죄다",
+     "ex": "The new director moved quickly to rein in spending.",
+     "exKo": "새 이사는 서둘러 지출의 고삐를 죄었다."
+    },
+    {
+     "en": "clamp down on fraud",
+     "ko": "부정행위를 강하게 단속하다",
+     "ex": "Banks are clamping down on fraud with extra identity checks.",
+     "exKo": "은행들은 추가 신원 확인으로 사기를 단속하고 있다."
+    },
+    {
+     "en": "keep inflation in check",
+     "ko": "물가를 억제하다",
+     "ex": "Higher rates are meant to keep inflation in check.",
+     "exKo": "금리 인상은 물가를 억제하려는 것이다."
+    }
+   ]
+  },
+  {
+   "title": "키우기",
+   "lead": "작은 것에 불을 붙이거나 덧붙인다",
+   "view": "words",
+   "items": [
+    {
+     "en": "amplify the effect",
+     "ko": "효과를 키우다",
+     "ex": "Social media can amplify the effect of a single complaint.",
+     "exKo": "소셜 미디어는 불만 하나의 영향도 키울 수 있다."
+    },
+    {
+     "en": "augment one's income",
+     "ko": "수입을 보태다",
+     "ex": "He teaches guitar at night to augment his income.",
+     "exKo": "그는 수입을 보태려고 밤에 기타를 가르친다."
+    },
+    {
+     "en": "compound the problem",
+     "ko": "문제를 더 겹치게 만들다",
+     "ex": "A staff shortage compounded the problem of late deliveries.",
+     "exKo": "인력 부족이 배송 지연 문제를 더 키웠다."
+    },
+    {
+     "en": "aggravate an injury",
+     "ko": "부상을 악화시키다",
+     "ex": "Running on it too soon could aggravate your knee injury.",
+     "exKo": "너무 일찍 달리면 무릎 부상이 악화될 수 있다."
+    },
+    {
+     "en": "fuel speculation",
+     "ko": "추측에 불을 지피다",
+     "ex": "Her sudden absence fueled speculation that she would resign.",
+     "exKo": "그녀의 갑작스러운 부재는 사임설에 불을 지폈다."
+    },
+    {
+     "en": "whet one's appetite",
+     "ko": "흥미나 식욕을 돋우다",
+     "ex": "The short trailer whetted my appetite for the full film.",
+     "exKo": "짧은 예고편이 본편에 대한 기대를 돋웠다."
+    }
+   ]
+  },
+  {
+   "title": "줄이기",
+   "lead": "깎고 잘라 작게 만든다",
+   "view": "words",
+   "items": [
+    {
+     "en": "curtail our freedom",
+     "ko": "우리의 자유를 제한하다",
+     "ex": "The new dorm rules curtail our freedom to have guests.",
+     "exKo": "새 기숙사 규칙은 손님을 부를 자유를 제한한다."
+    },
+    {
+     "en": "scale back plans",
+     "ko": "계획의 규모를 줄이다",
+     "ex": "The museum scaled back plans for a new wing.",
+     "exKo": "박물관은 별관 신축 계획의 규모를 줄였다."
+    },
+    {
+     "en": "slash prices",
+     "ko": "가격을 대폭 내리다",
+     "ex": "Stores slashed prices to clear last season's stock.",
+     "exKo": "가게들은 지난 철 재고를 치우려고 가격을 대폭 내렸다."
+    },
+    {
+     "en": "whittle down the list",
+     "ko": "목록을 조금씩 추려 내다",
+     "ex": "We whittled down the list of applicants to five.",
+     "exKo": "우리는 지원자 명단을 다섯 명으로 추렸다."
+    },
+    {
+     "en": "taper off",
+     "ko": "점점 줄어들다",
+     "ex": "Demand for the toy tapered off after the holidays.",
+     "exKo": "연휴가 지나자 그 장난감의 수요가 점점 줄었다."
+    },
+    {
+     "en": "diminish the value of",
+     "ko": "~의 가치를 떨어뜨리다",
+     "ex": "Scratches will greatly diminish the value of the coin.",
+     "exKo": "흠집은 동전의 가치를 크게 떨어뜨린다."
+    }
+   ]
+  },
+  {
+   "title": "뒤집기와 거두기",
+   "lead": "이미 내린 결정이나 한 말을 도로 무른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "overturn a ruling",
+     "ko": "판결이나 판정을 뒤집다",
+     "ex": "A higher court overturned the ruling on appeal.",
+     "exKo": "상급 법원이 항소심에서 그 판결을 뒤집었다."
+    },
+    {
+     "en": "reverse a decision",
+     "ko": "결정을 번복하다",
+     "ex": "The school reversed its decision after parents objected.",
+     "exKo": "학부모가 반대하자 학교는 결정을 번복했다."
+    },
+    {
+     "en": "rescind an offer",
+     "ko": "제안을 공식 철회하다",
+     "ex": "The company rescinded the job offer without explanation.",
+     "exKo": "회사는 설명 없이 채용 제안을 철회했다."
+    },
+    {
+     "en": "repeal a law",
+     "ko": "법을 폐지하다",
+     "ex": "Lawmakers voted to repeal the outdated law.",
+     "exKo": "의원들은 낡은 법을 폐지하기로 표결했다."
+    },
+    {
+     "en": "retract a statement",
+     "ko": "발언을 취소하다",
+     "ex": "The paper was forced to retract its statement about the chef.",
+     "exKo": "신문은 그 요리사에 관한 보도를 취소해야 했다."
+    },
+    {
+     "en": "renege on a promise",
+     "ko": "약속을 어기고 발을 빼다",
+     "ex": "The landlord reneged on a promise to fix the roof.",
+     "exKo": "집주인은 지붕을 고치겠다는 약속을 저버렸다."
+    }
+   ]
+  },
+  {
+   "title": "떠받치기",
+   "lead": "무너지지 않게 밑에서 받친다",
+   "view": "words",
+   "items": [
+    {
+     "en": "underpin the theory",
+     "ko": "이론의 토대가 되다",
+     "ex": "Years of field data underpin the theory.",
+     "exKo": "수년간의 현장 자료가 그 이론을 떠받친다."
+    },
+    {
+     "en": "shore up support",
+     "ko": "흔들리는 지지를 다지다",
+     "ex": "The chairman toured the branches to shore up support.",
+     "exKo": "회장은 지지를 다지려고 지점을 돌았다."
+    },
+    {
+     "en": "prop up failing firms",
+     "ko": "무너지는 기업을 억지로 떠받치다",
+     "ex": "Public money was used to prop up failing firms.",
+     "exKo": "부실기업을 떠받치는 데 공공 자금이 쓰였다."
+    },
+    {
+     "en": "buttress an argument",
+     "ko": "논거를 보강하다",
+     "ex": "She added two case studies to buttress her argument.",
+     "exKo": "그녀는 논거를 보강하려고 사례 연구 둘을 더했다."
+    },
+    {
+     "en": "sustain growth",
+     "ko": "성장을 지속시키다",
+     "ex": "The region cannot sustain growth without more water.",
+     "exKo": "그 지역은 물이 더 없으면 성장을 이어 갈 수 없다."
+    },
+    {
+     "en": "lend weight to",
+     "ko": "~에 힘을 실어 주다",
+     "ex": "The new findings lend weight to the earlier claim.",
+     "exKo": "새 결과는 앞선 주장에 힘을 실어 준다."
+    }
+   ]
+  },
+  {
+   "title": "밝히기",
+   "lead": "가려진 것을 빛 아래로 꺼낸다",
+   "view": "words",
+   "items": [
+    {
+     "en": "shed light on",
+     "ko": "~을 밝혀 주다",
+     "ex": "The letters shed light on the painter's final years.",
+     "exKo": "그 편지들은 화가의 말년을 밝혀 준다."
+    },
+    {
+     "en": "elucidate the mechanism",
+     "ko": "작동 원리를 해명하다",
+     "ex": "Further trials are needed to elucidate the mechanism.",
+     "exKo": "그 원리를 해명하려면 추가 시험이 필요하다."
+    },
+    {
+     "en": "unearth new evidence",
+     "ko": "새 증거를 파내다",
+     "ex": "A retired clerk unearthed new evidence in the archive.",
+     "exKo": "은퇴한 직원이 기록 보관소에서 새 증거를 찾아냈다."
+    },
+    {
+     "en": "disclose financial details",
+     "ko": "재정 내역을 공개하다",
+     "ex": "Candidates must disclose financial details to the board.",
+     "exKo": "후보자는 위원회에 재정 내역을 공개해야 한다."
+    },
+    {
+     "en": "divulge a secret",
+     "ko": "비밀을 누설하다",
+     "ex": "He refused to divulge the secret of his sauce.",
+     "exKo": "그는 소스의 비밀을 끝내 털어놓지 않았다."
+    },
+    {
+     "en": "bring the matter to light",
+     "ko": "그 일을 세상에 드러내다",
+     "ex": "It was an intern who first brought the matter to light.",
+     "exKo": "그 일을 처음 드러낸 사람은 인턴이었다."
+    }
+   ]
+  },
+  {
+   "title": "흐리기와 감추기",
+   "lead": "잘 안 보이게 덮거나 작게 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "obscure the real issue",
+     "ko": "진짜 쟁점을 흐리다",
+     "ex": "Arguing over wording only obscures the real issue.",
+     "exKo": "표현을 두고 다투면 진짜 쟁점만 흐려진다."
+    },
+    {
+     "en": "gloss over flaws",
+     "ko": "흠을 대충 넘기다",
+     "ex": "The brochure glosses over the flaws of the cheaper model.",
+     "exKo": "안내 책자는 저가 모델의 흠을 슬쩍 넘긴다."
+    },
+    {
+     "en": "downplay the risks",
+     "ko": "위험을 별것 아닌 듯 말하다",
+     "ex": "The seller downplayed the risks of buying without a survey.",
+     "exKo": "판매자는 점검 없이 사는 위험을 별것 아닌 듯 말했다."
+    },
+    {
+     "en": "paper over the cracks",
+     "ko": "문제를 임시로 덮어 두다",
+     "ex": "A group photo could not paper over the cracks in the team.",
+     "exKo": "단체 사진으로는 팀의 균열을 덮을 수 없었다."
+    },
+    {
+     "en": "cover up a mistake",
+     "ko": "실수를 은폐하다",
+     "ex": "He altered the dates to cover up a mistake.",
+     "exKo": "그는 실수를 감추려고 날짜를 고쳤다."
+    },
+    {
+     "en": "muddy the waters",
+     "ko": "사정을 더 헷갈리게 만들다",
+     "ex": "A second, conflicting report has muddied the waters.",
+     "exKo": "상반된 두 번째 보고서가 사정을 더 헷갈리게 했다."
+    }
+   ]
+  },
+  {
+   "title": "주장하고 인정하기",
+   "lead": "무엇을 어떤 태도로 주장하거나 인정하는지 가른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "contend that",
+     "ko": "~라고 맞서 주장하다",
+     "ex": "Some historians contend that the city was never walled.",
+     "exKo": "일부 역사가는 그 도시에 성벽이 없었다고 주장한다."
+    },
+    {
+     "en": "concede that",
+     "ko": "마지못해 ~임을 인정하다",
+     "ex": "The coach conceded that the other side had played better.",
+     "exKo": "감독은 상대가 더 잘했음을 인정했다."
+    },
+    {
+     "en": "allege that",
+     "ko": "(아직 입증되지 않은 일을) ~라고 주장하다",
+     "ex": "The tenant alleges that the deposit was never returned.",
+     "exKo": "세입자는 보증금을 돌려받지 못했다고 주장한다."
+    },
+    {
+     "en": "maintain that",
+     "ko": "반박에도 ~라고 계속 주장하다",
+     "ex": "She still maintains that she locked the door.",
+     "exKo": "그녀는 여전히 문을 잠갔다고 주장한다."
+    },
+    {
+     "en": "insist on paying",
+     "ko": "내겠다고 고집하다",
+     "ex": "My uncle insisted on paying for everyone's lunch.",
+     "exKo": "삼촌은 모두의 점심값을 내겠다고 고집했다."
+    },
+    {
+     "en": "dispute the claim",
+     "ko": "주장에 이의를 제기하다",
+     "ex": "Several experts dispute the claim that coffee stunts growth.",
+     "exKo": "여러 전문가가 커피가 성장을 막는다는 주장에 이의를 단다."
+    }
+   ]
+  },
+  {
+   "title": "치켜세우고 꾸짖기",
+   "lead": "좋게 말하는지 나쁘게 말하는지 먼저 가른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "laud the efforts of",
+     "ko": "~의 노력을 칭송하다",
+     "ex": "The mayor lauded the efforts of the volunteers.",
+     "exKo": "시장은 자원봉사자들의 노력을 칭송했다."
+    },
+    {
+     "en": "extol the virtues of",
+     "ko": "~의 장점을 극찬하다",
+     "ex": "The article extols the virtues of walking to work.",
+     "exKo": "그 기사는 걸어서 출근하기의 장점을 극찬한다."
+    },
+    {
+     "en": "condemn the violence",
+     "ko": "폭력을 규탄하다",
+     "ex": "Both clubs condemned the violence outside the stadium.",
+     "exKo": "두 구단 모두 경기장 밖 폭력을 규탄했다."
+    },
+    {
+     "en": "denounce him as a fraud",
+     "ko": "그를 사기꾼이라고 공개 비난하다",
+     "ex": "Former clients denounced him as a fraud.",
+     "exKo": "예전 고객들은 그를 사기꾼이라고 공개 비난했다."
+    },
+    {
+     "en": "reprimand an employee",
+     "ko": "직원을 공식 질책하다",
+     "ex": "The manager reprimanded an employee for leaking the memo.",
+     "exKo": "관리자는 문서를 흘린 직원을 질책했다."
+    },
+    {
+     "en": "berate the waiter",
+     "ko": "종업원을 심하게 나무라다",
+     "ex": "A diner loudly berated the waiter over a cold soup.",
+     "exKo": "한 손님이 식은 수프를 두고 종업원을 크게 나무랐다."
+    }
+   ]
+  },
+  {
+   "title": "샅샅이 살피기",
+   "lead": "무엇을 어떻게 들여다보는지로 가른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "scrutinize the accounts",
+     "ko": "장부를 꼼꼼히 조사하다",
+     "ex": "Auditors will scrutinize the accounts line by line.",
+     "exKo": "감사관들은 장부를 한 줄씩 꼼꼼히 조사할 것이다."
+    },
+    {
+     "en": "probe into the cause",
+     "ko": "원인을 파고들다",
+     "ex": "A panel was formed to probe into the cause of the fire.",
+     "exKo": "화재 원인을 파고들 위원회가 꾸려졌다."
+    },
+    {
+     "en": "pore over old maps",
+     "ko": "옛 지도를 열심히 들여다보다",
+     "ex": "He spent the evening poring over old maps.",
+     "exKo": "그는 저녁 내내 옛 지도를 들여다봤다."
+    },
+    {
+     "en": "sift through the data",
+     "ko": "자료를 체로 거르듯 뒤지다",
+     "ex": "We had to sift through the data to find the errors.",
+     "exKo": "우리는 오류를 찾으려고 자료를 샅샅이 뒤져야 했다."
+    },
+    {
+     "en": "gauge public opinion",
+     "ko": "여론을 가늠하다",
+     "ex": "The city ran a survey to gauge public opinion.",
+     "exKo": "시는 여론을 가늠하려고 설문 조사를 했다."
+    },
+    {
+     "en": "look into a complaint",
+     "ko": "불만 사항을 알아보다",
+     "ex": "The hotel promised to look into my complaint.",
+     "exKo": "호텔은 내 불만 사항을 알아보겠다고 약속했다."
+    }
+   ]
+  },
+  {
+   "title": "지키기와 어기기",
+   "lead": "규칙, 계약, 권리와 함께 다닌다",
+   "view": "words",
+   "items": [
+    {
+     "en": "flout the rules",
+     "ko": "규칙을 대놓고 무시하다",
+     "ex": "Some drivers openly flout the parking rules.",
+     "exKo": "일부 운전자는 주차 규칙을 대놓고 무시한다."
+    },
+    {
+     "en": "breach a contract",
+     "ko": "계약을 위반하다",
+     "ex": "The supplier breached the contract by delivering late.",
+     "exKo": "공급업체는 늦게 납품해 계약을 위반했다."
+    },
+    {
+     "en": "infringe on privacy",
+     "ko": "사생활을 침해하다",
+     "ex": "Cameras in the break room would infringe on our privacy.",
+     "exKo": "휴게실의 카메라는 사생활을 침해할 것이다."
+    },
+    {
+     "en": "circumvent regulations",
+     "ko": "규정을 교묘히 피하다",
+     "ex": "The company set up a second firm to circumvent regulations.",
+     "exKo": "회사는 규정을 피하려고 두 번째 법인을 세웠다."
+    },
+    {
+     "en": "uphold a principle",
+     "ko": "원칙을 지켜 내다",
+     "ex": "Judges are expected to uphold the principle of equal treatment.",
+     "exKo": "판사는 평등 대우 원칙을 지켜야 한다."
+    },
+    {
+     "en": "honor a commitment",
+     "ko": "약속한 것을 이행하다",
+     "ex": "The sponsor honored its commitment despite heavy losses.",
+     "exKo": "후원사는 큰 손실에도 약속을 이행했다."
+    }
+   ]
+  },
+  {
+   "title": "생기고 잦아들기",
+   "lead": "목적어 없이 스스로 변하는 동사다",
+   "view": "words",
+   "items": [
+    {
+     "en": "emerge as a leader",
+     "ko": "지도자로 떠오르다",
+     "ex": "She emerged as a leader during the crisis.",
+     "exKo": "그녀는 위기 때 지도자로 떠올랐다."
+    },
+    {
+     "en": "subside after the storm",
+     "ko": "폭풍 뒤 가라앉다",
+     "ex": "The flood water began to subside after the storm.",
+     "exKo": "폭풍 뒤에 홍수물이 빠지기 시작했다."
+    },
+    {
+     "en": "wane in popularity",
+     "ko": "인기가 시들다",
+     "ex": "The dance craze soon waned in popularity.",
+     "exKo": "그 춤의 유행은 곧 시들해졌다."
+    },
+    {
+     "en": "recede into the distance",
+     "ko": "멀어져 가다",
+     "ex": "The harbor lights receded into the distance.",
+     "exKo": "항구의 불빛이 멀어져 갔다."
+    },
+    {
+     "en": "proliferate online",
+     "ko": "온라인에서 급격히 늘다",
+     "ex": "Fake reviews proliferate online before big sales.",
+     "exKo": "대형 할인 전에는 가짜 후기가 온라인에 급증한다."
+    },
+    {
+     "en": "linger in the air",
+     "ko": "냄새나 분위기가 남아 떠돌다",
+     "ex": "The smell of smoke lingered in the air for days.",
+     "exKo": "연기 냄새가 며칠 동안 남아 있었다."
+    }
+   ]
+  },
+  {
+   "title": "모으고 쓰고 나누기",
+   "lead": "돈, 물자, 정보가 어디로 가는지 본다",
+   "view": "words",
+   "items": [
+    {
+     "en": "amass a fortune",
+     "ko": "큰 재산을 모으다",
+     "ex": "He amassed a fortune in the shipping trade.",
+     "exKo": "그는 해운업으로 큰 재산을 모았다."
+    },
+    {
+     "en": "hoard supplies",
+     "ko": "물자를 사재기하다",
+     "ex": "People began to hoard supplies before the typhoon.",
+     "exKo": "태풍 전에 사람들이 물자를 사재기하기 시작했다."
+    },
+    {
+     "en": "pool our resources",
+     "ko": "자원을 한데 모으다",
+     "ex": "If we pool our resources, we can rent a larger studio.",
+     "exKo": "자원을 모으면 더 큰 작업실을 빌릴 수 있다."
+    },
+    {
+     "en": "disseminate information",
+     "ko": "정보를 널리 퍼뜨리다",
+     "ex": "Libraries help disseminate health information.",
+     "exKo": "도서관은 건강 정보를 퍼뜨리는 데 도움을 준다."
+    },
+    {
+     "en": "squander an opportunity",
+     "ko": "기회를 허비하다",
+     "ex": "Do not squander this opportunity to study abroad.",
+     "exKo": "해외에서 공부할 이 기회를 허비하지 마라."
+    },
+    {
+     "en": "allocate funds to",
+     "ko": "~에 예산을 배정하다",
+     "ex": "The council allocated funds to repair the old bridge.",
+     "exKo": "의회는 낡은 다리 수리에 예산을 배정했다."
+    }
+   ]
+  },
+  {
+   "title": "내려놓고 맡기기",
+   "lead": "권한이나 물건이 손을 떠난다",
+   "view": "words",
+   "items": [
+    {
+     "en": "relinquish control",
+     "ko": "통제권을 내놓다",
+     "ex": "The founder was slow to relinquish control of the firm.",
+     "exKo": "창업자는 회사 통제권을 좀처럼 내놓지 않았다."
+    },
+    {
+     "en": "delegate authority to",
+     "ko": "~에게 권한을 위임하다",
+     "ex": "A good manager knows when to delegate authority to others.",
+     "exKo": "좋은 관리자는 언제 권한을 위임할지 안다."
+    },
+    {
+     "en": "entrust her with the keys",
+     "ko": "그녀에게 열쇠를 믿고 맡기다",
+     "ex": "We entrusted her with the keys while we were away.",
+     "exKo": "우리는 집을 비운 동안 그녀에게 열쇠를 맡겼다."
+    },
+    {
+     "en": "cede ground to rivals",
+     "ko": "경쟁자에게 밀려 자리를 내주다",
+     "ex": "The old brand is ceding ground to cheaper rivals.",
+     "exKo": "그 오래된 상표는 값싼 경쟁사에 자리를 내주고 있다."
+    },
+    {
+     "en": "forfeit a deposit",
+     "ko": "보증금을 떼이다",
+     "ex": "If you cancel now, you will forfeit your deposit.",
+     "exKo": "지금 취소하면 보증금을 잃는다."
+    },
+    {
+     "en": "surrender a license",
+     "ko": "면허를 반납하다",
+     "ex": "The driver agreed to surrender his license.",
+     "exKo": "운전자는 면허를 반납하기로 했다."
+    }
+   ]
+  },
+  {
+   "title": "닮은 철자 가르기",
+   "lead": "한두 글자 차이로 뜻이 갈린다",
+   "view": "pair",
+   "heads": [
+    "왼쪽",
+    "오른쪽"
+   ],
+   "items": [
+    {
+     "en": "flaunt one's wealth",
+     "form": "flout a ban",
+     "ko": "뽐내다/어기다",
+     "ex": "He likes to flaunt his wealth with flashy watches.",
+     "exKo": "그는 번쩍이는 시계로 부를 뽐내기 좋아한다."
+    },
+    {
+     "en": "emit light",
+     "form": "omit a detail",
+     "ko": "내뿜다/빠뜨리다",
+     "ex": "The report omits a key detail about the cost.",
+     "exKo": "보고서는 비용에 관한 핵심 사항을 빠뜨렸다."
+    },
+    {
+     "en": "complement the dish",
+     "form": "compliment the cook",
+     "ko": "보완/칭찬",
+     "ex": "A crisp salad complements the rich dish.",
+     "exKo": "아삭한 샐러드가 기름진 요리를 잘 보완한다."
+    },
+    {
+     "en": "prescribe a remedy",
+     "form": "proscribe a practice",
+     "ko": "처방/금지",
+     "ex": "The doctor prescribed a remedy for my cough.",
+     "exKo": "의사는 내 기침에 약을 처방했다."
+    },
+    {
+     "en": "prosecute a suspect",
+     "form": "persecute a minority",
+     "ko": "기소/박해",
+     "ex": "There was too little evidence to prosecute the suspect.",
+     "exKo": "용의자를 기소하기에는 증거가 너무 적었다."
+    },
+    {
+     "en": "perpetrate a fraud",
+     "form": "perpetuate a myth",
+     "ko": "저지름/지속",
+     "ex": "Such ads perpetuate the myth that thin means healthy.",
+     "exKo": "그런 광고는 마르면 건강하다는 잘못된 믿음을 이어 간다."
+    }
+   ]
+  },
+  {
+   "title": "뒤에 붙는 모양이 다르다",
+   "lead": "뜻이 가까워도 뒤의 모양으로 정답이 갈린다",
+   "view": "pair",
+   "heads": [
+    "왼쪽",
+    "오른쪽"
+   ],
+   "items": [
+    {
+     "en": "deny taking it",
+     "form": "refuse to take it",
+     "ko": "부인/거절",
+     "ex": "He denied taking the money from the drawer.",
+     "exKo": "그는 서랍에서 돈을 꺼낸 것을 부인했다."
+    },
+    {
+     "en": "suspect that he lied",
+     "form": "doubt that he lied",
+     "ko": "일 듯/아닐 듯",
+     "ex": "I doubt that he lied; he has no reason to.",
+     "exKo": "그가 거짓말했을 것 같지 않다. 그럴 이유가 없다."
+    },
+    {
+     "en": "prohibit us from parking",
+     "form": "forbid us to park",
+     "ko": "금지의 두 모양",
+     "ex": "The sign prohibits drivers from parking here.",
+     "exKo": "표지판은 여기 주차를 금지한다."
+    },
+    {
+     "en": "comprise five rooms",
+     "form": "consist of five rooms",
+     "ko": "~로 이루어지다",
+     "ex": "The flat consists of five small rooms.",
+     "exKo": "그 아파트는 작은 방 다섯 개로 이루어져 있다."
+    },
+    {
+     "en": "lie on the desk",
+     "form": "lay it on the desk",
+     "ko": "놓여 있다/놓다",
+     "ex": "Please lay the folder on my desk.",
+     "exKo": "서류철을 내 책상에 놓아 줘."
+    },
+    {
+     "en": "borrow it from her",
+     "form": "lend it to me",
+     "ko": "빌리다/빌려주다",
+     "ex": "Could you lend your charger to me for an hour?",
+     "exKo": "충전기를 한 시간만 빌려줄래?"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "Economists ______ the drop in sales to the unusually warm winter.",
+   "options": [
+    "allege",
+    "ascribe",
+    "concede",
+    "contend"
+   ],
+   "answer": 1,
+   "why": "A to B 모양으로 원인을 돌리는 말은 ascribe다."
+  },
+  {
+   "q": "The hotel gave a free night to ______ the guest whose booking was lost.",
+   "options": [
+    "foil",
+    "probe",
+    "berate",
+    "placate"
+   ],
+   "answer": 3,
+   "why": "화난 손님을 달래는 장면이다."
+  },
+  {
+   "q": "The quick thinking of a clerk ______ the robbery before anyone was hurt.",
+   "options": [
+    "soothed",
+    "augmented",
+    "conceded",
+    "foiled"
+   ],
+   "answer": 3,
+   "why": "범행을 저지할 때 foil을 쓴다."
+  },
+  {
+   "q": "We bought time with a small loan to ______ off bankruptcy.",
+   "options": [
+    "allay",
+    "quell",
+    "stave",
+    "stem"
+   ],
+   "answer": 2,
+   "why": "stave off는 나쁜 일을 당분간 막는 덩어리다."
+  },
+  {
+   "q": "The government moved to ______ in spending after the deficit doubled.",
+   "options": [
+    "curb",
+    "check",
+    "clamp",
+    "rein"
+   ],
+   "answer": 3,
+   "why": "뒤의 in과 붙는 말은 rein이다."
+  },
+  {
+   "q": "Losing his wallet was bad enough, and missing the last train only ______ the problem.",
+   "options": [
+    "placated",
+    "elucidated",
+    "compounded",
+    "rescinded"
+   ],
+   "answer": 2,
+   "why": "나쁜 일 위에 나쁜 일이 겹치는 것은 compound다."
+  },
+  {
+   "q": "Lower funding forced the lab to ______ back its research plans.",
+   "options": [
+    "diminish",
+    "whittle",
+    "slash",
+    "scale"
+   ],
+   "answer": 3,
+   "why": "scale back plans가 규모를 줄인다는 덩어리다."
+  },
+  {
+   "q": "The appeals court ______ the earlier ruling and set the man free.",
+   "options": [
+    "retracted",
+    "reneged",
+    "repealed",
+    "overturned"
+   ],
+   "answer": 3,
+   "why": "판결을 뒤집는 말은 overturn이다. repeal은 법을 폐지한다."
+  },
+  {
+   "q": "After promising a raise, the owner ______ on his word.",
+   "options": [
+    "rescinded",
+    "retracted",
+    "reneged",
+    "reversed"
+   ],
+   "answer": 2,
+   "why": "뒤의 on과 붙는 말은 renege다."
+  },
+  {
+   "q": "Two more witnesses came forward, lending ______ to her account.",
+   "options": [
+    "weight",
+    "light",
+    "ground",
+    "sight"
+   ],
+   "answer": 0,
+   "why": "lend weight to는 힘을 실어 준다는 덩어리다."
+  },
+  {
+   "q": "The diary sheds ______ on how ordinary people lived at the time.",
+   "options": [
+    "weight",
+    "light",
+    "view",
+    "sight"
+   ],
+   "answer": 1,
+   "why": "shed light on은 밝혀 준다는 덩어리다."
+  },
+  {
+   "q": "The ad praises the low price but ______ over the hidden fees.",
+   "options": [
+    "obscures",
+    "glosses",
+    "conceals",
+    "downplays"
+   ],
+   "answer": 1,
+   "why": "over와 붙어 대충 넘긴다는 말은 gloss다."
+  },
+  {
+   "q": "Though he disliked the idea, he finally ______ that it might work.",
+   "options": [
+    "conceded",
+    "alleged",
+    "disputed",
+    "insisted"
+   ],
+   "answer": 0,
+   "why": "마지못해 인정하는 흐름이라 concede다."
+  },
+  {
+   "q": "Reporters ______ through thousands of pages to find the one relevant email.",
+   "options": [
+    "sifted",
+    "gauged",
+    "scrutinized",
+    "inspected"
+   ],
+   "answer": 0,
+   "why": "through와 함께 거르듯 뒤지는 말은 sift다."
+  },
+  {
+   "q": "By parking there every day, he openly ______ the rules.",
+   "options": [
+    "flaunts",
+    "flouts",
+    "floats",
+    "flatters"
+   ],
+   "answer": 1,
+   "why": "규칙을 대놓고 무시하는 것은 flout다."
+  },
+  {
+   "q": "Once the fans had gone home, the noise gradually ______.",
+   "options": [
+    "suppressed",
+    "quelled",
+    "subsided",
+    "stifled"
+   ],
+   "answer": 2,
+   "why": "목적어 없이 스스로 잦아드는 말은 subside다."
+  },
+  {
+   "q": "Do not ______ the chance by sleeping through the interview.",
+   "options": [
+    "hoard",
+    "squander",
+    "amass",
+    "allocate"
+   ],
+   "answer": 1,
+   "why": "기회를 허비한다는 말은 squander다."
+  },
+  {
+   "q": "If you leave before the lease ends, you will ______ your deposit.",
+   "options": [
+    "forfeit",
+    "cede",
+    "delegate",
+    "entrust"
+   ],
+   "answer": 0,
+   "why": "조건을 어겨 돈을 잃는 것은 forfeit다."
+  },
+  {
+   "q": "The editor cut a whole paragraph, so the article now ______ the main reason.",
+   "options": [
+    "omits",
+    "emits",
+    "admits",
+    "remits"
+   ],
+   "answer": 0,
+   "why": "빠뜨리다는 omit다."
+  },
+  {
+   "q": "The new wine sauce nicely ______ the grilled fish.",
+   "options": [
+    "compliments",
+    "completes with",
+    "complements",
+    "complies"
+   ],
+   "answer": 2,
+   "why": "잘 어울려 보완한다는 말은 complement다."
+  }
+ ]
+}

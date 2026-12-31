@@ -1,0 +1,1280 @@
+{
+ "id": "vocab-people",
+ "title": "사람 사이와 여론",
+ "summary": "장면의 좋고 나쁨을 정한 뒤 작은 말과 명사까지 맞는 덩어리를 고른다.",
+ "steps": [
+  {
+   "do": "처지인지 사람 사이인지",
+   "seconds": 3,
+   "how": "어려움, 친함, 다툼, 흥정, 피로, 약속 중 어느 장면인지 앞뒤 말로 먼저 정한다."
+  },
+  {
+   "do": "좋고 나쁨 정하기",
+   "seconds": 3,
+   "how": "but, so, 뒤따르는 설명을 보고 풀리는 말인지 꼬이는 말인지 정한다."
+  },
+  {
+   "do": "동사와 작은 말 맞추기",
+   "seconds": 4,
+   "how": "빈칸 뒤의 사람 목적어와 on, to, off, against 같은 작은 말이 맞는 덩어리를 찾는다."
+  },
+  {
+   "do": "굳은 낱말 확인",
+   "seconds": 3,
+   "how": "뜻이 비슷한 낱말로 바꾼 보기는 버린다. 관사와 단복수까지 맞는 것을 고른다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "처지를 읽고 고르기",
+   "text": "A: You {{g|missed the last two rehearsals}}, didn't you?\nB: Yes, and the director said {{g|one more and I'm out}}. I'm {{y|on thin ____}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "air",
+    "ice",
+    "glass",
+    "paper"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "장면 정하기",
+     "say": "두 번 빠졌고 한 번 더 빠지면 쫓겨난다. 아슬아슬한 처지다."
+    },
+    {
+     "do": "틀 보기",
+     "say": "on thin 뒤에 명사 하나가 온다."
+    },
+    {
+     "do": "굳은 말 채우기",
+     "say": "얇은 얼음 위에 있다는 on thin ice다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "굳은 말",
+     "why": "on thin air는 이 뜻이 없다. out of thin air는 난데없이다."
+    },
+    {
+     "at": 2,
+     "tag": "비틀기",
+     "why": "유리도 깨지지만 굳은 말이 아니다."
+    },
+    {
+     "at": 3,
+     "tag": "비틀기",
+     "why": "얇다는 말과 어울려도 관용구가 아니다."
+    }
+   ]
+  },
+  {
+   "title": "작은 말로 가르기",
+   "text": "I didn't like my new roommate's jokes at first. But {{g|after a month I was laughing at them}}; his sense of humor really {{y|____ on me}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "wore",
+    "grated",
+    "grew",
+    "told"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "흐름 보기",
+     "say": "처음엔 싫었는데 한 달 뒤에는 웃는다. 점점 좋아졌다."
+    },
+    {
+     "do": "뒤 확인",
+     "say": "빈칸 뒤가 on me다. 사람에게 생기는 변화를 말하는 동사를 찾는다."
+    },
+    {
+     "do": "방향 고르기",
+     "say": "좋아지는 쪽은 grow on뿐이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "반대",
+     "why": "wear on은 지치게 하거나 거슬리게 한다는 쪽이다."
+    },
+    {
+     "at": 1,
+     "tag": "반대",
+     "why": "grate on은 거슬린다는 뜻이다."
+    },
+    {
+     "at": 3,
+     "tag": "뜻",
+     "why": "tell on은 고자질하거나 몸에 무리가 간다는 뜻이다."
+    }
+   ]
+  },
+  {
+   "title": "논설의 반응 동사",
+   "text": "The council announced that the pool would close. Within a day, {{g|hundreds had signed a petition}}, and swimmers were {{y|up in ____}} over the decision.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "arms",
+    "hands",
+    "air",
+    "flames"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "반응의 방향",
+     "say": "수백 명이 항의 서명을 했다. 강한 반발이다."
+    },
+    {
+     "do": "덩어리 떠올리기",
+     "say": "be up in arms over는 몹시 분개한다는 말이다."
+    },
+    {
+     "do": "닮은 말 거르기",
+     "say": "up in the air와 up in flames는 뜻이 다르다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "비틀기",
+     "why": "up in hands라는 말은 없다."
+    },
+    {
+     "at": 2,
+     "tag": "뜻",
+     "why": "up in the air는 아직 안 정해졌다는 뜻이다."
+    },
+    {
+     "at": 3,
+     "tag": "뜻",
+     "why": "go up in flames는 불타 없어진다는 뜻이다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "out of the wood",
+   "bad": "He is not out of the wood yet.",
+   "good": "He is not out of the woods yet.",
+   "why": "고비를 넘긴다는 말은 the woods, 미국 영어에서는 복수가 굳은 모양이다(영국 영어는 wood도 쓴다)."
+  },
+  {
+   "name": "on과 to",
+   "bad": "Her cheerfulness rubbed off to everyone.",
+   "good": "Her cheerfulness rubbed off on everyone.",
+   "why": "옮는다는 rub off on이다. warm to와 헷갈리지 않는다."
+  },
+  {
+   "name": "stand up의 목적어",
+   "bad": "He stood up me last Friday.",
+   "good": "He stood me up last Friday.",
+   "why": "바람맞힌다는 뜻은 사람 대명사를 가운데 둔다. stand up for는 편든다는 말이다."
+  },
+  {
+   "name": "거절이 아닌 rain check",
+   "bad": "Can I take a rain check? (다시는 가기 싫다는 뜻으로 읽기)",
+   "good": "다음에 하자는 뜻으로 읽는다.",
+   "why": "take a rain check는 지금은 사양하되 다음을 기약한다."
+  },
+  {
+   "name": "take it out on",
+   "bad": "Don't take it out to me.",
+   "good": "Don't take it out on me.",
+   "why": "화풀이 대상은 on 뒤에 온다. to나 at으로 바꾸지 않는다."
+  },
+  {
+   "name": "불에 빗댄 친함",
+   "bad": "They got on like a house in fire. (큰일이 났다고 읽기)",
+   "good": "They got on like a house on fire. (금세 친해졌다)",
+   "why": "불 이야기지만 좋은 뜻이다. on fire가 굳은 모양이다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "궁지에 몰린 처지",
+   "lead": "바위, 얼음, 벽처럼 물러설 곳이 없는 장면을 그린다",
+   "view": "words",
+   "items": [
+    {
+     "en": "between a rock and a hard place",
+     "ko": "이러지도 저러지도 못하는",
+     "ex": "Whether I quit or stay, I lose. I'm between a rock and a hard place.",
+     "exKo": "그만두든 남든 손해다. 진퇴양난이다."
+    },
+    {
+     "en": "have one's back against the wall",
+     "ko": "궁지에 몰려 있다",
+     "ex": "With rent overdue and no job, he had his back against the wall.",
+     "exKo": "집세는 밀리고 일자리도 없어 그는 벼랑 끝이었다."
+    },
+    {
+     "en": "be on thin ice",
+     "ko": "(한 번 더 잘못하면 큰일인) 아슬아슬한 처지다",
+     "ex": "You've been late twice this week, so you're on thin ice.",
+     "exKo": "이번 주에 두 번 늦었으니 너는 아슬아슬한 처지다."
+    },
+    {
+     "en": "be up against it",
+     "ko": "(시간, 돈이 모자라) 몹시 힘든 상황이다",
+     "ex": "With two days left and half the work undone, we're up against it.",
+     "exKo": "이틀 남았는데 일이 절반이라 상황이 빠듯하다."
+    },
+    {
+     "en": "be in a tight spot",
+     "ko": "곤란한 처지에 있다",
+     "ex": "I'm in a tight spot. Could you lend me your car tonight?",
+     "exKo": "사정이 곤란해. 오늘 밤 차 좀 빌려줄래?"
+    },
+    {
+     "en": "leave someone high and dry",
+     "ko": "(도움 없이) 곤경에 버려두다",
+     "ex": "The caterer canceled that morning and left us high and dry.",
+     "exKo": "출장 요리 업체가 그날 아침 취소해 우리는 난감해졌다."
+    }
+   ]
+  },
+  {
+   "title": "형편이 풀릴 때",
+   "lead": "숲을 빠져나오고, 두 발로 서고, 문 안에 발을 들인다",
+   "view": "words",
+   "items": [
+    {
+     "en": "be out of the woods",
+     "ko": "위험한 고비를 넘기다",
+     "ex": "Her fever is down, but she isn't out of the woods yet.",
+     "exKo": "열은 내렸지만 아직 고비를 넘긴 것은 아니다."
+    },
+    {
+     "en": "be back on one's feet",
+     "ko": "(병, 실패 뒤) 다시 일어서다",
+     "ex": "After a year of losses, the bakery is back on its feet.",
+     "exKo": "일 년의 적자 끝에 그 빵집은 다시 일어섰다."
+    },
+    {
+     "en": "land on one's feet",
+     "ko": "어려움 뒤에도 잘 풀리다",
+     "ex": "Don't worry about Sora. She always lands on her feet.",
+     "exKo": "소라 걱정은 마. 늘 결국 잘 풀리는 사람이야."
+    },
+    {
+     "en": "be on solid ground",
+     "ko": "근거나 형편이 탄탄하다",
+     "ex": "With three signed contracts, we're on solid ground.",
+     "exKo": "계약 세 건을 맺어 우리는 기반이 탄탄하다."
+    },
+    {
+     "en": "be sitting pretty",
+     "ko": "(남보다) 유리하고 편한 처지다",
+     "ex": "We bought tickets early, so we're sitting pretty.",
+     "exKo": "표를 일찍 사 두어서 우리는 느긋하다."
+    },
+    {
+     "en": "get a foot in the door",
+     "ko": "첫 발을 들여놓다, 기회를 얻다",
+     "ex": "The unpaid internship got her a foot in the door.",
+     "exKo": "무급 인턴십으로 그녀는 업계에 첫발을 들였다."
+    }
+   ]
+  },
+  {
+   "title": "음식에 빗댄 말",
+   "lead": "절임, 접시, 감자처럼 먹는 말이 처지를 나타낸다",
+   "view": "words",
+   "items": [
+    {
+     "en": "be in a pickle",
+     "ko": "난처하게 되다",
+     "ex": "I've booked two dinners for the same night. I'm in a pickle.",
+     "exKo": "같은 날 저녁 약속을 둘 잡았어. 난처해."
+    },
+    {
+     "en": "have a lot on one's plate",
+     "ko": "할 일이나 걱정이 많다",
+     "ex": "I'd ask Jin, but he has a lot on his plate right now.",
+     "exKo": "진에게 부탁하고 싶지만 지금 할 일이 많아."
+    },
+    {
+     "en": "a hot potato",
+     "ko": "다들 손대기 꺼리는 문제",
+     "ex": "Parking fees have become a hot potato in our building.",
+     "exKo": "주차비는 우리 건물에서 골치 아픈 문제가 됐다."
+    },
+    {
+     "en": "bring home the bacon",
+     "ko": "생활비를 벌어 오다",
+     "ex": "While he studies, his wife brings home the bacon.",
+     "exKo": "그가 공부하는 동안 아내가 생활비를 번다."
+    },
+    {
+     "en": "sugarcoat the truth",
+     "ko": "듣기 좋게 포장해 말하다",
+     "ex": "Don't sugarcoat it. Tell me how bad the damage is.",
+     "exKo": "돌려 말하지 마. 피해가 얼마나 큰지 말해 줘."
+    },
+    {
+     "en": "be small potatoes",
+     "ko": "하찮은 것이다",
+     "ex": "A ten-dollar error is small potatoes next to last year's.",
+     "exKo": "10달러 착오는 작년 것에 비하면 아무것도 아니다."
+    }
+   ]
+  },
+  {
+   "title": "사이가 가깝다",
+   "lead": "같은 주파수, 같은 쪽, 오래된 사이를 나란히 둔다",
+   "view": "words",
+   "items": [
+    {
+     "en": "get on like a house on fire",
+     "ko": "금세 아주 친해지다",
+     "ex": "I was nervous, but our parents got on like a house on fire.",
+     "exKo": "걱정했는데 양가 부모님은 금세 죽이 맞았다."
+    },
+    {
+     "en": "be as thick as thieves",
+     "ko": "아주 가까워 늘 붙어 다니다",
+     "ex": "Those two have been as thick as thieves since grade school.",
+     "exKo": "저 둘은 초등학교 때부터 단짝이다."
+    },
+    {
+     "en": "be joined at the hip",
+     "ko": "늘 함께 다니다",
+     "ex": "You never see one without the other; they're joined at the hip.",
+     "exKo": "하나만 보이는 법이 없다. 늘 붙어 다닌다."
+    },
+    {
+     "en": "go way back",
+     "ko": "오래전부터 아는 사이다",
+     "ex": "Mr. Cho and I go way back. We shared a desk in 1998.",
+     "exKo": "조 씨와는 오래된 사이다. 1998년에 짝이었다."
+    },
+    {
+     "en": "be on the same wavelength",
+     "ko": "생각과 느낌이 잘 통하다",
+     "ex": "We finish each other's ideas. We're on the same wavelength.",
+     "exKo": "서로 생각을 이어 말할 만큼 잘 통한다."
+    },
+    {
+     "en": "be on the same page",
+     "ko": "같은 내용을 알고 뜻을 맞추다",
+     "ex": "Before we call the client, let's make sure we're on the same page.",
+     "exKo": "고객에게 전화하기 전에 말을 맞추자."
+    }
+   ]
+  },
+  {
+   "title": "사이가 틀어지다",
+   "lead": "be at 뒤에 맞서는 말이 온다. 멀어지고 다리를 끊는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "be at odds with",
+     "ko": "~와 의견이 어긋나다",
+     "ex": "The manager is at odds with her team over the schedule.",
+     "exKo": "관리자는 일정을 두고 팀과 의견이 갈린다."
+    },
+    {
+     "en": "be at loggerheads with",
+     "ko": "~와 팽팽히 맞서다",
+     "ex": "The two neighbors have been at loggerheads over the fence.",
+     "exKo": "두 이웃은 울타리를 두고 팽팽히 맞서 왔다."
+    },
+    {
+     "en": "be at each other's throats",
+     "ko": "서로 못 잡아먹어 안달이다",
+     "ex": "By the end of the trip, the brothers were at each other's throats.",
+     "exKo": "여행 끝 무렵 형제는 서로 으르렁댔다."
+    },
+    {
+     "en": "have a falling-out with",
+     "ko": "~와 사이가 틀어지다",
+     "ex": "He had a falling-out with his partner over money.",
+     "exKo": "그는 돈 문제로 동업자와 틀어졌다."
+    },
+    {
+     "en": "drift apart",
+     "ko": "(자연히) 사이가 멀어지다",
+     "ex": "We didn't quarrel; we just drifted apart after college.",
+     "exKo": "다툰 것은 아니고 졸업 뒤 자연히 멀어졌다."
+    },
+    {
+     "en": "burn one's bridges",
+     "ko": "돌아갈 길을 끊어 버리다",
+     "ex": "Leave politely. You don't want to burn your bridges.",
+     "exKo": "예의 있게 떠나라. 돌아갈 길을 끊지 마라."
+    }
+   ]
+  },
+  {
+   "title": "흥정할 때",
+   "lead": "세게 버티고, 중간에서 만나고, 조건을 얹는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "drive a hard bargain",
+     "ko": "흥정에서 만만치 않게 굴다",
+     "ex": "You drive a hard bargain, but all right, forty dollars.",
+     "exKo": "흥정이 만만치 않네요. 좋아요, 40달러."
+    },
+    {
+     "en": "meet someone halfway",
+     "ko": "절충하다",
+     "ex": "You want 80 and I offered 60. Can you meet me halfway?",
+     "exKo": "80을 부르고 저는 60을 말했죠. 중간에서 합시다."
+    },
+    {
+     "en": "sweeten the deal",
+     "ko": "조건을 더 얹어 주다",
+     "ex": "To sweeten the deal, the dealer offered free winter tires.",
+     "exKo": "거래를 솔깃하게 하려고 판매인이 겨울 타이어를 얹었다."
+    },
+    {
+     "en": "knock something off the price",
+     "ko": "값을 얼마 깎아 주다",
+     "ex": "Since the box is torn, can you knock five dollars off?",
+     "exKo": "상자가 찢어졌으니 5달러 빼 주실래요?"
+    },
+    {
+     "en": "hold out for",
+     "ko": "(더 좋은 조건을) 기다리며 버티다",
+     "ex": "She turned down the first offer and held out for a higher one.",
+     "exKo": "첫 제안을 거절하고 더 높은 것을 기다렸다."
+    },
+    {
+     "en": "shake on it",
+     "ko": "악수로 합의를 굳히다",
+     "ex": "Fifty for the bike, then? Great, let's shake on it.",
+     "exKo": "자전거는 50이죠? 좋아요, 악수합시다."
+    }
+   ]
+  },
+  {
+   "title": "다투고 수습하기",
+   "lead": "말을 퍼붓는 말 셋과 가라앉히는 말을 같이 외운다",
+   "view": "words",
+   "items": [
+    {
+     "en": "give someone a piece of one's mind",
+     "ko": "따끔하게 한마디 하다",
+     "ex": "If he parks there again, I'll give him a piece of my mind.",
+     "exKo": "또 거기 대면 따끔하게 한마디 할 거야."
+    },
+    {
+     "en": "have words with",
+     "ko": "~와 언쟁하다, 주의를 주다",
+     "ex": "I heard you had words with the landlord yesterday.",
+     "exKo": "어제 집주인과 한바탕했다며."
+    },
+    {
+     "en": "bite someone's head off",
+     "ko": "다짜고짜 쏘아붙이다",
+     "ex": "I only asked the time, and she bit my head off.",
+     "exKo": "시간만 물었는데 그녀가 버럭 쏘아붙였다."
+    },
+    {
+     "en": "fly off the handle",
+     "ko": "버럭 화를 내다",
+     "ex": "Dad flies off the handle whenever the remote goes missing.",
+     "exKo": "아버지는 리모컨만 없어지면 버럭하신다."
+    },
+    {
+     "en": "take it out on",
+     "ko": "~에게 화풀이하다",
+     "ex": "I know you had a bad day, but don't take it out on me.",
+     "exKo": "힘든 하루였겠지만 나한테 화풀이하지 마."
+    },
+    {
+     "en": "smooth things over",
+     "ko": "(어색해진 일을) 원만히 수습하다",
+     "ex": "She sent flowers to smooth things over after the argument.",
+     "exKo": "다툰 뒤 그녀는 꽃을 보내 일을 풀었다."
+    }
+   ]
+  },
+  {
+   "title": "지치고 바닥난 상태",
+   "lead": "바닥난 연료, 양쪽에서 타는 초를 떠올린다",
+   "view": "words",
+   "items": [
+    {
+     "en": "be wiped out",
+     "ko": "녹초가 되다",
+     "ex": "I moved boxes all day, so I'm completely wiped out.",
+     "exKo": "종일 상자를 날라서 완전히 녹초다."
+    },
+    {
+     "en": "be running on empty",
+     "ko": "기운이 바닥난 채 버티다",
+     "ex": "I skipped lunch and slept three hours. I'm running on empty.",
+     "exKo": "점심도 거르고 세 시간 잤어. 기운이 바닥이야."
+    },
+    {
+     "en": "be dead on one's feet",
+     "ko": "서 있기도 힘들 만큼 지치다",
+     "ex": "After a double shift, the nurse was dead on her feet.",
+     "exKo": "연속 근무 뒤 간호사는 서 있기도 힘들었다."
+    },
+    {
+     "en": "burn the candle at both ends",
+     "ko": "밤낮으로 무리하다",
+     "ex": "Working two jobs, he's been burning the candle at both ends.",
+     "exKo": "두 가지 일을 하느라 그는 몸을 혹사해 왔다."
+    },
+    {
+     "en": "not sleep a wink",
+     "ko": "한숨도 못 자다",
+     "ex": "The dog barked all night, and I didn't sleep a wink.",
+     "exKo": "개가 밤새 짖어 한숨도 못 잤다."
+    },
+    {
+     "en": "call it a day",
+     "ko": "그날 일을 거기서 끝내다",
+     "ex": "We can't see straight anymore. Let's call it a day.",
+     "exKo": "눈도 침침하다. 오늘은 여기까지 하자."
+    }
+   ]
+  },
+  {
+   "title": "약속을 잡고 깨기",
+   "lead": "미루기, 바람맞히기, 끼워 넣기를 가른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "take a rain check",
+     "ko": "다음 기회로 미루다",
+     "ex": "I can't make dinner tonight. Can I take a rain check?",
+     "exKo": "오늘 저녁은 안 되겠어. 다음에 해도 될까?"
+    },
+    {
+     "en": "stand someone up",
+     "ko": "바람맞히다",
+     "ex": "I waited an hour at the cafe. I think he stood me up.",
+     "exKo": "카페에서 한 시간 기다렸어. 바람맞은 것 같아."
+    },
+    {
+     "en": "bail on",
+     "ko": "(막판에) 약속을 깨고 빠지다",
+     "ex": "Three people bailed on us an hour before the game.",
+     "exKo": "경기 한 시간 전에 세 명이 빠져 버렸다."
+    },
+    {
+     "en": "pencil someone in",
+     "ko": "일단 일정에 넣어 두다",
+     "ex": "I'll pencil you in for Friday and confirm tomorrow.",
+     "exKo": "일단 금요일로 잡아 두고 내일 확정할게요."
+    },
+    {
+     "en": "squeeze someone in",
+     "ko": "바쁜 일정에 끼워 넣다",
+     "ex": "The dentist is fully booked but can squeeze you in at noon.",
+     "exKo": "예약이 꽉 찼지만 정오에 끼워 드릴 수 있어요."
+    },
+    {
+     "en": "be tied up",
+     "ko": "바빠서 몸을 뺄 수 없다",
+     "ex": "I'm tied up in meetings until four. Can we talk after?",
+     "exKo": "4시까지 회의에 묶여 있어. 그 뒤에 얘기할까?"
+    }
+   ]
+  },
+  {
+   "title": "옮고 정드는 말",
+   "lead": "동사 뒤의 on, to가 누구에게 번지는지 가리킨다",
+   "view": "words",
+   "items": [
+    {
+     "en": "rub off on",
+     "ko": "(성격, 버릇이) ~에게 옮다",
+     "ex": "I hope his patience rubs off on the children.",
+     "exKo": "그의 참을성이 아이들에게 옮으면 좋겠다."
+    },
+    {
+     "en": "grow on",
+     "ko": "~에게 점점 좋아지다",
+     "ex": "I hated the song at first, but it's growing on me.",
+     "exKo": "처음엔 싫었는데 그 노래가 점점 좋아진다."
+    },
+    {
+     "en": "warm to",
+     "ko": "~에게 마음이 열리다",
+     "ex": "The class was slow to warm to the new teacher.",
+     "exKo": "학급은 새 선생님에게 더디게 마음을 열었다."
+    },
+    {
+     "en": "take a shine to",
+     "ko": "~이 금세 마음에 들다",
+     "ex": "My grandmother took a shine to him the moment they met.",
+     "exKo": "할머니는 만나자마자 그가 마음에 드셨다."
+    },
+    {
+     "en": "get attached to",
+     "ko": "~에게 정이 들다",
+     "ex": "Don't get too attached to the puppy; we're only minding it.",
+     "exKo": "강아지에게 너무 정 들이지 마. 잠깐 맡은 거야."
+    },
+    {
+     "en": "bring out the best in",
+     "ko": "~의 장점을 끌어내다",
+     "ex": "A good coach brings out the best in every player.",
+     "exKo": "좋은 코치는 선수마다 장점을 끌어낸다."
+    }
+   ]
+  },
+  {
+   "title": "거슬리게 하는 말",
+   "lead": "사람이 목적어다. 피부, 벽, 이처럼 신경을 긁는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "get to someone",
+     "ko": "~을 괴롭히다, 속상하게 하다",
+     "ex": "The constant noise is starting to get to me.",
+     "exKo": "끊임없는 소음이 슬슬 신경에 거슬린다."
+    },
+    {
+     "en": "get under someone's skin",
+     "ko": "~의 신경을 긁다",
+     "ex": "His habit of correcting everyone gets under my skin.",
+     "exKo": "남의 말을 일일이 고치는 그의 버릇이 거슬린다."
+    },
+    {
+     "en": "drive someone up the wall",
+     "ko": "~을 미치게 만들다",
+     "ex": "That dripping tap is driving me up the wall.",
+     "exKo": "저 물 새는 수도꼭지 때문에 미치겠다."
+    },
+    {
+     "en": "grate on",
+     "ko": "(소리, 말투가) ~에게 거슬리다",
+     "ex": "Her high laugh began to grate on me after an hour.",
+     "exKo": "한 시간이 지나자 그녀의 높은 웃음이 거슬렸다."
+    },
+    {
+     "en": "set someone's teeth on edge",
+     "ko": "소름 끼치게 거슬리다",
+     "ex": "The squeak of chalk sets my teeth on edge.",
+     "exKo": "분필 긁는 소리는 소름이 끼친다."
+    },
+    {
+     "en": "put someone off",
+     "ko": "~의 마음이 식게 하다",
+     "ex": "The smell of the kitchen put me off the whole restaurant.",
+     "exKo": "주방 냄새에 그 식당 전체가 싫어졌다."
+    }
+   ]
+  },
+  {
+   "title": "원망과 당황",
+   "lead": "it against, off guard, on the spot처럼 뒷말까지 외운다",
+   "view": "words",
+   "items": [
+    {
+     "en": "hold it against someone",
+     "ko": "그 일로 ~을 원망하다",
+     "ex": "I forgot her birthday, but she didn't hold it against me.",
+     "exKo": "생일을 잊었지만 그녀는 나를 탓하지 않았다."
+    },
+    {
+     "en": "take it personally",
+     "ko": "자기를 향한 말로 받아 서운해하다",
+     "ex": "The editor cut your story, but don't take it personally.",
+     "exKo": "편집자가 글을 뺐지만 서운하게 여기지 마."
+    },
+    {
+     "en": "have it in for someone",
+     "ko": "~을 벼르다, 못마땅해하다",
+     "ex": "He gives me the worst shifts. I think he has it in for me.",
+     "exKo": "최악의 근무만 준다. 나를 벼르는 것 같다."
+    },
+    {
+     "en": "catch someone off guard",
+     "ko": "허를 찌르다",
+     "ex": "Her question about my salary caught me off guard.",
+     "exKo": "월급을 묻는 그녀의 질문에 허를 찔렸다."
+    },
+    {
+     "en": "put someone on the spot",
+     "ko": "(대답하라고) 난처하게 만들다",
+     "ex": "I hate to put you on the spot, but will you sing tonight?",
+     "exKo": "난처하게 해서 미안한데 오늘 노래해 줄래?"
+    },
+    {
+     "en": "throw someone for a loop",
+     "ko": "~을 몹시 당황하게 하다",
+     "ex": "The sudden change of date threw us for a loop.",
+     "exKo": "갑작스러운 날짜 변경에 우리는 어리둥절했다."
+    }
+   ]
+  },
+  {
+   "title": "설득하고 압박하기",
+   "lead": "talk out of는 말리기, egg on은 부추기기다",
+   "view": "words",
+   "items": [
+    {
+     "en": "talk someone out of",
+     "ko": "설득해 그만두게 하다",
+     "ex": "My sister talked me out of buying the motorcycle.",
+     "exKo": "누나가 설득해 오토바이를 안 샀다."
+    },
+    {
+     "en": "twist someone's arm",
+     "ko": "졸라서 하게 만들다",
+     "ex": "I didn't want to go, but they twisted my arm.",
+     "exKo": "가기 싫었는데 졸라 대서 갔다."
+    },
+    {
+     "en": "lean on someone",
+     "ko": "~에게 압력을 넣다 (기대다라는 뜻도 있다)",
+     "ex": "The owner leaned on the staff to work through the holiday.",
+     "exKo": "주인은 휴일에도 일하라고 직원을 압박했다."
+    },
+    {
+     "en": "push someone around",
+     "ko": "~을 함부로 부리다",
+     "ex": "Stand up to him. Don't let him push you around.",
+     "exKo": "맞서라. 그가 너를 휘두르게 두지 마."
+    },
+    {
+     "en": "egg someone on",
+     "ko": "하라고 부추기다",
+     "ex": "His friends egged him on to jump into the cold lake.",
+     "exKo": "친구들은 찬 호수에 뛰어들라고 부추겼다."
+    },
+    {
+     "en": "put someone up to",
+     "ko": "(나쁜 장난을) 시키다",
+     "ex": "A boy doesn't do that alone. Who put him up to it?",
+     "exKo": "아이 혼자 그럴 리 없다. 누가 시켰지?"
+    }
+   ]
+  },
+  {
+   "title": "편들고 도와주기",
+   "lead": "have my back, go to bat for처럼 뒤에서 받쳐 준다",
+   "view": "words",
+   "items": [
+    {
+     "en": "have someone's back",
+     "ko": "~을 뒤에서 지켜 주다",
+     "ex": "Speak up in the meeting. I've got your back.",
+     "exKo": "회의에서 말해. 내가 받쳐 줄게."
+    },
+    {
+     "en": "go to bat for",
+     "ko": "~을 위해 나서 주다",
+     "ex": "Our manager went to bat for us and saved the bonus.",
+     "exKo": "관리자가 나서 준 덕에 상여금이 지켜졌다."
+    },
+    {
+     "en": "cover for",
+     "ko": "~의 일을 대신하다, 감싸 주다",
+     "ex": "Can you cover for me while I see the doctor?",
+     "exKo": "병원 다녀올 동안 내 일 좀 봐 줄래?"
+    },
+    {
+     "en": "bail someone out",
+     "ko": "(돈, 곤경에서) 구해 주다",
+     "ex": "His parents bailed him out when the shop lost money.",
+     "exKo": "가게가 적자일 때 부모가 그를 구해 주었다."
+    },
+    {
+     "en": "see someone through",
+     "ko": "어려운 때를 넘기게 해 주다",
+     "ex": "These savings should see us through the winter.",
+     "exKo": "이 저축이면 겨울은 넘길 수 있다."
+    },
+    {
+     "en": "take someone under one's wing",
+     "ko": "보살피며 이끌어 주다",
+     "ex": "A senior chef took him under her wing.",
+     "exKo": "선배 요리사가 그를 거두어 가르쳤다."
+    }
+   ]
+  },
+  {
+   "title": "여론의 호응과 지지",
+   "lead": "chord, weight, support 앞의 동사를 통째로 외운다",
+   "view": "words",
+   "items": [
+    {
+     "en": "strike a chord with",
+     "ko": "~의 공감을 사다",
+     "ex": "The film about night workers struck a chord with viewers.",
+     "exKo": "야간 노동자를 다룬 영화는 관객의 공감을 샀다."
+    },
+    {
+     "en": "go down well with",
+     "ko": "~에게 좋은 반응을 얻다",
+     "ex": "The longer opening hours went down well with shoppers.",
+     "exKo": "영업시간 연장은 손님들에게 반응이 좋았다."
+    },
+    {
+     "en": "meet with widespread approval",
+     "ko": "널리 찬성을 얻다",
+     "ex": "The plan for a new library met with widespread approval.",
+     "exKo": "새 도서관 계획은 널리 찬성을 얻었다."
+    },
+    {
+     "en": "throw one's weight behind",
+     "ko": "~을 힘껏 밀어주다",
+     "ex": "Several unions have thrown their weight behind the proposal.",
+     "exKo": "여러 노조가 그 안을 힘껏 밀고 있다."
+    },
+    {
+     "en": "rally behind",
+     "ko": "~을 중심으로 뭉쳐 지지하다",
+     "ex": "Residents rallied behind the principal after the cuts.",
+     "exKo": "예산 삭감 뒤 주민들은 교장을 중심으로 뭉쳤다."
+    },
+    {
+     "en": "garner support",
+     "ko": "지지를 모으다",
+     "ex": "The petition has garnered support from across the city.",
+     "exKo": "그 청원은 도시 전역에서 지지를 모았다."
+    }
+   ]
+  },
+  {
+   "title": "비난과 반발",
+   "lead": "비난은 face, level, deflect. 분노는 up in arms다",
+   "view": "words",
+   "items": [
+    {
+     "en": "face mounting criticism",
+     "ko": "거세지는 비난을 받다",
+     "ex": "The agency faces mounting criticism over the delays.",
+     "exKo": "그 기관은 지연을 두고 거센 비난을 받고 있다."
+    },
+    {
+     "en": "level an accusation at",
+     "ko": "~에게 비난을 퍼붓다, 혐의를 제기하다",
+     "ex": "Critics leveled an accusation of bias at the judges.",
+     "exKo": "비평가들은 심사위원이 편파적이라고 비난했다."
+    },
+    {
+     "en": "take a swipe at",
+     "ko": "~을 슬쩍 공격하다",
+     "ex": "In his speech, the coach took a swipe at the referees.",
+     "exKo": "감독은 연설에서 심판들을 슬쩍 꼬집었다."
+    },
+    {
+     "en": "be up in arms over",
+     "ko": "~에 몹시 분개하다",
+     "ex": "Parents are up in arms over the new bus schedule.",
+     "exKo": "새 버스 시간표에 학부모들이 들고일어났다."
+    },
+    {
+     "en": "deflect criticism",
+     "ko": "비난을 딴 데로 돌리다",
+     "ex": "The firm blamed suppliers in an attempt to deflect criticism.",
+     "exKo": "회사는 비난을 피하려고 납품 업체를 탓했다."
+    },
+    {
+     "en": "heap praise on",
+     "ko": "~에게 찬사를 쏟다",
+     "ex": "Reviewers heaped praise on the young violinist.",
+     "exKo": "평론가들은 젊은 연주자에게 찬사를 쏟았다."
+    }
+   ]
+  },
+  {
+   "title": "의심, 소문, 추측",
+   "lead": "의심은 arouse와 dispel, 추측은 rife다",
+   "view": "words",
+   "items": [
+    {
+     "en": "arouse suspicion",
+     "ko": "의심을 사다",
+     "ex": "Large cash payments aroused the bank's suspicion.",
+     "exKo": "거액의 현금 지급은 은행의 의심을 샀다."
+    },
+    {
+     "en": "dispel doubts",
+     "ko": "의심을 없애다",
+     "ex": "A second test should dispel any doubts about the result.",
+     "exKo": "재검사를 하면 결과에 대한 의심이 풀릴 것이다."
+    },
+    {
+     "en": "a rumor is circulating",
+     "ko": "소문이 돌고 있다",
+     "ex": "A rumor is circulating that the branch will close.",
+     "exKo": "지점이 문을 닫는다는 소문이 돈다."
+    },
+    {
+     "en": "speculation is rife",
+     "ko": "추측이 무성하다",
+     "ex": "Speculation is rife about who will replace the director.",
+     "exKo": "누가 이사 후임이 될지 추측이 무성하다."
+    },
+    {
+     "en": "refuse to be drawn on",
+     "ko": "~에 대해 말을 아끼다",
+     "ex": "The spokesman refused to be drawn on the merger talks.",
+     "exKo": "대변인은 합병 협상에 대해 말을 아꼈다."
+    },
+    {
+     "en": "set the record straight",
+     "ko": "사실을 바로잡다",
+     "ex": "She gave an interview to set the record straight.",
+     "exKo": "그녀는 사실을 바로잡으려고 인터뷰를 했다."
+    }
+   ]
+  },
+  {
+   "title": "드러남의 비유",
+   "lead": "빛, 뚜껑, 호루라기, 빙산을 그린다",
+   "view": "words",
+   "items": [
+    {
+     "en": "come to light",
+     "ko": "(사실이) 드러나다",
+     "ex": "The error came to light during a routine audit.",
+     "exKo": "그 오류는 정기 감사에서 드러났다."
+    },
+    {
+     "en": "surface",
+     "ko": "(자료, 문제가) 나타나다",
+     "ex": "Old photographs surfaced when the house was cleared.",
+     "exKo": "집을 비우다가 옛 사진들이 나왔다."
+    },
+    {
+     "en": "lift the lid on",
+     "ko": "~의 속사정을 폭로하다",
+     "ex": "The documentary lifts the lid on the fashion trade.",
+     "exKo": "그 다큐는 패션업의 속사정을 들춘다."
+    },
+    {
+     "en": "blow the whistle on",
+     "ko": "(내부 비리를) 고발하다",
+     "ex": "A clerk blew the whistle on the fake invoices.",
+     "exKo": "한 직원이 가짜 송장을 고발했다."
+    },
+    {
+     "en": "the tip of the iceberg",
+     "ko": "빙산의 일각",
+     "ex": "These ten complaints are only the tip of the iceberg.",
+     "exKo": "이 열 건의 불만은 빙산의 일각일 뿐이다."
+    },
+    {
+     "en": "the writing is on the wall",
+     "ko": "나쁜 끝의 조짐이 뚜렷하다",
+     "ex": "When orders halved, the writing was on the wall.",
+     "exKo": "주문이 반 토막 나자 끝이 훤히 보였다."
+    }
+   ]
+  },
+  {
+   "title": "안정과 혼란의 비유",
+   "lead": "배와 먼지로 생각한다. 흔들거나 버티거나 가라앉는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "weather the storm",
+     "ko": "어려운 시기를 견뎌 내다",
+     "ex": "Firms with cash reserves can weather the storm.",
+     "exKo": "현금 여유가 있는 회사는 난국을 견딜 수 있다."
+    },
+    {
+     "en": "steady the ship",
+     "ko": "흔들리는 조직을 안정시키다",
+     "ex": "An experienced director was hired to steady the ship.",
+     "exKo": "조직을 안정시키려고 노련한 이사를 데려왔다."
+    },
+    {
+     "en": "the dust settles",
+     "ko": "소란이 가라앉다",
+     "ex": "Let the dust settle before you decide whether to move.",
+     "exKo": "소란이 가라앉은 뒤 이사할지 정해라."
+    },
+    {
+     "en": "rock the boat",
+     "ko": "평지풍파를 일으키다",
+     "ex": "New staff are often unwilling to rock the boat.",
+     "exKo": "신입은 분란을 일으키기를 꺼리곤 한다."
+    },
+    {
+     "en": "be thrown into disarray",
+     "ko": "뒤죽박죽이 되다",
+     "ex": "The schedule was thrown into disarray by the strike.",
+     "exKo": "파업으로 일정이 엉망이 됐다."
+    },
+    {
+     "en": "be up in the air",
+     "ko": "아직 정해지지 않다",
+     "ex": "Our travel plans are still up in the air.",
+     "exKo": "여행 계획은 아직 정해지지 않았다."
+    }
+   ]
+  },
+  {
+   "title": "한계, 시작, 끝",
+   "lead": "땅에서 뜨고, 한계점에 닿고, 제 길을 다 간다",
+   "view": "words",
+   "items": [
+    {
+     "en": "get off the ground",
+     "ko": "(일, 계획이) 첫발을 떼다",
+     "ex": "Without a sponsor, the festival may never get off the ground.",
+     "exKo": "후원사가 없으면 축제는 시작도 못 할 수 있다."
+    },
+    {
+     "en": "be at (the) breaking point",
+     "ko": "한계에 다다르다",
+     "ex": "With half the staff sick, the clinic is at breaking point.",
+     "exKo": "직원 절반이 아파 병원은 한계에 다다랐다."
+    },
+    {
+     "en": "reach a tipping point",
+     "ko": "변화가 터지는 고비에 이르다",
+     "ex": "Remote work reached a tipping point and spread everywhere.",
+     "exKo": "원격 근무는 고비를 넘자 곳곳에 퍼졌다."
+    },
+    {
+     "en": "run its course",
+     "ko": "(병, 유행이) 다하고 끝나다",
+     "ex": "There's no cure; the cold just has to run its course.",
+     "exKo": "약은 없다. 감기는 앓을 만큼 앓아야 낫는다."
+    },
+    {
+     "en": "draw to a close",
+     "ko": "끝나 가다",
+     "ex": "As the meeting drew to a close, two people left.",
+     "exKo": "회의가 끝나 갈 무렵 두 사람이 나갔다."
+    },
+    {
+     "en": "wind down",
+     "ko": "(일, 사업을) 서서히 접다",
+     "ex": "After forty years, he is winding down his business.",
+     "exKo": "40년 만에 그는 사업을 서서히 접고 있다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "A: Did the seller accept your first offer?\nB: No, but we agreed to meet ____ at seventy.",
+   "options": [
+    "halfway",
+    "midnight",
+    "middle",
+    "half"
+   ],
+   "answer": 0,
+   "why": "서로 양보해 절충하는 말은 meet halfway다."
+  },
+  {
+   "q": "A: Want to get dinner tonight?\nB: I'm swamped. Can I take a rain ____?",
+   "options": [
+    "ticket",
+    "coupon",
+    "check",
+    "drop"
+   ],
+   "answer": 2,
+   "why": "다음 기회로 미루는 말은 take a rain check다."
+  },
+  {
+   "q": "I can't quit, and I can't stand the job. I'm between a rock and a hard ____.",
+   "options": [
+    "stone",
+    "place",
+    "wall",
+    "ground"
+   ],
+   "answer": 1,
+   "why": "between a rock and a hard place가 굳은 말이다."
+  },
+  {
+   "q": "I didn't care for olives before, but they've really ____ on me.",
+   "options": [
+    "raised",
+    "increased",
+    "risen",
+    "grown"
+   ],
+   "answer": 3,
+   "why": "점점 좋아진다는 말은 grow on이다."
+  },
+  {
+   "q": "The way he hums while eating really gets under my ____.",
+   "options": [
+    "nails",
+    "hair",
+    "skin",
+    "bones"
+   ],
+   "answer": 2,
+   "why": "신경을 긁는다는 말은 get under one's skin이다."
+  },
+  {
+   "q": "She never wanted to sing, but her classmates ____ her arm until she agreed.",
+   "options": [
+    "twisted",
+    "turned",
+    "bent",
+    "rolled"
+   ],
+   "answer": 0,
+   "why": "졸라서 하게 만드는 말은 twist one's arm이다."
+  },
+  {
+   "q": "I know you're upset about the exam, but don't take it ____ your brother.",
+   "options": [
+    "off at",
+    "over from",
+    "down to",
+    "out on"
+   ],
+   "answer": 3,
+   "why": "화풀이는 take it out on이다."
+  },
+  {
+   "q": "The sudden question about the missing money caught him off ____.",
+   "options": [
+    "watch",
+    "guard",
+    "shield",
+    "defense"
+   ],
+   "answer": 1,
+   "why": "허를 찌른다는 말은 catch off guard다."
+  },
+  {
+   "q": "A new mayor was brought in to steady the ____ after months of confusion.",
+   "options": [
+    "train",
+    "wagon",
+    "ship",
+    "plane"
+   ],
+   "answer": 2,
+   "why": "조직을 안정시키는 말은 steady the ship이다."
+  },
+  {
+   "q": "The novel about life in a small town ____ a chord with many readers.",
+   "options": [
+    "struck",
+    "beat",
+    "knocked",
+    "tapped"
+   ],
+   "answer": 0,
+   "why": "공감을 사는 말은 strike a chord다."
+  },
+  {
+   "q": "Speculation is ____ that the two companies will soon merge.",
+   "options": [
+    "ripe",
+    "rife",
+    "fertile",
+    "crowded"
+   ],
+   "answer": 1,
+   "why": "추측이 무성하다는 말은 speculation is rife다."
+  },
+  {
+   "q": "The company issued new figures to ____ doubts about its finances.",
+   "options": [
+    "expel",
+    "dispense",
+    "depart",
+    "dispel"
+   ],
+   "answer": 3,
+   "why": "의심을 없애는 동사는 dispel이다."
+  },
+  {
+   "q": "He took the new employee under his ____ and showed her how things worked.",
+   "options": [
+    "wing",
+    "arm",
+    "roof",
+    "shade"
+   ],
+   "answer": 0,
+   "why": "보살펴 이끈다는 말은 take under one's wing이다."
+  },
+  {
+   "q": "A: You look exhausted.\nB: I am. I've been burning the candle at both ____.",
+   "options": [
+    "sides",
+    "edges",
+    "ends",
+    "tips"
+   ],
+   "answer": 2,
+   "why": "무리한다는 말은 burn the candle at both ends다."
+  },
+  {
+   "q": "The problem came to ____ only when a customer complained.",
+   "options": [
+    "shine",
+    "bright",
+    "look",
+    "light"
+   ],
+   "answer": 3,
+   "why": "드러난다는 말은 come to light다."
+  },
+  {
+   "q": "The project never got off the ____ because no one would pay for it.",
+   "options": [
+    "floor",
+    "ground",
+    "land",
+    "earth"
+   ],
+   "answer": 1,
+   "why": "첫발을 뗀다는 말은 get off the ground다."
+  },
+  {
+   "q": "A: Why did you buy that expensive set?\nB: The clerk threw in a free case to ____ the deal.",
+   "options": [
+    "sweeten",
+    "flavor",
+    "soften",
+    "brighten"
+   ],
+   "answer": 0,
+   "why": "조건을 얹어 솔깃하게 하는 말은 sweeten the deal이다."
+  },
+  {
+   "q": "Several neighbors ____ their weight behind the plan for a new crosswalk.",
+   "options": [
+    "dropped",
+    "pushed",
+    "threw",
+    "laid"
+   ],
+   "answer": 2,
+   "why": "힘껏 밀어준다는 말은 throw one's weight behind다."
+  },
+  {
+   "q": "My uncle and the shop owner go way ____; they met as young soldiers.",
+   "options": [
+    "past",
+    "before",
+    "behind",
+    "back"
+   ],
+   "answer": 3,
+   "why": "오래 아는 사이는 go way back이다."
+  },
+  {
+   "q": "You're doing fine. Don't let your coworkers push you ____.",
+   "options": [
+    "upward",
+    "around",
+    "ahead",
+    "onward"
+   ],
+   "answer": 1,
+   "why": "함부로 부린다는 말은 push someone around다."
+  }
+ ]
+}

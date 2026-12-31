@@ -1,0 +1,1280 @@
+{
+ "id": "grammar-noun",
+ "title": "관사와 명사",
+ "summary": "셀 수 있는지, 어느 것인지 아는지를 먼저 정하고 짝을 맞춘다",
+ "steps": [
+  {
+   "do": "명사의 종류를 정한다",
+   "seconds": 4,
+   "how": "빈칸 둘레의 명사가 셀 수 있는지, 단수인지 복수인지 먼저 본다. 불가산이면 a와 -s, many를 바로 지운다."
+  },
+  {
+   "do": "어느 것인지 따진다",
+   "seconds": 4,
+   "how": "처음 말하는 아무 하나면 a, 서로 아는 것이면 the, 복수나 불가산으로 일반적인 것을 말하면 관사 없음을 고른다."
+  },
+  {
+   "do": "수량 말의 짝을 본다",
+   "seconds": 4,
+   "how": "many, few는 복수, much, little은 불가산, each, every, another는 주로 단수다."
+  },
+  {
+   "do": "뜻의 방향을 본다",
+   "seconds": 4,
+   "how": "few와 little은 부족하다는 뜻, a few와 a little은 있다는 뜻이다. but, so 뒤를 읽고 정한다."
+  },
+  {
+   "do": "동사와 대명사를 맞춘다",
+   "seconds": 4,
+   "how": "주어의 진짜 명사를 찾아 수를 맞춘다. 대신 쓴 it, one, that, those가 가리키는 말도 확인한다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "G1 대화형: one과 it",
+   "text": "A: Your {{g|raincoat}} looks really old.\nB: I know. I should {{y|buy a new}} ____ before the rainy season.",
+   "question": "Choose the best answer for the blank.",
+   "options": [
+    "it",
+    "one",
+    "that",
+    "some"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "앞말 확인",
+     "say": "a new 뒤의 빈칸이다. 명사를 대신하는 말이 와야 한다."
+    },
+    {
+     "do": "가리키는 것",
+     "say": "낡은 그 우비를 다시 사는 것이 아니라 새 우비 아무거나 하나다."
+    },
+    {
+     "do": "고르기",
+     "say": "같은 종류의 하나이고 단수이므로 one이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "바로 그것",
+     "why": "it은 낡은 그 우비를 가리킨다. a new 뒤에도 올 수 없다."
+    },
+    {
+     "at": 2,
+     "tag": "꾸밈 불가",
+     "why": "that은 a new 뒤에 올 수 없다."
+    },
+    {
+     "at": 3,
+     "tag": "수 안 맞음",
+     "why": "a new 뒤에는 단수 하나가 온다. some은 올 수 없다."
+    }
+   ]
+  },
+  {
+   "title": "G2 문장형: 불가산",
+   "text": "The museum staff received {{g|very}} ____ {{y|training}} before the new system was installed, so {{p|many of them struggled}} with it.",
+   "question": "Choose the best answer for the blank.",
+   "options": [
+    "few",
+    "a few",
+    "little",
+    "a little"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "명사 확인",
+     "say": "training은 셀 수 없는 말이다. few와 a few를 지운다."
+    },
+    {
+     "do": "방향 확인",
+     "say": "뒤에 so many of them struggled가 있다. 교육이 모자랐다는 뜻이다."
+    },
+    {
+     "do": "고르기",
+     "say": "very가 앞에 있고 거의 없다는 뜻이므로 little이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "가산용",
+     "why": "few는 복수명사 앞에 쓴다. training은 불가산이다."
+    },
+    {
+     "at": 1,
+     "tag": "가산용",
+     "why": "a few도 복수명사 앞에 쓴다."
+    },
+    {
+     "at": 3,
+     "tag": "반대",
+     "why": "very a little이라는 말은 없고 뜻도 맞지 않는다."
+    }
+   ]
+  },
+  {
+   "title": "G3형: 오류 찾기",
+   "text": "(a) A: How was your visit to {{p|the new library}}?\n(b) B: Great. A librarian gave me {{g|a useful information}}.\n(c) A: Is there {{p|much room}} for studying?\n(d) B: Yes, and {{p|quite a few}} desks are by the windows.",
+   "question": "Identify the option that contains a grammatical error.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "명사 훑기",
+     "say": "네 문장의 명사 앞을 본다. visit, information, room, desks가 있다."
+    },
+    {
+     "do": "불가산 확인",
+     "say": "information은 셀 수 없어 a를 붙일 수 없다. (b)가 걸린다."
+    },
+    {
+     "do": "나머지 확인",
+     "say": "much room의 room은 공간이라 불가산이고 quite a few desks도 맞다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "맞음",
+     "why": "어느 도서관인지 서로 아므로 the가 맞다."
+    },
+    {
+     "at": 2,
+     "tag": "맞음",
+     "why": "room이 공간을 뜻하면 much와 쓴다."
+    },
+    {
+     "at": 3,
+     "tag": "맞음",
+     "why": "quite a few는 꽤 많다는 뜻이고 복수명사와 쓴다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "불가산에 a",
+   "bad": "He gave me an advice.",
+   "good": "He gave me some advice.",
+   "why": "advice는 셀 수 없다. 하나를 말하려면 a piece of를 쓴다."
+  },
+  {
+   "name": "불가산에 -s",
+   "bad": "The office bought new equipments.",
+   "good": "The office bought new equipment.",
+   "why": "equipment는 복수형이 없다."
+  },
+  {
+   "name": "few와 a few",
+   "bad": "I have few friends here, so I am not lonely.",
+   "good": "I have a few friends here, so I am not lonely.",
+   "why": "외롭지 않다면 친구가 있다는 뜻의 a few가 맞다."
+  },
+  {
+   "name": "one of 뒤 단수",
+   "bad": "She is one of my best friend.",
+   "good": "She is one of my best friends.",
+   "why": "여럿 중 하나이므로 of 뒤는 복수다."
+  },
+  {
+   "name": "most of 뒤",
+   "bad": "Most of students take the bus.",
+   "good": "Most of the students take the bus.",
+   "why": "of 뒤에는 the, my 같은 말이 필요하다. 아니면 most students로 쓴다."
+  },
+  {
+   "name": "another + 복수",
+   "bad": "We tried another methods.",
+   "good": "We tried other methods.",
+   "why": "another는 단수 앞에 쓴다. 수가 붙은 another two days는 맞다."
+  },
+  {
+   "name": "almost를 명사 앞에",
+   "bad": "Almost students passed.",
+   "good": "Almost all the students passed.",
+   "why": "almost는 부사라 명사를 바로 꾸미지 못한다."
+  },
+  {
+   "name": "one과 it",
+   "bad": "My phone broke, so I will buy it.",
+   "good": "My phone broke, so I will buy one.",
+   "why": "고장 난 그 전화가 아니라 새 전화 하나다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "셀 수 없는 말: 물건",
+   "lead": "a를 못 붙이고 -s도 붙이지 않는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "information",
+     "ko": "정보",
+     "ex": "We need more information about the fee.",
+     "exKo": "요금에 대한 정보가 더 필요하다."
+    },
+    {
+     "en": "equipment",
+     "ko": "장비",
+     "ex": "The equipment is checked every month.",
+     "exKo": "장비는 매달 점검한다."
+    },
+    {
+     "en": "furniture",
+     "ko": "가구",
+     "ex": "All the furniture was delivered today.",
+     "exKo": "가구가 모두 오늘 배달됐다."
+    },
+    {
+     "en": "luggage / baggage",
+     "ko": "짐",
+     "ex": "How much luggage are you taking?",
+     "exKo": "짐을 얼마나 가져가는가?"
+    },
+    {
+     "en": "machinery / clothing",
+     "ko": "기계류 / 의류",
+     "ex": "The old machinery is very noisy.",
+     "exKo": "낡은 기계류는 아주 시끄럽다."
+    },
+    {
+     "en": "mail / merchandise",
+     "ko": "우편물 / 상품",
+     "ex": "There is a lot of mail for you.",
+     "exKo": "네게 온 우편물이 많다."
+    }
+   ]
+  },
+  {
+   "title": "셀 수 없는 말: 생각과 일",
+   "lead": "우리말로는 셀 것 같아도 단수로만 쓴다",
+   "view": "words",
+   "items": [
+    {
+     "en": "advice",
+     "ko": "조언 (동사는 advise)",
+     "ex": "She gave me some useful advice.",
+     "exKo": "그녀는 쓸 만한 조언을 해 주었다."
+    },
+    {
+     "en": "evidence / research",
+     "ko": "증거 / 연구",
+     "ex": "There is little evidence for that claim.",
+     "exKo": "그 주장을 뒷받침할 증거는 거의 없다."
+    },
+    {
+     "en": "news",
+     "ko": "소식 (-s가 있어도 단수)",
+     "ex": "The news is better than we expected.",
+     "exKo": "소식은 예상보다 좋다."
+    },
+    {
+     "en": "progress",
+     "ko": "진전",
+     "ex": "You have made great progress.",
+     "exKo": "너는 크게 발전했다."
+    },
+    {
+     "en": "traffic / weather",
+     "ko": "교통량 / 날씨",
+     "ex": "What terrible weather we are having!",
+     "exKo": "날씨가 정말 고약하다!"
+    },
+    {
+     "en": "homework / housework",
+     "ko": "숙제 / 집안일",
+     "ex": "I have so much homework tonight.",
+     "exKo": "오늘 밤은 숙제가 아주 많다."
+    }
+   ]
+  },
+  {
+   "title": "불가산 명사 세는 법",
+   "lead": "왼쪽은 틀린 모양, 오른쪽이 맞는 모양",
+   "view": "swap",
+   "items": [
+    {
+     "en": "an advice",
+     "form": "a piece of advice",
+     "ko": "조언 하나",
+     "ex": "Let me give you a piece of advice.",
+     "exKo": "조언 하나 하겠다."
+    },
+    {
+     "en": "two furnitures",
+     "form": "two pieces of furniture",
+     "ko": "가구 두 점",
+     "ex": "We bought two pieces of furniture.",
+     "exKo": "우리는 가구 두 점을 샀다."
+    },
+    {
+     "en": "three equipments",
+     "form": "three items of equipment",
+     "ko": "장비 세 점",
+     "ex": "Three items of equipment are missing.",
+     "exKo": "장비 세 점이 없어졌다."
+    },
+    {
+     "en": "a bread",
+     "form": "a loaf of bread",
+     "ko": "빵 한 덩이",
+     "ex": "Pick up a loaf of bread, please.",
+     "exKo": "빵 한 덩이를 사다 달라."
+    },
+    {
+     "en": "many works",
+     "form": "a lot of work",
+     "ko": "많은 일",
+     "ex": "I have a lot of work this week.",
+     "exKo": "이번 주는 일이 많다."
+    },
+    {
+     "en": "a good news",
+     "form": "some good news",
+     "ko": "좋은 소식",
+     "ex": "I have some good news for you.",
+     "exKo": "좋은 소식이 있다."
+    }
+   ]
+  },
+  {
+   "title": "뜻에 따라 세는 말",
+   "lead": "셀 수 있으면 낱개, 없으면 덩어리 뜻이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "room / a room",
+     "ko": "공간 / 방",
+     "ex": "Is there room for one more chair?",
+     "exKo": "의자 하나 더 놓을 공간이 있는가?"
+    },
+    {
+     "en": "experience / an experience",
+     "ko": "경력 / 겪은 일",
+     "ex": "The trip was an unforgettable experience.",
+     "exKo": "그 여행은 잊지 못할 경험이었다."
+    },
+    {
+     "en": "paper / a paper",
+     "ko": "종이 / 논문, 신문",
+     "ex": "The printer is out of paper.",
+     "exKo": "프린터에 종이가 떨어졌다."
+    },
+    {
+     "en": "time / a time",
+     "ko": "시간 / 번, 때",
+     "ex": "We had a wonderful time.",
+     "exKo": "우리는 즐거운 시간을 보냈다."
+    },
+    {
+     "en": "work / a work",
+     "ko": "일 / 작품",
+     "ex": "The gallery bought one of her works.",
+     "exKo": "미술관이 그녀의 작품 하나를 샀다."
+    },
+    {
+     "en": "glass / a glass",
+     "ko": "유리 / 잔",
+     "ex": "Could I have a glass of water?",
+     "exKo": "물 한 잔 줄 수 있는가?"
+    }
+   ]
+  },
+  {
+   "title": "a와 an은 첫소리로",
+   "lead": "글자가 아니라 발음으로 고른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "an hour / an honest man",
+     "ko": "h가 소리 나지 않는다",
+     "ex": "We waited for an hour.",
+     "exKo": "우리는 한 시간을 기다렸다."
+    },
+    {
+     "en": "a university / a uniform",
+     "ko": "첫소리가 \"유\"라 a",
+     "ex": "The town has a university.",
+     "exKo": "그 도시에는 대학이 있다."
+    },
+    {
+     "en": "a European tour",
+     "ko": "첫소리가 \"유\"라 a",
+     "ex": "They booked a European tour.",
+     "exKo": "그들은 유럽 여행을 예약했다."
+    },
+    {
+     "en": "a one-way ticket",
+     "ko": "첫소리가 w라 a",
+     "ex": "I only need a one-way ticket.",
+     "exKo": "편도 표만 있으면 된다."
+    },
+    {
+     "en": "an MRI / an FM radio",
+     "ko": "한 글자씩 읽는 약어는 첫 글자 이름이 모음 소리면 an",
+     "ex": "The doctor ordered an MRI.",
+     "exKo": "의사는 MRI 촬영을 지시했다."
+    }
+   ]
+  },
+  {
+   "title": "a, an을 쓰는 때",
+   "lead": "여럿 중 어느 하나를 처음 말할 때 쓴다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a + 처음 나온 것",
+     "ko": "어떤 하나",
+     "ex": "A man left an umbrella here.",
+     "exKo": "어떤 남자가 우산을 두고 갔다."
+    },
+    {
+     "en": "be + a + 직업",
+     "ko": "직업을 말한다",
+     "ex": "My sister is an engineer.",
+     "exKo": "언니는 기술자다."
+    },
+    {
+     "en": "twice a week",
+     "ko": "~마다",
+     "ex": "I swim twice a week.",
+     "exKo": "나는 일주일에 두 번 수영한다."
+    },
+    {
+     "en": "what a + 가산 단수",
+     "ko": "감탄",
+     "ex": "What a lovely garden!",
+     "exKo": "정말 예쁜 정원이다!"
+    },
+    {
+     "en": "have a cold / a headache",
+     "ko": "감기, 두통 같은 몇몇 병이나 증상",
+     "ex": "I think I have a cold.",
+     "exKo": "감기에 걸린 것 같다."
+    }
+   ]
+  },
+  {
+   "title": "the를 쓰는 때",
+   "lead": "듣는 사람이 어느 것인지 알면 the다",
+   "view": "words",
+   "items": [
+    {
+     "en": "다시 말할 때",
+     "ko": "앞에 나온 바로 그것",
+     "ex": "I bought a lamp, but the lamp was broken.",
+     "exKo": "등을 샀는데 그 등이 고장 나 있었다."
+    },
+    {
+     "en": "뒤에서 꾸며 정할 때",
+     "ko": "어느 것인지 좁혀진다",
+     "ex": "The keys on the table are mine.",
+     "exKo": "탁자 위 열쇠는 내 것이다."
+    },
+    {
+     "en": "the only / the same / the first",
+     "ko": "하나로 정해진다",
+     "ex": "We take the same bus.",
+     "exKo": "우리는 같은 버스를 탄다."
+    },
+    {
+     "en": "the + 최상급",
+     "ko": "가장 ~한 것",
+     "ex": "It is the tallest tree in the park.",
+     "exKo": "그것은 공원에서 가장 큰 나무다."
+    },
+    {
+     "en": "the sun / the sky",
+     "ko": "하나뿐인 것",
+     "ex": "The sun sets early in winter.",
+     "exKo": "겨울에는 해가 일찍 진다."
+    },
+    {
+     "en": "play the violin",
+     "ko": "악기",
+     "ex": "She plays the violin.",
+     "exKo": "그녀는 바이올린을 켠다."
+    }
+   ]
+  },
+  {
+   "title": "관사를 쓰지 않는 때",
+   "lead": "본래 목적이나 방식이면 관사가 없다",
+   "view": "words",
+   "items": [
+    {
+     "en": "have lunch",
+     "ko": "식사 (꾸미는 말이 있으면 a)",
+     "ex": "We had lunch at one.",
+     "exKo": "우리는 1시에 점심을 먹었다."
+    },
+    {
+     "en": "go to bed / school / work",
+     "ko": "잠, 수업, 근무가 목적",
+     "ex": "I go to bed before midnight.",
+     "exKo": "나는 자정 전에 잔다."
+    },
+    {
+     "en": "by bus / by phone",
+     "ko": "수단",
+     "ex": "Please book by phone.",
+     "exKo": "전화로 예약해 달라."
+    },
+    {
+     "en": "play tennis / study history",
+     "ko": "운동, 과목",
+     "ex": "They play tennis on Sundays.",
+     "exKo": "그들은 일요일에 테니스를 친다."
+    },
+    {
+     "en": "next week / last year",
+     "ko": "바로 다음, 바로 전",
+     "ex": "I started the course last year.",
+     "exKo": "작년에 그 과정을 시작했다."
+    },
+    {
+     "en": "a kind of bird",
+     "ko": "kind of, type of 뒤",
+     "ex": "What kind of bird is that?",
+     "exKo": "저것은 무슨 새인가?"
+    }
+   ]
+  },
+  {
+   "title": "이름 앞의 the",
+   "lead": "왼쪽은 the를 쓰고 오른쪽은 주로 쓰지 않는다",
+   "view": "pair",
+   "heads": [
+    "the 있음",
+    "the 없음"
+   ],
+   "items": [
+    {
+     "en": "the Nile",
+     "form": "Lake Victoria",
+     "ko": "강 / 호수",
+     "ex": "We sailed down the Nile.",
+     "exKo": "우리는 나일강을 따라 내려갔다."
+    },
+    {
+     "en": "the Alps",
+     "form": "Mount Fuji",
+     "ko": "산맥 / 산 하나",
+     "ex": "They ski in the Alps.",
+     "exKo": "그들은 알프스에서 스키를 탄다."
+    },
+    {
+     "en": "the Philippines",
+     "form": "Japan",
+     "ko": "복수형 / 한 나라",
+     "ex": "She grew up in the Philippines.",
+     "exKo": "그녀는 필리핀에서 자랐다."
+    },
+    {
+     "en": "the United Kingdom",
+     "form": "South Korea",
+     "ko": "Kingdom 등 / 일반",
+     "ex": "He works in the United Kingdom.",
+     "exKo": "그는 영국에서 일한다."
+    },
+    {
+     "en": "the Pacific",
+     "form": "Central Park",
+     "ko": "바다 / 공원",
+     "ex": "The island is in the Pacific.",
+     "exKo": "그 섬은 태평양에 있다."
+    }
+   ]
+  },
+  {
+   "title": "종류 전체를 말하기",
+   "lead": "종류나 무리를 통틀어 말하는 다섯 가지 모양",
+   "view": "words",
+   "items": [
+    {
+     "en": "Owls + 복수 동사",
+     "ko": "가장 흔한 모양",
+     "ex": "Owls hunt at night.",
+     "exKo": "올빼미는 밤에 사냥한다."
+    },
+    {
+     "en": "An owl + 단수 동사",
+     "ko": "아무 하나를 대표로",
+     "ex": "An owl can turn its head far around.",
+     "exKo": "올빼미는 머리를 크게 돌릴 수 있다."
+    },
+    {
+     "en": "The owl + 단수 동사",
+     "ko": "종 전체 (격식)",
+     "ex": "The snowy owl is well adapted to cold.",
+     "exKo": "흰올빼미는 추위에 잘 적응했다."
+    },
+    {
+     "en": "Water, music + 단수 동사",
+     "ko": "불가산은 관사 없이",
+     "ex": "Music helps me relax.",
+     "exKo": "음악은 긴장을 풀어 준다."
+    },
+    {
+     "en": "the elderly / the unemployed",
+     "ko": "~한 사람들 (복수 동사)",
+     "ex": "The elderly receive a discount.",
+     "exKo": "노인은 할인을 받는다."
+    }
+   ]
+  },
+  {
+   "title": "many냐 much냐",
+   "lead": "왼쪽은 셀 수 있는 복수, 오른쪽은 불가산",
+   "view": "pair",
+   "heads": [
+    "가산 복수",
+    "불가산"
+   ],
+   "items": [
+    {
+     "en": "many seats",
+     "form": "much space",
+     "ko": "많은",
+     "ex": "There is not much space in my bag.",
+     "exKo": "내 가방에는 공간이 많지 않다."
+    },
+    {
+     "en": "a few coins",
+     "form": "a little money",
+     "ko": "조금 있다",
+     "ex": "I have a little money left.",
+     "exKo": "돈이 조금 남았다."
+    },
+    {
+     "en": "few visitors",
+     "form": "little hope",
+     "ko": "거의 없다",
+     "ex": "Few visitors come in January.",
+     "exKo": "1월에는 방문객이 거의 없다."
+    },
+    {
+     "en": "fewer cars",
+     "form": "less noise",
+     "ko": "더 적은",
+     "ex": "The new rule means fewer cars downtown.",
+     "exKo": "새 규칙으로 도심의 차가 줄어든다."
+    },
+    {
+     "en": "a number of calls",
+     "form": "an amount of time",
+     "ko": "수 / 양",
+     "ex": "The task takes a large amount of time.",
+     "exKo": "그 일은 시간이 많이 든다."
+    },
+    {
+     "en": "several options",
+     "form": "a great deal of effort",
+     "ko": "여러 / 상당한",
+     "ex": "It took a great deal of effort.",
+     "exKo": "상당한 노력이 들었다."
+    }
+   ]
+  },
+  {
+   "title": "few와 a few, 그 밖",
+   "lead": "a가 있으면 \"있다\", 없으면 \"거의 없다\"",
+   "view": "words",
+   "items": [
+    {
+     "en": "quite a few",
+     "ko": "꽤 많은 (가산)",
+     "ex": "Quite a few people came early.",
+     "exKo": "꽤 많은 사람이 일찍 왔다."
+    },
+    {
+     "en": "only a few / only a little",
+     "ko": "조금밖에 (a를 남긴다)",
+     "ex": "Only a few tickets remain.",
+     "exKo": "표가 몇 장밖에 남지 않았다."
+    },
+    {
+     "en": "a lot of / plenty of",
+     "ko": "가산과 불가산 모두",
+     "ex": "We have plenty of chairs and plenty of time.",
+     "exKo": "의자도 시간도 넉넉하다."
+    },
+    {
+     "en": "some / any",
+     "ko": "긍정문과 권하는 말 / 부정문, 의문문에 주로",
+     "ex": "Would you like some tea?",
+     "exKo": "차를 좀 마시겠는가?"
+    },
+    {
+     "en": "almost all / almost every",
+     "ko": "거의 모든 (almost 혼자 명사 앞 불가)",
+     "ex": "I see him almost every day.",
+     "exKo": "나는 그를 거의 매일 본다."
+    },
+    {
+     "en": "no / none of",
+     "ko": "하나도 없는 / 그중 아무것도",
+     "ex": "None of the rooms is free tonight.",
+     "exKo": "오늘 밤 빈방이 하나도 없다."
+    }
+   ]
+  },
+  {
+   "title": "each, every, all, both",
+   "lead": "뒤 명사의 모양과 동사의 수를 함께 본다",
+   "view": "words",
+   "items": [
+    {
+     "en": "each / every + 단수명사",
+     "ko": "단수 동사",
+     "ex": "Every seat has a number.",
+     "exKo": "모든 좌석에 번호가 있다."
+    },
+    {
+     "en": "each of the + 복수명사",
+     "ko": "주로 단수 동사 (every of는 없다)",
+     "ex": "Each of the rooms has a window.",
+     "exKo": "방마다 창이 있다."
+    },
+    {
+     "en": "every two weeks",
+     "ko": "~마다 (수가 있으면 복수)",
+     "ex": "The filter is changed every two weeks.",
+     "exKo": "필터는 2주마다 간다."
+    },
+    {
+     "en": "all + 복수 / 불가산",
+     "ko": "명사에 동사를 맞춘다",
+     "ex": "All the milk has gone bad.",
+     "exKo": "우유가 모두 상했다."
+    },
+    {
+     "en": "both + 복수명사",
+     "ko": "둘 다, 복수 동사",
+     "ex": "Both exits are open.",
+     "exKo": "두 출구가 모두 열려 있다."
+    },
+    {
+     "en": "either / neither + 단수명사",
+     "ko": "둘 중 하나 / 둘 다 아닌",
+     "ex": "Neither option is cheap.",
+     "exKo": "어느 쪽도 싸지 않다."
+    }
+   ]
+  },
+  {
+   "title": "another, other, others",
+   "lead": "남은 것이 정해졌는지, 뒤에 명사가 있는지 본다",
+   "view": "words",
+   "items": [
+    {
+     "en": "another + 단수명사",
+     "ko": "또 다른 하나",
+     "ex": "Could I have another cup?",
+     "exKo": "한 잔 더 줄 수 있는가?"
+    },
+    {
+     "en": "other + 복수, 불가산",
+     "ko": "다른 것들",
+     "ex": "Other guests were already asleep.",
+     "exKo": "다른 손님들은 이미 자고 있었다."
+    },
+    {
+     "en": "others",
+     "ko": "다른 것들 (명사 없이)",
+     "ex": "Some like it hot; others do not.",
+     "exKo": "매운 것을 좋아하는 사람도 있고 아닌 사람도 있다."
+    },
+    {
+     "en": "the other",
+     "ko": "둘 중 남은 하나",
+     "ex": "One glove is here, but where is the other?",
+     "exKo": "장갑 한 짝은 여기 있는데 다른 짝은 어디 있는가?"
+    },
+    {
+     "en": "the others",
+     "ko": "남은 전부",
+     "ex": "Two boys stayed and the others left.",
+     "exKo": "두 아이는 남고 나머지는 떠났다."
+    },
+    {
+     "en": "another ten minutes",
+     "ko": "~ 더 (수 + 복수도 가능)",
+     "ex": "We need another ten minutes.",
+     "exKo": "10분이 더 필요하다."
+    }
+   ]
+  },
+  {
+   "title": "most와 거느리는 말",
+   "lead": "of 뒤에는 the, my, these나 대명사다. most of Korea처럼 고유 이름은 바로 온다",
+   "view": "pair",
+   "heads": [
+    "of 없이",
+    "of 있게"
+   ],
+   "items": [
+    {
+     "en": "most people",
+     "form": "most of the people",
+     "ko": "대부분 / 그중",
+     "ex": "Most of the people here are students.",
+     "exKo": "여기 사람 대부분은 학생이다."
+    },
+    {
+     "en": "some shops",
+     "form": "some of these shops",
+     "ko": "어떤 / 이 중",
+     "ex": "Some of these shops close early.",
+     "exKo": "이 가게들 중 몇은 일찍 닫는다."
+    },
+    {
+     "en": "many trees",
+     "form": "many of those trees",
+     "ko": "많은 / 그중",
+     "ex": "Many of those trees are very old.",
+     "exKo": "저 나무들 중 다수는 아주 오래됐다."
+    },
+    {
+     "en": "each student",
+     "form": "each of us",
+     "ko": "명사 / 대명사",
+     "ex": "Each of us has a key.",
+     "exKo": "우리는 각자 열쇠가 있다."
+    }
+   ]
+  },
+  {
+   "title": "복수면 뜻이 달라지는 말",
+   "lead": "-s가 붙으면 다른 낱말처럼 읽는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "goods",
+     "ko": "상품, 화물",
+     "ex": "The goods arrived damaged.",
+     "exKo": "상품이 파손돼 도착했다."
+    },
+    {
+     "en": "customs",
+     "ko": "세관",
+     "ex": "It took an hour to get through customs.",
+     "exKo": "세관 통과에 한 시간이 걸렸다."
+    },
+    {
+     "en": "manners",
+     "ko": "예절",
+     "ex": "Their children have good manners.",
+     "exKo": "그 집 아이들은 예의가 바르다."
+    },
+    {
+     "en": "savings",
+     "ko": "저축한 돈",
+     "ex": "He spent his savings on a boat.",
+     "exKo": "그는 저축한 돈을 배에 썼다."
+    },
+    {
+     "en": "premises",
+     "ko": "건물과 부지",
+     "ex": "No pets are allowed on the premises.",
+     "exKo": "구내에는 반려동물을 들일 수 없다."
+    },
+    {
+     "en": "belongings / surroundings",
+     "ko": "소지품 / 주변 환경",
+     "ex": "Please take your belongings with you.",
+     "exKo": "소지품을 챙겨 가 달라."
+    }
+   ]
+  },
+  {
+   "title": "수가 특이한 명사",
+   "lead": "단수와 복수의 모양을 함께 외운다",
+   "view": "words",
+   "items": [
+    {
+     "en": "criterion / criteria",
+     "ko": "기준 (단수 / 복수)",
+     "ex": "Price is only one criterion.",
+     "exKo": "가격은 기준 하나일 뿐이다."
+    },
+    {
+     "en": "phenomenon / phenomena",
+     "ko": "현상 (단수 / 복수)",
+     "ex": "These phenomena are hard to explain.",
+     "exKo": "이 현상들은 설명하기 어렵다."
+    },
+    {
+     "en": "a species / two species",
+     "ko": "종 (단복 같음)",
+     "ex": "The lake has two species of turtle.",
+     "exKo": "그 호수에는 거북 두 종이 있다."
+    },
+    {
+     "en": "a means / a series",
+     "ko": "수단 / 연속 (단수도 -s)",
+     "ex": "A bike is a cheap means of transport.",
+     "exKo": "자전거는 값싼 교통수단이다."
+    },
+    {
+     "en": "police / cattle",
+     "ko": "복수 동사를 쓴다",
+     "ex": "The police are looking into it.",
+     "exKo": "경찰이 조사하고 있다."
+    },
+    {
+     "en": "glasses / scissors / pants",
+     "ko": "복수형, a pair of로 센다",
+     "ex": "I need a new pair of glasses.",
+     "exKo": "새 안경이 필요하다."
+    }
+   ]
+  },
+  {
+   "title": "one, it, that, those",
+   "lead": "같은 그것인지 같은 종류인지 가른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "it",
+     "ko": "바로 그것",
+     "ex": "I lost my pen. Have you seen it?",
+     "exKo": "펜을 잃어버렸다. 그것 봤는가?"
+    },
+    {
+     "en": "one",
+     "ko": "같은 종류의 아무 하나",
+     "ex": "I lost my pen, so I need to buy one.",
+     "exKo": "펜을 잃어버려 하나 사야 한다."
+    },
+    {
+     "en": "ones",
+     "ko": "같은 종류 여럿 (불가산은 안 됨)",
+     "ex": "These boots are old; I want new ones.",
+     "exKo": "이 장화는 낡았다. 새것을 원한다."
+    },
+    {
+     "en": "that of",
+     "ko": "비교에서 the + 단수명사 대신",
+     "ex": "The climate here is like that of Spain.",
+     "exKo": "이곳 기후는 스페인 기후와 비슷하다."
+    },
+    {
+     "en": "those of / those who",
+     "ko": "복수 대신 / ~하는 사람들",
+     "ex": "Those who arrive late must wait.",
+     "exKo": "늦게 온 사람은 기다려야 한다."
+    }
+   ]
+  },
+  {
+   "title": "the number와 a number",
+   "lead": "왼쪽은 틀린 모양, 오른쪽이 맞는 모양",
+   "view": "swap",
+   "items": [
+    {
+     "en": "The number of users are up.",
+     "form": "The number of users is up.",
+     "ko": "수는 하나라 단수",
+     "ex": "The number of users is rising.",
+     "exKo": "이용자 수가 늘고 있다."
+    },
+    {
+     "en": "A number of users is angry.",
+     "form": "A number of users are angry.",
+     "ko": "여러 명이라 복수",
+     "ex": "A number of users are unhappy.",
+     "exKo": "여러 이용자가 불만이다."
+    },
+    {
+     "en": "One of the lift are broken.",
+     "form": "One of the lifts is broken.",
+     "ko": "of 뒤 복수, 동사 단수",
+     "ex": "One of the lifts is out of order.",
+     "exKo": "승강기 한 대가 고장이다."
+    },
+    {
+     "en": "Many a driver have asked.",
+     "form": "Many a driver has asked.",
+     "ko": "many a는 단수",
+     "ex": "Many a driver has made that mistake.",
+     "exKo": "많은 운전자가 그 실수를 했다."
+    }
+   ]
+  },
+  {
+   "title": "all, whole, half의 자리",
+   "lead": "the가 어디에 놓이는지 본다",
+   "view": "words",
+   "items": [
+    {
+     "en": "all (of) the + 명사",
+     "ko": "모든. all이 the 앞",
+     "ex": "All the seats were taken.",
+     "exKo": "자리가 모두 찼다."
+    },
+    {
+     "en": "the whole + 단수명사",
+     "ko": "전체. whole은 the 뒤",
+     "ex": "We spent the whole day indoors.",
+     "exKo": "하루 종일 실내에 있었다."
+    },
+    {
+     "en": "the whole of + the 명사",
+     "ko": "~ 전체",
+     "ex": "The whole of the second floor is closed.",
+     "exKo": "2층 전체가 닫혀 있다."
+    },
+    {
+     "en": "the entire + 명사",
+     "ko": "전체. whole과 같은 자리",
+     "ex": "The entire team agreed.",
+     "exKo": "팀 전체가 동의했다."
+    },
+    {
+     "en": "half (of) the + 명사",
+     "ko": "절반. half가 the 앞",
+     "ex": "I got it for half the price.",
+     "exKo": "반값에 샀다."
+    },
+    {
+     "en": "most of the + 명사",
+     "ko": "대부분. the 앞에서는 of를 빼지 않는다",
+     "ex": "Most of the day was sunny.",
+     "exKo": "낮 대부분이 맑았다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "The clerk could not give us ____ about the lost parcel.",
+   "options": [
+    "an information",
+    "any information",
+    "many informations",
+    "a few information"
+   ],
+   "answer": 1,
+   "why": "information은 불가산이라 any와 쓴다."
+  },
+  {
+   "q": "We had to stand because there ____ in the waiting area.",
+   "options": [
+    "was little furniture",
+    "were few furnitures",
+    "was a few furniture",
+    "were little furnitures"
+   ],
+   "answer": 0,
+   "why": "furniture는 불가산이라 little과 단수 동사를 쓴다."
+  },
+  {
+   "q": "It took ____ hour to clear the snow from the driveway.",
+   "options": [
+    "a",
+    "the other",
+    "an",
+    "some of"
+   ],
+   "answer": 2,
+   "why": "hour는 첫소리가 모음이라 an이다."
+  },
+  {
+   "q": "The storm left _____ village without power.",
+   "options": [
+    "whole the",
+    "the all",
+    "the whole",
+    "all of whole"
+   ],
+   "answer": 2,
+   "why": "whole은 the 뒤, 단수명사 앞에 온다."
+  },
+  {
+   "q": "I bought a plant and a pot, but ____ pot was cracked.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "some"
+   ],
+   "answer": 2,
+   "why": "앞에서 말한 그 화분이므로 the다."
+  },
+  {
+   "q": "A: Are you free? B: Sorry, I have ____ to finish before lunch.",
+   "options": [
+    "a lot of works",
+    "many work",
+    "a lot of work",
+    "a few works"
+   ],
+   "answer": 2,
+   "why": "일을 뜻하는 work는 불가산이다."
+  },
+  {
+   "q": "This bakery has two ovens. One is electric and ____ is gas.",
+   "options": [
+    "another",
+    "other",
+    "others",
+    "the other"
+   ],
+   "answer": 3,
+   "why": "둘 중 남은 하나는 the other다."
+  },
+  {
+   "q": "Some members prefer morning classes, while ____ choose evenings.",
+   "options": [
+    "other",
+    "others",
+    "another",
+    "the other one"
+   ],
+   "answer": 1,
+   "why": "뒤에 명사가 없고 복수 동사이므로 others다."
+  },
+  {
+   "q": "____ the riders were wearing helmets.",
+   "options": [
+    "Most of",
+    "Almost",
+    "Most of the",
+    "Almost of"
+   ],
+   "answer": 0,
+   "why": "뒤에 the가 이미 있으므로 Most of만 넣는다."
+  },
+  {
+   "q": "____ of the four elevators has been inspected.",
+   "options": [
+    "Every",
+    "Each",
+    "All",
+    "Almost"
+   ],
+   "answer": 1,
+   "why": "of 앞에 쓰고 단수 동사를 받는 것은 Each다."
+  },
+  {
+   "q": "A number of residents ____ about the noise.",
+   "options": [
+    "has complained",
+    "complains",
+    "have complained",
+    "is complaining"
+   ],
+   "answer": 2,
+   "why": "a number of 뒤는 복수 동사다."
+  },
+  {
+   "q": "The number of empty stores ____ since spring.",
+   "options": [
+    "have fallen",
+    "are falling",
+    "fall",
+    "has fallen"
+   ],
+   "answer": 3,
+   "why": "the number of의 중심은 number라 단수다."
+  },
+  {
+   "q": "The salary of a nurse is lower than ____ of a pilot.",
+   "options": [
+    "that",
+    "those",
+    "one",
+    "it"
+   ],
+   "answer": 0,
+   "why": "단수 salary를 대신하므로 that이다."
+  },
+  {
+   "q": "The batteries in this toy are dead. Do we have any spare ____?",
+   "options": [
+    "it",
+    "them",
+    "ones",
+    "one"
+   ],
+   "answer": 2,
+   "why": "spare 뒤에서 복수명사를 대신하면 ones다."
+  },
+  {
+   "q": "(a) The weather was lovely. (b) We had lunch outside. (c) Then we went home by a bus. (d) It was a great day.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "why": "수단을 말하는 by bus에는 관사가 없다."
+  },
+  {
+   "q": "(a) She plays the flute. (b) She practices every two days. (c) Her teacher gives her many advice. (d) She has made progress.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "why": "advice는 불가산이라 many를 쓸 수 없다."
+  },
+  {
+   "q": "The inn is often full because it has so ____ rooms, only five in all.",
+   "options": [
+    "a few",
+    "few",
+    "little",
+    "a little"
+   ],
+   "answer": 1,
+   "why": "방이 적다는 뜻이고 복수명사 앞이라 few다."
+  },
+  {
+   "q": "All visitors must leave their ____ in the lockers.",
+   "options": [
+    "belonging",
+    "belongs",
+    "belongings",
+    "belong"
+   ],
+   "answer": 2,
+   "why": "소지품은 복수형 belongings로 쓴다."
+  },
+  {
+   "q": "The bus will not leave for ____ fifteen minutes.",
+   "options": [
+    "other",
+    "another",
+    "others",
+    "the others"
+   ],
+   "answer": 1,
+   "why": "수 앞에서 ~ 더를 뜻하면 another를 쓴다."
+  },
+  {
+   "q": "____ are usually friendly toward people they know.",
+   "options": [
+    "Large dog",
+    "A large dogs",
+    "Large dogs",
+    "The large dogs of"
+   ],
+   "answer": 2,
+   "why": "종류 전체는 관사 없는 복수로 말할 수 있다."
+  }
+ ]
+}

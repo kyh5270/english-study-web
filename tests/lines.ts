@@ -1,4 +1,5 @@
-import { loadSpeaking, loadTalk, loadTeps } from '../src/data/content'
+import { loadLesson, loadSpeaking, loadTalk, loadTeps } from '../src/data/content'
+import { LESSONS, lessonLines } from '../src/domain/guide'
 import { loadWords } from '../src/data/words'
 import { listeningLines, toItems } from '../src/domain/teps'
 import { questionText, sampleText, unitSteps } from '../src/domain/timeline'
@@ -15,5 +16,6 @@ export async function everyLine(): Promise<Map<string, Line>> {
     lines.push({ text: sampleText(u, s.question) })
   }
   for (const i of toItems(await loadTeps.listening())) lines.push(...listeningLines(i, true))
+  for (const id of [...LESSONS.teps, ...LESSONS.speaking].flatMap((g) => g.ids)) lines.push(...((l) => (l ? lessonLines(l) : []))(await loadLesson(id)))
   return new Map(lines.filter((l) => l.text).flatMap((l) => [cast(l, 'W'), cast(l, 'M')]).map((l) => [voiceName(l), l]))
 }

@@ -1,0 +1,892 @@
+{
+ "id": "grammar-subjunctive",
+ "title": "가정법",
+ "summary": "사실과 다른 일이 언제의 일인지 정하고 짝이 맞는 동사를 고른다",
+ "steps": [
+  {
+   "do": "신호어를 찾는다",
+   "seconds": 5,
+   "how": "if, wish, as if, it is time, would rather, but for, otherwise, suggest류에 표시한다. 주어 앞의 Had, Were, Should도 본다."
+  },
+  {
+   "do": "사실인지 가정인지 가른다",
+   "seconds": 5,
+   "how": "실제로 있을 수 있는 조건이면 현재형과 will이다. 사실과 반대거나 상상이면 동사를 한 칸 과거로 민다."
+  },
+  {
+   "do": "절마다 때를 정한다",
+   "seconds": 8,
+   "how": "if절과 주절의 때를 따로 본다. now, today, yesterday, last week가 있으면 그 절의 때다."
+  },
+  {
+   "do": "짝을 맞춘다",
+   "seconds": 7,
+   "how": "지금은 과거형과 would + 원형, 과거는 had p.p.와 would have p.p.다."
+  },
+  {
+   "do": "원형 자리인지 본다",
+   "seconds": 5,
+   "how": "요구, 제안, 필요를 뜻하는 말 뒤 that절이면 원형이다. 사실을 알리는 뜻이면 보통 시제다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "G1 대화: 혼합 가정법",
+   "text": "M: Why are you carrying that heavy bag up the stairs?\nW: The elevator broke this morning. {{y|If}} they {{g|had fixed}} the motor last month, I ____ {{g|right now}}.",
+   "options": [
+    "wouldn't have climbed",
+    "wouldn't be climbing",
+    "hadn't climbed",
+    "won't be climbing"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "if절 보기",
+     "say": "had fixed이므로 과거 사실의 반대다."
+    },
+    {
+     "do": "주절의 때",
+     "say": "끝에 right now가 있다. 주절은 지금의 일이다."
+    },
+    {
+     "do": "짝 맞추기",
+     "say": "지금 하는 중인 일이라 would be -ing를 고른다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "때",
+     "why": "would have p.p.는 과거의 결과라 right now와 맞지 않는다"
+    },
+    {
+     "at": 2,
+     "tag": "모양",
+     "why": "주절에 had p.p.를 쓰지 않는다"
+    },
+    {
+     "at": 3,
+     "tag": "사실",
+     "why": "won't은 실제 조건에 쓴다"
+    }
+   ]
+  },
+  {
+   "title": "G2 문장: if 생략",
+   "text": "{{y|____ it not been}} for the night guard, the small fire in the storeroom {{g|would have spread}} to the offices.",
+   "options": [
+    "If",
+    "Were",
+    "Should",
+    "Had"
+   ],
+   "answer": 3,
+   "walk": [
+    {
+     "do": "빈칸 자리",
+     "say": "빈칸 뒤가 it not been이다. if 없이 주어 앞에 나온 말이 필요하다."
+    },
+    {
+     "do": "때 확인",
+     "say": "주절이 would have spread라 과거의 가정이다."
+    },
+    {
+     "do": "모양 고르기",
+     "say": "been은 p.p.이므로 짝은 Had다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "모양",
+     "why": "If it not been에는 동사 had가 없다"
+    },
+    {
+     "at": 1,
+     "tag": "모양",
+     "why": "Were 뒤에는 been이 올 수 없다"
+    },
+    {
+     "at": 2,
+     "tag": "모양",
+     "why": "Should 뒤에는 원형이 온다"
+    }
+   ]
+  },
+  {
+   "title": "G3 오류 찾기",
+   "text": "(a) A: Our tour guide was excellent today.\n(b) B: She was. She {{y|spoke as if}} she {{g|had lived}} in the castle herself.\n(c) A: I {{y|suggest that}} we {{p|are leaving}} her a good review.\n(d) B: Sure. I {{y|wish}} I {{g|had taken}} more photos, too.",
+   "question": "문법적으로 틀린 문장을 고른다.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "신호어 찾기",
+     "say": "as if, suggest, wish가 있는 문장을 차례로 본다."
+    },
+    {
+     "do": "suggest 확인",
+     "say": "(c)는 후기를 남기자는 제안이다. that절은 원형이어야 한다."
+    },
+    {
+     "do": "확정",
+     "say": "we leave her a good review로 고쳐야 한다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "맞음",
+     "why": "실제로 있었던 일이라 was가 맞다"
+    },
+    {
+     "at": 1,
+     "tag": "맞음",
+     "why": "말한 때보다 앞선 상상이라 had lived다"
+    },
+    {
+     "at": 3,
+     "tag": "맞음",
+     "why": "지난 일의 아쉬움이라 had taken이다"
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "if절에 would 넣기",
+   "bad": "If I would have seen you, I would have waved.",
+   "good": "If I had seen you, I would have waved.",
+   "why": "가정의 if절에는 would를 넣지 않는다."
+  },
+  {
+   "name": "혼합을 놓치기",
+   "bad": "If I had taken the medicine, I would have felt fine now.",
+   "good": "If I had taken the medicine, I would feel fine now.",
+   "why": "now가 있으면 주절은 would + 원형이다."
+  },
+  {
+   "name": "wish 뒤 현재형",
+   "bad": "I wish I have a bigger kitchen.",
+   "good": "I wish I had a bigger kitchen.",
+   "why": "wish 뒤는 한 칸 과거로 쓴다."
+  },
+  {
+   "name": "hope와 섞기",
+   "bad": "I wish you will pass the test.",
+   "good": "I hope you will pass the test.",
+   "why": "있을 수 있는 바람은 hope를 쓴다."
+  },
+  {
+   "name": "원형 자리에 -s",
+   "bad": "We ask that he sends the form today.",
+   "good": "We ask that he send the form today.",
+   "why": "요청 뒤 that절은 원형이다. 영국 영어는 should send도 쓴다."
+  },
+  {
+   "name": "암시의 suggest에 원형",
+   "bad": "The empty plates suggest that they be hungry.",
+   "good": "The empty plates suggest that they were hungry.",
+   "why": "암시한다는 뜻이면 보통 시제를 쓴다."
+  },
+  {
+   "name": "뒤집은 부정을 줄이기",
+   "bad": "Hadn't I checked, the cake would have burned.",
+   "good": "Had I not checked, the cake would have burned.",
+   "why": "if를 뺀 도치에서는 not을 줄이지 않는다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "if 가정법의 세 짝",
+   "lead": "if절 모양을 보면 주절 모양이 정해진다",
+   "view": "words",
+   "items": [
+    {
+     "en": "If + 과거형, would + 원형",
+     "ko": "지금 사실과 반대이거나 가능성이 낮은 일",
+     "ex": "If I had a car, I would drive you home.",
+     "exKo": "차가 있다면 집까지 태워 줄 텐데."
+    },
+    {
+     "en": "If + had p.p., would have p.p.",
+     "ko": "과거 사실과 반대",
+     "ex": "If we had left early, we would have seen the parade.",
+     "exKo": "일찍 나섰다면 행진을 봤을 것이다."
+    },
+    {
+     "en": "could / might",
+     "ko": "would 자리에 올 수 있다. 가능, 추측",
+     "ex": "If she had more time, she could join us.",
+     "exKo": "시간이 더 있다면 그녀도 함께할 수 있다."
+    },
+    {
+     "en": "If I were / If he were",
+     "ko": "be동사는 주로 were",
+     "ex": "If he were taller, he could reach the shelf.",
+     "exKo": "그가 키가 더 크면 선반에 닿을 텐데."
+    },
+    {
+     "en": "If + 현재형, will + 원형",
+     "ko": "실제로 있을 수 있는 일. 가정법이 아니다",
+     "ex": "If the shop is open, I will buy some paint.",
+     "exKo": "가게가 열려 있으면 페인트를 사겠다."
+    }
+   ]
+  },
+  {
+   "title": "혼합 가정법",
+   "lead": "if절과 주절의 때가 다르다",
+   "view": "time",
+   "items": [
+    {
+     "en": "If I had slept, ... now",
+     "ko": "과거에 안 잔 탓에 지금",
+     "form": "would + 원형",
+     "shape": "now"
+    },
+    {
+     "en": "If he had saved, ... today",
+     "ko": "과거의 일이 오늘의 결과로",
+     "form": "would + 원형 / would be -ing",
+     "shape": "now"
+    },
+    {
+     "en": "If she were careful, ... yesterday",
+     "ko": "원래 성격 때문에 과거의 일",
+     "form": "would have p.p.",
+     "shape": "past"
+    },
+    {
+     "en": "If I spoke French, ... last week",
+     "ko": "지금도 못해서 지난주에 생긴 일",
+     "form": "would have p.p.",
+     "shape": "past"
+    }
+   ]
+  },
+  {
+   "title": "if를 빼고 뒤집기",
+   "lead": "were, had, should가 주어 앞으로 온다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "If I were in your shoes",
+     "ko": "내가 너라면",
+     "form": "Were I in your shoes",
+     "ex": "Were I in your shoes, I would ask for help.",
+     "exKo": "내가 너라면 도움을 청하겠다."
+    },
+    {
+     "en": "If she had called",
+     "ko": "그녀가 전화했다면",
+     "form": "Had she called",
+     "ex": "Had she called, I would have waited.",
+     "exKo": "그녀가 전화했다면 기다렸을 것이다."
+    },
+    {
+     "en": "If you should need help",
+     "ko": "혹시 도움이 필요하면",
+     "form": "Should you need help",
+     "ex": "Should you need help, please press the button.",
+     "exKo": "도움이 필요하면 버튼을 눌러 달라."
+    },
+    {
+     "en": "If he had not warned us",
+     "ko": "그가 경고하지 않았다면",
+     "form": "Had he not warned us",
+     "ex": "Had he not warned us, we would have slipped.",
+     "exKo": "그가 경고하지 않았다면 미끄러졌을 것이다."
+    },
+    {
+     "en": "If the museum were to close",
+     "ko": "만약 문을 닫는다면",
+     "form": "Were the museum to close",
+     "ex": "Were the museum to close, the town would miss it.",
+     "exKo": "박물관이 문을 닫으면 마을이 아쉬워할 것이다."
+    }
+   ]
+  },
+  {
+   "title": "were to와 should",
+   "lead": "미래의 가정을 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "were to + 원형",
+     "ko": "만약 ~한다면. 가정의 느낌이 강하다",
+     "ex": "If I were to move abroad, I would miss my dog.",
+     "exKo": "외국으로 간다면 개가 그리울 것이다."
+    },
+    {
+     "en": "should + 원형",
+     "ko": "혹시라도. 가능성을 낮게 본다",
+     "ex": "If it should snow, we will cancel the hike.",
+     "exKo": "혹시 눈이 오면 산행을 취소하겠다."
+    },
+    {
+     "en": "Should + 주어, 명령문",
+     "ko": "혹시 ~하면 해 달라",
+     "ex": "Should the alarm ring, leave the building.",
+     "exKo": "경보가 울리면 건물에서 나가라."
+    },
+    {
+     "en": "should절 뒤 주절",
+     "ko": "will, can도 오고 would도 온다",
+     "ex": "Should he ask, I can explain the rules.",
+     "exKo": "그가 물으면 규칙을 설명할 수 있다."
+    }
+   ]
+  },
+  {
+   "title": "wish와 if only",
+   "lead": "바라는 때가 wish보다 언제인지 본다",
+   "view": "time",
+   "items": [
+    {
+     "en": "I wish I knew",
+     "ko": "지금 모른다",
+     "form": "wish + 과거형",
+     "shape": "now"
+    },
+    {
+     "en": "I wish I could swim",
+     "ko": "지금 못 한다",
+     "form": "wish + could + 원형",
+     "shape": "now"
+    },
+    {
+     "en": "I wish I had gone",
+     "ko": "그때 안 갔다",
+     "form": "wish + had p.p.",
+     "shape": "past"
+    },
+    {
+     "en": "I wish I could have helped",
+     "ko": "그때 못 도왔다",
+     "form": "wish + could have p.p.",
+     "shape": "past"
+    },
+    {
+     "en": "I wish it would stop",
+     "ko": "바뀌기를 바란다. 주로 남이나 상황",
+     "form": "wish + would + 원형",
+     "shape": "next"
+    },
+    {
+     "en": "If only I had listened",
+     "ko": "들었더라면. wish보다 강하다",
+     "form": "if only + had p.p.",
+     "shape": "past"
+    }
+   ]
+  },
+  {
+   "title": "as if / as though",
+   "lead": "실제와 다르면 과거 모양, 정말 그럴 듯하면 현재와 will이다",
+   "view": "time",
+   "items": [
+    {
+     "en": "He talks as if he knew her.",
+     "ko": "말하는 때와 같은 때",
+     "form": "as if + 과거형",
+     "shape": "now"
+    },
+    {
+     "en": "He talks as if he had seen it.",
+     "ko": "말하는 때보다 앞선 일",
+     "form": "as if + had p.p.",
+     "shape": "past"
+    },
+    {
+     "en": "She looked as if she had cried.",
+     "ko": "looked보다 앞선 일",
+     "form": "as if + had p.p.",
+     "shape": "before"
+    },
+    {
+     "en": "It looks as if it will rain.",
+     "ko": "정말 그럴 듯하면 직설법",
+     "form": "as if + 현재, will",
+     "shape": "next"
+    }
+   ]
+  },
+  {
+   "title": "It's time",
+   "lead": "해야 하는데 아직 안 한 일을 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "It's time + 주어 + 과거형",
+     "ko": "이제 ~할 때다",
+     "ex": "It is time we went home.",
+     "exKo": "이제 집에 갈 때다."
+    },
+    {
+     "en": "It's high time + 주어 + 과거형",
+     "ko": "벌써 했어야 한다",
+     "ex": "It is high time you cleaned your desk.",
+     "exKo": "진작에 책상을 치웠어야 한다."
+    },
+    {
+     "en": "It's about time + 주어 + 과거형",
+     "ko": "이제 슬슬 ~할 때다",
+     "ex": "It is about time he got a haircut.",
+     "exKo": "그는 이제 머리를 자를 때가 됐다."
+    },
+    {
+     "en": "It's time to + 원형",
+     "ko": "주어를 따로 말하지 않을 때",
+     "ex": "It is time to water the plants.",
+     "exKo": "화분에 물 줄 시간이다."
+    },
+    {
+     "en": "It's time for + 사람 + to",
+     "ko": "누가 할 때인지 밝힌다",
+     "ex": "It is time for the kids to go to bed.",
+     "exKo": "아이들이 잘 시간이다."
+    }
+   ]
+  },
+  {
+   "title": "would rather + 절",
+   "lead": "주어가 다르면 과거형으로 바람을 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "would rather + 주어 + 과거형",
+     "ko": "지금이나 앞으로 ~해 주면 좋겠다",
+     "ex": "I'd rather you stayed for dinner.",
+     "exKo": "저녁을 먹고 가면 좋겠다."
+    },
+    {
+     "en": "would rather + 주어 + had p.p.",
+     "ko": "과거에 ~했더라면 좋았겠다",
+     "ex": "I'd rather you had not told him.",
+     "exKo": "그에게 말하지 않았으면 좋았겠다."
+    },
+    {
+     "en": "would rather + 원형 (than)",
+     "ko": "내 선택. 주어가 하나다",
+     "ex": "I'd rather walk than wait.",
+     "exKo": "기다리느니 걷겠다."
+    },
+    {
+     "en": "would rather not + 원형",
+     "ko": "~하지 않겠다",
+     "ex": "I'd rather not discuss it now.",
+     "exKo": "지금은 그 얘기를 하지 않겠다."
+    }
+   ]
+  },
+  {
+   "title": "without / but for",
+   "lead": "if절 대신 쓴다. 때는 주절이 알려 준다",
+   "view": "words",
+   "items": [
+    {
+     "en": "But for + 명사",
+     "ko": "~이 없(었)다면",
+     "ex": "But for your map, we would have got lost.",
+     "exKo": "네 지도가 없었다면 길을 잃었을 것이다."
+    },
+    {
+     "en": "Without + 명사",
+     "ko": "~이 없(었)다면",
+     "ex": "Without this lamp, I could not read at night.",
+     "exKo": "이 등이 없으면 밤에 글을 못 읽는다."
+    },
+    {
+     "en": "If it were not for",
+     "ko": "지금 ~이 없다면",
+     "ex": "If it were not for the noise, this room would be perfect.",
+     "exKo": "소음만 아니면 이 방은 완벽하다."
+    },
+    {
+     "en": "If it had not been for",
+     "ko": "그때 ~이 없었다면",
+     "ex": "If it had not been for the rope, he would have fallen.",
+     "exKo": "밧줄이 없었다면 그는 떨어졌을 것이다."
+    },
+    {
+     "en": "Were it not for",
+     "ko": "if를 뺀 지금의 가정",
+     "ex": "Were it not for my job, I would travel all year.",
+     "exKo": "일만 없으면 일 년 내내 여행하겠다."
+    },
+    {
+     "en": "Had it not been for",
+     "ko": "if를 뺀 과거의 가정",
+     "ex": "Had it not been for the rain, the game would have gone on.",
+     "exKo": "비가 아니었으면 경기가 계속됐을 것이다."
+    }
+   ]
+  },
+  {
+   "title": "otherwise 뒤집어 읽기",
+   "lead": "앞의 사실이 아니었다면이라는 뜻이다",
+   "view": "says",
+   "items": [
+    {
+     "en": "I set an alarm; {{y|otherwise I would have overslept}}.",
+     "ko": "알람 덕에 늦잠을 안 잤다"
+    },
+    {
+     "en": "I am busy; {{y|otherwise I would help you}}.",
+     "ko": "바빠서 못 돕는다"
+    },
+    {
+     "en": "She took a taxi. {{y|Otherwise she would have missed it}}.",
+     "ko": "택시 덕에 놓치지 않았다"
+    },
+    {
+     "en": "Wear gloves; {{y|otherwise you will get blisters}}.",
+     "ko": "실제 경고라 will을 쓴다"
+    }
+   ]
+  },
+  {
+   "title": "요구, 제안 뒤의 원형",
+   "lead": "~해야 한다는 내용이면 that절은 원형이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "suggest / propose / recommend",
+     "ko": "제안, 권하다",
+     "ex": "I suggest that he take a day off.",
+     "exKo": "그가 하루 쉬기를 권한다."
+    },
+    {
+     "en": "insist / demand",
+     "ko": "강하게 요구하다",
+     "ex": "They demanded that the sign be removed.",
+     "exKo": "그들은 간판을 치우라고 요구했다."
+    },
+    {
+     "en": "require / request / ask",
+     "ko": "요구, 요청하다",
+     "ex": "The club requires that each member pay monthly.",
+     "exKo": "모임은 회원이 매달 내도록 정한다."
+    },
+    {
+     "en": "essential / vital / important",
+     "ko": "꼭 필요하다는 형용사",
+     "ex": "It is vital that the baby sleep on a firm mat.",
+     "exKo": "아기는 단단한 요에서 자는 것이 중요하다."
+    },
+    {
+     "en": "necessary / imperative",
+     "ko": "필요하다, 긴요하다",
+     "ex": "It is necessary that she be present.",
+     "exKo": "그녀가 꼭 참석해야 한다."
+    },
+    {
+     "en": "advice / recommendation / demand + that",
+     "ko": "명사 뒤의 that절도 원형",
+     "ex": "His advice was that I not sign yet.",
+     "exKo": "그는 아직 서명하지 말라고 조언했다."
+    }
+   ]
+  },
+  {
+   "title": "원형 절의 모양",
+   "lead": "시제와 수에 흔들리지 않는다",
+   "view": "pair",
+   "items": [
+    {
+     "en": "be",
+     "ko": "원형 be",
+     "form": "should be",
+     "ex": "The coach insisted that he be on time.",
+     "exKo": "코치는 그가 시간을 지키라고 했다."
+    },
+    {
+     "en": "not go",
+     "ko": "부정은 not 원형",
+     "form": "should not go",
+     "ex": "I suggest that you not go alone.",
+     "exKo": "혼자 가지 않기를 권한다."
+    },
+    {
+     "en": "be kept",
+     "ko": "수동은 be p.p.",
+     "form": "should be kept",
+     "ex": "They asked that the door be kept shut.",
+     "exKo": "그들은 문을 닫아 두라고 했다."
+    },
+    {
+     "en": "arrive",
+     "ko": "3인칭도 -s 없음",
+     "form": "should arrive",
+     "ex": "We recommend that she arrive early.",
+     "exKo": "그녀가 일찍 오기를 권한다."
+    }
+   ],
+   "heads": [
+    "원형만",
+    "should + 원형"
+   ]
+  },
+  {
+   "title": "suggest, insist의 다른 뜻",
+   "lead": "사실을 말하거나 암시하면 보통 시제를 쓴다",
+   "view": "pair",
+   "items": [
+    {
+     "en": "insisted that he be quiet",
+     "ko": "요구와 주장",
+     "form": "insisted that he was quiet",
+     "ex": "He insisted that he had locked the gate.",
+     "exKo": "그는 문을 잠갔다고 주장했다."
+    },
+    {
+     "en": "suggest that she rest",
+     "ko": "권유와 암시",
+     "form": "suggests that she rested",
+     "ex": "Her tan suggests that she spent time outdoors.",
+     "exKo": "탄 것을 보니 밖에 있었던 듯하다."
+    },
+    {
+     "en": "It is important that he know",
+     "ko": "당위와 사실",
+     "form": "It is true that he knows",
+     "ex": "It is true that he knows the answer.",
+     "exKo": "그가 답을 아는 것은 사실이다."
+    }
+   ],
+   "heads": [
+    "~해야 한다",
+    "~라는 사실"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "A: Do you know the tailor's phone number?\nB: No. If I ____ it, I would give it to you.",
+   "options": [
+    "know",
+    "will know",
+    "knew",
+    "have known"
+   ],
+   "answer": 2,
+   "why": "주절이 would give이고 지금 모른다는 뜻이라 과거형이다."
+  },
+  {
+   "q": "If the gardener ____ the frost warning, the lemon trees would have survived.",
+   "options": [
+    "had heard",
+    "hears",
+    "would hear",
+    "has heard"
+   ],
+   "answer": 0,
+   "why": "주절이 would have survived라 if절은 had p.p.다."
+  },
+  {
+   "q": "A: You seem hungry.\nB: I am. If I had eaten breakfast, I ____ so hungry now.",
+   "options": [
+    "wouldn't have been",
+    "won't be",
+    "had not been",
+    "wouldn't be"
+   ],
+   "answer": 3,
+   "why": "if절은 과거, now는 지금이라 혼합 가정법의 would + 원형이다."
+  },
+  {
+   "q": "If Minji were not so shy, she ____ for the lead role at last week's audition.",
+   "options": [
+    "will try out",
+    "would have tried out",
+    "had tried out",
+    "tries out"
+   ],
+   "answer": 1,
+   "why": "원래 성격은 가정 과거, last week의 일은 would have p.p.다."
+  },
+  {
+   "q": "____ you have any trouble with the oven, call this number.",
+   "options": [
+    "Were",
+    "Had",
+    "Should",
+    "Would"
+   ],
+   "answer": 2,
+   "why": "뒤에 원형 have가 있고 주절이 명령문이라 Should다."
+  },
+  {
+   "q": "____ I known the trail was closed, I would have chosen another one.",
+   "options": [
+    "If",
+    "Had",
+    "Should",
+    "Were"
+   ],
+   "answer": 1,
+   "why": "known이 p.p.이고 if가 없으므로 Had를 앞에 둔다."
+  },
+  {
+   "q": "____ the library to extend its hours, more students would study there.",
+   "options": [
+    "Should",
+    "Had",
+    "If",
+    "Were"
+   ],
+   "answer": 3,
+   "why": "if 없이 were to 구문을 뒤집은 모양이다."
+  },
+  {
+   "q": "A: Our neighbor plays the drums at midnight.\nB: I wish he ____ that. I can't sleep.",
+   "options": [
+    "wouldn't do",
+    "won't do",
+    "doesn't do",
+    "not do"
+   ],
+   "answer": 0,
+   "why": "남의 행동이 바뀌기를 바라므로 wish + would다."
+  },
+  {
+   "q": "I wish I ____ the concert last night. Everyone says it was wonderful.",
+   "options": [
+    "attended",
+    "would attend",
+    "had attended",
+    "have attended"
+   ],
+   "answer": 2,
+   "why": "last night의 후회라 had p.p.다."
+  },
+  {
+   "q": "The new intern gives orders as if she ____ the manager, although she started on Monday.",
+   "options": [
+    "is being",
+    "were",
+    "be",
+    "will be"
+   ],
+   "answer": 1,
+   "why": "실제와 다른 지금의 일이라 as if + were다."
+  },
+  {
+   "q": "A: It's almost noon and Dad is still in bed.\nB: It's time he ____ up.",
+   "options": [
+    "gets",
+    "will get",
+    "has got",
+    "got"
+   ],
+   "answer": 3,
+   "why": "It's time + 주어 뒤에는 과거형을 쓴다."
+  },
+  {
+   "q": "A: Shall I invite your boss too?\nB: I'd rather you ____. It's a family dinner.",
+   "options": [
+    "didn't",
+    "don't",
+    "won't",
+    "not to"
+   ],
+   "answer": 0,
+   "why": "would rather + 다른 주어 + 과거형이라 didn't다."
+  },
+  {
+   "q": "____ for the spare key under the mat, we would have spent the night outside.",
+   "options": [
+    "As",
+    "Unless",
+    "But",
+    "Instead"
+   ],
+   "answer": 2,
+   "why": "But for는 ~이 없었다면이라는 뜻이다."
+  },
+  {
+   "q": "A: Why didn't you take the job in Jeju?\nB: My mother needed care. Otherwise I ____ it.",
+   "options": [
+    "will take",
+    "would have taken",
+    "had taken",
+    "take"
+   ],
+   "answer": 1,
+   "why": "과거의 사실이 아니었다면이라 would have p.p.다."
+  },
+  {
+   "q": "The landlord demanded that the tenant ____ the wall before moving out.",
+   "options": [
+    "repaints",
+    "repainted",
+    "will repaint",
+    "repaint"
+   ],
+   "answer": 3,
+   "why": "요구를 뜻하는 demand 뒤 that절은 원형이다."
+  },
+  {
+   "q": "The fresh footprints suggest that someone ____ through the yard this morning.",
+   "options": [
+    "walked",
+    "walk",
+    "be walking",
+    "to walk"
+   ],
+   "answer": 0,
+   "why": "suggest가 암시의 뜻이면 보통 시제를 쓴다."
+  },
+  {
+   "q": "It is essential that the vaccine ____ in a refrigerator.",
+   "options": [
+    "is storing",
+    "will store",
+    "be stored",
+    "stores"
+   ],
+   "answer": 2,
+   "why": "essential 뒤 that절은 원형이고 백신은 보관되는 쪽이다."
+  },
+  {
+   "q": "문법이 틀린 문장을 고른다.",
+   "options": [
+    "A: The show sold out in an hour.",
+    "B: I know. If I would have checked earlier, I could have got seats.",
+    "A: Maybe they will add another night.",
+    "B: I hope so. I would love to go."
+   ],
+   "answer": 1,
+   "why": "if절에는 would have가 아니라 had checked를 쓴다."
+  },
+  {
+   "q": "문법이 틀린 문장을 고른다.",
+   "options": [
+    "Our swimming club meets at a small indoor pool.",
+    "The pool asks that every swimmer shower before entering.",
+    "Last week a new member forgot and was politely reminded.",
+    "If it is not for that rule, the water would get cloudy quickly."
+   ],
+   "answer": 3,
+   "why": "주절이 would get이므로 If it were not for로 써야 한다."
+  },
+  {
+   "q": "A: My plants all died while I was away.\nB: If you had asked me, I ____ them for you.",
+   "options": [
+    "would water",
+    "had watered",
+    "will water",
+    "would have watered"
+   ],
+   "answer": 3,
+   "why": "if절이 had asked이고 지난 일이라 would have p.p.다."
+  }
+ ]
+}

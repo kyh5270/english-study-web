@@ -1,0 +1,1247 @@
+{
+ "id": "vocab-colloca",
+ "title": "동사와 명사 짝 1",
+ "cards": [
+  {
+   "title": "약속과 의무 지키기",
+   "lead": "keep은 지키고 break와 go back on은 깬다",
+   "view": "words",
+   "items": [
+    {
+     "en": "keep one's word",
+     "ko": "약속을 지키다",
+     "ex": "He kept his word and drove us to the airport at five.",
+     "exKo": "그는 약속대로 다섯 시에 공항에 태워 줬다."
+    },
+    {
+     "en": "break a promise",
+     "ko": "약속을 어기다",
+     "ex": "I hate to break a promise, but I can't come on Sunday.",
+     "exKo": "약속을 어기긴 싫지만 일요일에 못 간다."
+    },
+    {
+     "en": "go back on one's word",
+     "ko": "말을 뒤집다",
+     "ex": "She agreed to help and then went back on her word.",
+     "exKo": "그는 돕겠다고 해 놓고 말을 뒤집었다."
+    },
+    {
+     "en": "make good on a promise",
+     "ko": "약속을 실제로 이행하다",
+     "ex": "The mayor finally made good on a promise to fix the road.",
+     "exKo": "시장은 마침내 도로를 고치겠다던 약속을 지켰다."
+    },
+    {
+     "en": "honor a commitment",
+     "ko": "(맡은 일을) 이행하다",
+     "ex": "We'll honor our commitment even if costs go up.",
+     "exKo": "비용이 올라도 약속한 일은 이행하겠다."
+    },
+    {
+     "en": "fulfill an obligation",
+     "ko": "의무를 다하다",
+     "ex": "Tenants must fulfill their obligations under the lease.",
+     "exKo": "세입자는 계약상 의무를 다해야 한다."
+    }
+   ]
+  },
+  {
+   "title": "날짜와 예약",
+   "lead": "deadline은 meet로 맞추고 miss로 놓친다",
+   "view": "words",
+   "items": [
+    {
+     "en": "meet a deadline",
+     "ko": "마감을 맞추다",
+     "ex": "We worked late to meet the deadline.",
+     "exKo": "마감을 맞추려고 늦게까지 일했다."
+    },
+    {
+     "en": "miss a deadline",
+     "ko": "마감을 놓치다",
+     "ex": "If you miss the deadline, your form won't be accepted.",
+     "exKo": "마감을 놓치면 신청서를 받지 않는다."
+    },
+    {
+     "en": "extend a deadline",
+     "ko": "마감을 늘리다",
+     "ex": "The teacher extended the deadline by two days.",
+     "exKo": "선생님이 마감을 이틀 늘렸다."
+    },
+    {
+     "en": "keep an appointment",
+     "ko": "약속(예약)에 나가다",
+     "ex": "I can't keep my three o'clock appointment.",
+     "exKo": "세 시 예약에 갈 수 없다."
+    },
+    {
+     "en": "set a date",
+     "ko": "날짜를 정하다",
+     "ex": "Have you two set a date for the wedding yet?",
+     "exKo": "두 분 결혼 날짜는 정했나?"
+    },
+    {
+     "en": "make a reservation",
+     "ko": "예약하다",
+     "ex": "You'd better make a reservation; the place fills up fast.",
+     "exKo": "금방 차니 예약하는 게 좋다."
+    }
+   ]
+  },
+  {
+   "title": "평판과 체면",
+   "lead": "reputation은 earn으로 얻고 tarnish로 더럽힌다",
+   "view": "words",
+   "items": [
+    {
+     "en": "earn a reputation for",
+     "ko": "~로 평판을 얻다",
+     "ex": "The clinic has earned a reputation for patient care.",
+     "exKo": "그 병원은 환자를 잘 돌보기로 이름났다."
+    },
+    {
+     "en": "tarnish a reputation",
+     "ko": "평판을 더럽히다",
+     "ex": "The scandal tarnished the firm's spotless reputation.",
+     "exKo": "추문이 그 회사의 깨끗한 평판을 더럽혔다."
+    },
+    {
+     "en": "live up to its reputation",
+     "ko": "명성에 걸맞다",
+     "ex": "The restaurant truly lives up to its reputation.",
+     "exKo": "그 식당은 정말 명성 그대로다."
+    },
+    {
+     "en": "save face",
+     "ko": "체면을 지키다",
+     "ex": "He blamed the software to save face.",
+     "exKo": "그는 체면을 지키려고 프로그램 탓을 했다."
+    },
+    {
+     "en": "lose face",
+     "ko": "체면을 잃다",
+     "ex": "Neither side wants to back down and lose face.",
+     "exKo": "어느 쪽도 물러서서 체면을 잃기 싫어한다."
+    },
+    {
+     "en": "clear one's name",
+     "ko": "누명을 벗다",
+     "ex": "The clerk fought for a year to clear her name.",
+     "exKo": "그 직원은 누명을 벗으려 1년을 싸웠다."
+    }
+   ]
+  },
+  {
+   "title": "신뢰와 공로",
+   "lead": "trust는 win으로 얻고 betray로 저버린다",
+   "view": "words",
+   "items": [
+    {
+     "en": "win someone's trust",
+     "ko": "신뢰를 얻다",
+     "ex": "It took months to win the new client's trust.",
+     "exKo": "새 고객의 신뢰를 얻는 데 몇 달 걸렸다."
+    },
+    {
+     "en": "betray someone's trust",
+     "ko": "신뢰를 저버리다",
+     "ex": "Reading her diary would betray her trust.",
+     "exKo": "그의 일기를 읽으면 신뢰를 저버리는 것이다."
+    },
+    {
+     "en": "command respect",
+     "ko": "존경을 받다",
+     "ex": "Her calm manner commands respect from the whole team.",
+     "exKo": "그의 차분함은 온 팀의 존경을 받는다."
+    },
+    {
+     "en": "take credit for",
+     "ko": "~의 공을 가로채다, 차지하다",
+     "ex": "My boss took credit for an idea that was mine.",
+     "exKo": "상사가 내 아이디어의 공을 차지했다."
+    },
+    {
+     "en": "give someone credit for",
+     "ko": "~한 공을 인정하다",
+     "ex": "You have to give him credit for trying.",
+     "exKo": "시도한 것만은 인정해 줘야 한다."
+    },
+    {
+     "en": "earn praise",
+     "ko": "칭찬을 받다",
+     "ex": "The volunteers earned praise for their quick response.",
+     "exKo": "봉사자들은 빠른 대응으로 칭찬받았다."
+    }
+   ]
+  },
+  {
+   "title": "결정하고 뒤집기",
+   "lead": "decision은 make나 reach, 뒤집으면 reverse다",
+   "view": "words",
+   "items": [
+    {
+     "en": "reach a decision",
+     "ko": "(논의 끝에) 결정하다",
+     "ex": "After two hours, the judges reached a decision.",
+     "exKo": "두 시간 뒤 심사위원들이 결정을 내렸다."
+    },
+    {
+     "en": "reverse a decision",
+     "ko": "결정을 뒤집다",
+     "ex": "The school reversed its decision after parents complained.",
+     "exKo": "학부모 항의에 학교가 결정을 뒤집었다."
+    },
+    {
+     "en": "stand by a decision",
+     "ko": "결정을 고수하다",
+     "ex": "Despite the criticism, I stand by my decision.",
+     "exKo": "비판이 있어도 내 결정을 지킨다."
+    },
+    {
+     "en": "weigh the options",
+     "ko": "선택지를 따져 보다",
+     "ex": "Take a few days to weigh your options.",
+     "exKo": "며칠 두고 선택지를 따져 봐라."
+    },
+    {
+     "en": "jump to conclusions",
+     "ko": "성급히 결론 내리다",
+     "ex": "Let's not jump to conclusions before we hear from him.",
+     "exKo": "그의 말을 듣기 전에 속단하지 말자."
+    },
+    {
+     "en": "have second thoughts",
+     "ko": "다시 망설이다",
+     "ex": "I'm having second thoughts about selling the car.",
+     "exKo": "차 파는 걸 다시 생각하게 된다."
+    }
+   ]
+  },
+  {
+   "title": "회의 열고 진행하기",
+   "lead": "chair는 이끌고 adjourn은 마친다",
+   "view": "words",
+   "items": [
+    {
+     "en": "call a meeting",
+     "ko": "회의를 소집하다",
+     "ex": "The manager called a meeting to discuss the complaints.",
+     "exKo": "관리자가 불만을 논의하려 회의를 소집했다."
+    },
+    {
+     "en": "chair a meeting",
+     "ko": "회의의 의장을 맡다",
+     "ex": "Could you chair the meeting while I'm away?",
+     "exKo": "내가 없는 동안 회의를 맡아 줄래?"
+    },
+    {
+     "en": "adjourn a meeting",
+     "ko": "회의를 휴회하다, 마치다",
+     "ex": "It was late, so we adjourned the meeting until Monday.",
+     "exKo": "늦어서 월요일까지 회의를 미뤘다."
+    },
+    {
+     "en": "take the minutes",
+     "ko": "회의록을 쓰다",
+     "ex": "Who's going to take the minutes today?",
+     "exKo": "오늘 회의록은 누가 쓰나?"
+    },
+    {
+     "en": "set the agenda",
+     "ko": "안건을 정하다",
+     "ex": "The committee chair usually sets the agenda.",
+     "exKo": "안건은 보통 위원장이 정한다."
+    },
+    {
+     "en": "take the floor",
+     "ko": "발언을 시작하다",
+     "ex": "When the treasurer took the floor, the room fell silent.",
+     "exKo": "회계 담당이 발언하자 조용해졌다."
+    }
+   ]
+  },
+  {
+   "title": "회의에서 말하고 정하기",
+   "lead": "문제는 raise, 제안은 put forward한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "raise an issue",
+     "ko": "문제를 제기하다",
+     "ex": "I'd like to raise an issue about the parking rules.",
+     "exKo": "주차 규정 문제를 하나 꺼내고 싶다."
+    },
+    {
+     "en": "make a point",
+     "ko": "주장이나 지적을 하다",
+     "ex": "She made a good point about the cost of repairs.",
+     "exKo": "그는 수리비에 관해 좋은 지적을 했다."
+    },
+    {
+     "en": "put forward a proposal",
+     "ko": "제안을 내놓다",
+     "ex": "Two members put forward a proposal to raise the dues.",
+     "exKo": "회원 둘이 회비 인상안을 내놓았다."
+    },
+    {
+     "en": "second a motion",
+     "ko": "동의안에 재청하다",
+     "ex": "The motion failed because no one would second it.",
+     "exKo": "아무도 재청하지 않아 동의안이 무산됐다."
+    },
+    {
+     "en": "take a vote",
+     "ko": "표결하다",
+     "ex": "Let's take a vote and settle this today.",
+     "exKo": "표결해서 오늘 매듭짓자."
+    },
+    {
+     "en": "reach a compromise",
+     "ko": "타협에 이르다",
+     "ex": "Both teams gave a little and reached a compromise.",
+     "exKo": "두 팀이 조금씩 양보해 타협했다."
+    }
+   ]
+  },
+  {
+   "title": "채용과 퇴직",
+   "lead": "빈자리는 fill, 사직서는 hand in 한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "fill a vacancy",
+     "ko": "빈자리를 채우다",
+     "ex": "We hope to fill the vacancy by the end of June.",
+     "exKo": "6월 말까지 빈자리를 채우려 한다."
+    },
+    {
+     "en": "land a job",
+     "ko": "일자리를 따내다",
+     "ex": "He landed a job at a design studio right after school.",
+     "exKo": "그는 졸업하자마자 디자인 회사에 들어갔다."
+    },
+    {
+     "en": "offer someone a position",
+     "ko": "자리를 제안하다",
+     "ex": "They offered her a position in the sales department.",
+     "exKo": "그들은 그에게 영업부 자리를 제안했다."
+    },
+    {
+     "en": "conduct an interview",
+     "ko": "면접을 하다",
+     "ex": "Two managers will conduct the interviews.",
+     "exKo": "관리자 둘이 면접을 진행한다."
+    },
+    {
+     "en": "hand in one's notice",
+     "ko": "퇴직 의사를 알리다",
+     "ex": "I handed in my notice and start the new job in May.",
+     "exKo": "퇴직을 알렸고 5월에 새 일을 시작한다."
+    },
+    {
+     "en": "tender one's resignation",
+     "ko": "(격식) 사표를 내다",
+     "ex": "The director tendered his resignation on Friday.",
+     "exKo": "이사는 금요일에 사임서를 냈다."
+    }
+   ]
+  },
+  {
+   "title": "업무와 책임 맡기",
+   "lead": "책임은 take on, shoulder, 일은 delegate한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "take on extra work",
+     "ko": "일을 더 맡다",
+     "ex": "I can't take on any extra work this month.",
+     "exKo": "이번 달은 일을 더 맡을 수 없다."
+    },
+    {
+     "en": "delegate tasks",
+     "ko": "일을 나눠 맡기다",
+     "ex": "A good leader knows how to delegate tasks.",
+     "exKo": "좋은 리더는 일을 맡길 줄 안다."
+    },
+    {
+     "en": "shoulder the blame",
+     "ko": "책임이나 비난을 떠안다",
+     "ex": "The whole crew erred, so why should Ben shoulder the blame?",
+     "exKo": "모두 실수했는데 왜 벤이 책임을 지나?"
+    },
+    {
+     "en": "pull one's weight",
+     "ko": "제 몫을 하다",
+     "ex": "The group complained that one member wasn't pulling his weight.",
+     "exKo": "한 사람이 제 몫을 안 한다고 불평했다."
+    },
+    {
+     "en": "meet a target",
+     "ko": "목표를 달성하다",
+     "ex": "We're unlikely to meet our sales target this quarter.",
+     "exKo": "이번 분기 판매 목표는 어려울 듯하다."
+    },
+    {
+     "en": "take charge of",
+     "ko": "~을 맡아 책임지다",
+     "ex": "Someone needs to take charge of the schedule.",
+     "exKo": "누군가 일정을 맡아야 한다."
+    }
+   ]
+  },
+  {
+   "title": "경력과 성과",
+   "lead": "진전은 make headway, 경험은 gain이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "get a promotion",
+     "ko": "승진하다",
+     "ex": "She got a promotion after only a year.",
+     "exKo": "그는 1년 만에 승진했다."
+    },
+    {
+     "en": "ask for a raise",
+     "ko": "급여 인상을 요청하다",
+     "ex": "I'm going to ask for a raise at my review.",
+     "exKo": "평가 면담 때 급여 인상을 요청하겠다."
+    },
+    {
+     "en": "gain experience",
+     "ko": "경험을 쌓다",
+     "ex": "Interns gain experience by assisting senior staff.",
+     "exKo": "인턴은 선임을 도우며 경험을 쌓는다."
+    },
+    {
+     "en": "make headway",
+     "ko": "(어려운 일에) 진전을 보다",
+     "ex": "We're finally making headway on the backlog.",
+     "exKo": "밀린 일이 드디어 줄기 시작했다."
+    },
+    {
+     "en": "exceed expectations",
+     "ko": "기대를 넘다",
+     "ex": "The new hire has exceeded our expectations.",
+     "exKo": "신입 사원이 기대 이상이다."
+    },
+    {
+     "en": "earn recognition",
+     "ko": "인정을 받다",
+     "ex": "His research earned him recognition abroad.",
+     "exKo": "그는 연구로 해외에서 인정받았다."
+    }
+   ]
+  },
+  {
+   "title": "벌고 쓰기",
+   "lead": "living은 make로 꾸리고, 수지를 맞추는 말은 make ends meet 통째로 외운다",
+   "view": "words",
+   "items": [
+    {
+     "en": "make a living",
+     "ko": "생계를 꾸리다",
+     "ex": "It's hard to make a living as a street musician.",
+     "exKo": "거리 음악가로 먹고살기는 어렵다."
+    },
+    {
+     "en": "make ends meet",
+     "ko": "수지를 맞추다",
+     "ex": "She took a second job to make ends meet.",
+     "exKo": "그는 빠듯한 살림에 부업을 구했다."
+    },
+    {
+     "en": "incur expenses",
+     "ko": "(비용을) 지게 되다",
+     "ex": "Keep receipts for any expenses you incur on the trip.",
+     "exKo": "출장 중 쓴 비용의 영수증을 챙겨라."
+    },
+    {
+     "en": "run up a bill",
+     "ko": "요금을 잔뜩 쌓다",
+     "ex": "He ran up a huge phone bill while overseas.",
+     "exKo": "그는 해외에서 전화 요금이 잔뜩 나왔다."
+    },
+    {
+     "en": "cut costs",
+     "ko": "비용을 줄이다",
+     "ex": "The office switched suppliers to cut costs.",
+     "exKo": "사무실은 비용을 줄이려 거래처를 바꿨다."
+    },
+    {
+     "en": "make a profit",
+     "ko": "이익을 내다",
+     "ex": "The cafe didn't make a profit until its third year.",
+     "exKo": "그 카페는 3년째에야 이익을 냈다."
+    }
+   ]
+  },
+  {
+   "title": "대출과 계좌",
+   "lead": "loan은 take out, debt는 pay off다",
+   "view": "words",
+   "items": [
+    {
+     "en": "take out a loan",
+     "ko": "대출을 받다",
+     "ex": "We took out a loan to buy a delivery van.",
+     "exKo": "배달차를 사려고 대출을 받았다."
+    },
+    {
+     "en": "pay off a debt",
+     "ko": "빚을 다 갚다",
+     "ex": "It took him six years to pay off the debt.",
+     "exKo": "그는 빚을 갚는 데 6년 걸렸다."
+    },
+    {
+     "en": "default on a loan",
+     "ko": "대출을 못 갚다",
+     "ex": "If you default on the loan, the bank may seize the house.",
+     "exKo": "대출을 못 갚으면 은행이 집을 가져갈 수 있다."
+    },
+    {
+     "en": "make a deposit",
+     "ko": "입금하다",
+     "ex": "I need to make a deposit before the bank closes.",
+     "exKo": "은행 문 닫기 전에 입금해야 한다."
+    },
+    {
+     "en": "make a withdrawal",
+     "ko": "출금하다",
+     "ex": "There's a fee if you make a withdrawal abroad.",
+     "exKo": "해외에서 출금하면 수수료가 있다."
+    },
+    {
+     "en": "overdraw an account",
+     "ko": "잔액보다 많이 꺼내 쓰다",
+     "ex": "One more purchase and I'll overdraw my account.",
+     "exKo": "하나만 더 사면 계좌가 마이너스가 된다."
+    }
+   ]
+  },
+  {
+   "title": "주문, 청구, 환불",
+   "lead": "order는 place, refund는 issue한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "place an order",
+     "ko": "주문하다",
+     "ex": "Can I place an order for two dozen chairs?",
+     "exKo": "의자 스물네 개를 주문할 수 있나?"
+    },
+    {
+     "en": "settle a bill",
+     "ko": "대금을 치르다",
+     "ex": "Please settle your bill at the front desk.",
+     "exKo": "대금은 안내 데스크에서 치러 달라."
+    },
+    {
+     "en": "issue a refund",
+     "ko": "환불해 주다",
+     "ex": "The store will issue a refund within five days.",
+     "exKo": "가게는 닷새 안에 환불해 준다."
+    },
+    {
+     "en": "charge a fee",
+     "ko": "수수료를 받다",
+     "ex": "Some banks charge a fee for paper statements.",
+     "exKo": "일부 은행은 종이 명세서에 수수료를 받는다."
+    },
+    {
+     "en": "raise funds",
+     "ko": "자금을 모으다",
+     "ex": "The club held a bake sale to raise funds.",
+     "exKo": "동아리는 기금을 모으려 빵을 팔았다."
+    },
+    {
+     "en": "offer a discount",
+     "ko": "할인해 주다",
+     "ex": "We offer a discount to returning customers.",
+     "exKo": "다시 오는 손님에게 할인해 준다."
+    }
+   ]
+  },
+  {
+   "title": "관계 시작하고 쌓기",
+   "lead": "대화는 strike up, 유대는 form한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "strike up a conversation",
+     "ko": "말을 트다",
+     "ex": "A stranger struck up a conversation with me on the train.",
+     "exKo": "기차에서 낯선 이가 말을 걸어왔다."
+    },
+    {
+     "en": "build rapport",
+     "ko": "친밀감과 신뢰를 쌓다",
+     "ex": "Good tutors build rapport with shy students.",
+     "exKo": "좋은 교사는 수줍은 학생과 친밀감을 쌓는다."
+    },
+    {
+     "en": "form a bond",
+     "ko": "유대를 맺다",
+     "ex": "The roommates formed a close bond that year.",
+     "exKo": "룸메이트들은 그해 깊은 유대를 맺었다."
+    },
+    {
+     "en": "pay someone a visit",
+     "ko": "방문하다",
+     "ex": "We should pay Grandma a visit this weekend.",
+     "exKo": "이번 주말에 할머니를 찾아뵙자."
+    },
+    {
+     "en": "keep someone company",
+     "ko": "곁에 있어 주다",
+     "ex": "I'll stay and keep you company until your bus comes.",
+     "exKo": "버스가 올 때까지 같이 있어 줄게."
+    },
+    {
+     "en": "make someone's acquaintance",
+     "ko": "(격식) 알게 되다",
+     "ex": "I was delighted to make your sister's acquaintance.",
+     "exKo": "당신 누이를 알게 되어 기뻤다."
+    }
+   ]
+  },
+  {
+   "title": "다툼과 화해",
+   "lead": "원한은 hold, 울타리는 mend한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "hold a grudge",
+     "ko": "앙심을 품다",
+     "ex": "He's not the type to hold a grudge.",
+     "exKo": "그는 앙심을 품는 사람이 아니다."
+    },
+    {
+     "en": "pick a fight",
+     "ko": "시비를 걸다",
+     "ex": "Are you trying to pick a fight with me?",
+     "exKo": "나한테 시비 거는 건가?"
+    },
+    {
+     "en": "mend fences",
+     "ko": "관계를 회복하다",
+     "ex": "She called her cousin to mend fences.",
+     "exKo": "그는 화해하려고 사촌에게 전화했다."
+    },
+    {
+     "en": "settle one's differences",
+     "ko": "의견 차이를 풀다",
+     "ex": "The neighbors finally settled their differences.",
+     "exKo": "이웃들은 마침내 갈등을 풀었다."
+    },
+    {
+     "en": "lose one's temper",
+     "ko": "화를 내다",
+     "ex": "The clerk never lost her temper with rude customers.",
+     "exKo": "그 직원은 무례한 손님에게도 화내지 않았다."
+    },
+    {
+     "en": "clear the air",
+     "ko": "터놓고 말해 오해를 풀다",
+     "ex": "A frank talk helped to clear the air.",
+     "exKo": "솔직한 대화로 어색함이 풀렸다."
+    }
+   ]
+  },
+  {
+   "title": "호의와 예의",
+   "lead": "favor는 do, 초대는 extend, 칭찬은 pay다",
+   "view": "words",
+   "items": [
+    {
+     "en": "do someone a favor",
+     "ko": "부탁을 들어주다",
+     "ex": "Could you do me a favor and water my plants?",
+     "exKo": "부탁인데 화분에 물 좀 줄래?"
+    },
+    {
+     "en": "pay someone a compliment",
+     "ko": "칭찬하다",
+     "ex": "A guest paid the chef a compliment on the soup.",
+     "exKo": "손님이 요리사에게 수프를 칭찬했다."
+    },
+    {
+     "en": "extend an invitation",
+     "ko": "(격식) 초대하다",
+     "ex": "The school extended an invitation to all parents.",
+     "exKo": "학교는 모든 학부모를 초대했다."
+    },
+    {
+     "en": "offer one's condolences",
+     "ko": "조의를 표하다",
+     "ex": "I called to offer my condolences to the family.",
+     "exKo": "유족에게 조의를 전하려 전화했다."
+    },
+    {
+     "en": "make an excuse",
+     "ko": "핑계를 대다",
+     "ex": "He made an excuse and left the party early.",
+     "exKo": "그는 핑계를 대고 파티를 일찍 떠났다."
+    },
+    {
+     "en": "owe someone an apology",
+     "ko": "사과해야 할 처지다",
+     "ex": "I was wrong, and I owe you an apology.",
+     "exKo": "내가 틀렸으니 너에게 사과해야 한다."
+    }
+   ]
+  },
+  {
+   "title": "관심과 태도",
+   "lead": "눈감으면 turn a blind eye, 들어주면 lend an ear",
+   "view": "words",
+   "items": [
+    {
+     "en": "take an interest in",
+     "ko": "~에 관심을 갖다",
+     "ex": "My son has started to take an interest in cooking.",
+     "exKo": "아들이 요리에 관심을 갖기 시작했다."
+    },
+    {
+     "en": "lend an ear",
+     "ko": "귀 기울여 들어주다",
+     "ex": "If you need to talk, I'm happy to lend an ear.",
+     "exKo": "얘기할 게 있으면 기꺼이 들어줄게."
+    },
+    {
+     "en": "turn a blind eye to",
+     "ko": "~을 눈감아 주다",
+     "ex": "Managers turned a blind eye to the long lunches.",
+     "exKo": "관리자들은 긴 점심시간을 눈감아 줬다."
+    },
+    {
+     "en": "take offense at",
+     "ko": "~에 기분이 상하다",
+     "ex": "Don't take offense at his blunt comments.",
+     "exKo": "그의 직설적인 말에 기분 상하지 마라."
+    },
+    {
+     "en": "take pity on",
+     "ko": "~을 딱하게 여기다",
+     "ex": "A driver took pity on us and gave us a ride.",
+     "exKo": "한 운전자가 딱하게 여겨 태워 줬다."
+    },
+    {
+     "en": "set an example",
+     "ko": "본보기를 보이다",
+     "ex": "Parents should set an example by reading at home.",
+     "exKo": "부모는 집에서 책을 읽어 본을 보여야 한다."
+    }
+   ]
+  },
+  {
+   "title": "do와 make 가르기",
+   "lead": "do는 일을 하고 make는 없던 것을 만든다",
+   "view": "pair",
+   "heads": [
+    "do",
+    "make"
+   ],
+   "items": [
+    {
+     "en": "do business with",
+     "form": "make a deal with",
+     "ko": "거래 / 계약",
+     "ex": "We've done business with that printer for years.",
+     "exKo": "우리는 그 인쇄소와 몇 년째 거래한다."
+    },
+    {
+     "en": "do one's best",
+     "form": "make a mistake",
+     "ko": "최선 / 실수",
+     "ex": "Don't worry; everyone makes a mistake now and then.",
+     "exKo": "걱정 마라. 누구나 가끔 실수한다."
+    },
+    {
+     "en": "do the paperwork",
+     "form": "make arrangements",
+     "ko": "서류 / 준비",
+     "ex": "I'll make arrangements for your airport pickup.",
+     "exKo": "공항 마중은 내가 준비하겠다."
+    },
+    {
+     "en": "do someone good",
+     "form": "make a difference",
+     "ko": "이롭다 / 변화",
+     "ex": "A short walk will do you good.",
+     "exKo": "잠깐 걸으면 몸에 좋을 것이다."
+    },
+    {
+     "en": "do harm",
+     "form": "make trouble",
+     "ko": "해 / 말썽",
+     "ex": "It won't do any harm to ask.",
+     "exKo": "물어봐서 손해 볼 것은 없다."
+    },
+    {
+     "en": "do the dishes",
+     "form": "make the bed",
+     "ko": "설거지 / 침대",
+     "ex": "I'll do the dishes if you make the bed.",
+     "exKo": "네가 침대를 정리하면 설거지는 내가 할게."
+    }
+   ]
+  },
+  {
+   "title": "놓치고 붙잡기",
+   "lead": "lose와 keep 뒤의 명사로 뜻이 정해진다",
+   "view": "words",
+   "items": [
+    {
+     "en": "keep track of",
+     "ko": "~을 계속 파악하다",
+     "ex": "This app helps me keep track of my spending.",
+     "exKo": "이 앱은 지출을 파악하게 해 준다."
+    },
+    {
+     "en": "lose track of time",
+     "ko": "시간 가는 줄 모르다",
+     "ex": "I was reading and lost track of time.",
+     "exKo": "책을 읽다 시간 가는 줄 몰랐다."
+    },
+    {
+     "en": "lose touch with",
+     "ko": "~와 연락이 끊기다",
+     "ex": "I lost touch with most of my classmates.",
+     "exKo": "동창 대부분과 연락이 끊겼다."
+    },
+    {
+     "en": "lose sight of",
+     "ko": "~을 잊다, 놓치다",
+     "ex": "We mustn't lose sight of our original goal.",
+     "exKo": "원래 목표를 잊어선 안 된다."
+    },
+    {
+     "en": "lose one's nerve",
+     "ko": "겁을 먹고 못 하다",
+     "ex": "I meant to ask for a day off but lost my nerve.",
+     "exKo": "휴가를 말하려다 겁이 나서 못 했다."
+    },
+    {
+     "en": "keep one's cool",
+     "ko": "침착함을 유지하다",
+     "ex": "He kept his cool when the system crashed.",
+     "exKo": "시스템이 멈춰도 그는 침착했다."
+    }
+   ]
+  }
+ ],
+ "summary": "빈칸이 동사면 뒤의 명사를, 명사면 앞의 동사를 보고 짝을 고른다.",
+ "steps": [
+  {
+   "do": "짝이 되는 말 찾기",
+   "seconds": 3,
+   "how": "빈칸이 동사면 목적어 명사에, 명사면 동사에 표시한다. 수동태면 주어가 목적어다."
+  },
+  {
+   "do": "하려는 일을 정하기",
+   "seconds": 4,
+   "how": "지키다, 어기다, 뒤집다처럼 방향을 먼저 정한다. but, so 뒤를 본다."
+  },
+  {
+   "do": "보기를 붙여 읽기",
+   "seconds": 4,
+   "how": "우리말로 옮기지 말고 영어 짝을 읽는다. 뜻이 맞아도 짝이 아니면 지운다."
+  },
+  {
+   "do": "남은 조각 확인",
+   "seconds": 2,
+   "how": "on, to, of 같은 뒤의 말과 관사까지 맞는지 본다. make good on, take charge of가 그렇다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "뜻이 가까운 동사 가르기",
+   "text": "The new library manager has a lot to do. {{g|Two clerks left in May}}, and she hopes to {{y|____ both vacancies}} before the summer reading program starts.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "fill",
+    "load",
+    "stuff",
+    "charge"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "짝 찾기",
+     "say": "빈칸 뒤 vacancies가 목적어다."
+    },
+    {
+     "do": "할 일 정하기",
+     "say": "직원이 나갔으니 \"빈자리를 채우다\"다."
+    },
+    {
+     "do": "붙여 읽기",
+     "say": "fill a vacancy가 짝이다. 나머지는 채운다는 뜻이 있어도 빈자리와 안 쓴다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "목적어",
+     "why": "load는 짐이나 자료를 싣는 말이다."
+    },
+    {
+     "at": 2,
+     "tag": "목적어",
+     "why": "stuff는 물건을 쑤셔 넣는 말이다."
+    },
+    {
+     "at": 3,
+     "tag": "목적어",
+     "why": "charge는 배터리를 채우거나 요금을 받는 말이다."
+    }
+   ]
+  },
+  {
+   "title": "수동태 뒤집어 보기",
+   "text": "The hotel had a fine name for decades. Sadly, {{g|after a series of complaints about dirty rooms}}, {{y|its reputation}} has been badly ____.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "tarnished",
+    "sprained",
+    "rusted",
+    "polluted"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "짝 찾기",
+     "say": "수동태라 주어 its reputation이 목적어다."
+    },
+    {
+     "do": "방향 정하기",
+     "say": "불만이 잇따랐으니 평판이 \"나빠졌다\"."
+    },
+    {
+     "do": "붙여 읽기",
+     "say": "tarnish a reputation이 짝이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "대상",
+     "why": "sprain은 발목이나 손목을 삘 때 쓴다."
+    },
+    {
+     "at": 2,
+     "tag": "대상",
+     "why": "rust는 쇠붙이가 녹슬 때 쓴다."
+    },
+    {
+     "at": 3,
+     "tag": "대상",
+     "why": "pollute는 물이나 공기를 더럽힐 때 쓴다."
+    }
+   ]
+  },
+  {
+   "title": "뒤의 전치사까지",
+   "text": "Voters remember that the council promised a new pool. This spring it finally {{y|made ____ on}} that {{g|promise}}, and {{g|construction has begun}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "good",
+    "well",
+    "sure",
+    "right"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "짝 찾기",
+     "say": "made ____ on that promise 꼴이다."
+    },
+    {
+     "do": "방향 정하기",
+     "say": "공사가 시작됐으니 약속을 \"지켰다\"."
+    },
+    {
+     "do": "붙여 읽기",
+     "say": "make good on a promise가 덩어리다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "품사",
+     "why": "make well on이라는 덩어리는 없다."
+    },
+    {
+     "at": 2,
+     "tag": "꼴 다름",
+     "why": "make sure 뒤에는 of나 that이 온다."
+    },
+    {
+     "at": 3,
+     "tag": "없는 말",
+     "why": "make right on이라는 덩어리는 없다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "do와 make",
+   "bad": "I did a mistake on the order form.",
+   "good": "I made a mistake on the order form.",
+   "why": "실수는 make a mistake로 쓴다."
+  },
+  {
+   "name": "약속을 지키다",
+   "bad": "He is a man who protects his word.",
+   "good": "He is a man who keeps his word.",
+   "why": "약속을 지키는 것은 keep one's word다."
+  },
+  {
+   "name": "pay attention",
+   "bad": "Please do attention to the safety video.",
+   "good": "Please pay attention to the safety video.",
+   "why": "주의를 기울이라는 말은 pay attention to로 쓴다. do attention이라는 짝은 없다."
+  },
+  {
+   "name": "take out과 lend",
+   "bad": "I need to lend a loan from the bank.",
+   "good": "I need to take out a loan from the bank.",
+   "why": "대출을 받는 것은 take out a loan이다. lend는 빌려주는 쪽이다."
+  },
+  {
+   "name": "raise와 rise",
+   "bad": "May I rise an issue about the schedule?",
+   "good": "May I raise an issue about the schedule?",
+   "why": "목적어가 있으면 raise다. rise는 목적어 없이 오른다."
+  },
+  {
+   "name": "miss와 lose",
+   "bad": "I lost the deadline by one day.",
+   "good": "I missed the deadline by one day.",
+   "why": "마감이나 기회를 놓치는 것은 miss다. lose는 가진 것을 잃을 때 쓴다."
+  }
+ ],
+ "checks": [
+  {
+   "q": "It rained all week, but the builders still managed to ____ the deadline.",
+   "options": [
+    "arrive",
+    "meet",
+    "match",
+    "touch"
+   ],
+   "answer": 1,
+   "why": "마감을 맞추는 것은 meet a deadline이다."
+  },
+  {
+   "q": "The club will ____ a vote on the new dues at its next meeting.",
+   "options": [
+    "do",
+    "make",
+    "pick",
+    "take"
+   ],
+   "answer": 3,
+   "why": "표결하다는 take a vote다."
+  },
+  {
+   "q": "I'd like to ____ an order for fifty printed invitations.",
+   "options": [
+    "post",
+    "lay",
+    "set",
+    "place"
+   ],
+   "answer": 3,
+   "why": "주문하다는 place an order다."
+  },
+  {
+   "q": "The couple ____ out a loan to renovate their kitchen.",
+   "options": [
+    "brought",
+    "made",
+    "took",
+    "gave"
+   ],
+   "answer": 2,
+   "why": "대출을 받는 것은 take out a loan이다."
+  },
+  {
+   "q": "Before you decide, take some time to ____ your options.",
+   "options": [
+    "measure",
+    "count up",
+    "scale",
+    "weigh"
+   ],
+   "answer": 3,
+   "why": "선택지를 따져 보는 것은 weigh your options다."
+  },
+  {
+   "q": "The chairperson decided to ____ the meeting until the missing report arrived.",
+   "options": [
+    "retire",
+    "retreat",
+    "adjourn",
+    "expire"
+   ],
+   "answer": 2,
+   "why": "회의를 중단하고 미루는 것은 adjourn이다."
+  },
+  {
+   "q": "She promised to help us move, and she ____ her word.",
+   "options": [
+    "held",
+    "guarded",
+    "saved",
+    "kept"
+   ],
+   "answer": 3,
+   "why": "약속을 지키다는 keep one's word다."
+  },
+  {
+   "q": "Each member of the team is expected to pull his or her own ____.",
+   "options": [
+    "burden",
+    "share",
+    "part",
+    "weight"
+   ],
+   "answer": 3,
+   "why": "pull one's weight는 제 몫을 한다는 덩어리다."
+  },
+  {
+   "q": "The two brothers haven't spoken in years, but neither wants to ____ a grudge forever.",
+   "options": [
+    "take",
+    "catch",
+    "hold",
+    "make"
+   ],
+   "answer": 2,
+   "why": "앙심을 품는 것은 hold a grudge다."
+  },
+  {
+   "q": "While waiting in line, I ____ up a conversation with the woman behind me.",
+   "options": [
+    "struck",
+    "hit",
+    "beat",
+    "knocked"
+   ],
+   "answer": 0,
+   "why": "말을 트는 것은 strike up a conversation이다."
+  },
+  {
+   "q": "Salaries are so low there that many workers struggle to make ends ____.",
+   "options": [
+    "join",
+    "meet",
+    "reach",
+    "touch"
+   ],
+   "answer": 1,
+   "why": "make ends meet는 수지를 맞춘다는 말이다."
+  },
+  {
+   "q": "The store agreed to ____ a full refund for the damaged lamp.",
+   "options": [
+    "publish",
+    "issue",
+    "print",
+    "deliver"
+   ],
+   "answer": 1,
+   "why": "환불해 주는 것은 issue a refund다."
+  },
+  {
+   "q": "You should ____ your neighbor a visit; she's been lonely since the move.",
+   "options": [
+    "pay",
+    "do",
+    "take",
+    "put"
+   ],
+   "answer": 0,
+   "why": "방문하다는 pay someone a visit이다."
+  },
+  {
+   "q": "Volunteering at the shelter is a good way to ____ experience with animals.",
+   "options": [
+    "gain",
+    "take in",
+    "catch",
+    "pick"
+   ],
+   "answer": 0,
+   "why": "경험을 쌓는 것은 gain experience다."
+  },
+  {
+   "q": "The director refused to take the blame and let his assistant ____ it instead.",
+   "options": [
+    "elbow",
+    "shoulder",
+    "arm",
+    "head"
+   ],
+   "answer": 1,
+   "why": "책임을 떠안는 것은 shoulder the blame이다."
+  },
+  {
+   "q": "I was going to sing at the party, but at the last minute I lost my ____.",
+   "options": [
+    "brain",
+    "neck",
+    "nerve",
+    "vein"
+   ],
+   "answer": 2,
+   "why": "lose one's nerve는 겁이 나서 못 한다는 말이다."
+  },
+  {
+   "q": "Could you ____ me a favor and drop this letter in the mail?",
+   "options": [
+    "make",
+    "do",
+    "give up",
+    "take"
+   ],
+   "answer": 1,
+   "why": "부탁을 들어주다는 do someone a favor다."
+  },
+  {
+   "q": "The museum staff ____ a blind eye when children sat on the floor to draw.",
+   "options": [
+    "turned",
+    "closed",
+    "shut",
+    "passed"
+   ],
+   "answer": 0,
+   "why": "눈감아 주는 것은 turn a blind eye다."
+  },
+  {
+   "q": "Three board members ____ forward a proposal to open on Sundays.",
+   "options": [
+    "put",
+    "gave",
+    "held",
+    "passed"
+   ],
+   "answer": 0,
+   "why": "제안을 내놓는 것은 put forward다."
+  },
+  {
+   "q": "He apologized at once, which helped him ____ his friend's trust again.",
+   "options": [
+    "beat",
+    "defeat",
+    "win",
+    "achieve"
+   ],
+   "answer": 2,
+   "why": "신뢰를 얻는 것은 win someone's trust다."
+  }
+ ]
+}

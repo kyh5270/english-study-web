@@ -1,0 +1,1125 @@
+{
+ "id": "speak-info",
+ "title": "정보 활용",
+ "summary": "바뀐 것과 반복되는 항목을 먼저 찾고 전치사를 붙여 문장으로 말한다.",
+ "steps": [
+  {
+   "do": "읽기: 제목, 날짜, 장소",
+   "seconds": 10,
+   "how": "행사 이름, 날짜, 장소, 요금을 먼저 본다. 8번에서 묻기 쉬운 자리다. 표는 답하는 동안에도 화면에 계속 보인다."
+  },
+  {
+   "do": "읽기: 바뀐 것과 예외",
+   "seconds": 10,
+   "how": "취소, 변경, 별표, 괄호, 아래 안내 문구를 찾는다. 9번의 확인 질문에 쓰이기 쉽다."
+  },
+  {
+   "do": "읽기: 반복되는 항목",
+   "seconds": 25,
+   "how": "같은 사람, 같은 종류, 같은 시간대가 두 번 이상 나오는지 본다. 10번에서 묶어 말한다. 전치사도 속으로 붙여 본다."
+  },
+  {
+   "do": "8, 9번 답",
+   "seconds": 15,
+   "how": "표 읽기 45초 뒤 문항마다 준비 3초다. 질문 글은 안 나오니 들은 시간이나 이름의 줄을 찾는다. 9번은 맞는지부터 말한다."
+  },
+  {
+   "do": "10번 답",
+   "seconds": 30,
+   "how": "두 번 들려줄 때 조건을 확인한다. 개수를 말하고 시간순으로 읽는다. 시간이 모자라면 문장을 끝내고 멈춘다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "바리스타 지원자 이력서",
+   "question": "[이력서] Minho Seo / 지원: Head Barista\n경력: Blue Kettle Cafe, 직원 (2021-2023); Harbor Coffee House, 부점장 (2023-현재)\n학력: Food Service 전공, Westfield College (2021 졸업)\n자격: Latte art 1급 (2022), Food safety certificate (2024)\n희망 근무: 평일 오전\n\n8번 What is he applying for, and what did he study?\n9번 I believe he is still working at Blue Kettle Cafe. Is that right?\n10번 Can you tell me about his work experience?",
+   "text": "He is applying for the head barista position. {{y|As for his education,}} he studied food service at Westfield College and graduated in 2021.\nActually, that is not correct. {{g|He left Blue Kettle Cafe in 2023,}} {{y|and}} he is now working as an assistant manager at Harbor Coffee House. So he no longer works at Blue Kettle Cafe.\nSure. He has worked at two places. {{y|First,}} from 2021 to 2023, he worked as a staff member at Blue Kettle Cafe. {{y|After that,}} he moved to Harbor Coffee House. {{y|Since 2023,}} he has been working there as an assistant manager. {{g|So he has experience in both making coffee and managing a shop, and that seems useful for a head barista position.}}",
+   "walk": [
+    {
+     "do": "제목과 반복",
+     "say": "이력서는 경력의 연도와 현재 여부를 먼저 본다. 부점장 옆의 현재가 핵심이다."
+    },
+    {
+     "do": "8번",
+     "say": "두 가지를 물었다. is applying for와 studied를 and로 잇는다."
+    },
+    {
+     "do": "9번",
+     "say": "still이 함정이다. 아니라고 한 뒤 2023년에 떠났다는 사실을 댄다."
+    },
+    {
+     "do": "10번",
+     "say": "개수를 먼저 말하고 오래된 곳부터 말한다. 끝난 일은 과거형, 지금은 has been -ing다."
+    }
+   ]
+  },
+  {
+   "title": "녹음실 예약표",
+   "question": "[예약 현황] Riverside Sound Studio, Saturday, June 14\n10:00-11:30 Room A: podcast recording (Ms. Ortiz)\n11:30-1:00 Room B: choir practice (Mr. Hall)\n1:00-2:00 점심, 예약 불가\n2:00-3:00 Room A: voice lesson (취소)\n3:00-5:00 Room B: band recording (Ms. Ortiz)\n안내: 마실 것은 녹음실 밖에 둔다.\n\n8번 When is the first booking, and what is it for?\n9번 I want to use Room A at 2. Is it already taken?\n10번 What bookings does Ms. Ortiz have?",
+   "text": "The first booking is at 10 a.m. on Saturday, June fourteenth. {{y|It is}} a podcast recording in Room A, and Ms. Ortiz has booked the room from 10 to 11:30.\nNo, it is not taken. {{g|The voice lesson at 2 o'clock has been canceled,}} {{y|so}} Room A is free from 2 to 3 in the afternoon. You can use it at that time.\nShe has two bookings on that day. {{y|One is}} the podcast recording in Room A from 10 to 11:30 in the morning. {{y|The other is}} a band recording in Room B from 3 to 5 in the afternoon. {{g|Since the rooms are different,}} please make sure she goes to the right one. {{y|Also,}} all drinks should be left outside the studio, so please remind her.",
+   "walk": [
+    {
+     "do": "취소 찾기",
+     "say": "표에 취소가 있으면 9번에서 물을 수 있으니 시간을 눈여겨봐 둔다."
+    },
+    {
+     "do": "반복 찾기",
+     "say": "Ms. Ortiz가 두 번 나온다. 10번 후보다."
+    },
+    {
+     "do": "8번",
+     "say": "시각에는 at, 요일과 날짜에는 on, 방에는 in을 붙인다."
+    },
+    {
+     "do": "9번",
+     "say": "is it taken에는 No로 시작하고 취소되었다고 말한다. from 2 to 3으로 빈 시간을 준다."
+    },
+    {
+     "do": "10번",
+     "say": "two bookings, One is, The other is 순서다. 남는 시간에 방이 다르다는 점을 덧붙인다."
+    }
+   ]
+  },
+  {
+   "title": "공장 방문 출장 일정",
+   "question": "[출장 일정] Ms. Dana Reed, March 3 (Tuesday)\n7:40 기차 출발, Central Station\n10:15 도착, 공장 차량이 마중\n11:00 생산 라인 견학 (안내: Mr. Cho)\n12:30 점심, 구내식당\n2:00 품질 회의, Room 3 → Room 5로 변경\n4:30 복귀 기차\n\n8번 What time does the train leave, and from where?\n9번 The quality meeting is in Room 3, right?\n10번 What will I do between arriving and lunch?",
+   "text": "Your train leaves Central Station at 7:40 in the morning on Tuesday, March third. {{y|Then}} you will arrive at 10:15, well before the factory tour, which starts at 11.\nI am afraid that is not correct. {{g|The room has been changed,}} {{y|so}} the quality meeting will be held in Room 5, not Room 3. It will still start at 2 p.m. that day.\n{{y|First,}} you will arrive at 10:15, {{y|and}} a car from the factory will pick you up. {{y|Then,}} at 11, you will take a tour of the production line with Mr. Cho as your guide. {{y|After that,}} you will have lunch at 12:30 in the company cafeteria. {{g|So the tour should take about an hour and a half.}} I hope you enjoy the visit.",
+   "walk": [
+    {
+     "do": "화살표 읽기",
+     "say": "Room 3에서 5로 바뀐 것은 9번 자리다. 바뀐 값을 눈에 담는다."
+    },
+    {
+     "do": "8번",
+     "say": "묻는 사람이 출장 가는 본인이면 Your train으로 답한다."
+    },
+    {
+     "do": "9번",
+     "say": "아니라고 먼저 말한 뒤 has been changed와 새 방을 말한다."
+    },
+    {
+     "do": "10번 범위",
+     "say": "도착과 점심 사이를 물었다. 도착, 견학을 말하고 점심까지만 말한다."
+    },
+    {
+     "do": "남는 시간",
+     "say": "견학 시간이 한 시간 반이라는 계산을 덧붙인다."
+    }
+   ]
+  },
+  {
+   "title": "면접 일정",
+   "text": "The interviews will be held in Room 3B, {{y|and}} the first one is at 10 in the morning on Thursday, October eighth.\nI'm sorry, {{y|but}} {{g|the schedule doesn't say anything about parking}}. {{y|It only says that}} applicants should bring their portfolios.\nSure. There are three interviews for the web designer position, all in Room 3B. {{y|First,}} at 10 in the morning, you are going to interview Amy Chen. {{y|Second,}} at 1:30 in the afternoon, you will meet Sam Rivera. {{y|Finally,}} at 3 in the afternoon, you are scheduled to interview Priya Nair. {{g|So you will see one person in the morning and two in the afternoon.}}",
+   "question": "[면접 일정] Design Team Interviews, Thursday, October 8, Room 3B\n10:00 Amy Chen (web designer)\n11:00 Jordan Blake (photo editor) 취소\n1:30 Sam Rivera (web designer)\n3:00 Priya Nair (web designer)\n안내: 지원자는 작품집을 가져온다.\n\n8번 Where will the interviews be held, and when is the first one?\n9번 Is parking free for the applicants?\n10번 Can you tell me all the interviews for the web designer position?",
+   "walk": [
+    {
+     "do": "표 읽기",
+     "say": "지원 직무가 반복된다. web designer 세 줄과 취소 한 줄을 눈에 담는다."
+    },
+    {
+     "do": "8번",
+     "say": "장소와 첫 시각 두 가지를 and로 잇는다."
+    },
+    {
+     "do": "9번",
+     "say": "주차는 표에 없다. 지어내지 말고 없다고 말한 뒤 표에 있는 안내를 덧붙인다."
+    },
+    {
+     "do": "10번",
+     "say": "three를 먼저 말하고 First, Second, Finally로 시간순으로 읽는다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "취소를 그대로 읽기",
+   "bad": "The voice lesson starts at 2.",
+   "good": "I am afraid the voice lesson at 2 has been canceled.",
+   "why": "취소나 변경 표시를 놓치면 사실과 반대로 말하게 된다."
+  },
+  {
+   "name": "아니라고만 하기",
+   "bad": "No.",
+   "good": "No, I am afraid that is not correct. It starts at 2:30.",
+   "why": "틀린 점과 맞는 정보를 함께 말해야 질문에 답한 것이 된다."
+  },
+  {
+   "name": "전치사 빼기",
+   "bad": "The meeting is Friday 9:30 Room 204.",
+   "good": "The meeting is at 9:30 on Friday in Room 204.",
+   "why": "표에는 전치사가 없으니 시각 at, 날짜 on, 방 in을 직접 붙인다."
+  },
+  {
+   "name": "by와 until",
+   "bad": "You have to register until Monday.",
+   "good": "You have to register by Monday.",
+   "why": "마감까지 한 번 끝내는 일은 by, 그때까지 계속하는 일은 until이다."
+  },
+  {
+   "name": "표의 낱말만 읽기",
+   "bad": "10 a.m., Kim, Budget, Room 2.",
+   "good": "At 10 a.m., Mr. Kim will talk about the budget in Room 2.",
+   "why": "표의 칸을 주어와 동사가 있는 문장으로 바꿔야 한다."
+  },
+  {
+   "name": "묻지 않은 것까지",
+   "bad": "The first one is at 9, then 10, then lunch, then 1, then 2.",
+   "good": "Ms. Lee has two sessions, at 10 and at 2.",
+   "why": "조건에 맞는 항목만 고른다. 표 전체를 읽으면 관련 없는 내용이 섞인다."
+  },
+  {
+   "name": "기간의 말 겹치기",
+   "bad": "She has worked there since three years.",
+   "good": "She has worked there for three years.",
+   "why": "since 뒤에는 시작한 때, for 뒤에는 기간이 온다."
+  },
+  {
+   "name": "표에 없는 것을 지어내기",
+   "bad": "Yes, parking is free.",
+   "good": "I'm sorry, but the schedule doesn't say that.",
+   "why": "표에 없는 내용을 추측해 답하면 틀린 정보가 된다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "10번 답의 뼈대",
+   "lead": "개수를 말하고 순서대로 읽는다",
+   "view": "chain",
+   "items": [
+    {
+     "en": "There are two",
+     "ko": "개수",
+     "ex": "There are two sessions about marketing.",
+     "exKo": "마케팅 관련 시간이 두 개 있다."
+    },
+    {
+     "en": "The first one is",
+     "ko": "하나",
+     "ex": "The first one is at 10 in Room 2.",
+     "exKo": "첫 번째는 10시 2번 방이다."
+    },
+    {
+     "en": "The other one is",
+     "ko": "둘",
+     "ex": "The other one is at 3, led by Ms. Kim.",
+     "exKo": "다른 하나는 3시이고 김 씨가 진행한다."
+    },
+    {
+     "en": "Please note that",
+     "ko": "덧붙임",
+     "ex": "Please note that you need to sign up early.",
+     "exKo": "일찍 신청해야 함을 알아 두길 바란다."
+    }
+   ]
+  },
+  {
+   "title": "시간의 전치사",
+   "lead": "표에는 없으니 직접 붙인다",
+   "view": "words",
+   "items": [
+    {
+     "en": "at 9:30",
+     "ko": "9시 30분에",
+     "ex": "The class starts at 9:30.",
+     "exKo": "수업은 9시 30분에 시작한다."
+    },
+    {
+     "en": "on Friday, May 3rd",
+     "ko": "5월 3일 금요일에",
+     "ex": "The fair is on Friday, May 3rd.",
+     "exKo": "박람회는 5월 3일 금요일이다."
+    },
+    {
+     "en": "in June",
+     "ko": "6월에",
+     "ex": "The course opens in June.",
+     "exKo": "과정은 6월에 열린다."
+    },
+    {
+     "en": "from 2 to 4 p.m.",
+     "ko": "오후 2시부터 4시까지",
+     "ex": "The workshop runs from 2 to 4 p.m.",
+     "exKo": "연수는 오후 2시부터 4시까지다."
+    },
+    {
+     "en": "by Monday",
+     "ko": "월요일까지(끝냄)",
+     "ex": "Please send the form by Monday.",
+     "exKo": "월요일까지 서류를 보내라."
+    },
+    {
+     "en": "until 6 p.m.",
+     "ko": "6시까지(계속)",
+     "ex": "The desk is open until 6 p.m.",
+     "exKo": "접수대는 6시까지 연다."
+    }
+   ]
+  },
+  {
+   "title": "장소의 전치사",
+   "lead": "방, 층, 건물에 따라 다르다",
+   "view": "words",
+   "items": [
+    {
+     "en": "in Room 204",
+     "ko": "204호에서",
+     "ex": "The talk is in Room 204.",
+     "exKo": "강연은 204호에서 한다."
+    },
+    {
+     "en": "at the Grand Hotel",
+     "ko": "그랜드 호텔에서",
+     "ex": "The dinner is at the Grand Hotel.",
+     "exKo": "저녁 식사는 그랜드 호텔에서 한다."
+    },
+    {
+     "en": "on the third floor",
+     "ko": "3층에",
+     "ex": "The office is on the third floor.",
+     "exKo": "사무실은 3층에 있다."
+    },
+    {
+     "en": "at Central Station",
+     "ko": "중앙역에서",
+     "ex": "You will get off at Central Station.",
+     "exKo": "중앙역에서 내린다."
+    },
+    {
+     "en": "will be held in",
+     "ko": "~에서 열린다",
+     "ex": "The meeting will be held in the main hall.",
+     "exKo": "회의는 대강당에서 열린다."
+    }
+   ]
+  },
+  {
+   "title": "행사 첫 정보 말하기",
+   "lead": "8번에서 자주 쓰는 틀",
+   "view": "words",
+   "items": [
+    {
+     "en": "It will take place on",
+     "ko": "~에 열린다",
+     "ex": "It will take place on April 8th.",
+     "exKo": "4월 8일에 열린다."
+    },
+    {
+     "en": "The first session starts at",
+     "ko": "첫 시간은 ~에 시작",
+     "ex": "The first session starts at 9.",
+     "exKo": "첫 시간은 9시에 시작한다."
+    },
+    {
+     "en": "It ends at",
+     "ko": "~에 끝난다",
+     "ex": "It ends at five thirty.",
+     "exKo": "5시 30분에 끝난다."
+    },
+    {
+     "en": "The fee is",
+     "ko": "요금은 ~이다",
+     "ex": "The fee is thirty dollars per person.",
+     "exKo": "요금은 1인당 30달러다."
+    },
+    {
+     "en": "It is free of charge",
+     "ko": "무료다",
+     "ex": "The lecture is free of charge.",
+     "exKo": "강연은 무료다."
+    }
+   ]
+  },
+  {
+   "title": "바로잡기 여는 말",
+   "lead": "9번은 맞는지 아닌지부터 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "I'm afraid that's not correct.",
+     "ko": "그렇지 않다",
+     "ex": "I'm afraid that's not correct. It starts at 10.",
+     "exKo": "아니다. 10시에 시작한다."
+    },
+    {
+     "en": "Actually,",
+     "ko": "사실은",
+     "ex": "Actually, lunch is included.",
+     "exKo": "사실 점심은 포함되어 있다."
+    },
+    {
+     "en": "No, not exactly.",
+     "ko": "꼭 그렇지는 않다",
+     "ex": "No, not exactly. Only members get a discount.",
+     "exKo": "아니다. 회원만 할인받는다."
+    },
+    {
+     "en": "Yes, that's right.",
+     "ko": "맞다",
+     "ex": "Yes, that's right. It begins at noon.",
+     "exKo": "맞다. 정오에 시작한다."
+    },
+    {
+     "en": "You don't have to worry.",
+     "ko": "걱정 안 해도 된다",
+     "ex": "You don't have to worry. Parking is free.",
+     "exKo": "걱정할 것 없다. 주차는 무료다."
+    }
+   ]
+  },
+  {
+   "title": "바뀌고 취소된 것",
+   "lead": "표시를 보면 이 말을 꺼낸다",
+   "view": "words",
+   "items": [
+    {
+     "en": "It has been moved to",
+     "ko": "~로 옮겨졌다",
+     "ex": "It has been moved to Room 5.",
+     "exKo": "5번 방으로 옮겨졌다."
+    },
+    {
+     "en": "It has been canceled.",
+     "ko": "취소되었다",
+     "ex": "The afternoon tour has been canceled.",
+     "exKo": "오후 견학은 취소되었다."
+    },
+    {
+     "en": "It has been postponed to",
+     "ko": "~로 미뤄졌다",
+     "ex": "The class has been postponed to Friday.",
+     "exKo": "수업은 금요일로 미뤄졌다."
+    },
+    {
+     "en": "has been replaced by",
+     "ko": "~로 대체되었다",
+     "ex": "The lunch has been replaced by a dinner.",
+     "exKo": "점심이 저녁 식사로 바뀌었다."
+    },
+    {
+     "en": "is fully booked",
+     "ko": "예약이 다 찼다",
+     "ex": "The morning slot is fully booked.",
+     "exKo": "오전 시간은 다 찼다."
+    },
+    {
+     "en": "is no longer available",
+     "ko": "더는 안 된다",
+     "ex": "That time is no longer available.",
+     "exKo": "그 시간은 더는 안 된다."
+    }
+   ]
+  },
+  {
+   "title": "잘못 안 말과 바로잡기",
+   "lead": "질문 속 낱말을 표의 사실로 바꾼다",
+   "view": "pair",
+   "items": [
+    {
+     "en": "It is free, right?",
+     "ko": "요금 있음",
+     "form": "There is a $10 fee.",
+     "ex": "Actually, there is a $10 fee.",
+     "exKo": "사실 10달러 요금이 있다."
+    },
+    {
+     "en": "It starts at 9, right?",
+     "ko": "시각 다름",
+     "form": "It starts at 9:30.",
+     "ex": "No, it starts at 9:30.",
+     "exKo": "아니다, 9시 30분에 시작한다."
+    },
+    {
+     "en": "Is it still on?",
+     "ko": "취소됨",
+     "form": "It has been canceled.",
+     "ex": "I am sorry, but it has been canceled.",
+     "exKo": "유감이지만 취소되었다."
+    },
+    {
+     "en": "I can pay there, right?",
+     "ko": "미리 내야 함",
+     "form": "You must pay in advance.",
+     "ex": "No, you must pay in advance.",
+     "exKo": "아니다, 미리 내야 한다."
+    }
+   ],
+   "heads": [
+    "잘못 앎",
+    "바로잡음"
+   ]
+  },
+  {
+   "title": "여러 개 나열하기",
+   "lead": "10번에서 쓴다",
+   "view": "words",
+   "items": [
+    {
+     "en": "There are two sessions.",
+     "ko": "두 개가 있다",
+     "ex": "There are two sessions in the morning.",
+     "exKo": "오전에 두 시간이 있다."
+    },
+    {
+     "en": "One is ~, and the other is ~",
+     "ko": "하나는, 다른 하나는",
+     "ex": "One is a lecture, and the other is a workshop.",
+     "exKo": "하나는 강연, 다른 하나는 실습이다."
+    },
+    {
+     "en": "After that,",
+     "ko": "그다음에는",
+     "ex": "After that, you will attend a meeting.",
+     "exKo": "그다음에는 회의에 참석한다."
+    },
+    {
+     "en": "Then, at",
+     "ko": "그러고 나서 ~시에",
+     "ex": "Then, at 3, there is a short break.",
+     "exKo": "그러고 나서 3시에 짧은 휴식이 있다."
+    },
+    {
+     "en": "Lastly,",
+     "ko": "마지막으로",
+     "ex": "Lastly, there is a closing speech at 5.",
+     "exKo": "마지막으로 5시에 폐회사가 있다."
+    },
+    {
+     "en": "led by Ms. Kim",
+     "ko": "김 씨가 진행하는",
+     "ex": "It is a budget class led by Ms. Kim.",
+     "exKo": "김 씨가 진행하는 예산 수업이다."
+    }
+   ]
+  },
+  {
+   "title": "일정표의 말",
+   "lead": "회의, 연수, 행사 순서표",
+   "view": "words",
+   "items": [
+    {
+     "en": "a keynote speech",
+     "ko": "기조 연설",
+     "ex": "There is a keynote speech at 9.",
+     "exKo": "9시에 기조 연설이 있다."
+    },
+    {
+     "en": "a panel discussion",
+     "ko": "토론회",
+     "ex": "A panel discussion follows lunch.",
+     "exKo": "점심 뒤에 토론회가 있다."
+    },
+    {
+     "en": "a break",
+     "ko": "휴식",
+     "ex": "There is a ten-minute break.",
+     "exKo": "10분 휴식이 있다."
+    },
+    {
+     "en": "a presentation on",
+     "ko": "~에 관한 발표",
+     "ex": "Ms. Park will give a presentation on sales.",
+     "exKo": "박 씨가 판매에 관해 발표한다."
+    },
+    {
+     "en": "be in charge of",
+     "ko": "~을 맡다",
+     "ex": "Mr. Diaz is in charge of the tour.",
+     "exKo": "디아즈 씨가 견학을 맡는다."
+    }
+   ]
+  },
+  {
+   "title": "이력서의 말",
+   "lead": "경력, 학력, 자격을 문장으로",
+   "view": "words",
+   "items": [
+    {
+     "en": "He is applying for",
+     "ko": "~에 지원한다",
+     "ex": "He is applying for a sales position.",
+     "exKo": "그는 영업직에 지원한다."
+    },
+    {
+     "en": "She majored in",
+     "ko": "~을 전공했다",
+     "ex": "She majored in design.",
+     "exKo": "그녀는 디자인을 전공했다."
+    },
+    {
+     "en": "received a degree in",
+     "ko": "~ 학위를 받았다",
+     "ex": "He received a degree in accounting in 2020.",
+     "exKo": "그는 2020년에 회계 학위를 받았다."
+    },
+    {
+     "en": "has been working at",
+     "ko": "~에서 일해 오고 있다",
+     "ex": "She has been working at a bank since 2022.",
+     "exKo": "그녀는 2022년부터 은행에서 일한다."
+    },
+    {
+     "en": "is fluent in",
+     "ko": "~에 능통하다",
+     "ex": "He is fluent in Japanese.",
+     "exKo": "그는 일본어에 능통하다."
+    },
+    {
+     "en": "has a certificate in",
+     "ko": "~ 자격이 있다",
+     "ex": "She has a certificate in first aid.",
+     "exKo": "그녀는 응급 처치 자격이 있다."
+    }
+   ]
+  },
+  {
+   "title": "예약표의 말",
+   "lead": "방, 시간, 예약자",
+   "view": "words",
+   "items": [
+    {
+     "en": "is booked from A to B",
+     "ko": "~부터 ~까지 예약됨",
+     "ex": "Room 2 is booked from 1 to 3.",
+     "exKo": "2번 방은 1시부터 3시까지 예약되어 있다."
+    },
+    {
+     "en": "is available",
+     "ko": "비어 있다",
+     "ex": "Court 3 is available after 4.",
+     "exKo": "3번 코트는 4시 이후 비어 있다."
+    },
+    {
+     "en": "has reserved",
+     "ko": "예약해 두었다",
+     "ex": "Mr. Lin has reserved the large room.",
+     "exKo": "린 씨가 큰 방을 예약했다."
+    },
+    {
+     "en": "under the name of",
+     "ko": "~ 이름으로",
+     "ex": "There is a booking under the name of Sato.",
+     "exKo": "사토 이름으로 예약이 있다."
+    },
+    {
+     "en": "a deposit",
+     "ko": "보증금",
+     "ex": "A deposit is required.",
+     "exKo": "보증금이 필요하다."
+    }
+   ]
+  },
+  {
+   "title": "출장 일정의 말",
+   "lead": "이동과 방문 순서",
+   "view": "words",
+   "items": [
+    {
+     "en": "Your flight departs at",
+     "ko": "~에 출발한다",
+     "ex": "Your flight departs at 8 a.m.",
+     "exKo": "비행기는 오전 8시에 출발한다."
+    },
+    {
+     "en": "You will arrive in",
+     "ko": "~에 도착한다",
+     "ex": "You will arrive in Busan at noon.",
+     "exKo": "정오에 부산에 도착한다."
+    },
+    {
+     "en": "You will check in at",
+     "ko": "~에 투숙 수속한다",
+     "ex": "You will check in at the Lake Hotel.",
+     "exKo": "레이크 호텔에 투숙 수속한다."
+    },
+    {
+     "en": "You are scheduled to",
+     "ko": "~하기로 되어 있다",
+     "ex": "You are scheduled to meet the client at 3.",
+     "exKo": "3시에 고객을 만나기로 되어 있다."
+    },
+    {
+     "en": "pick you up",
+     "ko": "마중 나오다",
+     "ex": "A driver will pick you up at the airport.",
+     "exKo": "기사가 공항으로 마중 나온다."
+    },
+    {
+     "en": "your return flight",
+     "ko": "돌아오는 비행기",
+     "ex": "Your return flight is on Thursday.",
+     "exKo": "돌아오는 비행기는 목요일이다."
+    }
+   ]
+  },
+  {
+   "title": "주문서와 강좌표의 말",
+   "lead": "수량, 값, 대상",
+   "view": "words",
+   "items": [
+    {
+     "en": "a total of",
+     "ko": "모두 ~",
+     "ex": "You ordered a total of fifty chairs.",
+     "exKo": "의자를 모두 50개 주문했다."
+    },
+    {
+     "en": "per person",
+     "ko": "1인당",
+     "ex": "The class costs $15 per person.",
+     "exKo": "수업은 1인당 15달러다."
+    },
+    {
+     "en": "is intended for",
+     "ko": "~ 대상이다",
+     "ex": "This course is intended for beginners.",
+     "exKo": "이 강좌는 초보자 대상이다."
+    },
+    {
+     "en": "in advance",
+     "ko": "미리",
+     "ex": "You need to register in advance.",
+     "exKo": "미리 등록해야 한다."
+    },
+    {
+     "en": "will be delivered on",
+     "ko": "~에 배송된다",
+     "ex": "The desks will be delivered on Monday.",
+     "exKo": "책상은 월요일에 배송된다."
+    }
+   ]
+  },
+  {
+   "title": "시간과 숫자 읽기",
+   "lead": "왼쪽 표기를 오른쪽처럼 소리 낸다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "9:05",
+     "ko": "시각",
+     "form": "nine oh five",
+     "ex": "It starts at nine oh five.",
+     "exKo": "9시 5분에 시작한다."
+    },
+    {
+     "en": "May 3",
+     "ko": "날짜",
+     "form": "May third",
+     "ex": "The event is on May third.",
+     "exKo": "행사는 5월 3일이다."
+    },
+    {
+     "en": "$45",
+     "ko": "요금",
+     "form": "forty-five dollars",
+     "ex": "The fee is forty-five dollars.",
+     "exKo": "요금은 45달러다."
+    },
+    {
+     "en": "2019-2022",
+     "ko": "연도는 둘씩 읽는다",
+     "form": "from twenty nineteen to twenty twenty-two",
+     "ex": "She worked there from twenty nineteen to twenty twenty-two.",
+     "exKo": "2019년부터 2022년까지 일했다."
+    },
+    {
+     "en": "Room 1204",
+     "ko": "방 번호",
+     "form": "room twelve oh four",
+     "ex": "Please come to room twelve oh four.",
+     "exKo": "1204호로 오라."
+    },
+    {
+     "en": "12:00",
+     "ko": "정오. noon이라고도 한다",
+     "form": "twelve / noon",
+     "ex": "Lunch starts at noon.",
+     "exKo": "점심은 정오에 시작한다."
+    }
+   ]
+  },
+  {
+   "title": "표에 없을 때",
+   "lead": "지어내지 말고 없다고 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "I'm sorry, but the schedule doesn't say that.",
+     "ko": "일정표에는 그 말이 없다",
+     "ex": "I'm sorry, but the schedule doesn't say that.",
+     "exKo": "미안하지만 일정표에는 그 내용이 없다."
+    },
+    {
+     "en": "That information isn't listed here.",
+     "ko": "그 정보는 여기 없다",
+     "ex": "That information isn't listed here.",
+     "exKo": "그 정보는 여기 적혀 있지 않다."
+    },
+    {
+     "en": "It only says that",
+     "ko": "~라고만 적혀 있다",
+     "ex": "It only says that lunch is provided.",
+     "exKo": "점심이 나온다고만 적혀 있다."
+    }
+   ]
+  },
+  {
+   "title": "맞다, 된다, 해야 한다",
+   "lead": "Yes나 No 뒤에 표의 사실을 붙인다",
+   "view": "words",
+   "items": [
+    {
+     "en": "Yes, that's right. It starts at ~, so please",
+     "ko": "맞다. ~에 시작하니 ~해 달라",
+     "ex": "Yes, that's right. It starts at 10, so please come early.",
+     "exKo": "맞다. 10시에 시작하니 일찍 와 달라."
+    },
+    {
+     "en": "Yes, you can.",
+     "ko": "해도 된다",
+     "ex": "Yes, you can. You can pay at the door.",
+     "exKo": "된다. 입구에서 내면 된다."
+    },
+    {
+     "en": "Yes, you need to ~ by ~.",
+     "ko": "~까지 ~해야 한다",
+     "ex": "Yes, you need to register by Friday.",
+     "exKo": "그렇다. 금요일까지 등록해야 한다."
+    },
+    {
+     "en": "No, you don't have to",
+     "ko": "~하지 않아도 된다",
+     "ex": "No, you don't have to bring anything.",
+     "exKo": "아니다. 아무것도 안 가져와도 된다."
+    },
+    {
+     "en": "No, I'm afraid you can't.",
+     "ko": "안 된다",
+     "ex": "No, I'm afraid you can't. The class is full.",
+     "exKo": "안 된다. 수업이 찼다."
+    }
+   ]
+  },
+  {
+   "title": "셋 이상을 여는 말",
+   "lead": "개수를 말하고 하나씩 센다",
+   "view": "chain",
+   "items": [
+    {
+     "en": "Sure. There are three",
+     "ko": "개수",
+     "ex": "Sure. There are three sessions in the afternoon.",
+     "exKo": "오후에는 세 시간이 있다."
+    },
+    {
+     "en": "First,",
+     "ko": "하나",
+     "ex": "First, at 1, there is a sales workshop.",
+     "exKo": "먼저 1시에 판매 연수가 있다."
+    },
+    {
+     "en": "Second,",
+     "ko": "둘",
+     "ex": "Second, at 2:30, Mr. Lee will talk about budgets.",
+     "exKo": "둘째로 2시 30분에 이 씨가 예산을 말한다."
+    },
+    {
+     "en": "Finally,",
+     "ko": "끝",
+     "ex": "Finally, at 4, there is a question session.",
+     "exKo": "마지막으로 4시에 질의 시간이 있다."
+    }
+   ]
+  },
+  {
+   "title": "표 종류별 첫 문장",
+   "lead": "표의 제목을 보고 주어를 고른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "You are going to interview ~ at",
+     "ko": "면접 일정",
+     "ex": "You are going to interview Mr. Han for the designer position at 2.",
+     "exKo": "2시에 디자이너직 지원자 한 씨를 면접한다."
+    },
+    {
+     "en": "The class will be taught by",
+     "ko": "수업 시간표",
+     "ex": "The class will be taught by Ms. Roy.",
+     "exKo": "그 수업은 로이 씨가 가르친다."
+    },
+    {
+     "en": "The total is",
+     "ko": "가격표, 영수증의 합계",
+     "ex": "The total is eighty dollars.",
+     "exKo": "합계는 80달러다."
+    },
+    {
+     "en": "Each one costs",
+     "ko": "낱개 값",
+     "ex": "Each one costs twelve dollars.",
+     "exKo": "하나에 12달러다."
+    },
+    {
+     "en": "The tour includes",
+     "ko": "관광 일정",
+     "ex": "The tour includes lunch and a boat ride.",
+     "exKo": "관광에는 점심과 뱃놀이가 포함된다."
+    }
+   ]
+  },
+  {
+   "title": "세션 제목과 두 가지 요금",
+   "lead": "주제, 제목, 진행자를 나눠 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a workshop on",
+     "ko": "~에 관한 연수(주제)",
+     "ex": "There is a workshop on time management.",
+     "exKo": "시간 관리 연수가 있다."
+    },
+    {
+     "en": "a lecture titled",
+     "ko": "~라는 제목의 강연",
+     "ex": "There is a lecture titled \"Growing Herbs.\"",
+     "exKo": "\"허브 기르기\"라는 강연이 있다."
+    },
+    {
+     "en": "a talk given by",
+     "ko": "~이 하는 강연",
+     "ex": "There is a talk given by Ms. Cho at 3.",
+     "exKo": "3시에 조 씨의 강연이 있다."
+    },
+    {
+     "en": "It is ~ if you register early, and ~ at the door",
+     "ko": "일찍 등록하면, 현장에서는",
+     "ex": "It is $20 if you register early, and $25 at the door.",
+     "exKo": "일찍 등록하면 20달러, 현장은 25달러다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "The orientation starts ___ 9:00 ___ Monday.",
+   "options": [
+    "on, at",
+    "at, on",
+    "in, on",
+    "at, in"
+   ],
+   "answer": 1,
+   "why": "시각에는 at, 요일에는 on을 쓴다."
+  },
+  {
+   "q": "표: 3 p.m. Factory tour (canceled). I want to join the 3 o'clock tour. 알맞은 답은?",
+   "options": [
+    "Sure, the tour starts at 3.",
+    "The tour has canceled you.",
+    "I'm afraid the 3 o'clock tour has been canceled.",
+    "Yes, it is canceled at 3 hours."
+   ],
+   "answer": 2,
+   "why": "취소는 has been canceled로 말한다."
+  },
+  {
+   "q": "표: Fee $20 (lunch not included). Lunch is free, right?",
+   "options": [
+    "No, it isn't. Lunch is not included in the $20 fee.",
+    "Yes, lunch is included.",
+    "No. Twenty.",
+    "Yes, you can eat free of charge."
+   ],
+   "answer": 0,
+   "why": "아니라고 말한 뒤 표의 사실을 댄다."
+  },
+  {
+   "q": "Please submit the form ___ Friday. (금요일이 마감)",
+   "options": [
+    "until",
+    "during",
+    "since",
+    "by"
+   ],
+   "answer": 3,
+   "why": "한 번 끝내는 일의 마감은 by다."
+  },
+  {
+   "q": "The library is open ___ 9 p.m. (그때까지 계속 연다)",
+   "options": [
+    "by",
+    "until",
+    "at",
+    "on"
+   ],
+   "answer": 1,
+   "why": "계속되는 상태의 끝은 until이다."
+  },
+  {
+   "q": "She ___ at Nova Design since 2022. (이력서에 현재까지)",
+   "options": [
+    "works from",
+    "worked",
+    "has been working",
+    "is work"
+   ],
+   "answer": 2,
+   "why": "2022년부터 지금까지 이어진 일이다."
+  },
+  {
+   "q": "10번 답의 순서로 알맞은 것은?",
+   "options": [
+    "개수를 말한다, 이른 것부터 말한다, 덧붙일 점을 말한다",
+    "표의 제목을 읽는다, 요금을 말한다, 끝낸다",
+    "늦은 것만 말하고 끝낸다",
+    "표의 모든 칸을 위에서부터 읽는다"
+   ],
+   "answer": 0,
+   "why": "개수를 먼저 알리고 시간 순서로 말하면 듣기 쉽다."
+  },
+  {
+   "q": "표: 1:00 Budget talk, Room 2 → Room 7. The budget talk is in Room 2, right?",
+   "options": [
+    "Yes, it is in Room 2.",
+    "It has moved Room 7 to.",
+    "No, the budget is seven.",
+    "Actually, it has been moved to Room 7."
+   ],
+   "answer": 3,
+   "why": "바뀐 방을 has been moved to로 알린다."
+  },
+  {
+   "q": "There are two classes. One is cooking, and ___ is pottery.",
+   "options": [
+    "another one of",
+    "the other",
+    "other",
+    "others"
+   ],
+   "answer": 1,
+   "why": "둘 중 남은 하나는 the other다."
+  },
+  {
+   "q": "The seminar will ___ on the fifth floor.",
+   "options": [
+    "hold",
+    "be holding it",
+    "be held",
+    "held"
+   ],
+   "answer": 2,
+   "why": "세미나는 열리는 것이므로 수동형이다."
+  },
+  {
+   "q": "이력서: B.A. in Economics, Lakeview University, 2020. 전공을 묻는 질문의 답은?",
+   "options": [
+    "He majored in economics at Lakeview University.",
+    "He is major economics.",
+    "He majored on economics to Lakeview.",
+    "His economics is Lakeview."
+   ],
+   "answer": 0,
+   "why": "전공은 majored in으로 말한다."
+  },
+  {
+   "q": "질문: What can you tell me about the sessions led by Mr. Park? 가장 먼저 할 일은?",
+   "options": [
+    "첫 줄부터 마지막 줄까지 읽는다.",
+    "Park이 처음 나오는 줄 하나만 말한다.",
+    "행사 날짜와 장소를 다시 말한다.",
+    "표에서 Park이 있는 줄을 모두 찾아 개수를 센다."
+   ],
+   "answer": 3,
+   "why": "조건에 맞는 것을 빠짐없이 골라야 한다."
+  },
+  {
+   "q": "A driver will ___ you up at the station.",
+   "options": [
+    "take",
+    "pick",
+    "get to",
+    "carry"
+   ],
+   "answer": 1,
+   "why": "마중은 pick up이다."
+  },
+  {
+   "q": "표: Room A 2:00-4:00 Ms. Cole. Can I use Room A at 3?",
+   "options": [
+    "Yes, it is free at 3.",
+    "No, it is booked since 3 hours.",
+    "I'm sorry, but it's booked from 2 to 4.",
+    "Sure, Ms. Cole will use you."
+   ],
+   "answer": 2,
+   "why": "3시는 예약 시간 안이다."
+  },
+  {
+   "q": "This course is ___ for beginners.",
+   "options": [
+    "intended",
+    "intending",
+    "intention",
+    "intend"
+   ],
+   "answer": 0,
+   "why": "대상을 말할 때 is intended for를 쓴다."
+  },
+  {
+   "q": "표에 9:00, 11:00, 2:00 일정이 있다. What is scheduled after 1 p.m.? 알맞은 것은?",
+   "options": [
+    "There are three events in the day.",
+    "The first one is at 9.",
+    "After 1 p.m., at 11 there is a meeting.",
+    "After 1 p.m., there is one event, at 2."
+   ],
+   "answer": 3,
+   "why": "물은 시간 범위의 항목만 말한다."
+  },
+  {
+   "q": "표에 강연 시간과 방만 있다. Will lunch be provided? 알맞은 답은?",
+   "options": [
+    "Yes, lunch is provided.",
+    "No, you cannot eat.",
+    "I'm sorry, but that information isn't listed here.",
+    "Lunch is at Room 2."
+   ],
+   "answer": 2,
+   "why": "표에 없으면 없다고 말한다."
+  },
+  {
+   "q": "안내: Bring your own laptop. Do I need to bring anything?",
+   "options": [
+    "Yes, you need to bring your own laptop.",
+    "No, you don't have to bring anything.",
+    "Yes, you can bring.",
+    "Laptop, own."
+   ],
+   "answer": 0,
+   "why": "안내의 사실을 you need to 문장으로 바꾼다."
+  },
+  {
+   "q": "오후 일정 세 개를 말할 때 차례로 쓰기 알맞은 말은?",
+   "options": [
+    "One, the other, the other",
+    "The first, the last, the end",
+    "At first, at second, at last",
+    "First, Second, Finally"
+   ],
+   "answer": 3,
+   "why": "셋 이상은 First, Second, Finally로 센다."
+  },
+  {
+   "q": "There is a lecture ___ \"Better Sleep.\" (제목)",
+   "options": [
+    "titled by",
+    "titled",
+    "titling",
+    "title of"
+   ],
+   "answer": 1,
+   "why": "제목은 a lecture titled로 말한다."
+  }
+ ]
+}

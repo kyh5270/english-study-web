@@ -14,6 +14,7 @@ import { useOnce } from '../ui/hooks/once'
 import { useRecorder, type Take } from '../ui/hooks/recorder'
 import { unlockAudio } from '../ui/hooks/speech'
 import { NextPlan } from '../ui/Finish'
+import { GuideDoor } from '../ui/GuideDoor'
 import { Bar, Bars, Head, Loading, Meter, PartIcon } from '../ui/kit'
 import { useLevelBars } from '../ui/hooks/timing'
 import { Choice, Clock, ReadAlong, Phrases, Playback } from '../ui/parts'
@@ -22,6 +23,7 @@ import { VoiceBar } from '../ui/VoiceBar'
 
 const loadScene = () => import('../ui/Scene')
 const Scene = lazy(loadScene)
+const Guide = lazy(() => import('./Guide'))
 const PARTS = Object.keys(SPEAKING) as SpeakingPart[]
 
 export default function Speaking({ path }: { path: string[] }) {
@@ -30,7 +32,8 @@ export default function Speaking({ path }: { path: string[] }) {
   if (!attempts) return <Loading />
   const last = new Map(attempts.map((a) => [a.unitId, a.at]))
   const mock = Number(path[1])
-  if (path[0] === 'mock' && mock >= 1 && mock <= 4) return <Exam key={path[1]} steps={mockSteps(units, mock)} title={`토익 스피킹 모의 ${mock}`} mock={mock} />
+  if (path[0] === 'guide') return <Guide track="speaking" path={path.slice(1)} />
+  if (path[0] === 'mock' && mock >= 1 && mock <= 8) return <Exam key={path[1]} steps={mockSteps(units, mock)} title={`토익 스피킹 모의 ${mock}`} mock={mock} />
   const part = PARTS.find((p) => p === path[1])
   if (path[0] === 'drill' && part) {
     const unit = units.filter((u) => u.part === part && u.mock === null).sort((a, b) => (last.get(a.id) ?? 0) - (last.get(b.id) ?? 0))[0]
@@ -39,10 +42,11 @@ export default function Speaking({ path }: { path: string[] }) {
   return (
     <div className="stack wide">
       <Head title="토익 스피킹">11문항, 약 20분. 목표 160점.</Head>
+      <GuideDoor track="speaking" />
       <section className="stack">
         <h2>모의시험</h2>
         <p className="muted">시작하면 멈출 수 없다. 조용한 곳에서 이어폰을 준비한다.</p>
-        <div className="mocks">{[1, 2, 3, 4].map((n) => <a key={n} href={`#/speaking/mock/${n}`}><span>모의</span><span className="big-num">{n}</span></a>)}</div>
+        <div className="mocks">{[1, 2, 3, 4, 5, 6, 7, 8].map((n) => <a key={n} href={`#/speaking/mock/${n}`}><span>모의</span><span className="big-num">{n}</span></a>)}</div>
       </section>
       <section className="stack">
         <h2>파트 훈련</h2>

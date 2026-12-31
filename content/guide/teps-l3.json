@@ -1,0 +1,1115 @@
+{
+ "id": "teps-l3",
+ "title": "대화 이해",
+ "summary": "주제, 세부, 추론을 가르고 보기를 때, 사람, 사실로 거른다.",
+ "steps": [
+  {
+   "do": "첫 두 마디로 주제를 잡는다",
+   "seconds": null,
+   "how": "누가 무슨 일을 꺼내는지 \"두 사람, 이사 날짜 문제\"처럼 한 마디로 붙든다."
+  },
+  {
+   "do": "두 사람의 처지를 나눠 듣는다",
+   "seconds": null,
+   "how": "남자와 여자가 각각 원하는 것, 한 일, 하지 않은 일을 따로 붙든다."
+  },
+  {
+   "do": "뒤집히는 곳과 결정을 잡는다",
+   "seconds": null,
+   "how": "actually, but, turns out 뒤의 사실과 마지막에 정한 일을 기억한다."
+  },
+  {
+   "do": "질문에서 유형을 가른다",
+   "seconds": null,
+   "how": "mainly면 전체, true about이나 why면 한 사실, inferred면 말에서 꼭 따라오는 것을 찾는다."
+  },
+  {
+   "do": "보기를 때, 사람, 사실로 거른다",
+   "seconds": null,
+   "how": "보기를 들을 때마다 O, X, 세모를 매긴다. 일부만 맞거나 너무 센 말은 내린다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "주제: 전체를 덮는 보기",
+   "text": "W: {{y|Have you thought about where we'll hold}} the office party?\nM: The rooftop, like last year.\nW: {{p|The rooftop's being repaired}} until spring.\nM: Oh. {{g|What about the cafe downstairs?}}\nW: It only seats twenty, and {{g|we're nearly fifty}}.\nM: Then {{g|we'd better look outside the building}}.",
+   "question": "What are the man and woman mainly discussing?",
+   "options": [
+    "Repairing the roof of their office building",
+    "Choosing food from the cafe downstairs",
+    "Finding a place to hold a work event",
+    "Deciding whether to cancel this year's party"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "첫 두 마디",
+     "say": "여자가 사무실 파티 장소를 꺼낸다."
+    },
+    {
+     "do": "처지",
+     "say": "남자는 옥상, 카페를 내고 여자는 안 되는 이유를 말한다."
+    },
+    {
+     "do": "결정",
+     "say": "건물 밖을 알아보기로 한다. 내내 장소 이야기다."
+    },
+    {
+     "do": "거르기",
+     "say": "수리, 카페는 한 부분이고 취소는 없는 말이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "일부만",
+     "why": "지붕 수리는 옥상을 못 쓰는 이유일 뿐이다"
+    },
+    {
+     "at": 1,
+     "tag": "글에 없음",
+     "why": "음식 이야기는 없고 카페는 좌석 수만 나온다"
+    },
+    {
+     "at": 3,
+     "tag": "비틀기",
+     "why": "장소를 찾는 것이지 취소를 말하지 않는다"
+    }
+   ]
+  },
+  {
+   "title": "세부: 한 일과 안 한 일",
+   "text": "M: Did you {{y|send the package}} to your brother?\nW: {{p|I was going to}} on Monday, but the line was enormous.\nM: So it's still here?\nW: No, {{g|I dropped it off this morning}}. {{p|It was cheaper than I'd feared}}, too.\nM: When will he get it?\nW: {{p|Friday}}, if all goes well.",
+   "question": "What is true about the package?",
+   "options": [
+    "The woman mailed it earlier today.",
+    "The woman mailed it on Monday.",
+    "It cost more than the woman had expected.",
+    "Her brother received it on Friday."
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "주제",
+     "say": "여자가 동생에게 보낼 소포다."
+    },
+    {
+     "do": "안 한 일",
+     "say": "I was going to, but이니 월요일에는 안 보냈다."
+    },
+    {
+     "do": "뒤집기",
+     "say": "No, I dropped it off this morning. 오늘 아침에 부쳤다."
+    },
+    {
+     "do": "거르기",
+     "say": "월요일, 더 비쌌다, 금요일에 받았다는 때나 사실이 어긋난다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "때",
+     "why": "월요일에는 하려다 줄이 길어 못 했다"
+    },
+    {
+     "at": 2,
+     "tag": "반대",
+     "why": "걱정보다 쌌다고 했다"
+    },
+    {
+     "at": 3,
+     "tag": "때",
+     "why": "금요일 도착은 앞으로의 예상이다"
+    }
+   ]
+  },
+  {
+   "title": "추론: 돌려 말한 뜻",
+   "text": "W: How did your nephew like the drum set?\nM: {{g|He played it from six in the morning}}.\nW: That's sweet.\nM: {{y|His parents have since moved it to my place.}}\nW: {{p|So you'll be learning too?}}\nM: {{g|I'll be buying earplugs.}}",
+   "question": "What can be inferred from the conversation?",
+   "options": [
+    "The man is excited to learn how to play the drums.",
+    "The nephew has lost all interest in the drums.",
+    "The man bought the drum set for himself.",
+    "The noise of the drums was a problem at the nephew's home."
+   ],
+   "answer": 3,
+   "walk": [
+    {
+     "do": "주제",
+     "say": "조카의 드럼 이야기다."
+    },
+    {
+     "do": "사실",
+     "say": "새벽부터 쳤고, 부모가 남자 집으로 옮겼다."
+    },
+    {
+     "do": "말투",
+     "say": "귀마개를 사겠다는 것은 시끄러움을 각오한다는 농담이다."
+    },
+    {
+     "do": "확정",
+     "say": "부모가 옮긴 까닭은 소음이라고 보는 것이 말에서 바로 따라온다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "반대",
+     "why": "귀마개를 사겠다는 말은 배우겠다는 뜻이 아니다"
+    },
+    {
+     "at": 1,
+     "tag": "글에 없음",
+     "why": "아침부터 쳤다는 말만 있고 싫증 냈다는 말은 없다"
+    },
+    {
+     "at": 2,
+     "tag": "사람",
+     "why": "조카의 북을 부모가 남자 집으로 옮긴 것이다"
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "들린 낱말이 있는 보기",
+   "bad": "대화의 rooftop이 들리면 \"지붕 수리\"를 고른다",
+   "good": "전체가 다루는 \"행사 장소 찾기\"를 고른다",
+   "why": "주제 문제에서 한 부분의 낱말은 함정이 되기 쉽다."
+  },
+  {
+   "name": "바뀌기 전 정보 고르기",
+   "bad": "\"3 o'clock... no, make it 4.\"에 3시",
+   "good": "마지막에 정한 4시",
+   "why": "뒤에서 고친 값이 사실이다."
+  },
+  {
+   "name": "제안을 결정으로 듣기",
+   "bad": "\"How about Sunday?\"를 일요일로 정했다고 본다",
+   "good": "상대가 받아들였는지 듣고 정한다",
+   "why": "제안은 거절되거나 바뀔 수 있다."
+  },
+  {
+   "name": "추론을 상상으로 넓히기",
+   "bad": "\"회의에 늦었다\"에서 \"곧 해고된다\"",
+   "good": "\"회의에 늦었다\"에서 \"시작 때 그 자리에 없었다\"",
+   "why": "추론은 말에서 꼭 따라오는 만큼만 한다."
+  },
+  {
+   "name": "사람을 바꾼 보기",
+   "bad": "남자가 한 일을 \"The woman has done it.\"으로",
+   "good": "누가 말했는지와 누구 일인지 따로 붙든다",
+   "why": "내용이 맞아도 사람이 바뀌면 틀린다."
+  },
+  {
+   "name": "너무 센 말 넘기기",
+   "bad": "\"He sometimes skips lunch.\"를 \"He never eats lunch.\"로",
+   "good": "\"He doesn't always have lunch.\"",
+   "why": "never, always, only, all은 대화가 그만큼 말했는지 따진다."
+  },
+  {
+   "name": "좋은 낱말만 듣고 칭찬",
+   "bad": "\"Great, the printer jammed again.\"을 만족한다는 말로 듣는다",
+   "good": "짜증이 난다는 말로 듣는다",
+   "why": "일이 나쁘게 됐는데 great, lovely가 붙으면 비꼼일 수 있다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "질문으로 유형 가르기",
+   "lead": "질문에 따라 볼 곳이 다르다",
+   "view": "words",
+   "items": [
+    {
+     "en": "What are they mainly discussing?",
+     "ko": "주제. 전체를 덮는 보기",
+     "ex": "What are the speakers mainly discussing?",
+     "exKo": "두 사람은 주로 무슨 이야기를 하나?"
+    },
+    {
+     "en": "What is true about ~?",
+     "ko": "세부. 보기를 하나씩 대조",
+     "ex": "What is true about the man?",
+     "exKo": "남자에 대해 맞는 것은?"
+    },
+    {
+     "en": "Why did the woman ~?",
+     "ko": "이유. because 없이 말하기도 한다",
+     "ex": "Why did the woman leave early?",
+     "exKo": "여자는 왜 일찍 갔나?"
+    },
+    {
+     "en": "What can be inferred?",
+     "ko": "추론. 말에서 따라오는 것",
+     "ex": "What can be inferred about the flat?",
+     "exKo": "아파트에 대해 알 수 있는 것은?"
+    },
+    {
+     "en": "What will the man probably do next?",
+     "ko": "다음 행동. 끝 두 마디",
+     "ex": "What will the man probably do next?",
+     "exKo": "남자는 다음에 무엇을 할까?"
+    }
+   ]
+  },
+  {
+   "title": "주제 보기의 말투",
+   "lead": "첫 낱말만 들어도 모양이 보인다",
+   "view": "words",
+   "items": [
+    {
+     "en": "Whether to ~",
+     "ko": "~할지 말지",
+     "ex": "Whether to move the meeting",
+     "exKo": "회의를 옮길지"
+    },
+    {
+     "en": "Difficulties with ~",
+     "ko": "~의 어려움",
+     "ex": "Difficulties with a new schedule",
+     "exKo": "새 일정의 어려움"
+    },
+    {
+     "en": "How to ~",
+     "ko": "~하는 방법",
+     "ex": "How to share the driving",
+     "exKo": "운전을 나누는 방법"
+    },
+    {
+     "en": "Reasons for ~",
+     "ko": "~의 이유",
+     "ex": "Reasons for a late delivery",
+     "exKo": "배달이 늦은 이유"
+    },
+    {
+     "en": "Plans for ~",
+     "ko": "~의 계획",
+     "ex": "Plans for a weekend trip",
+     "exKo": "주말 여행 계획"
+    },
+    {
+     "en": "The woman's opinion of ~",
+     "ko": "~에 대한 여자의 생각",
+     "ex": "The woman's opinion of a film",
+     "exKo": "영화에 대한 여자의 생각"
+    }
+   ]
+  },
+  {
+   "title": "사실이 바뀌는 말",
+   "lead": "뒤의 것이 지금의 사실이다",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|Actually}}, it was the other way round.",
+     "ko": "사실은 반대였다"
+    },
+    {
+     "en": "{{y|It turns out}} the shop was closed.",
+     "ko": "알고 보니 닫았다"
+    },
+    {
+     "en": "I {{y|used to}} drive, but now I cycle.",
+     "ko": "지금은 자전거를 탄다"
+    },
+    {
+     "en": "We were meeting at two. {{y|Make that three.}}",
+     "ko": "세 시로 바뀌었다"
+    },
+    {
+     "en": "{{y|Not anymore.}}",
+     "ko": "이제는 아니다"
+    },
+    {
+     "en": "I thought so {{y|until}} I saw the bill.",
+     "ko": "생각이 바뀌었다"
+    }
+   ]
+  },
+  {
+   "title": "하지 않은 일",
+   "lead": "한 일처럼 들리지 않게 뒤집는다",
+   "view": "says",
+   "items": [
+    {
+     "en": "I {{y|was about to}} pay when she stopped me.",
+     "ko": "돈을 내지 않았다"
+    },
+    {
+     "en": "I {{y|would have}} stayed, but I had a class.",
+     "ko": "남지 않았다"
+    },
+    {
+     "en": "I {{y|nearly}} deleted the file.",
+     "ko": "지우지 않았다"
+    },
+    {
+     "en": "We {{y|were supposed to}} get a refund.",
+     "ko": "못 받았거나 아직이다"
+    },
+    {
+     "en": "I {{y|never got around to}} reading it.",
+     "ko": "끝내 안 읽었다"
+    }
+   ]
+  },
+  {
+   "title": "할 일을 알리는 말",
+   "lead": "다음 행동 질문의 답이 된다",
+   "view": "words",
+   "items": [
+    {
+     "en": "I'd better + 동사원형",
+     "ko": "~하는 게 좋겠다",
+     "ex": "I'd better call them.",
+     "exKo": "전화하는 게 좋겠어."
+    },
+    {
+     "en": "Let me ~",
+     "ko": "내가 ~할게",
+     "ex": "Let me check the schedule.",
+     "exKo": "일정을 확인해 볼게."
+    },
+    {
+     "en": "I'm supposed to ~",
+     "ko": "~하기로 되어 있다",
+     "ex": "I'm supposed to open the shop.",
+     "exKo": "내가 가게를 열기로 돼 있어."
+    },
+    {
+     "en": "I might as well ~",
+     "ko": "그냥 ~하는 게 낫겠다",
+     "ex": "I might as well walk.",
+     "exKo": "그냥 걷는 게 낫겠어."
+    },
+    {
+     "en": "I'll have to ~",
+     "ko": "~해야겠다",
+     "ex": "I'll have to ask my roommate.",
+     "exKo": "룸메이트에게 물어봐야겠어."
+    },
+    {
+     "en": "Why don't I ~?",
+     "ko": "내가 ~하면 어때",
+     "ex": "Why don't I drive?",
+     "exKo": "내가 운전하면 어때?"
+    }
+   ]
+  },
+  {
+   "title": "이유를 말하는 방식",
+   "lead": "because가 없어도 이유다",
+   "view": "says",
+   "items": [
+    {
+     "en": "I left early. {{y|I couldn't hear a thing.}}",
+     "ko": "안 들려서 나왔다"
+    },
+    {
+     "en": "{{y|With}} the lift broken, we took the stairs.",
+     "ko": "승강기 고장 때문이다"
+    },
+    {
+     "en": "It's not the price. {{y|It's}} the distance.",
+     "ko": "거리가 진짜 이유다"
+    },
+    {
+     "en": "{{y|That's why}} I cancelled.",
+     "ko": "앞말이 이유다"
+    },
+    {
+     "en": "{{y|What with}} work and the move, I forgot.",
+     "ko": "일과 이사 때문이다"
+    }
+   ]
+  },
+  {
+   "title": "돌려 말한 속뜻",
+   "lead": "추론 문제의 근거가 된다",
+   "view": "says",
+   "items": [
+    {
+     "en": "It was {{y|an interesting choice}} of color.",
+     "ko": "색이 마음에 안 든다"
+    },
+    {
+     "en": "{{y|I've had better}} coffee.",
+     "ko": "커피가 별로였다"
+    },
+    {
+     "en": "{{y|Let's just say}} I won't be going back.",
+     "ko": "경험이 나빴다"
+    },
+    {
+     "en": "{{y|Some of us}} were here at eight.",
+     "ko": "상대가 늦었다"
+    },
+    {
+     "en": "I'll {{y|believe it when I see it}}.",
+     "ko": "믿지 않는다"
+    },
+    {
+     "en": "Well, {{y|at least it's over}}.",
+     "ko": "힘든 일이었다"
+    }
+   ]
+  },
+  {
+   "title": "마음과 태도",
+   "lead": "억양보다 낱말로 확인한다",
+   "view": "says",
+   "items": [
+    {
+     "en": "I'm {{y|torn}}.",
+     "ko": "어느 쪽도 못 정한다"
+    },
+    {
+     "en": "I'm {{y|fed up with}} waiting.",
+     "ko": "기다림에 질렸다"
+    },
+    {
+     "en": "I have {{y|mixed feelings}} about it.",
+     "ko": "좋기도 싫기도 하다"
+    },
+    {
+     "en": "{{y|What a relief}}!",
+     "ko": "걱정이 풀렸다"
+    },
+    {
+     "en": "I'm {{y|not sold on}} the idea.",
+     "ko": "아직 수긍 못 한다"
+    }
+   ]
+  },
+  {
+   "title": "보기는 말을 바꿔 낸다",
+   "lead": "같은 낱말보다 같은 뜻을 찾는다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "It's out of order.",
+     "form": "It is not working.",
+     "ko": "대화에서 보기로",
+     "ex": "The kiosk is out of order.",
+     "exKo": "무인기가 고장이야."
+    },
+    {
+     "en": "We're short of staff.",
+     "form": "There are not enough workers.",
+     "ko": "대화에서 보기로",
+     "ex": "We're short of staff tonight.",
+     "exKo": "오늘 밤은 일손이 모자라."
+    },
+    {
+     "en": "I can't make it.",
+     "form": "He is unable to attend.",
+     "ko": "대화에서 보기로",
+     "ex": "I can't make it on Friday.",
+     "exKo": "금요일에는 못 가."
+    },
+    {
+     "en": "It cost an arm and a leg.",
+     "form": "It was very expensive.",
+     "ko": "대화에서 보기로",
+     "ex": "That bag cost an arm and a leg.",
+     "exKo": "그 가방 엄청 비쌌어."
+    },
+    {
+     "en": "Let's put it off.",
+     "form": "They will postpone it.",
+     "ko": "대화에서 보기로",
+     "ex": "Let's put it off until May.",
+     "exKo": "5월로 미루자."
+    },
+    {
+     "en": "I gave up halfway.",
+     "form": "She did not finish it.",
+     "ko": "대화에서 보기로",
+     "ex": "I gave up halfway through.",
+     "exKo": "하다가 그만뒀어."
+    }
+   ]
+  },
+  {
+   "title": "때를 거르는 말",
+   "lead": "보기의 때가 대화와 같은지 본다",
+   "view": "time",
+   "items": [
+    {
+     "en": "used to",
+     "form": "과거형 + 지금은 아님",
+     "ko": "예전 일",
+     "shape": "past",
+     "ex": "I used to work nights.",
+     "exKo": "예전엔 밤에 일했어."
+    },
+    {
+     "en": "have p.p. + since, for",
+     "form": "have p.p.",
+     "ko": "지금까지",
+     "shape": "since",
+     "ex": "I've lived here since May.",
+     "exKo": "5월부터 여기 살아."
+    },
+    {
+     "en": "still, at the moment",
+     "form": "be -ing, 현재형",
+     "ko": "지금",
+     "shape": "now",
+     "ex": "I'm still waiting.",
+     "exKo": "아직 기다리는 중이야."
+    },
+    {
+     "en": "after this, tonight",
+     "form": "will, be going to",
+     "ko": "앞으로",
+     "shape": "next",
+     "ex": "I'll do it tonight.",
+     "exKo": "오늘 밤에 할게."
+    },
+    {
+     "en": "already ... when",
+     "form": "had p.p.",
+     "ko": "그 전에 끝남",
+     "shape": "before",
+     "ex": "He had already left when I came.",
+     "exKo": "왔더니 벌써 갔더라."
+    }
+   ]
+  },
+  {
+   "title": "사람을 거르는 말",
+   "lead": "누가 한 일인지 확인한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "had + 물건 + p.p.",
+     "ko": "남에게 맡겼거나 당했다",
+     "ex": "I had my bike fixed.",
+     "exKo": "자전거를 맡겨 고쳤어."
+    },
+    {
+     "en": "got + 사람 + to",
+     "ko": "시켜서 그 사람이 했다",
+     "ex": "I got my brother to drive.",
+     "exKo": "동생에게 운전을 시켰어."
+    },
+    {
+     "en": "let me",
+     "ko": "말하는 사람이 한다",
+     "ex": "Let me carry that.",
+     "exKo": "내가 들게."
+    },
+    {
+     "en": "She told me to ~",
+     "ko": "시킨 쪽은 그녀, 할 쪽은 나",
+     "ex": "She told me to wait here.",
+     "exKo": "그녀가 여기서 기다리래."
+    },
+    {
+     "en": "borrow / lend",
+     "ko": "빌리다 / 빌려주다",
+     "ex": "Can I borrow your pen?",
+     "exKo": "펜 빌려도 돼?"
+    }
+   ]
+  },
+  {
+   "title": "글자와 반대로 읽는 말",
+   "lead": "상황이 나쁜데 좋게 말하거나 에둘러 말하면 비꼼, 핀잔, 지적일 수 있다",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|Lovely.}} Another meeting at six.",
+     "ko": "싫다는 말"
+    },
+    {
+     "en": "You're {{y|welcome to}} do it yourself.",
+     "ko": "불평하려면 네가 해라"
+    },
+    {
+     "en": "{{y|Whenever you're ready.}} The taxi's only been waiting twenty minutes.",
+     "ko": "빨리 하라는 핀잔"
+    },
+    {
+     "en": "{{y|Who am I to}} say? It's only my desk.",
+     "ko": "내 책상인데 화난다"
+    },
+    {
+     "en": "She {{y|pretended not to be}} disappointed.",
+     "ko": "사실은 실망했다"
+    },
+    {
+     "en": "The speech {{y|could stand to lose}} a few jokes.",
+     "ko": "농담을 좀 빼라"
+    }
+   ]
+  },
+  {
+   "title": "불만을 농담과 일화로",
+   "lead": "웃긴 말 속에 \"그것이 불편하다\"가 들어 있다",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|I've started wearing my coat}} to the office.",
+     "ko": "사무실이 너무 춥다"
+    },
+    {
+     "en": "{{y|My neighbor's alarm and I}} are old friends now.",
+     "ko": "옆집 알람에 늘 깬다"
+    },
+    {
+     "en": "{{y|I could have knitted a sweater}} while waiting.",
+     "ko": "너무 오래 기다렸다"
+    },
+    {
+     "en": "The portions were great {{y|for a hamster.}}",
+     "ko": "음식 양이 적었다"
+    },
+    {
+     "en": "{{y|I've memorized}} the hold music.",
+     "ko": "전화 대기가 길었다"
+    }
+   ]
+  },
+  {
+   "title": "돈을 내고 깎는 말",
+   "lead": "누가 내는지, 비싼지, 모자란지를 붙든다",
+   "view": "words",
+   "items": [
+    {
+     "en": "It's on me.",
+     "ko": "내가 낼게",
+     "ex": "Put your wallet away. It's on me.",
+     "exKo": "지갑 넣어. 내가 낼게."
+    },
+    {
+     "en": "split the bill",
+     "ko": "나눠 내다",
+     "ex": "Let's split the bill three ways.",
+     "exKo": "셋이 나눠 내자."
+    },
+    {
+     "en": "pricey",
+     "ko": "값이 비싼 편인",
+     "ex": "The seats near the stage are pricey.",
+     "exKo": "무대 가까운 자리는 비싸."
+    },
+    {
+     "en": "I'm a bit short.",
+     "ko": "돈이 좀 모자라",
+     "ex": "Can you lend me five? I'm a bit short.",
+     "exKo": "5달러만 빌려줄래? 좀 모자라."
+    },
+    {
+     "en": "on the house",
+     "ko": "가게에서 공짜로 주는",
+     "ex": "The dessert is on the house.",
+     "exKo": "디저트는 가게에서 드립니다."
+    },
+    {
+     "en": "lock in the rate",
+     "ko": "값을 묶어 두다",
+     "ex": "Sign now to lock in the rate for a year.",
+     "exKo": "지금 계약하면 1년간 값이 고정돼."
+    }
+   ]
+  },
+  {
+   "title": "약속과 알림의 말",
+   "lead": "언제 알리고 누가 못 지키는지 듣는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "give ~ a heads-up",
+     "ko": "~에게 미리 알리다",
+     "ex": "Give me a heads-up if you'll be late.",
+     "exKo": "늦으면 미리 알려 줘."
+    },
+    {
+     "en": "on short notice",
+     "ko": "갑작스럽게",
+     "ex": "Thanks for coming on short notice.",
+     "exKo": "갑작스러운데 와 줘서 고마워."
+    },
+    {
+     "en": "take a rain check",
+     "ko": "다음 기회로 미루다",
+     "ex": "Can I take a rain check on lunch?",
+     "exKo": "점심은 다음에 해도 될까?"
+    },
+    {
+     "en": "stand ~ up",
+     "ko": "~를 바람맞히다",
+     "ex": "He stood me up again.",
+     "exKo": "그가 또 나를 바람맞혔어."
+    },
+    {
+     "en": "pencil ~ in",
+     "ko": "~를 임시로 적어 두다",
+     "ex": "I'll pencil you in for Tuesday.",
+     "exKo": "화요일로 일단 적어 둘게."
+    },
+    {
+     "en": "something came up",
+     "ko": "일이 생겼다",
+     "ex": "Sorry, something came up at home.",
+     "exKo": "미안, 집에 일이 생겼어."
+    }
+   ]
+  },
+  {
+   "title": "집밥과 모임 음식",
+   "lead": "누가 만들고 무엇을 가져오는지 듣는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "home-cooked meal",
+     "ko": "집에서 만든 밥",
+     "ex": "I miss a good home-cooked meal.",
+     "exKo": "제대로 된 집밥이 그리워."
+    },
+    {
+     "en": "leftovers",
+     "ko": "남은 음식",
+     "ex": "We had leftovers for lunch.",
+     "exKo": "점심에 남은 음식을 먹었어."
+    },
+    {
+     "en": "potluck",
+     "ko": "각자 음식을 가져오는 모임",
+     "ex": "It's a potluck, so bring a dish.",
+     "exKo": "각자 가져오는 모임이니 하나 챙겨 와."
+    },
+    {
+     "en": "side dish",
+     "ko": "곁들이는 음식",
+     "ex": "I'll make a side dish.",
+     "exKo": "곁들일 음식은 내가 할게."
+    },
+    {
+     "en": "whip up",
+     "ko": "뚝딱 만들다",
+     "ex": "She whipped up a soup in no time.",
+     "exKo": "그녀는 금세 국을 끓였어."
+    },
+    {
+     "en": "cater",
+     "ko": "음식을 맡아 대다",
+     "ex": "Who's catering the reunion?",
+     "exKo": "동창회 음식은 누가 맡아?"
+    }
+   ]
+  },
+  {
+   "title": "공공장소의 사람",
+   "lead": "하는 일로 장소를 짐작한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "usher",
+     "ko": "좌석 안내원",
+     "ex": "Ask the usher where row K is.",
+     "exKo": "K열이 어딘지 안내원에게 물어봐."
+    },
+    {
+     "en": "attendant",
+     "ko": "시설의 안내 직원",
+     "ex": "The parking attendant waved us in.",
+     "exKo": "주차 직원이 들어오라고 손짓했어."
+    },
+    {
+     "en": "janitor",
+     "ko": "건물 청소 관리인",
+     "ex": "The janitor locks the gym at nine.",
+     "exKo": "관리인이 아홉 시에 체육관을 잠가."
+    },
+    {
+     "en": "lifeguard",
+     "ko": "수영장 안전 요원",
+     "ex": "The lifeguard blew her whistle.",
+     "exKo": "안전 요원이 호루라기를 불었어."
+    },
+    {
+     "en": "passerby",
+     "ko": "지나가는 사람",
+     "ex": "A passerby picked up my hat.",
+     "exKo": "지나가던 사람이 모자를 주워 줬어."
+    },
+    {
+     "en": "commuter",
+     "ko": "통근자",
+     "ex": "The platform was full of commuters.",
+     "exKo": "승강장이 통근자로 붐볐어."
+    }
+   ]
+  },
+  {
+   "title": "공공장소의 물건",
+   "lead": "물건 이름 하나로 장소와 문제를 안다",
+   "view": "words",
+   "items": [
+    {
+     "en": "turnstile",
+     "ko": "회전식 개찰구",
+     "ex": "My card didn't open the turnstile.",
+     "exKo": "카드로 개찰구가 안 열렸어."
+    },
+    {
+     "en": "handrail",
+     "ko": "난간 손잡이",
+     "ex": "Hold the handrail on the stairs.",
+     "exKo": "계단에서 손잡이를 잡아."
+    },
+    {
+     "en": "crosswalk",
+     "ko": "횡단보도",
+     "ex": "Meet me by the crosswalk.",
+     "exKo": "횡단보도 옆에서 만나."
+    },
+    {
+     "en": "bulletin board",
+     "ko": "게시판",
+     "ex": "I saw it on the bulletin board.",
+     "exKo": "게시판에서 봤어."
+    },
+    {
+     "en": "lost and found",
+     "ko": "분실물 보관소",
+     "ex": "Try the lost and found.",
+     "exKo": "분실물 보관소에 가 봐."
+    },
+    {
+     "en": "drinking fountain",
+     "ko": "식수대",
+     "ex": "The drinking fountain is broken.",
+     "exKo": "식수대가 고장 났어."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "M: The bus I take is being cut. W: Since when? M: From next month. W: Can you bike? M: It's twelve kilometers, mostly uphill. W: Then ask about working from home. / What are they mainly discussing?",
+   "options": [
+    "Why the man has decided to buy a bicycle",
+    "The best hill route for a weekend bike ride",
+    "How the man will get to work after a change",
+    "A new rule about working from home"
+   ],
+   "answer": 2,
+   "why": "버스가 없어진 뒤의 출근 방법이 내내 화제다."
+  },
+  {
+   "q": "W: Did you book the court? M: I tried. Saturday is full. W: And Sunday? M: Only at eight in the morning. W: Eight it is. / What will they most likely do?",
+   "options": [
+    "Play on Sunday morning",
+    "Play on Saturday at eight",
+    "Cancel their game this week",
+    "Wait for a Saturday opening"
+   ],
+   "answer": 0,
+   "why": "Eight it is는 일요일 여덟 시로 하자는 결정이다."
+  },
+  {
+   "q": "M: Is that a new coat? W: It was my mother's. M: It looks brand new. W: She only wore it twice. I just had the buttons changed. / What is true about the coat?",
+   "options": [
+    "The woman bought it recently.",
+    "The woman changed the buttons herself.",
+    "Her mother wore it for many years.",
+    "Its buttons have been replaced."
+   ],
+   "answer": 3,
+   "why": "had the buttons changed는 단추를 갈게 했다는 말이다."
+  },
+  {
+   "q": "W: How was the cooking class? M: The teacher was great. W: And the food? M: Let's just say I ordered pizza on the way home. / What can be inferred?",
+   "options": [
+    "The class taught the man to make pizza.",
+    "The man did not eat well at the class.",
+    "The man disliked the teacher.",
+    "The class was held at a pizza place."
+   ],
+   "answer": 1,
+   "why": "집에 가며 피자를 시켰으니 수업 음식으로는 식사가 안 됐다."
+  },
+  {
+   "q": "M: I'm here about the flat. Is it quiet? W: Very, at night. M: And in the day? W: There's a school next door. / What can be inferred?",
+   "options": [
+    "The flat is noisy all through the night.",
+    "The flat can be noisy during the day.",
+    "The man works at the school next door.",
+    "The woman will not rent the flat to him."
+   ],
+   "answer": 1,
+   "why": "밤은 조용하다고 한정하고 옆에 학교가 있다고 했다."
+  },
+  {
+   "q": "W: Have you finished the slides? M: All but the last two. W: The client moved the meeting up to ten. M: Today? I'd better skip lunch. / Why will the man skip lunch?",
+   "options": [
+    "The meeting will be held over lunch.",
+    "He has already eaten with the client.",
+    "The client asked for two more slides.",
+    "He has less time to finish the slides."
+   ],
+   "answer": 3,
+   "why": "회의가 당겨졌는데 두 장이 남아 시간이 모자란다."
+  },
+  {
+   "q": "M: I'm thinking of selling the car. W: But you love that car. M: I do, but I drive it twice a month. W: You could rent one when you need it. / What are they mainly discussing?",
+   "options": [
+    "Whether the man needs to keep his car",
+    "How to repair the man's old car",
+    "Which car the woman should rent",
+    "Why the man has stopped liking cars"
+   ],
+   "answer": 0,
+   "why": "드물게 타는 차를 계속 둘지가 화제다."
+  },
+  {
+   "q": "W: Did you enjoy the play? M: I would have, if the man behind me had stopped talking. W: Didn't you say anything? M: I nearly did. / What is true about the man?",
+   "options": [
+    "He asked the person behind to be quiet.",
+    "He thoroughly enjoyed the play.",
+    "He did not speak to the noisy person.",
+    "He talked all through the play."
+   ],
+   "answer": 2,
+   "why": "nearly did는 말할 뻔했지만 하지 않았다는 뜻이다."
+  },
+  {
+   "q": "M: Could we have the table by the window? W: It's reserved for seven. M: It's only five now, and we're just having coffee. W: In that case, go ahead. / What can be inferred?",
+   "options": [
+    "The window table has been canceled.",
+    "They will have dinner at seven.",
+    "The woman refuses to seat them there.",
+    "They are expected to leave before seven."
+   ],
+   "answer": 3,
+   "why": "일곱 시 예약 전에 커피만 마신다기에 허락했다."
+  },
+  {
+   "q": "W: The printer shop quoted two hundred for the posters. M: That's steep. W: It drops to one fifty if we collect them ourselves. M: I'll borrow my uncle's van. / What does the man offer to do?",
+   "options": [
+    "Print the posters at his uncle's shop",
+    "Pay the full two hundred",
+    "Arrange transport to pick up the posters",
+    "Sell his uncle's van"
+   ],
+   "answer": 2,
+   "why": "삼촌 차를 빌리겠다는 것은 직접 가져오겠다는 말이다."
+  },
+  {
+   "q": "M: You're still at the library? W: I'm waiting out the rain. M: It stopped half an hour ago. W: Did it? There are no windows down here. / What can be inferred?",
+   "options": [
+    "The woman is waiting for the man to arrive.",
+    "The woman did not know the rain had ended.",
+    "The library has just closed for the day.",
+    "It started raining half an hour ago."
+   ],
+   "answer": 1,
+   "why": "Did it?와 창이 없다는 말에서 몰랐음을 알 수 있다."
+  },
+  {
+   "q": "W: I heard you quit the choir. M: Not quit. I'm just taking the spring off. W: Because of the new conductor? M: No, my exams. / What is true about the man?",
+   "options": [
+    "He is staying away from the choir for a while.",
+    "He has left the choir for good.",
+    "He dislikes the new conductor.",
+    "He has finished all of his exams."
+   ],
+   "answer": 0,
+   "why": "봄만 쉰다고 했고 이유는 시험이다."
+  },
+  {
+   "q": "M: My sister wants me to host the holiday dinner. W: That's nice. M: In my studio flat? For eleven people? W: Ah. Maybe suggest taking turns another year. / What are they mainly discussing?",
+   "options": [
+    "A difficulty with hosting a family meal",
+    "Finding a larger studio flat to buy",
+    "Choosing dishes for a holiday dinner",
+    "The sister's plan to visit next year"
+   ],
+   "answer": 0,
+   "why": "좁은 집에서 열한 명을 대접해야 하는 곤란이 화제다."
+  },
+  {
+   "q": "W: Is the museum free today? M: It used to be on Mondays. W: And now? M: Only for students. W: Good thing I brought my student card. / What can be inferred?",
+   "options": [
+    "Everyone gets in free on Mondays.",
+    "The woman can get in without paying.",
+    "The woman forgot her student card.",
+    "The museum is closed to students today."
+   ],
+   "answer": 1,
+   "why": "지금은 학생만 무료이고 여자는 학생증을 가져왔다."
+  },
+  {
+   "q": "M: I can't find my gloves. W: Weren't you wearing them at the market? M: I took them off to pay. W: Then call the fruit stall before it closes. / What will the man probably do next?",
+   "options": [
+    "Buy a new pair of gloves",
+    "Go back home to search",
+    "Contact a seller at the market",
+    "Pay the woman for some fruit"
+   ],
+   "answer": 2,
+   "why": "과일 가게에 전화하라는 말이 다음 행동이다."
+  },
+  {
+   "q": "W: The new intern is quick. M: Quicker than the last one. W: He finished the whole filing job by noon. M: The one we gave him for the week? / What can be inferred about the filing job?",
+   "options": [
+    "It will take the intern one more week.",
+    "The last intern finished it first.",
+    "It was given to him at noon.",
+    "It was done much sooner than expected."
+   ],
+   "answer": 3,
+   "why": "일주일 일로 준 것을 정오에 끝냈다."
+  },
+  {
+   "q": "M: Shall we take the train to the coast? W: The fare has doubled. M: Still cheaper than parking there all weekend. W: Fair point. Train it is. / What are they mainly discussing?",
+   "options": [
+    "Where to park near their home",
+    "How to travel to the coast",
+    "Why they should skip the coast trip",
+    "A complaint to the railway company"
+   ],
+   "answer": 1,
+   "why": "바닷가까지 기차로 갈지 차로 갈지를 정한다."
+  },
+  {
+   "q": "M: How's your new upstairs neighbor? W: Let's say I now know his whole exercise routine. / What can be inferred?",
+   "options": [
+    "The woman exercises with her neighbor.",
+    "The neighbor's noise bothers the woman.",
+    "The neighbor is a fitness teacher.",
+    "The woman has moved upstairs."
+   ],
+   "answer": 1,
+   "why": "운동 순서를 다 안다는 농담은 소리가 다 들려 불편하다는 뜻이다."
+  },
+  {
+   "q": "W: Did your dad like the scarf? M: He said it was certainly bright, and asked about the receipt. / What can be inferred?",
+   "options": [
+    "The father wants to buy a second one.",
+    "The man lost the receipt.",
+    "The father wears the scarf every day.",
+    "The father may want to exchange the scarf."
+   ],
+   "answer": 3,
+   "why": "밝다는 완곡한 말과 영수증 질문은 바꾸고 싶다는 신호다."
+  },
+  {
+   "q": "M: Lunch is on me. W: You paid last time. Let's split it. M: Fine, but I'll get the coffee. / What will happen?",
+   "options": [
+    "The woman will pay for the whole lunch.",
+    "They will skip coffee to save money.",
+    "They will share the lunch cost, and he will buy coffee.",
+    "The man will pay for both lunch and coffee."
+   ],
+   "answer": 2,
+   "why": "점심은 나눠 내고 커피는 남자가 사기로 했다."
+  }
+ ]
+}

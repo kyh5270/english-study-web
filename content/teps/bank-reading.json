@@ -15704,5 +15704,307 @@
     "ko": "큰 통"
    }
   ]
+ },
+ {
+  "id": "r1-3-08",
+  "part": "R1",
+  "set": 0,
+  "passage": "Travelers to the mountain villages of our region are sometimes told that elderly residents can hold conversations across a valley without shouting themselves hoarse. They whistle. A clear whistle carries much farther than a spoken word, and in this tradition its rises and falls follow the sounds of the local language. The custom faded once telephones reached the villages, and for a time few young people could manage it. Teachers now include it in school lessons, not because anyone needs it to send messages, but because ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "telephones still fail to work in most of the valley",
+     "they do not want a piece of local heritage to disappear",
+     "whistling is easier to learn than ordinary speech",
+     "children must use it to speak with their parents"
+    ],
+    "answer": 1,
+    "explain": "이제는 소식을 전하는 데 필요하지 않다고 했으므로 지역의 전통이 사라지지 않게 하려는 것이다. 전화가 안 돼서라는 이유는 그 말과 어긋난다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "hoarse",
+    "ko": "목이 쉰"
+   },
+   {
+    "en": "heritage",
+    "ko": "유산"
+   }
+  ]
+ },
+ {
+  "id": "r1-3-09",
+  "part": "R1",
+  "set": 0,
+  "passage": "An editor I once worked with never returned a manuscript on a Friday afternoon. This puzzled me at first. Her comments might be finished by then, but she held them until Monday. A writer who receives pages of criticism at the start of a weekend, she explained, has two days to brood over them and no one to ask what was meant. The same remarks read on a Monday can be discussed within the hour. Her concern was not what she said but ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "whether the writer deserved to hear it",
+     "how many pages it happened to fill",
+     "when the person would have to face it",
+     "who else in the office might read it"
+    ],
+    "answer": 2,
+    "explain": "금요일이 아닌 월요일에 의견을 전한 이유는 받는 사람이 언제 그것을 마주하느냐 때문이다. 분량은 언급되지만 문제 삼은 것은 주말 동안 혼자 곱씹는 시점이다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "manuscript",
+    "ko": "원고"
+   },
+   {
+    "en": "brood",
+    "ko": "곱씹다"
+   }
+  ]
+ },
+ {
+  "id": "r2-3-03",
+  "part": "R2",
+  "set": 0,
+  "passage": "Meetings held while walking have become popular in some workplaces.",
+  "questions": [
+   {
+    "prompt": "Identify the sentence that does not belong.",
+    "options": [
+     "Good walking shoes should be replaced once their soles have worn thin.",
+     "Supporters say that side-by-side conversation feels less like an interview than talk across a table.",
+     "Getting up also breaks the long hours that many employees spend in a chair.",
+     "The format works best for two or three people, since larger groups struggle to hear one another."
+    ],
+    "answer": 0,
+    "explain": "글은 걸으면서 하는 회의의 특징이다. 신발 교체 시기는 걷기와 관련될 뿐 회의 방식과는 무관하다.",
+    "tag": "흐름"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "sole",
+    "ko": "밑창"
+   },
+   {
+    "en": "format",
+    "ko": "방식"
+   }
+  ]
+ },
+ {
+  "id": "r2-3-04",
+  "part": "R2",
+  "set": 0,
+  "passage": "The spacing between words, which readers now take for granted, was not always part of writing.",
+  "questions": [
+   {
+    "prompt": "Identify the sentence that does not belong.",
+    "options": [
+     "Many ancient texts ran letters together in an unbroken line.",
+     "Readers often had to sound out such passages to tell where one word ended and the next began.",
+     "Paper, which gradually replaced more costly materials, made books cheaper to produce.",
+     "Once gaps became customary, it grew much easier to follow a page silently with the eyes."
+    ],
+    "answer": 2,
+    "explain": "글은 띄어쓰기의 등장과 그 효과를 말한다. 종이가 책값을 낮췄다는 내용은 필기 역사와 관련돼도 띄어쓰기와는 상관없다.",
+    "tag": "흐름"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "take for granted",
+    "ko": "당연하게 여기다"
+   },
+   {
+    "en": "customary",
+    "ko": "관례적인"
+   }
+  ]
+ },
+ {
+  "id": "r3-3-16",
+  "part": "R3",
+  "set": 0,
+  "passage": "A rainbow seems to stand in a particular spot, as solid as a bridge, and children sometimes propose walking to the end of it. They never arrive. The colors come from sunlight that enters raindrops, bends, reflects off the back of each drop, and leaves at an angle that differs slightly for each color. What you see therefore depends on where you are standing in relation to the sun and the rain. As you move, the light reaching your eyes comes from different drops. The person next to you is, strictly speaking, looking at a bow of their own. That is also why one appears only when the sun is behind the viewer.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Children often misunderstand how rain and sunlight come to produce colors.",
+     "Raindrops of different sizes produce different colors.",
+     "A rainbow is not a fixed object but depends on where the viewer is.",
+     "Rainbows are visible only when the sun is high in the sky."
+    ],
+    "answer": 2,
+    "explain": "무지개는 태양, 비, 관찰자의 위치 관계에 따라 보이므로 고정된 물체가 아니라는 것이 요지다. 물방울 크기가 색을 만든다는 내용은 없다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "reflect",
+    "ko": "반사하다"
+   },
+   {
+    "en": "strictly speaking",
+    "ko": "엄밀히 말하면"
+   }
+  ]
+ },
+ {
+  "id": "r4-3-05",
+  "part": "R4",
+  "set": 0,
+  "passage": "Ferry Service to Resume on a Reduced Timetable\n\nThe passenger ferry between Port Elling and Skerry Island will return to service on May 2 after a winter in dry dock, the operator announced on Friday. Repairs to the hull took longer and cost more than expected, and the company says it cannot yet run the full summer schedule.\n\nInstead of six crossings a day, there will be four, with the last boat leaving the island at 6:15 p.m. rather than 8:30. A second vessel, leased from a firm on the mainland, is due in late June, at which point the evening sailings are to be restored.\n\nThe change has drawn a sharp response from island businesses. Ingrid Haugen, who runs a café near the landing, said that day visitors who used to stay for supper would now have to leave before it. \"May and June are when we earn back what we lose in winter,\" she said.\n\nThe operator said it had considered raising fares to pay for an earlier lease but rejected the idea, since many islanders cross daily for work. Monthly passes bought before the winter will be extended by four weeks at no charge.",
+  "questions": [
+   {
+    "prompt": "What is the article mainly about?",
+    "options": [
+     "A ferry's return with fewer sailings for the time being",
+     "A permanent end to evening sailings between the port and the island",
+     "A rise in fares to cover the cost of repairs",
+     "The opening of a new café near the landing"
+    ],
+    "answer": 0,
+    "explain": "수리 후 5월에 복항하되 당분간 편수를 줄인다는 기사다. 저녁 편은 6월 말에 복원될 예정이고 요금 인상안은 기각됐다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "Which of the following is correct according to the article?",
+    "options": [
+     "The last boat will leave the island at 8:30 in May.",
+     "The second vessel has already arrived from the mainland.",
+     "Some monthly pass holders will get extra time free.",
+     "Ms. Haugen welcomes the new timetable."
+    ],
+    "answer": 2,
+    "explain": "겨울 전에 산 월 정기권은 무료로 4주 연장된다. 5월 막배는 6시 15분이고 두 번째 배는 6월 말 예정이다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "dry dock",
+    "ko": "건선거"
+   },
+   {
+    "en": "hull",
+    "ko": "선체"
+   },
+   {
+    "en": "lease",
+    "ko": "임차하다"
+   }
+  ]
+ },
+ {
+  "id": "r1-4-10",
+  "part": "R1",
+  "set": 0,
+  "passage": "Job seekers are often told to describe their strengths with confidence, and most of them do as they are told. Words such as \"reliable\" and \"creative\" then fill one application after another, and the person reading them has no means of telling which claims are true. A short account of something that happened works differently. Saying that you noticed a billing error that others had missed for months makes no claim about your character at all. It simply lets the reader ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "learn which words other applicants have chosen to use",
+     "check every detail of your work history before replying",
+     "draw the conclusion without being asked to take your word",
+     "assume that you have never made a mistake yourself"
+    ],
+    "answer": 2,
+    "explain": "일어난 일을 말하면 읽는 사람이 주장을 믿어 달라는 요청 없이 스스로 판단할 수 있다. 다른 지원자의 단어를 알게 되는 것은 아니다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "account",
+    "ko": "이야기"
+   },
+   {
+    "en": "take someone's word",
+    "ko": "~의 말을 믿다"
+   }
+  ]
+ },
+ {
+  "id": "r2-4-04",
+  "part": "R2",
+  "set": 0,
+  "passage": "Refill stations are changing the way some shoppers buy household goods.",
+  "questions": [
+   {
+    "prompt": "Identify the sentence that does not belong.",
+    "options": [
+     "Washing powder sold in bright boxes was once advertised heavily on the radio.",
+     "Customers bring their own bottles and pay by weight for soap or cooking oil.",
+     "Doing so means that fewer single-use containers end up in the trash.",
+     "It also lets a person who lives alone buy only as much as will actually be used."
+    ],
+    "answer": 0,
+    "explain": "글은 리필 매장이 구매 방식을 바꾸는 점을 다룬다. 과거 세제의 라디오 광고는 가정용품 소재일 뿐 리필과 무관하다.",
+    "tag": "흐름"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "household",
+    "ko": "가정의"
+   },
+   {
+    "en": "single-use",
+    "ko": "일회용의"
+   }
+  ]
+ },
+ {
+  "id": "r4-4-07",
+  "part": "R4",
+  "set": 0,
+  "passage": "Night Buses to Return on Two Routes\n\nThe city transit authority said on Tuesday that night buses will run again on Routes 7 and 12, three years after all service between midnight and five in the morning was withdrawn to save money.\n\nFrom April 6, buses on both routes will leave every forty minutes on Fridays and Saturdays and hourly on other nights. The authority chose the two lines because they pass the general hospital, the wholesale market, and the industrial park, where many shifts begin or end while the rest of the city sleeps.\n\nHospital cleaners and market porters had campaigned for the change, saying that taxis could take a fifth of a night's pay. A union representative, Luis Ortega, welcomed the decision but noted that workers living east of the river would still have to walk part of the way, since neither route crosses it.\n\nThe service is funded for one year. Officials said they would decide whether to continue it after counting passengers, and that fares would be the same as during the day. A third route is being studied, though no date has been given.",
+  "questions": [
+   {
+    "prompt": "What is the article mainly about?",
+    "options": [
+     "A protest by workers against higher fares on night buses",
+     "The withdrawal of buses from two city routes",
+     "The partial restoration of overnight bus service",
+     "A new bus line that will cross the river"
+    ],
+    "answer": 2,
+    "explain": "3년 전 중단한 심야 버스를 두 노선에서 다시 운행한다는 기사다. 요금은 낮과 같고 두 노선 모두 강을 건너지 않는다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "Which of the following is correct according to the article?",
+    "options": [
+     "Night fares will be higher than daytime fares.",
+     "Weekend night buses will run more often than those on other nights.",
+     "The service has been funded permanently.",
+     "Officials have already announced a starting date for a third route."
+    ],
+    "answer": 1,
+    "explain": "금·토는 40분 간격, 다른 날은 1시간 간격이다. 1년 예산이고 요금은 같으며 세 번째 노선은 날짜 미정이다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "withdraw",
+    "ko": "중단하다"
+   },
+   {
+    "en": "porter",
+    "ko": "짐꾼"
+   },
+   {
+    "en": "campaign",
+    "ko": "운동을 벌이다"
+   }
+  ]
  }
 ]

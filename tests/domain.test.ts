@@ -3,7 +3,7 @@ import { Rating } from 'ts-fsrs'
 import type { SpeakingUnit, TepsUnit } from '../src/domain/content'
 import { addDays, dayKey, daysBetween, yearDays } from '../src/domain/day'
 import { wordDiff } from '../src/domain/diff'
-import { paceSeconds, SPEAKING, TEPS_PART, TEPS_SECTIONS } from '../src/domain/exam-spec'
+import { paceSeconds, SPEAKING, TEPS_PART, TEPS_PARTS_LIST, TEPS_SECTIONS, TEPS_STAGES } from '../src/domain/exam-spec'
 import { feedbackPrompt, parseFeedback } from '../src/domain/feedback'
 import { morePrompt, parseMore } from '../src/domain/more'
 import { peaks } from '../src/domain/peaks'
@@ -36,9 +36,13 @@ describe('시험 규격', () => {
   })
   it('TEPS는 135문항 105분이다', () => {
     const sections = Object.values(TEPS_SECTIONS)
-    expect(sections.map((s) => [s.questions, s.minutes])).toEqual([[40, 40], [60, 25], [35, 40]])
+    expect(TEPS_STAGES.map((s) => [s.questions, s.minutes])).toEqual([[40, 40], [95, 65]])
+    for (const s of TEPS_STAGES) expect(s.sections.reduce((n, id) => n + TEPS_SECTIONS[id].questions, 0)).toBe(s.questions)
     for (const s of sections) expect(s.parts.reduce((n, p) => n + TEPS_PART[p].questions, 0)).toBe(s.questions)
-    expect([paceSeconds('L1'), paceSeconds('G1'), paceSeconds('R3')]).toEqual([null, 25, 69])
+    expect(paceSeconds('L1')).toBeNull()
+    const planned = TEPS_PARTS_LIST.reduce((sum, p) => sum + (paceSeconds(p) ?? 0) * TEPS_PART[p].questions, 0) / 60
+    expect(planned).toBeGreaterThan(58)
+    expect(planned).toBeLessThanOrEqual(62)
   })
 })
 
@@ -179,6 +183,6 @@ describe('도구', () => {
   })
   it('안 푼 유닛을 먼저 고르고 유닛을 쪼개지 않는다', () => {
     const units = ['a', 'b', 'c'].map((id) => ({ id, part: 'R4', questions: [{}, {}] }) as unknown as TepsUnit)
-    expect(drillItems(units, 'R4', new Map([['a', 5]]), 3).map((i) => i.unit.id)).toEqual(['b', 'b', 'c', 'c'])
+    expect(drillItems(units, ['R4'], new Map([['a', 5]]), 3).map((i) => i.unit.id)).toEqual(['b', 'b', 'c', 'c'])
   })
 })

@@ -1,0 +1,1272 @@
+{
+ "id": "grammar-preposition",
+ "title": "전치사",
+ "summary": "빈칸 앞의 짝을 먼저 보고, 짝이 없으면 뒤 명사의 종류로 고른다",
+ "steps": [
+  {
+   "do": "보기가 전치사인지 본다",
+   "seconds": 3,
+   "how": "보기 네 개가 모두 전치사면 뜻과 짝의 문제다. 접속사가 섞였으면 빈칸 뒤에 주어와 동사가 있는지 먼저 본다."
+  },
+  {
+   "do": "빈칸 앞의 말을 본다",
+   "seconds": 5,
+   "how": "동사, 형용사, 명사가 바로 앞에 있으면 짝부터 떠올린다. be subject, increase처럼 앞말이 답을 정한다."
+  },
+  {
+   "do": "빈칸 뒤 명사를 본다",
+   "seconds": 5,
+   "how": "짝이 없으면 뒤 명사의 종류를 가른다. 시각, 날짜, 길이, 행사, 장소, 수단 중 무엇인지 정한다."
+  },
+  {
+   "do": "때는 모양을 확인한다",
+   "seconds": 4,
+   "how": "끝내는 동작이면 by, 계속이면 until. 완료형과 시작점이면 since, 길이면 for를 고른다."
+  },
+  {
+   "do": "넣어 읽고 넘긴다",
+   "seconds": 3,
+   "how": "넣어서 뜻이 통하는지 한 번만 읽는다. 오류 찾기에서는 discuss about처럼 없어야 할 전치사도 본다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "G1 대화형: 마감",
+   "text": "A: When do you need my travel receipts?\nB: {{y|Hand them in}} ____ {{g|the 25th}}, or {{p|you will not be repaid}} this month.",
+   "question": "Choose the best answer for the blank.",
+   "options": [
+    "until",
+    "by",
+    "within",
+    "since"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "보기 확인",
+     "say": "네 개가 모두 때를 말하는 말이다. 앞의 동사와 뒤의 때를 본다."
+    },
+    {
+     "do": "동사 확인",
+     "say": "hand in은 한 번 내면 끝나는 동작이다. 계속 내고 있을 수 없다."
+    },
+    {
+     "do": "때 확인",
+     "say": "뒤는 the 25th라는 한 날짜다. 마감을 뜻하므로 by를 넣는다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "계속",
+     "why": "until은 stay처럼 이어지는 일에 쓴다. 내는 일은 이어지지 않는다."
+    },
+    {
+     "at": 2,
+     "tag": "기간",
+     "why": "within 뒤에는 three days처럼 길이가 온다. 날짜 하나는 못 온다."
+    },
+    {
+     "at": 3,
+     "tag": "시작점",
+     "why": "since는 과거부터 지금까지다. 앞으로 할 일에는 맞지 않는다."
+    }
+   ]
+  },
+  {
+   "title": "G2 문장형: 짝 전치사",
+   "text": "Under the new contract, delivery drivers {{g|are exempt}} ____ the weekend parking charge.",
+   "question": "Choose the best answer for the blank.",
+   "options": [
+    "of",
+    "to",
+    "from",
+    "with"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "앞말 확인",
+     "say": "빈칸 앞이 are exempt다. 형용사가 전치사를 정하는 자리다."
+    },
+    {
+     "do": "짝 떠올리기",
+     "say": "exempt는 from과 짝이다. 벗어난다는 뜻이라 from을 쓴다."
+    },
+    {
+     "do": "뜻 확인",
+     "say": "배달 기사는 주말 주차 요금을 면제받는다. 뜻이 통한다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "짝 아님",
+     "why": "of는 aware, capable과 짝이다."
+    },
+    {
+     "at": 1,
+     "tag": "짝 아님",
+     "why": "to는 subject, prone과 짝이다. exempt to는 쓰지 않는다."
+    },
+    {
+     "at": 3,
+     "tag": "짝 아님",
+     "why": "with는 familiar, consistent와 짝이다."
+    }
+   ]
+  },
+  {
+   "title": "G3형: 오류 찾기",
+   "text": "(a) A: Did the committee meet yesterday?\n(b) B: Yes. We {{g|discussed about the budget}} for two hours.\n(c) A: Was Mr. Ono there? He is {{p|in charge of}} it.\n(d) B: No, he is away {{p|on business}} until Friday.",
+   "question": "Identify the option that contains a grammatical error.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "전치사 훑기",
+     "say": "네 문장의 전치사를 하나씩 본다. for, about, of, on, until이 있다."
+    },
+    {
+     "do": "동사 확인",
+     "say": "(b)의 discuss는 목적어를 바로 받는다. about이 남는다."
+    },
+    {
+     "do": "나머지 확인",
+     "say": "in charge of, on business, away until Friday는 모두 맞다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "맞음",
+     "why": "yesterday 앞에는 전치사를 붙이지 않으므로 맞다."
+    },
+    {
+     "at": 2,
+     "tag": "맞음",
+     "why": "in charge of는 ~을 맡고 있다는 덩어리 말이다."
+    },
+    {
+     "at": 3,
+     "tag": "맞음",
+     "why": "자리를 비운 상태가 금요일까지 이어지므로 until이 맞다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "by 자리에 until",
+   "bad": "Send the file until noon.",
+   "good": "Send the file by noon.",
+   "why": "보내기는 한 번에 끝난다. 계속되는 일에만 until을 쓴다."
+  },
+  {
+   "name": "for와 during",
+   "bad": "I was sick during three days.",
+   "good": "I was sick for three days.",
+   "why": "during은 얼마 동안인지가 아니라 어느 때인지를 말한다."
+  },
+  {
+   "name": "없어야 할 전치사",
+   "bad": "Let us discuss about the schedule.",
+   "good": "Let us discuss the schedule.",
+   "why": "우리말 \"~에 대해\"에 끌리기 쉽다. discuss는 목적어를 바로 받는다."
+  },
+  {
+   "name": "to 뒤의 원형",
+   "bad": "I look forward to meet you.",
+   "good": "I look forward to meeting you.",
+   "why": "여기의 to는 전치사라 뒤에 -ing가 온다."
+  },
+  {
+   "name": "despite of",
+   "bad": "Despite of the rain, we went out.",
+   "good": "Despite the rain, we went out.",
+   "why": "of는 in spite of에만 붙는다."
+  },
+  {
+   "name": "전치사 뒤에 문장",
+   "bad": "The game stopped because of it rained.",
+   "good": "The game stopped because it rained.",
+   "why": "주어와 동사가 오면 접속사 because를 쓴다."
+  },
+  {
+   "name": "next 앞의 전치사",
+   "bad": "I will visit them on next Monday.",
+   "good": "I will visit them next Monday.",
+   "why": "next, last, this, every를 붙여 다음 월요일, 지난달처럼 한때를 말하면 전치사를 쓰지 않는다. in the next few days, at this time 같은 말에는 전치사가 붙는다."
+  },
+  {
+   "name": "result in과 from",
+   "bad": "The fire resulted from heavy losses.",
+   "good": "The fire resulted in heavy losses.",
+   "why": "from 뒤는 원인, in 뒤는 결과다. 손실은 불의 결과이므로 in이다. from을 쓰면 손실 때문에 불이 났다는 뜻이 된다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "때: at, on, in",
+   "lead": "좁은 때는 at, 하루는 on, 긴 동안은 in을 쓴다",
+   "view": "words",
+   "items": [
+    {
+     "en": "at + 시각",
+     "ko": "noon, night 앞",
+     "ex": "The clinic opens at half past eight.",
+     "exKo": "병원은 8시 반에 문을 연다."
+    },
+    {
+     "en": "on + 날",
+     "ko": "요일, 날짜, 특정한 날의 아침",
+     "ex": "We moved in on the morning of May 2.",
+     "exKo": "우리는 5월 2일 아침에 이사했다."
+    },
+    {
+     "en": "in + 긴 동안",
+     "ko": "월, 연도, 계절, the morning",
+     "ex": "The orchard is busiest in autumn.",
+     "exKo": "과수원은 가을에 가장 바쁘다."
+    },
+    {
+     "en": "at the weekend / on the weekend",
+     "ko": "주말에 (영국식 / 미국식)",
+     "ex": "I usually sleep late on the weekend.",
+     "exKo": "나는 주말에 주로 늦잠을 잔다."
+    },
+    {
+     "en": "next, last, this, every + 때",
+     "ko": "보통 전치사를 붙이지 않는다",
+     "ex": "The lease ends next March.",
+     "exKo": "임대는 내년 3월에 끝난다."
+    }
+   ]
+  },
+  {
+   "title": "장소: at, on, in",
+   "lead": "점은 at, 면과 선은 on, 안쪽 공간은 in을 쓴다",
+   "view": "words",
+   "items": [
+    {
+     "en": "at + 지점",
+     "ko": "한 지점, 행사 자리",
+     "ex": "Let us meet at the ticket counter.",
+     "exKo": "매표소에서 만나자."
+    },
+    {
+     "en": "on + 면, 층",
+     "ko": "표면, 층, 도로 위",
+     "ex": "Your office is on the third floor.",
+     "exKo": "당신 사무실은 3층에 있다."
+    },
+    {
+     "en": "in + 공간",
+     "ko": "방, 도시, 나라 안",
+     "ex": "He keeps the files in the back room.",
+     "exKo": "그는 서류를 뒷방에 둔다."
+    },
+    {
+     "en": "on the bus / in the car",
+     "ko": "서서 다닐 수 있는 탈것은 on",
+     "ex": "I left my scarf on the train.",
+     "exKo": "나는 기차에 목도리를 두고 내렸다."
+    },
+    {
+     "en": "in the photo / on the screen",
+     "ko": "사진은 in, 화면은 on",
+     "ex": "The error message is still on the screen.",
+     "exKo": "오류 메시지가 아직 화면에 있다."
+    }
+   ]
+  },
+  {
+   "title": "by냐 until이냐",
+   "lead": "끝내는 마감은 by, 그때까지 이어지면 until이다",
+   "view": "pair",
+   "heads": [
+    "by 마감",
+    "until 계속"
+   ],
+   "items": [
+    {
+     "en": "by Friday",
+     "form": "until Friday",
+     "ko": "금요일까지",
+     "ex": "Please return the form by Friday.",
+     "exKo": "금요일까지 양식을 돌려 달라."
+    },
+    {
+     "en": "finish, submit, arrive",
+     "form": "stay, wait, remain",
+     "ko": "함께 쓰는 동사",
+     "ex": "She will stay until the last guest leaves.",
+     "exKo": "그녀는 마지막 손님이 갈 때까지 남는다."
+    },
+    {
+     "en": "by the time + 문장",
+     "form": "until + 문장",
+     "ko": "~할 때쯤 / 까지",
+     "ex": "By the time we arrived, the shop had closed.",
+     "exKo": "도착했을 때는 가게가 이미 닫혀 있었다."
+    },
+    {
+     "en": "by then",
+     "form": "not ... until",
+     "ko": "그때쯤 / 돼서야",
+     "ex": "The results will not be out until June.",
+     "exKo": "결과는 6월이 돼야 나온다."
+    }
+   ]
+  },
+  {
+   "title": "for, during, since",
+   "lead": "뒤에 길이, 행사, 시작점 중 무엇이 오는지 본다",
+   "view": "words",
+   "items": [
+    {
+     "en": "for + 기간의 길이",
+     "ko": "~ 동안 (얼마나)",
+     "ex": "The road was closed for two weeks.",
+     "exKo": "그 도로는 2주 동안 폐쇄됐다."
+    },
+    {
+     "en": "during + 명사",
+     "ko": "~ 중에 (언제)",
+     "ex": "My phone rang during the interview.",
+     "exKo": "면접 중에 전화가 울렸다."
+    },
+    {
+     "en": "since + 시작한 때",
+     "ko": "~부터 지금까지, 주로 완료형",
+     "ex": "He has lived here since 2019.",
+     "exKo": "그는 2019년부터 여기 산다."
+    },
+    {
+     "en": "over / throughout",
+     "ko": "~에 걸쳐 / ~ 내내",
+     "ex": "Sales rose over the past decade.",
+     "exKo": "지난 10년 동안 판매가 늘었다."
+    },
+    {
+     "en": "from A to B",
+     "ko": "A부터 B까지",
+     "ex": "The desk is staffed from nine to six.",
+     "exKo": "안내대는 9시부터 6시까지 직원이 있다."
+    }
+   ]
+  },
+  {
+   "title": "in, within, after",
+   "lead": "앞으로의 시간은 기준점이 어디인지 본다",
+   "view": "words",
+   "items": [
+    {
+     "en": "in + 기간",
+     "ko": "지금부터 ~ 뒤에",
+     "ex": "The bus leaves in ten minutes.",
+     "exKo": "버스는 10분 뒤에 떠난다."
+    },
+    {
+     "en": "within + 기간",
+     "ko": "~ 안에 (넘기면 안 된다)",
+     "ex": "Refunds are issued within seven days.",
+     "exKo": "환불은 7일 안에 처리된다."
+    },
+    {
+     "en": "after + 때나 일",
+     "ko": "~ 뒤에 (기준점이 있다)",
+     "ex": "We can talk after the meeting.",
+     "exKo": "회의 뒤에 이야기할 수 있다."
+    },
+    {
+     "en": "on time",
+     "ko": "정해진 시각에 딱",
+     "ex": "The train left on time.",
+     "exKo": "기차는 정시에 떠났다."
+    },
+    {
+     "en": "in time (for)",
+     "ko": "늦지 않게",
+     "ex": "We got there in time for dinner.",
+     "exKo": "저녁 식사에 늦지 않게 도착했다."
+    }
+   ]
+  },
+  {
+   "title": "수단과 도구",
+   "lead": "방식은 by, 손에 든 도구는 with를 주로 쓴다",
+   "view": "words",
+   "items": [
+    {
+     "en": "by + 교통, 통신",
+     "ko": "~로 (관사 없음)",
+     "ex": "I will send the invoice by email.",
+     "exKo": "청구서는 이메일로 보내겠다."
+    },
+    {
+     "en": "with + 도구",
+     "ko": "~을 써서 (관사 있음)",
+     "ex": "She opened the box with a knife.",
+     "exKo": "그녀는 칼로 상자를 열었다."
+    },
+    {
+     "en": "by -ing",
+     "ko": "~함으로써",
+     "ex": "You can save money by booking early.",
+     "exKo": "일찍 예약하면 돈을 아낄 수 있다."
+    },
+    {
+     "en": "through + 경로, 사람",
+     "ko": "~을 통해",
+     "ex": "I found the job through a friend.",
+     "exKo": "친구를 통해 그 일자리를 얻었다."
+    },
+    {
+     "en": "in cash / on foot",
+     "ko": "현금으로 / 걸어서",
+     "ex": "The fee must be paid in cash.",
+     "exKo": "요금은 현금으로 내야 한다."
+    },
+    {
+     "en": "in ink / in English",
+     "ko": "잉크로 / 영어로",
+     "ex": "Please write your name in ink.",
+     "exKo": "이름은 잉크로 써 달라."
+    }
+   ]
+  },
+  {
+   "title": "이유를 말하는 전치사",
+   "lead": "뒤에 주어와 동사가 아니라 명사가 온다",
+   "view": "words",
+   "items": [
+    {
+     "en": "because of",
+     "ko": "~ 때문에",
+     "ex": "The match was delayed because of fog.",
+     "exKo": "안개 때문에 경기가 늦어졌다."
+    },
+    {
+     "en": "due to / owing to",
+     "ko": "~ 때문에 (격식)",
+     "ex": "The shop is closed due to a power cut.",
+     "exKo": "정전 때문에 가게가 문을 닫았다."
+    },
+    {
+     "en": "thanks to",
+     "ko": "~ 덕분에",
+     "ex": "Thanks to your notes, I passed.",
+     "exKo": "네 필기 덕분에 합격했다."
+    },
+    {
+     "en": "on account of",
+     "ko": "~ 때문에 (격식)",
+     "ex": "He retired early on account of his health.",
+     "exKo": "그는 건강 때문에 일찍 은퇴했다."
+    },
+    {
+     "en": "for + 명사",
+     "ko": "~한 이유로 (유명, 감사, 칭찬)",
+     "ex": "The town is famous for its pears.",
+     "exKo": "그 마을은 배로 유명하다."
+    }
+   ]
+  },
+  {
+   "title": "양보, 제외, 대신",
+   "lead": "뜻의 방향을 보고 고른다. 뒤에는 주로 명사나 -ing가 온다",
+   "view": "words",
+   "items": [
+    {
+     "en": "despite / in spite of",
+     "ko": "~에도 불구하고",
+     "ex": "Despite the noise, I slept well.",
+     "exKo": "소음에도 나는 잘 잤다."
+    },
+    {
+     "en": "except (for)",
+     "ko": "~을 빼고",
+     "ex": "The museum is open daily except Monday.",
+     "exKo": "박물관은 월요일을 빼고 매일 연다."
+    },
+    {
+     "en": "besides / apart from",
+     "ko": "~ 외에도 (apart from은 ~을 빼고라는 뜻도 있다)",
+     "ex": "Besides English, she speaks Thai.",
+     "exKo": "영어 외에 그녀는 태국어도 한다."
+    },
+    {
+     "en": "instead of",
+     "ko": "~ 대신에",
+     "ex": "Take the stairs instead of the lift.",
+     "exKo": "승강기 대신 계단을 이용해라."
+    },
+    {
+     "en": "regardless of",
+     "ko": "~와 상관없이",
+     "ex": "Everyone pays the same, regardless of age.",
+     "exKo": "나이와 상관없이 모두 같은 금액을 낸다."
+    },
+    {
+     "en": "unlike",
+     "ko": "~와 달리",
+     "ex": "Unlike my old phone, this one lasts all day.",
+     "exKo": "예전 전화기와 달리 이것은 하루 종일 간다."
+    }
+   ]
+  },
+  {
+   "title": "방향과 움직임",
+   "lead": "어디를 지나 어디로 가는지 그려 본다",
+   "view": "words",
+   "items": [
+    {
+     "en": "into / out of",
+     "ko": "안으로 / 밖으로",
+     "ex": "A bird flew into the kitchen.",
+     "exKo": "새 한 마리가 부엌으로 날아들었다."
+    },
+    {
+     "en": "across",
+     "ko": "가로질러 건너편으로",
+     "ex": "We walked across the bridge.",
+     "exKo": "우리는 다리를 걸어서 건넜다."
+    },
+    {
+     "en": "through",
+     "ko": "속을 통과해",
+     "ex": "The path goes through the woods.",
+     "exKo": "그 길은 숲속을 지난다."
+    },
+    {
+     "en": "along",
+     "ko": "긴 것을 따라",
+     "ex": "There are benches along the river.",
+     "exKo": "강을 따라 의자가 있다."
+    },
+    {
+     "en": "toward(s)",
+     "ko": "~ 쪽으로 (도착은 모름)",
+     "ex": "The dog ran toward the gate.",
+     "exKo": "개가 대문 쪽으로 달려갔다."
+    }
+   ]
+  },
+  {
+   "title": "형용사 + of, for",
+   "lead": "형용사를 보면 전치사까지 한 덩어리로 읽는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "be aware of",
+     "ko": "~을 알고 있다",
+     "ex": "Are you aware of the new rule?",
+     "exKo": "새 규칙을 알고 있는가?"
+    },
+    {
+     "en": "be capable of -ing",
+     "ko": "~할 능력이 있다",
+     "ex": "The van is capable of carrying a piano.",
+     "exKo": "그 승합차는 피아노를 실을 수 있다."
+    },
+    {
+     "en": "be fond of / be proud of",
+     "ko": "~을 좋아하다 / 자랑스러워하다",
+     "ex": "We are proud of our volunteers.",
+     "exKo": "우리는 자원봉사자들이 자랑스럽다."
+    },
+    {
+     "en": "be responsible for",
+     "ko": "~을 책임지다",
+     "ex": "Who is responsible for the budget?",
+     "exKo": "예산은 누가 책임지는가?"
+    },
+    {
+     "en": "be eligible for",
+     "ko": "~의 자격이 있다",
+     "ex": "Part-time workers are eligible for leave.",
+     "exKo": "시간제 직원도 휴가 자격이 있다."
+    },
+    {
+     "en": "be suitable for",
+     "ko": "~에 알맞다",
+     "ex": "This trail is suitable for beginners.",
+     "exKo": "이 등산로는 초보자에게 알맞다."
+    }
+   ]
+  },
+  {
+   "title": "형용사 + to",
+   "lead": "여기의 to는 전치사라 명사나 -ing가 온다. 다만 prone to 뒤에는 동사원형도 쓴다",
+   "view": "words",
+   "items": [
+    {
+     "en": "be subject to",
+     "ko": "~의 대상이 되다",
+     "ex": "Prices are subject to change.",
+     "exKo": "가격은 바뀔 수 있다."
+    },
+    {
+     "en": "be prone to",
+     "ko": "~하기 쉽다",
+     "ex": "Old pipes are prone to leaking.",
+     "exKo": "낡은 배관은 새기 쉽다."
+    },
+    {
+     "en": "be accustomed to",
+     "ko": "~에 익숙하다",
+     "ex": "I am accustomed to working at night.",
+     "exKo": "나는 밤에 일하는 데 익숙하다."
+    },
+    {
+     "en": "be equivalent to",
+     "ko": "~와 맞먹다",
+     "ex": "One point is equivalent to one dollar.",
+     "exKo": "1점은 1달러와 같다."
+    },
+    {
+     "en": "be vulnerable to",
+     "ko": "~에 약하다",
+     "ex": "Young trees are vulnerable to frost.",
+     "exKo": "어린 나무는 서리에 약하다."
+    },
+    {
+     "en": "be similar to",
+     "ko": "~와 비슷하다",
+     "ex": "Your bag is similar to mine.",
+     "exKo": "네 가방은 내 것과 비슷하다."
+    }
+   ]
+  },
+  {
+   "title": "형용사 + from, with, in, to",
+   "lead": "뜻이 비슷해도 전치사는 정해져 있다",
+   "view": "words",
+   "items": [
+    {
+     "en": "be exempt from",
+     "ko": "~을 면제받다",
+     "ex": "Charities are exempt from the fee.",
+     "exKo": "자선 단체는 요금이 면제된다."
+    },
+    {
+     "en": "be absent from",
+     "ko": "~에 빠지다",
+     "ex": "He was absent from the briefing.",
+     "exKo": "그는 설명회에 빠졌다."
+    },
+    {
+     "en": "be consistent with",
+     "ko": "~와 일치하다",
+     "ex": "The figures are consistent with our report.",
+     "exKo": "그 수치는 우리 보고서와 맞는다."
+    },
+    {
+     "en": "be familiar with",
+     "ko": "~을 잘 알다",
+     "ex": "Are you familiar with this software?",
+     "exKo": "이 프로그램을 잘 아는가?"
+    },
+    {
+     "en": "be lacking in",
+     "ko": "~이 부족하다",
+     "ex": "The plan is lacking in detail.",
+     "exKo": "그 계획은 세부 내용이 부족하다."
+    },
+    {
+     "en": "be married to",
+     "ko": "~와 결혼한 상태다 (with 아님)",
+     "ex": "She is married to a chef.",
+     "exKo": "그녀의 배우자는 요리사다."
+    }
+   ]
+  },
+  {
+   "title": "동사 + from, on, of",
+   "lead": "빈칸 앞의 동사가 전치사를 정한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "refrain from -ing",
+     "ko": "~을 삼가다",
+     "ex": "Please refrain from smoking here.",
+     "exKo": "여기서는 흡연을 삼가 달라."
+    },
+    {
+     "en": "result from",
+     "ko": "~에서 비롯되다 (뒤가 원인)",
+     "ex": "The delay resulted from a software fault.",
+     "exKo": "지연은 소프트웨어 결함 때문이었다."
+    },
+    {
+     "en": "depend on / rely on",
+     "ko": "~에 달려 있다 / 의지하다",
+     "ex": "It all depends on the weather.",
+     "exKo": "모두 날씨에 달려 있다."
+    },
+    {
+     "en": "insist on -ing",
+     "ko": "~하겠다고 고집하다",
+     "ex": "He insisted on paying for lunch.",
+     "exKo": "그는 점심값을 내겠다고 고집했다."
+    },
+    {
+     "en": "consist of",
+     "ko": "~로 이루어지다",
+     "ex": "The test consists of three parts.",
+     "exKo": "시험은 세 부분으로 되어 있다."
+    },
+    {
+     "en": "die of / die from",
+     "ko": "~로 죽다",
+     "ex": "Many plants died from lack of water.",
+     "exKo": "많은 식물이 물 부족으로 죽었다."
+    }
+   ]
+  },
+  {
+   "title": "동사 + in, with, for",
+   "lead": "동사와 전치사를 한 덩어리로 외운다",
+   "view": "words",
+   "items": [
+    {
+     "en": "result in",
+     "ko": "~을 낳다 (뒤가 결과)",
+     "ex": "The error resulted in a double charge.",
+     "exKo": "그 오류로 이중 청구가 됐다."
+    },
+    {
+     "en": "comply with",
+     "ko": "(규칙을) 따르다",
+     "ex": "All drivers must comply with the rules.",
+     "exKo": "모든 운전자는 규칙을 따라야 한다."
+    },
+    {
+     "en": "cope with / deal with",
+     "ko": "~에 대처하다 / ~을 처리하다",
+     "ex": "The staff can cope with sudden crowds.",
+     "exKo": "직원들은 갑자기 몰리는 손님에 대처할 수 있다."
+    },
+    {
+     "en": "account for",
+     "ko": "~을 차지하다, 설명하다",
+     "ex": "Rent accounts for half of my costs.",
+     "exKo": "집세가 내 지출의 절반을 차지한다."
+    },
+    {
+     "en": "apply for / apply to",
+     "ko": "~을 신청하다 / ~에 지원, 적용하다",
+     "ex": "I applied for a parking permit.",
+     "exKo": "나는 주차 허가증을 신청했다."
+    },
+    {
+     "en": "succeed in -ing",
+     "ko": "~하는 데 성공하다",
+     "ex": "They succeeded in raising the money.",
+     "exKo": "그들은 돈을 모으는 데 성공했다."
+    }
+   ]
+  },
+  {
+   "title": "동사 A + 전치사 + B",
+   "lead": "A 뒤에 무슨 전치사가 오는지까지 외운다",
+   "view": "words",
+   "items": [
+    {
+     "en": "attribute A to B",
+     "ko": "A를 B의 덕이나 탓으로 보다",
+     "ex": "She attributes her success to luck.",
+     "exKo": "그녀는 성공을 운 덕으로 여긴다."
+    },
+    {
+     "en": "deprive A of B",
+     "ko": "A에게서 B를 빼앗다",
+     "ex": "Noise deprived residents of sleep.",
+     "exKo": "소음이 주민의 잠을 빼앗았다."
+    },
+    {
+     "en": "provide A with B",
+     "ko": "A에게 B를 주다 (provide B for A)",
+     "ex": "The hotel provides guests with umbrellas.",
+     "exKo": "호텔은 손님에게 우산을 제공한다."
+    },
+    {
+     "en": "remind A of B",
+     "ko": "A에게 B를 떠올리게 하다",
+     "ex": "This song reminds me of school.",
+     "exKo": "이 노래는 학창 시절을 떠올리게 한다."
+    },
+    {
+     "en": "prevent A from -ing",
+     "ko": "A가 ~하지 못하게 하다",
+     "ex": "The rain prevented us from leaving.",
+     "exKo": "비 때문에 우리는 떠나지 못했다."
+    },
+    {
+     "en": "blame A for B",
+     "ko": "B를 A 탓으로 하다",
+     "ex": "Do not blame me for the delay.",
+     "exKo": "지연을 내 탓으로 하지 마라."
+    }
+   ]
+  },
+  {
+   "title": "명사 + 전치사",
+   "lead": "명사 뒤의 빈칸은 그 명사가 답을 정한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "increase / decrease in",
+     "ko": "~의 증가 / 감소",
+     "ex": "We saw a sharp increase in orders.",
+     "exKo": "주문이 크게 늘었다."
+    },
+    {
+     "en": "demand for",
+     "ko": "~에 대한 수요",
+     "ex": "The demand for bikes is rising.",
+     "exKo": "자전거 수요가 늘고 있다."
+    },
+    {
+     "en": "solution to / key to",
+     "ko": "~의 해결책 / 비결",
+     "ex": "There is no easy solution to this.",
+     "exKo": "이것에는 쉬운 해결책이 없다."
+    },
+    {
+     "en": "access to",
+     "ko": "~을 이용할 권한",
+     "ex": "Members have access to the lounge.",
+     "exKo": "회원은 휴게실을 이용할 수 있다."
+    },
+    {
+     "en": "effect / impact on",
+     "ko": "~에 미치는 영향",
+     "ex": "Sleep has an effect on memory.",
+     "exKo": "잠은 기억에 영향을 준다."
+    },
+    {
+     "en": "reason for / cause of",
+     "ko": "~의 이유 / 원인",
+     "ex": "Nobody knows the cause of the fire.",
+     "exKo": "화재 원인은 아무도 모른다."
+    }
+   ]
+  },
+  {
+   "title": "덩어리 전치사구",
+   "lead": "가운데 작은 전치사까지 그대로 외운다",
+   "view": "words",
+   "items": [
+    {
+     "en": "in terms of",
+     "ko": "~의 면에서",
+     "ex": "In terms of price, it is the best.",
+     "exKo": "가격 면에서는 그것이 가장 낫다."
+    },
+    {
+     "en": "in charge of",
+     "ko": "~을 맡고 있는",
+     "ex": "Ms. Han is in charge of hiring.",
+     "exKo": "한 씨가 채용을 맡고 있다."
+    },
+    {
+     "en": "on behalf of",
+     "ko": "~을 대표해, 대신해",
+     "ex": "I am writing on behalf of my team.",
+     "exKo": "팀을 대표해 글을 쓴다."
+    },
+    {
+     "en": "in light of",
+     "ko": "~을 고려해",
+     "ex": "In light of the forecast, we will wait.",
+     "exKo": "예보를 고려해 기다리겠다."
+    },
+    {
+     "en": "at the expense of",
+     "ko": "~을 희생해",
+     "ex": "Speed came at the expense of quality.",
+     "exKo": "속도를 얻느라 품질을 잃었다."
+    },
+    {
+     "en": "in accordance with",
+     "ko": "~에 따라",
+     "ex": "Waste is sorted in accordance with city rules.",
+     "exKo": "쓰레기는 시 규정에 따라 분류한다."
+    }
+   ]
+  },
+  {
+   "title": "전치사를 붙이지 않는 동사",
+   "lead": "왼쪽은 틀린 모양, 오른쪽이 맞는 모양",
+   "view": "swap",
+   "items": [
+    {
+     "en": "discuss about the menu",
+     "form": "discuss the menu",
+     "ko": "메뉴를 논의하다",
+     "ex": "We need to discuss the menu.",
+     "exKo": "메뉴를 논의해야 한다."
+    },
+    {
+     "en": "mention about the fee",
+     "form": "mention the fee",
+     "ko": "요금을 언급하다",
+     "ex": "He did not mention the fee.",
+     "exKo": "그는 요금을 언급하지 않았다."
+    },
+    {
+     "en": "reach to the summit",
+     "form": "reach the summit",
+     "ko": "정상에 닿다",
+     "ex": "We reached the summit at noon.",
+     "exKo": "우리는 정오에 정상에 닿았다."
+    },
+    {
+     "en": "marry with him",
+     "form": "marry him",
+     "ko": "그와 결혼하다",
+     "ex": "She plans to marry him in June.",
+     "exKo": "그녀는 6월에 그와 결혼할 예정이다."
+    },
+    {
+     "en": "resemble with her aunt",
+     "form": "resemble her aunt",
+     "ko": "이모를 닮다",
+     "ex": "The girls resemble their aunt.",
+     "exKo": "그 아이들은 이모를 닮았다."
+    },
+    {
+     "en": "approach to the desk",
+     "form": "approach the desk",
+     "ko": "접수대로 다가가다",
+     "ex": "A man approached the desk.",
+     "exKo": "한 남자가 접수대로 다가왔다."
+    }
+   ]
+  },
+  {
+   "title": "to 없이 쓰는 장소 부사",
+   "lead": "왼쪽은 틀린 모양. 이 말들은 부사라 to를 안 붙인다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "go to home",
+     "ko": "집에 가다",
+     "form": "go home",
+     "ex": "I usually go home at seven.",
+     "exKo": "보통 7시에 집에 간다."
+    },
+    {
+     "en": "come to here",
+     "ko": "여기 오다",
+     "form": "come here",
+     "ex": "Can you come here for a minute?",
+     "exKo": "잠깐 여기 올래?"
+    },
+    {
+     "en": "walk to there",
+     "ko": "거기 걸어가다",
+     "form": "walk there",
+     "ex": "It is too far to walk there.",
+     "exKo": "걸어가기에는 너무 멀다."
+    },
+    {
+     "en": "move to abroad",
+     "ko": "외국으로 가다",
+     "form": "move abroad",
+     "ex": "She plans to move abroad next year.",
+     "exKo": "그녀는 내년에 외국으로 갈 계획이다."
+    },
+    {
+     "en": "run to upstairs",
+     "ko": "위층으로 뛰어가다",
+     "form": "run upstairs",
+     "ex": "The child ran upstairs.",
+     "exKo": "아이가 위층으로 뛰어갔다."
+    },
+    {
+     "en": "travel to overseas",
+     "ko": "해외여행을 하다",
+     "form": "travel overseas",
+     "ex": "He often travels overseas for work.",
+     "exKo": "그는 일 때문에 자주 해외에 간다."
+    }
+   ]
+  },
+  {
+   "title": "헷갈리는 두 짝",
+   "lead": "모양이나 뜻이 비슷해 헷갈리는 말을 갈라 둔다",
+   "view": "pair",
+   "heads": [
+    "앞의 말",
+    "뒤의 말"
+   ],
+   "items": [
+    {
+     "en": "at the end of",
+     "form": "in the end",
+     "ko": "끝에 / 결국",
+     "ex": "In the end, we took a taxi.",
+     "exKo": "결국 우리는 택시를 탔다."
+    },
+    {
+     "en": "between",
+     "form": "among",
+     "ko": "주로 둘 / 무리 속",
+     "ex": "The shop is between a bank and a cafe.",
+     "exKo": "가게는 은행과 카페 사이에 있다."
+    },
+    {
+     "en": "beside",
+     "form": "besides",
+     "ko": "옆에 / 게다가",
+     "ex": "Come and sit beside me.",
+     "exKo": "내 옆에 와서 앉아라."
+    },
+    {
+     "en": "during the trip",
+     "form": "while traveling",
+     "ko": "전치사 / 접속사",
+     "ex": "I read two books during the trip.",
+     "exKo": "여행 중에 책 두 권을 읽었다."
+    },
+    {
+     "en": "like a chef",
+     "form": "as a chef",
+     "ko": "~처럼 / ~로서",
+     "ex": "He works as a chef at a hotel.",
+     "exKo": "그는 호텔에서 요리사로 일한다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "The pharmacy stays open ____ midnight, so there is no need to rush.",
+   "options": [
+    "by",
+    "until",
+    "in",
+    "since"
+   ],
+   "answer": 1,
+   "why": "문을 연 상태가 자정까지 이어지므로 until이다."
+  },
+  {
+   "q": "A: Can the tailor finish my suit soon? B: Yes, it will be ready ____ three days.",
+   "options": [
+    "since",
+    "during",
+    "in",
+    "until"
+   ],
+   "answer": 2,
+   "why": "지금부터 3일 뒤를 말할 때는 in을 쓴다."
+  },
+  {
+   "q": "My neighbor has been repairing clocks ____ he was a teenager.",
+   "options": [
+    "for",
+    "during",
+    "from",
+    "since"
+   ],
+   "answer": 3,
+   "why": "뒤에 시작점을 알리는 문장이 오고 완료형이므로 since다."
+  },
+  {
+   "q": "No one left the hall ____ the two-hour ceremony.",
+   "options": [
+    "during",
+    "while",
+    "meanwhile",
+    "since"
+   ],
+   "answer": 0,
+   "why": "행사를 뜻하는 명사 앞에서 어느 때인지 말하면 during이다."
+  },
+  {
+   "q": "Ticket prices are subject ____ change without notice.",
+   "options": [
+    "of",
+    "for",
+    "to",
+    "with"
+   ],
+   "answer": 2,
+   "why": "be subject to가 한 덩어리다."
+  },
+  {
+   "q": "The manager attributed the drop in complaints ____ better training.",
+   "options": [
+    "for",
+    "to",
+    "with",
+    "of"
+   ],
+   "answer": 1,
+   "why": "attribute A to B로 B를 원인으로 본다."
+  },
+  {
+   "q": "The power failure deprived the whole block ____ heating.",
+   "options": [
+    "from",
+    "off",
+    "with",
+    "of"
+   ],
+   "answer": 3,
+   "why": "deprive A of B가 짝이다."
+  },
+  {
+   "q": "There has been a steady increase ____ the number of cyclists.",
+   "options": [
+    "in",
+    "of",
+    "to",
+    "on"
+   ],
+   "answer": 0,
+   "why": "무엇이 늘었는지는 increase in으로 말한다."
+  },
+  {
+   "q": "All food stalls must comply ____ the hygiene code.",
+   "options": [
+    "to",
+    "for",
+    "with",
+    "on"
+   ],
+   "answer": 2,
+   "why": "comply with가 규칙을 따른다는 뜻이다."
+  },
+  {
+   "q": "____ its small size, the apartment feels surprisingly bright.",
+   "options": [
+    "Although",
+    "Despite",
+    "Even though",
+    "Because"
+   ],
+   "answer": 1,
+   "why": "빈칸 뒤가 명사구이므로 전치사 Despite다."
+  },
+  {
+   "q": "She is looking forward to ____ her new neighbors.",
+   "options": [
+    "meet",
+    "met",
+    "meeting",
+    "be meeting"
+   ],
+   "answer": 2,
+   "why": "look forward to의 to는 전치사라 -ing가 온다."
+  },
+  {
+   "q": "A: Did you walk here? B: No, I came ____ taxi.",
+   "options": [
+    "by",
+    "with",
+    "on",
+    "in"
+   ],
+   "answer": 0,
+   "why": "교통수단을 관사 없이 말하면 by를 쓴다."
+  },
+  {
+   "q": "(a) We reached to the village at dusk. (b) The inn was beside a stream. (c) We paid in cash. (d) We slept until seven.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 0,
+   "why": "reach는 목적어를 바로 받아 to가 필요 없다."
+  },
+  {
+   "q": "(a) The course consists of ten lessons. (b) It is suitable for adults. (c) You must apply until May 1. (d) Fees are paid by card.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "why": "신청은 마감이 있는 동작이므로 by May 1이어야 한다."
+  },
+  {
+   "q": "____ behalf of everyone here, I would like to thank our cook.",
+   "options": [
+    "To",
+    "At",
+    "By",
+    "On"
+   ],
+   "answer": 3,
+   "why": "on behalf of는 ~을 대표해라는 덩어리다."
+  },
+  {
+   "q": "Thick ice prevented the ferry ____ leaving the harbor.",
+   "options": [
+    "to",
+    "from",
+    "of",
+    "against"
+   ],
+   "answer": 1,
+   "why": "prevent A from -ing가 짝이다."
+  },
+  {
+   "q": "The package arrived just ____ time for her birthday, a day before the party.",
+   "options": [
+    "for",
+    "at",
+    "in",
+    "by"
+   ],
+   "answer": 2,
+   "why": "늦지 않게는 in time for다."
+  },
+  {
+   "q": "문법상 틀린 문장은? (a) My cousin lives overseas. (b) She moved to abroad in May. (c) She writes to us often. (d) We will go there in winter.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 1,
+   "why": "abroad는 부사라 앞에 to를 붙이지 않는다."
+  },
+  {
+   "q": "A: Who is responsible ____ watering these plants? B: I am, this week.",
+   "options": [
+    "of",
+    "to",
+    "with",
+    "for"
+   ],
+   "answer": 3,
+   "why": "be responsible for가 ~을 책임진다는 뜻이다."
+  },
+  {
+   "q": "(a) A: When is the workshop? (b) B: It is on next Tuesday. (c) A: Where will it be held? (d) B: In Room 12, on the second floor.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 1,
+   "why": "next Tuesday 앞에는 on을 붙이지 않는다."
+  }
+ ]
+}

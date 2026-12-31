@@ -1,0 +1,1099 @@
+{
+ "id": "teps-r1",
+ "title": "빈칸",
+ "summary": "빈칸 문장에서 필요한 뜻을 정하고, 앞뒤 근거로 답을 만든 뒤 보기를 지운다.",
+ "steps": [
+  {
+   "do": "빈칸 문장부터 읽기",
+   "seconds": 10,
+   "how": "주어와 연결어를 보고 빈칸에 필요한 것을 묻는다. 결론인가, 예인가, 이유인가, 반대되는 말인가."
+  },
+  {
+   "do": "처음부터 읽으며 근거 찾기",
+   "seconds": 30,
+   "how": "첫 문장에서 소재를 잡는다. but, however가 나오면 그 뒤가 필자의 방향이다. 빈칸 앞뒤 문장은 꼼꼼히 읽는다."
+  },
+  {
+   "do": "보기 전에 답 만들기",
+   "seconds": 5,
+   "how": "\"그러니까 느려도 쓸 만하다\"처럼 우리말 한 줄로 답을 만든다. 좋다, 나쁘다 방향만 정해도 된다."
+  },
+  {
+   "do": "보기를 하나씩 지우기",
+   "seconds": 15,
+   "how": "방향 반대, 글에 없음, 지나침, 빈칸 역할에 답하지 않고 한쪽만 되풀이한 말을 지운다. 요약과 바꿔 말하기는 답일 수 있다."
+  },
+  {
+   "do": "넣어 읽고 넘어가기",
+   "seconds": 5,
+   "how": "고른 보기를 넣고 앞 문장과 이어 읽는다. 65초가 지나면 남은 둘 중 근거 있는 것을 고르고 표시한 뒤 넘어간다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "결론 빈칸: 비탈의 잡초",
+   "text": "Keeping a steep roadside free of weeds is awkward work. Mowers can tip over on the slope, and crews with hand tools tire quickly. Some towns, tired of paying for repairs, have therefore turned to goats. A small herd {{g|climbs easily where machines cannot}} and happily eats thorny plants that people hate to touch. It also leaves the soil free of heavy wheel marks. The animals are slower than a crew, and {{p|someone must move their fences every few days}}. {{y|On ground like this, however, a slow worker that can actually get there ____.}}",
+   "question": "Choose the option that best completes the passage.",
+   "options": [
+    "will soon take the place of every mower in town",
+    "costs far more than the machines that it replaces",
+    "may be worth more than a fast one that cannot",
+    "can be left alone without any care from people"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "빈칸 문장",
+     "say": "however가 있으니 앞의 단점을 뒤집는다. \"거기까지 갈 수 있는 느린 일꾼은 어떻다\"가 필요하다."
+    },
+    {
+     "do": "근거 찾기",
+     "say": "기계가 못 가는 곳을 염소는 쉽게 오른다. 느리고 손이 가지만 그것이 장점이다."
+    },
+    {
+     "do": "답 만들기",
+     "say": "\"느려도 갈 수 있는 일꾼이 빠르지만 못 가는 일꾼보다 낫다\"가 답이다."
+    },
+    {
+     "do": "지우기",
+     "say": "모든 기계를 대신한다는 말은 넓다. 비용 비교는 없다. 손이 안 간다는 것은 글과 반대다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "너무 넓음",
+     "why": "비탈처럼 닿기 힘든 땅 이야기다. 마을의 모든 기계를 대신한다고 하지 않았다."
+    },
+    {
+     "at": 1,
+     "tag": "글에 없음",
+     "why": "염소와 기계의 비용을 비교한 문장이 없다."
+    },
+    {
+     "at": 3,
+     "tag": "반대",
+     "why": "며칠마다 울타리를 옮겨야 한다고 했다."
+    }
+   ]
+  },
+  {
+   "title": "연결어 빈칸: 향수 냄새",
+   "text": "Why can a friend's perfume seem strong while you barely notice your own? The answer lies in the way the nose works, since it is built to pick up change. {{g|When a scent stays around, the cells that detect it respond less and less}}, and the brain pushes the signal into the background. {{y|____, a person who wears the same fragrance daily may keep adding more of it}} without meaning to. {{p|Others, meeting the smell fresh}}, receive its full force and may wonder why anyone would wear so much.",
+   "question": "Choose the option that best completes the passage.",
+   "options": [
+    "Nevertheless",
+    "Consequently",
+    "In contrast",
+    "Similarly"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "빈칸 뒤 문장",
+     "say": "\"매일 같은 향수를 쓰는 사람이 점점 더 뿌릴 수 있다\"는 내용이다."
+    },
+    {
+     "do": "앞 문장",
+     "say": "같은 냄새가 계속되면 감각 세포의 반응이 줄어든다."
+    },
+    {
+     "do": "관계 말하기",
+     "say": "덜 느껴진다, 그래서 더 뿌린다. 원인과 결과다."
+    },
+    {
+     "do": "고르기",
+     "say": "결과를 여는 말은 Consequently 하나다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "양보",
+     "why": "\"그런데도\"는 앞일에서 예상되지 않는 일이 올 때 쓴다. 더 뿌리는 것은 예상되는 일이다."
+    },
+    {
+     "at": 2,
+     "tag": "대조",
+     "why": "두 대상을 맞세우는 자리가 아니다. 뒤의 Others와 헷갈리지 않는다."
+    },
+    {
+     "at": 3,
+     "tag": "비슷함",
+     "why": "\"마찬가지로\"는 앞과 비슷한 다른 일을 하나 더 들 때 쓴다. 뒤 문장은 앞 원리 때문에 벌어지는 결과다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "본 단어가 있는 보기 고르기",
+   "bad": "지문에 goats와 fences가 있으니 fences가 들어간 보기를 고른다.",
+   "good": "단어가 달라도 뜻이 근거와 같은 보기를 고른다.",
+   "why": "오답은 지문의 단어를 가져와 다른 말을 하는 일이 많다."
+  },
+  {
+   "name": "but 앞을 답으로 쓰기",
+   "bad": "Many think A, but ____ 에서 A를 다시 말한 보기를 고른다.",
+   "good": "A를 뒤집거나 고치는 보기를 고른다.",
+   "why": "통념은 필자가 뒤집으려고 먼저 꺼낸 말이다."
+  },
+  {
+   "name": "맞는 상식이면 고르기",
+   "bad": "운동은 건강에 좋으니 health가 나온 보기를 고른다.",
+   "good": "이 글의 앞뒤 문장이 말한 것만 고른다.",
+   "why": "상식으로 옳아도 글에 근거가 없으면 답이 아니다."
+  },
+  {
+   "name": "센 말에 끌리기",
+   "bad": "the plan eliminates all risk",
+   "good": "the plan lowers some of the risk",
+   "why": "글이 줄인다고만 했으면 없앤다는 보기는 틀린다."
+  },
+  {
+   "name": "연결어를 뒤 문장만 보고",
+   "bad": "뒤에 긍정적인 내용이 있으니 Moreover를 고른다.",
+   "good": "앞 문장과 뒤 문장을 한 줄씩 줄인 뒤 관계를 정한다.",
+   "why": "연결어는 두 문장 사이의 관계라 한쪽만 보면 정할 수 없다."
+  },
+  {
+   "name": "부정어 두 번 놓치기",
+   "bad": "far from useless를 \"쓸모없다\"로 읽는다.",
+   "good": "far from useless는 \"쓸모가 꽤 있다\"는 뜻이다.",
+   "why": "far from, hardly, fail to가 있으면 방향이 뒤집힌다."
+  },
+  {
+   "name": "요약을 반복이라고 지우기",
+   "bad": "앞의 세 사실을 한마디로 묶은 보기를 \"이미 한 말\"이라 지운다",
+   "good": "빈칸이 결론이나 요약 자리면 묶은 말이 답이다",
+   "why": "지울 것은 빈칸의 역할에 답하지 않고 한 사실만 되풀이한 보기다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "결과를 여는 말",
+   "lead": "앞이 원인이고 뒤가 결과다",
+   "view": "road",
+   "items": [
+    {
+     "en": "therefore",
+     "ko": "따라서",
+     "shape": "result",
+     "ex": "The road was icy; therefore, the buses ran late.",
+     "exKo": "길이 얼었다. 따라서 버스가 늦었다."
+    },
+    {
+     "en": "as a result",
+     "ko": "그 결과",
+     "shape": "result",
+     "ex": "Sales fell. As a result, two shops closed.",
+     "exKo": "매출이 줄었다. 그 결과 가게 두 곳이 문을 닫았다."
+    },
+    {
+     "en": "consequently",
+     "ko": "그 결과로",
+     "shape": "result",
+     "ex": "He missed the train and consequently the meeting.",
+     "exKo": "그는 기차를 놓쳤고 그 결과 회의도 놓쳤다."
+    },
+    {
+     "en": "thus",
+     "ko": "그리하여, 따라서 (격식)",
+     "shape": "result",
+     "ex": "The costs rose, and thus the price did too.",
+     "exKo": "비용이 올랐고 따라서 가격도 올랐다."
+    },
+    {
+     "en": "accordingly",
+     "ko": "그에 맞추어",
+     "shape": "result",
+     "ex": "Demand grew, and staff were hired accordingly.",
+     "exKo": "수요가 늘어 그에 맞춰 직원을 뽑았다."
+    }
+   ]
+  },
+  {
+   "title": "반대와 대조",
+   "lead": "두 대상이나 두 생각을 맞세운다",
+   "view": "road",
+   "items": [
+    {
+     "en": "however",
+     "ko": "하지만",
+     "shape": "turn",
+     "ex": "The idea sounds simple. It is, however, costly.",
+     "exKo": "간단해 보인다. 하지만 돈이 많이 든다."
+    },
+    {
+     "en": "in contrast",
+     "ko": "그와 대조적으로",
+     "shape": "turn",
+     "ex": "Cats rest all day. In contrast, my dog never stops.",
+     "exKo": "고양이는 종일 쉰다. 반대로 내 개는 멈추지 않는다."
+    },
+    {
+     "en": "on the other hand",
+     "ko": "반면에",
+     "shape": "turn",
+     "ex": "The flat is small. On the other hand, it is cheap.",
+     "exKo": "집이 작다. 반면에 싸다."
+    },
+    {
+     "en": "conversely",
+     "ko": "거꾸로 말하면",
+     "shape": "turn",
+     "ex": "Heat makes metal expand; conversely, cold makes it shrink.",
+     "exKo": "열은 금속을 팽창시키고, 거꾸로 추위는 수축시킨다."
+    },
+    {
+     "en": "instead",
+     "ko": "그 대신에",
+     "shape": "turn",
+     "ex": "We did not drive. Instead, we walked.",
+     "exKo": "운전하지 않았다. 대신 걸었다."
+    }
+   ]
+  },
+  {
+   "title": "양보: 그런데도",
+   "lead": "앞을 인정하지만 예상과 다른 말이 온다",
+   "view": "road",
+   "items": [
+    {
+     "en": "nevertheless",
+     "ko": "그럼에도",
+     "shape": "turn",
+     "ex": "It rained hard. Nevertheless, the fair opened.",
+     "exKo": "비가 쏟아졌다. 그럼에도 장이 열렸다."
+    },
+    {
+     "en": "nonetheless",
+     "ko": "그렇기는 해도",
+     "shape": "turn",
+     "ex": "The gain is small but nonetheless real.",
+     "exKo": "이득은 작지만 그래도 실제다."
+    },
+    {
+     "en": "even so",
+     "ko": "그렇다 해도",
+     "shape": "turn",
+     "ex": "The test is easy. Even so, some fail it.",
+     "exKo": "시험은 쉽다. 그렇다 해도 떨어지는 사람이 있다."
+    },
+    {
+     "en": "still",
+     "ko": "그래도",
+     "shape": "turn",
+     "ex": "I know the risk. Still, I want to try.",
+     "exKo": "위험은 안다. 그래도 해 보고 싶다."
+    },
+    {
+     "en": "all the same",
+     "ko": "어쨌든 그래도",
+     "shape": "turn",
+     "ex": "She was tired, but she came all the same.",
+     "exKo": "피곤했지만 그래도 왔다."
+    },
+    {
+     "en": "that said",
+     "ko": "그렇긴 해도",
+     "shape": "turn",
+     "ex": "The flat is tiny. That said, the view is superb.",
+     "exKo": "집은 아주 작다. 그렇긴 해도 전망은 훌륭하다."
+    }
+   ]
+  },
+  {
+   "title": "같은 말 다시 하기",
+   "lead": "뒤가 앞을 바꿔 말하거나 줄인다",
+   "view": "road",
+   "items": [
+    {
+     "en": "in other words",
+     "ko": "다시 말해",
+     "shape": "same",
+     "ex": "The shop is run by members. In other words, we own it.",
+     "exKo": "회원이 운영한다. 다시 말해 우리가 주인이다."
+    },
+    {
+     "en": "that is",
+     "ko": "즉",
+     "shape": "same",
+     "ex": "He is a vegan; that is, he eats no animal products.",
+     "exKo": "그는 비건이다. 즉 동물성 식품을 먹지 않는다."
+    },
+    {
+     "en": "in short",
+     "ko": "한마디로",
+     "shape": "same",
+     "ex": "It is slow, noisy and old. In short, replace it.",
+     "exKo": "느리고 시끄럽고 낡았다. 한마디로 바꿔라."
+    },
+    {
+     "en": "namely",
+     "ko": "곧, 바로",
+     "shape": "same",
+     "ex": "One thing is missing, namely time.",
+     "exKo": "하나가 모자란다. 바로 시간이다."
+    },
+    {
+     "en": "to put it simply",
+     "ko": "간단히 말하면",
+     "shape": "same",
+     "ex": "To put it simply, we spend more than we earn.",
+     "exKo": "간단히 말해 버는 것보다 많이 쓴다."
+    }
+   ]
+  },
+  {
+   "title": "일반에서 예로",
+   "lead": "넓은 말 뒤에 구체적인 사례가 온다",
+   "view": "road",
+   "items": [
+    {
+     "en": "for example",
+     "ko": "예를 들어",
+     "shape": "on",
+     "ex": "Some birds cannot fly. Penguins, for example, swim.",
+     "exKo": "못 나는 새가 있다. 예를 들어 펭귄은 헤엄친다."
+    },
+    {
+     "en": "for instance",
+     "ko": "이를테면",
+     "shape": "on",
+     "ex": "Small changes help. For instance, sit nearer a window.",
+     "exKo": "작은 변화가 돕는다. 이를테면 창가에 앉아라."
+    },
+    {
+     "en": "in particular",
+     "ko": "특히",
+     "shape": "on",
+     "ex": "I like fruit, figs in particular.",
+     "exKo": "과일을 좋아하는데 특히 무화과를 좋아한다."
+    },
+    {
+     "en": "specifically",
+     "ko": "구체적으로는",
+     "shape": "on",
+     "ex": "We need help, specifically two drivers.",
+     "exKo": "도움이 필요하다. 구체적으로는 운전자 두 명이다."
+    },
+    {
+     "en": "a case in point",
+     "ko": "딱 맞는 사례",
+     "shape": "on",
+     "ex": "Old tools can be best. The broom is a case in point.",
+     "exKo": "옛 도구가 최고일 수 있다. 빗자루가 딱 그 예다."
+    }
+   ]
+  },
+  {
+   "title": "더하기와 비슷함",
+   "lead": "방향이 같은 말을 하나 더 얹는다",
+   "view": "road",
+   "items": [
+    {
+     "en": "moreover",
+     "ko": "게다가",
+     "shape": "on",
+     "ex": "The room is dark. Moreover, it is damp.",
+     "exKo": "방이 어둡다. 게다가 눅눅하다."
+    },
+    {
+     "en": "furthermore",
+     "ko": "더욱이",
+     "shape": "on",
+     "ex": "The plan is legal; furthermore, it is fair.",
+     "exKo": "합법적이고 더욱이 공정하다."
+    },
+    {
+     "en": "in addition",
+     "ko": "덧붙여",
+     "shape": "on",
+     "ex": "In addition, members get free parking.",
+     "exKo": "덧붙여 회원은 주차가 무료다."
+    },
+    {
+     "en": "besides",
+     "ko": "그것 말고도",
+     "shape": "on",
+     "ex": "It is late. Besides, I am hungry.",
+     "exKo": "늦었다. 게다가 배고프다."
+    },
+    {
+     "en": "likewise",
+     "ko": "마찬가지로",
+     "shape": "on",
+     "ex": "Children need routine. Likewise, pets do.",
+     "exKo": "아이는 규칙적인 생활이 필요하다. 반려동물도 마찬가지다."
+    }
+   ]
+  },
+  {
+   "title": "헷갈리는 연결어",
+   "lead": "왼쪽과 오른쪽은 관계가 다르다",
+   "view": "pair",
+   "heads": [
+    "왼쪽",
+    "오른쪽"
+   ],
+   "items": [
+    {
+     "en": "for example",
+     "form": "in other words",
+     "ko": "예 / 같은 말",
+     "ex": "Some pets are quiet. Fish, for example, never bark.",
+     "exKo": "조용한 반려동물이 있다. 예를 들어 물고기는 짖지 않는다."
+    },
+    {
+     "en": "in contrast",
+     "form": "nevertheless",
+     "ko": "대조 / 양보",
+     "ex": "It was snowing. Nevertheless, he wore shorts.",
+     "exKo": "눈이 왔다. 그런데도 그는 반바지를 입었다."
+    },
+    {
+     "en": "instead",
+     "form": "besides",
+     "ko": "대신 / 추가",
+     "ex": "I skipped the film. Instead, I read.",
+     "exKo": "영화를 건너뛰고 대신 책을 읽었다."
+    },
+    {
+     "en": "otherwise",
+     "form": "likewise",
+     "ko": "안 그러면/역시",
+     "ex": "Save the file; otherwise, you will lose it.",
+     "exKo": "저장해라. 안 그러면 잃는다."
+    },
+    {
+     "en": "therefore",
+     "form": "after all",
+     "ko": "결과 / 이유",
+     "ex": "Do not rush. After all, we have all day.",
+     "exKo": "서두르지 마라. 어차피 온종일 시간이 있다."
+    }
+   ]
+  },
+  {
+   "title": "한 번 더 볼 연결어",
+   "lead": "뜻을 정확히 모르면 함정이 된다",
+   "view": "words",
+   "items": [
+    {
+     "en": "after all",
+     "ko": "어쨌든 ~이니까 (앞말의 이유)",
+     "ex": "Trust her. After all, she built it.",
+     "exKo": "그녀를 믿어라. 어쨌든 그녀가 만들었다."
+    },
+    {
+     "en": "otherwise",
+     "ko": "그렇지 않으면",
+     "ex": "Leave now; otherwise you will be late.",
+     "exKo": "지금 나가라. 안 그러면 늦는다."
+    },
+    {
+     "en": "meanwhile",
+     "ko": "그러는 동안, 한편",
+     "ex": "Boil the water. Meanwhile, chop the onions.",
+     "exKo": "물을 끓여라. 그동안 양파를 썬다."
+    },
+    {
+     "en": "indeed",
+     "ko": "실제로, 정말로 (앞을 강조)",
+     "ex": "It was cold. Indeed, the pipes froze.",
+     "exKo": "추웠다. 실제로 수도관이 얼었다."
+    },
+    {
+     "en": "rather",
+     "ko": "오히려 (앞을 부정하고 고침)",
+     "ex": "He is not lazy. Rather, he is bored.",
+     "exKo": "게으른 게 아니다. 오히려 지루한 것이다."
+    },
+    {
+     "en": "by the same token",
+     "ko": "같은 이치로",
+     "ex": "Praise can teach; by the same token, it can harm.",
+     "exKo": "칭찬은 가르치지만 같은 이치로 해칠 수도 있다."
+    }
+   ]
+  },
+  {
+   "title": "원인과 결과 읽기",
+   "lead": "어느 쪽이 원인인지 화살표를 그린다",
+   "view": "words",
+   "items": [
+    {
+     "en": "lead to",
+     "ko": "원인 + lead to + 결과",
+     "ex": "Poor sleep can lead to mistakes.",
+     "exKo": "잠을 못 자면 실수로 이어질 수 있다."
+    },
+    {
+     "en": "result from",
+     "ko": "결과 + result from + 원인",
+     "ex": "The delay resulted from a flat tire.",
+     "exKo": "지연은 타이어 펑크 때문이었다."
+    },
+    {
+     "en": "stem from",
+     "ko": "~에서 비롯되다 (뒤가 원인)",
+     "ex": "Her fear stems from a childhood fall.",
+     "exKo": "그녀의 두려움은 어릴 때 넘어진 데서 왔다."
+    },
+    {
+     "en": "owing to",
+     "ko": "~ 때문에 (뒤가 원인)",
+     "ex": "The game was called off owing to fog.",
+     "exKo": "안개 때문에 경기가 취소됐다."
+    },
+    {
+     "en": "which explains why",
+     "ko": "그래서 ~인 것이다 (뒤가 결과)",
+     "ex": "Salt melts ice, which explains why it is put on roads.",
+     "exKo": "소금은 얼음을 녹인다. 그래서 도로에 뿌린다."
+    },
+    {
+     "en": "so ... that",
+     "ko": "너무 ~해서 ~하다",
+     "ex": "The soup was so hot that I waited.",
+     "exKo": "국이 너무 뜨거워 기다렸다."
+    }
+   ]
+  },
+  {
+   "title": "지문과 답의 바꿔 말하기",
+   "lead": "왼쪽은 지문의 말, 오른쪽은 답에 나올 만한 말",
+   "view": "swap",
+   "items": [
+    {
+     "en": "cost less",
+     "form": "be more affordable",
+     "ko": "값이 싸다",
+     "ex": "Buying in bulk can be more affordable.",
+     "exKo": "대량 구매는 더 저렴할 수 있다."
+    },
+    {
+     "en": "people copy each other",
+     "form": "behavior spreads",
+     "ko": "따라 한다",
+     "ex": "Good behavior spreads in a small team.",
+     "exKo": "작은 팀에서는 좋은 행동이 퍼진다."
+    },
+    {
+     "en": "get used to it",
+     "form": "adapt",
+     "ko": "익숙해지다",
+     "ex": "Our eyes adapt to the dark.",
+     "exKo": "눈은 어둠에 적응한다."
+    },
+    {
+     "en": "not the only factor",
+     "form": "play a part",
+     "ko": "일부 원인이다",
+     "ex": "Luck may play a part in success.",
+     "exKo": "성공에는 운도 한몫할 수 있다."
+    },
+    {
+     "en": "look bad but work well",
+     "form": "be better than it seems",
+     "ko": "겉보다 낫다",
+     "ex": "The old pump is better than it seems.",
+     "exKo": "낡은 펌프는 보기보다 낫다."
+    },
+    {
+     "en": "cannot be done at once",
+     "form": "take time",
+     "ko": "시간이 든다",
+     "ex": "Building trust takes time.",
+     "exKo": "신뢰를 쌓는 데는 시간이 든다."
+    }
+   ]
+  },
+  {
+   "title": "구체적인 말과 넓은 말",
+   "lead": "답은 사례를 한 단계 넓게 부를 때가 많다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "notes, lists, alarms",
+     "form": "memory aids",
+     "ko": "기억 도구",
+     "ex": "Lists are cheap memory aids.",
+     "exKo": "목록은 값싼 기억 도구다."
+    },
+    {
+     "en": "rain, frost, wind",
+     "form": "weather conditions",
+     "ko": "날씨 조건",
+     "ex": "Weather conditions can slow the work.",
+     "exKo": "날씨는 작업을 늦출 수 있다."
+    },
+    {
+     "en": "a bonus, praise, a gift",
+     "form": "rewards",
+     "ko": "보상",
+     "ex": "Small rewards keep children trying.",
+     "exKo": "작은 보상은 아이를 계속 시도하게 한다."
+    },
+    {
+     "en": "ask, watch, test",
+     "form": "gather information",
+     "ko": "정보를 모으다",
+     "ex": "We gather information before deciding.",
+     "exKo": "결정 전에 정보를 모은다."
+    },
+    {
+     "en": "the same steps every day",
+     "form": "a routine",
+     "ko": "일정한 습관",
+     "ex": "A morning routine saves effort.",
+     "exKo": "아침 습관은 힘을 덜어 준다."
+    }
+   ]
+  },
+  {
+   "title": "방향을 뒤집는 신호",
+   "lead": "이 말이 보이면 필자의 생각은 뒤에 있다",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|It is often assumed}} that bigger is safer.",
+     "ko": "흔한 생각이고 곧 뒤집는다"
+    },
+    {
+     "en": "{{y|At first glance}}, the plan looks perfect.",
+     "ko": "자세히 보면 다르다"
+    },
+    {
+     "en": "This is true, {{y|but only up to a point}}.",
+     "ko": "어느 정도까지만 맞다"
+    },
+    {
+     "en": "The problem is {{y|not}} cost {{y|but}} time.",
+     "ko": "비용이 아니라 시간이다"
+    },
+    {
+     "en": "{{y|Far from}} saving time, the app wastes it.",
+     "ko": "아끼기는커녕 낭비한다"
+    },
+    {
+     "en": "{{y|What matters}}, though, is how often you do it.",
+     "ko": "중요한 것은 횟수다"
+    }
+   ]
+  },
+  {
+   "title": "빈칸 앞의 틀",
+   "lead": "문장 틀이 필요한 내용을 알려 준다",
+   "view": "words",
+   "items": [
+    {
+     "en": "The reason is that ___",
+     "ko": "빈칸은 원인",
+     "ex": "The reason is that heat rises.",
+     "exKo": "이유는 열이 위로 가기 때문이다."
+    },
+    {
+     "en": "This suggests that ___",
+     "ko": "빈칸은 앞 근거의 결론",
+     "ex": "This suggests that dogs can count.",
+     "exKo": "이는 개가 셀 수 있음을 시사한다."
+    },
+    {
+     "en": "The lesson is to ___",
+     "ko": "빈칸은 글 전체의 교훈",
+     "ex": "The lesson is to check before you cut.",
+     "exKo": "교훈은 자르기 전에 확인하라는 것이다."
+    },
+    {
+     "en": "not so much A as B",
+     "ko": "A라기보다 B, 답은 B 쪽",
+     "ex": "It is not so much a job as a hobby.",
+     "exKo": "일이라기보다 취미다."
+    },
+    {
+     "en": "The more A, the more B",
+     "ko": "A와 B가 함께 커진다",
+     "ex": "The more you wait, the more it costs.",
+     "exKo": "기다릴수록 비용이 커진다."
+    }
+   ]
+  },
+  {
+   "title": "방향을 바꾸는 작은 말",
+   "lead": "놓치면 뜻이 반대가 된다",
+   "view": "words",
+   "items": [
+    {
+     "en": "hardly",
+     "ko": "거의 ~않다",
+     "ex": "The sign is hardly visible at night.",
+     "exKo": "표지판은 밤에 거의 안 보인다."
+    },
+    {
+     "en": "fail to",
+     "ko": "~하지 못하다",
+     "ex": "The ad failed to attract buyers.",
+     "exKo": "광고는 구매자를 끌지 못했다."
+    },
+    {
+     "en": "anything but",
+     "ko": "결코 ~이 아니다",
+     "ex": "The trip was anything but dull.",
+     "exKo": "여행은 전혀 지루하지 않았다."
+    },
+    {
+     "en": "little / few",
+     "ko": "거의 없다 (a가 없으면 부정)",
+     "ex": "Few people read the small print.",
+     "exKo": "작은 글씨를 읽는 사람은 거의 없다."
+    },
+    {
+     "en": "cease to",
+     "ko": "~하기를 멈추다",
+     "ex": "The tool ceases to help when overused.",
+     "exKo": "도구는 지나치게 쓰면 도움이 안 된다."
+    }
+   ]
+  },
+  {
+   "title": "65초 푸는 순서",
+   "lead": "말로 외워 두고 문항마다 되풀이한다",
+   "view": "chain",
+   "items": [
+    {
+     "en": "What does the blank need?",
+     "ko": "필요한 것",
+     "ex": "What does the blank need? A result.",
+     "exKo": "빈칸에 무엇이 필요한가? 결과다."
+    },
+    {
+     "en": "Where is the proof?",
+     "ko": "근거",
+     "ex": "Where is the proof? In the second sentence.",
+     "exKo": "근거가 어디 있나? 둘째 문장이다."
+    },
+    {
+     "en": "So my answer is",
+     "ko": "내 답",
+     "ex": "So my answer is that slow can be useful.",
+     "exKo": "그러니 내 답은 느려도 쓸모 있다는 것이다."
+    },
+    {
+     "en": "Cross out the rest",
+     "ko": "지우기",
+     "ex": "Cross out the rest, one by one.",
+     "exKo": "나머지를 하나씩 지운다."
+    }
+   ]
+  },
+  {
+   "title": "두세 사실을 한 문장으로",
+   "lead": "왼쪽은 앞의 사실들, 오른쪽은 묶은 답이다. 요약은 지우지 않는다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "buses run late; fares rose",
+     "ko": "늦고 비싸짐",
+     "form": "riding is less appealing",
+     "ex": "Riding has become less appealing.",
+     "exKo": "타는 매력이 줄었다."
+    },
+    {
+     "en": "cooks chat; tools are shared",
+     "ko": "함께 씀",
+     "form": "the space connects people",
+     "ex": "A shared kitchen builds ties.",
+     "exKo": "공동 부엌은 관계를 만든다."
+    },
+    {
+     "en": "it is cheap, small and quiet",
+     "ko": "장점 셋",
+     "form": "it is easy to live with",
+     "ex": "The model is easy to live with.",
+     "exKo": "그 모델은 부담 없이 두고 쓰기 좋다."
+    },
+    {
+     "en": "sleep drops; errors rise",
+     "ko": "함께 나빠짐",
+     "form": "fatigue hurts work",
+     "ex": "Tiredness harms performance.",
+     "exKo": "피로는 수행을 해친다."
+    },
+    {
+     "en": "roots hold soil; leaves slow rain",
+     "ko": "흙을 지킴",
+     "form": "plants guard the slope",
+     "ex": "Plants protect the slope.",
+     "exKo": "식물이 비탈을 지킨다."
+    }
+   ]
+  },
+  {
+   "title": "결론 빈칸의 틀",
+   "lead": "글의 흐름이 결론의 모양을 정한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "not because A but because B",
+     "ko": "A가 아니라 B 때문. 답은 B",
+     "ex": "Shops fail not because of rent but because of poor planning.",
+     "exKo": "가게는 임대료가 아니라 계획 부족으로 망한다."
+    },
+    {
+     "en": "before it grows",
+     "ko": "작을 때 막아야 한다 (예방)",
+     "ex": "Fix a small leak before it grows.",
+     "exKo": "작은 누수는 커지기 전에 고쳐라."
+    },
+    {
+     "en": "head off",
+     "ko": "미리 막다",
+     "ex": "A short talk can head off a quarrel.",
+     "exKo": "짧은 대화가 다툼을 미리 막는다."
+    },
+    {
+     "en": "That said, ___",
+     "ko": "앞의 평가에 조건을 단다",
+     "ex": "The method is slow. That said, it works.",
+     "exKo": "그 방법은 느리다. 그래도 효과는 있다."
+    },
+    {
+     "en": "For all its flaws, ___",
+     "ko": "단점이 있어도 (뒤는 장점)",
+     "ex": "For all its flaws, the map is useful.",
+     "exKo": "흠이 있어도 그 지도는 쓸모 있다."
+    },
+    {
+     "en": "worth it despite ___",
+     "ko": "단점에도 할 만하다",
+     "ex": "The walk is worth it despite the hill.",
+     "exKo": "언덕이 있어도 걸을 만하다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "The pond opens for skating only when the ice is thick. This week the ice is thin. ____, the pond will stay closed.",
+   "options": [
+    "Likewise",
+    "For instance",
+    "Therefore",
+    "Otherwise"
+   ],
+   "answer": 2,
+   "why": "얼음이 얇다는 원인에서 문을 닫는다는 결과가 나온다."
+  },
+  {
+   "q": "The hotel is far from the station. ____, its free shuttle makes the trip easy.",
+   "options": [
+    "Consequently",
+    "Even so",
+    "In other words",
+    "Similarly"
+   ],
+   "answer": 1,
+   "why": "멀다는 단점에도 가기 쉽다는 예상 밖의 말이 온다."
+  },
+  {
+   "q": "Octavia never buys lunch; she cooks at night and packs it. ____, she plans meals ahead.",
+   "options": [
+    "In other words",
+    "In contrast",
+    "Nevertheless",
+    "Otherwise"
+   ],
+   "answer": 0,
+   "why": "뒤는 앞 행동을 한마디로 바꿔 말한 것이다."
+  },
+  {
+   "q": "City gardens do more than grow food. They give neighbors a place to talk. ____, they cool the streets around them.",
+   "options": [
+    "However",
+    "For example",
+    "As a result",
+    "Moreover"
+   ],
+   "answer": 3,
+   "why": "쓸모를 하나 더 얹는다. 첫 문장의 more than이 단서다."
+  },
+  {
+   "q": "Many assume a longer study session is always better. In fact, after an hour without a break, ____.",
+   "options": [
+    "students tend to remember even more than before",
+    "attention often drops and little new material sticks",
+    "libraries should stay open later",
+    "textbooks become more expensive"
+   ],
+   "answer": 1,
+   "why": "In fact가 \"길수록 좋다\"는 통념을 뒤집는다."
+  },
+  {
+   "q": "Our team shares one calendar. No one has to ask who is free. The calendar, in short, ____.",
+   "options": [
+    "creates more meetings than before",
+    "is checked only by managers",
+    "saves us from repeating the same question",
+    "records the history of the company"
+   ],
+   "answer": 2,
+   "why": "물을 필요가 없다는 말을 바꿔 말한 것이다."
+  },
+  {
+   "q": "A map app shows the fastest road. When every driver follows it, that road fills up. The advice, then, ____.",
+   "options": [
+    "can defeat itself when too many people take it",
+    "is wrong about where the roads are",
+    "works best in the largest cities",
+    "should be sold at a higher price"
+   ],
+   "answer": 0,
+   "why": "모두 따르면 길이 막혀 조언의 효과가 사라진다."
+  },
+  {
+   "q": "Praising a child for effort helps. Praise given for every tiny act, however, ____.",
+   "options": [
+    "helps even more than praise for effort",
+    "may soon sound empty to the child",
+    "is the duty of every teacher",
+    "was rare in the past"
+   ],
+   "answer": 1,
+   "why": "however 뒤는 \"돕는다\"의 반대 방향이어야 한다."
+  },
+  {
+   "q": "The museum does not charge at the door. ____, it asks visitors to give what they wish on the way out.",
+   "options": [
+    "Besides",
+    "Therefore",
+    "For example",
+    "Instead"
+   ],
+   "answer": 3,
+   "why": "입장료를 받지 않는 대신 하는 일이 온다."
+  },
+  {
+   "q": "Label the boxes before you move; ____, you will open every one looking for the kettle.",
+   "options": [
+    "otherwise",
+    "likewise",
+    "indeed",
+    "meanwhile"
+   ],
+   "answer": 0,
+   "why": "\"안 그러면\"이라는 뜻이 필요하다."
+  },
+  {
+   "q": "Don't worry that the seedlings look small. ____, they were planted only last week.",
+   "options": [
+    "Consequently",
+    "In contrast",
+    "After all",
+    "Furthermore"
+   ],
+   "answer": 2,
+   "why": "뒤 문장은 걱정하지 말라는 말의 이유다."
+  },
+  {
+   "q": "\"Far from calming the dog, the new collar ____.\" Which fits?",
+   "options": [
+    "made it relax at once",
+    "made it more restless",
+    "was easy to put on",
+    "cost less than expected"
+   ],
+   "answer": 1,
+   "why": "far from calming은 진정은커녕 반대라는 뜻이다."
+  },
+  {
+   "q": "Handwritten signs in a shop change daily and show that someone is paying attention. Shoppers may therefore ____.",
+   "options": [
+    "stop reading signs of any kind",
+    "assume the shop is about to close",
+    "feel that the place is carefully run",
+    "demand printed price lists"
+   ],
+   "answer": 2,
+   "why": "누군가 신경 쓴다는 근거에서 관리가 잘된다는 느낌이 나온다."
+  },
+  {
+   "q": "Some seeds stay alive in dry soil for years, waiting for rain. Bare ground, then, ____.",
+   "options": [
+    "is not as lifeless as it looks",
+    "can never grow anything again",
+    "needs no water at all",
+    "is found only in deserts"
+   ],
+   "answer": 0,
+   "why": "씨가 살아서 기다리므로 겉보기와 달리 생명이 있다."
+  },
+  {
+   "q": "The first recipe was short. The second, ____, ran to four pages of notes.",
+   "options": [
+    "as a result",
+    "in contrast",
+    "for instance",
+    "in addition"
+   ],
+   "answer": 1,
+   "why": "짧은 것과 긴 것을 맞세운다."
+  },
+  {
+   "q": "A lock that is hard to open also annoys its owner. Good design, therefore, is not so much about strength as about ____.",
+   "options": [
+    "adding as many keys as possible",
+    "making locks heavier",
+    "balancing safety with ease of use",
+    "hiding the door from view"
+   ],
+   "answer": 2,
+   "why": "안전만이 아니라 주인의 편함도 근거로 나왔다."
+  },
+  {
+   "q": "The app is free, opens fast and needs no account. In short, it ____.",
+   "options": [
+    "opens fast on most phones",
+    "asks very little of new users",
+    "will replace every paid app",
+    "was written by a large team"
+   ],
+   "answer": 1,
+   "why": "세 사실을 \"부담이 거의 없다\"로 묶은 말이 답이다."
+  },
+  {
+   "q": "Small cracks in a path cost little to fill. Left alone, they let in water and split the whole slab. The wise move is to ____.",
+   "options": [
+    "wait until the slab breaks in two",
+    "avoid walking on the path when it rains",
+    "repair them while they are still minor",
+    "replace every path each spring"
+   ],
+   "answer": 2,
+   "why": "작을 때 고치면 싸다는 흐름이므로 예방이 결론이다."
+  },
+  {
+   "q": "The night market is crowded and parking is a pain. That said, ____.",
+   "options": [
+    "the food alone makes the trip worthwhile",
+    "nobody should ever go there",
+    "the parking is also very difficult",
+    "crowds gather at the market at night"
+   ],
+   "answer": 0,
+   "why": "That said 뒤에는 앞의 단점을 인정한 뒤의 다른 판단이 온다."
+  },
+  {
+   "q": "Newcomers quit the choir not because the songs are hard but because no one greets them. To keep them, members should ____.",
+   "options": [
+    "choose much easier songs",
+    "sing more loudly at practice",
+    "hold longer rehearsals",
+    "make them feel welcome"
+   ],
+   "answer": 3,
+   "why": "not A but B에서 원인은 B라 해결도 B에 맞춘다."
+  }
+ ]
+}

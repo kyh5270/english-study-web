@@ -1,0 +1,1050 @@
+[
+ {
+  "id": "r1-4-01",
+  "part": "R1",
+  "set": 4,
+  "passage": "A shop owner in our town grew tired of seeing the same paper cups in the bin outside her door each morning. She considered adding a charge for every cup, but feared that her customers would simply walk to the café next door. Instead, she set a shelf of washed mugs beside the counter, each one different and each one donated by a neighbor. Anyone may borrow one and bring it back later. To her surprise, the mugs have rarely gone missing. People linger over the odd shapes and faded slogans, and many now choose a mug simply because ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "the café next door has begun to charge for its paper cups",
+     "a borrowed mug saves them the price of the paper cup they would otherwise buy",
+     "they enjoy picking out one that once belonged to someone nearby",
+     "the owner no longer keeps any paper cups behind the counter"
+    ],
+    "answer": 2,
+    "explain": "이웃이 기증한 제각각의 머그를 구경하며 고르는 즐거움이 이유다. 종이컵을 없앴다거나 옆 카페가 요금을 받는다는 말은 없다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "linger",
+    "ko": "머뭇거리다"
+   },
+   {
+    "en": "donate",
+    "ko": "기증하다"
+   },
+   {
+    "en": "slogan",
+    "ko": "문구"
+   }
+  ]
+ },
+ {
+  "id": "r1-4-02",
+  "part": "R1",
+  "set": 4,
+  "passage": "To all club members: following several complaints about cracks and poor drainage, the tennis courts behind the community center will be resurfaced in two stages this month. Courts one and two will close first, from the sixth to the twelfth, and courts three and four the following week. The work has been planned in this particular way very much on purpose. It would be quicker and somewhat cheaper to do all four at once, but we did not want to ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "leave members with nowhere to play while it is going on",
+     "spend more of the club's money than was strictly necessary",
+     "delay the start of the work until the following season",
+     "use two different kinds of surface on neighboring courts"
+    ],
+    "answer": 0,
+    "explain": "두 단계로 나누면 늘 두 면은 열려 있다. 한꺼번에 하는 편이 더 싸다고 했으므로 돈을 아끼려던 것은 아니다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "resurface",
+    "ko": "바닥을 새로 깔다"
+   },
+   {
+    "en": "on purpose",
+    "ko": "일부러"
+   }
+  ]
+ },
+ {
+  "id": "r1-4-03",
+  "part": "R1",
+  "set": 4,
+  "passage": "Visitors to a cave or a large empty hall are often delighted to hear their own voices come back to them. An echo like that needs some distance. The reflected sound must arrive late enough for the ear to treat it as separate from the original. In an ordinary bedroom the walls reflect sound too, but the reflections return so quickly that they blend with the voice itself. The room is therefore not silent about your words; you simply ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "hear nothing that the walls have thrown back",
+     "cannot tell the returning sound apart from your own",
+     "need a louder voice to make the walls respond",
+     "notice the reflected sound only after you have stopped speaking"
+    ],
+    "answer": 1,
+    "explain": "작은 방에서도 반사는 일어나지만 너무 빨리 돌아와 원래 목소리와 구분되지 않는다. 벽이 아무것도 돌려보내지 않는다는 것은 반사한다는 앞 문장과 어긋난다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "reflect",
+    "ko": "반사하다"
+   },
+   {
+    "en": "blend",
+    "ko": "섞이다"
+   },
+   {
+    "en": "tell apart",
+    "ko": "구별하다"
+   }
+  ]
+ },
+ {
+  "id": "r1-4-04",
+  "part": "R1",
+  "set": 4,
+  "passage": "When my sister took up painting old furniture, she followed the label on the can to the minute. If it promised that a coat would be dry in two hours, she checked the clock and brushed on the next one after exactly two hours. Her chairs came out smooth in August and tacky in November. It took her a while to see why. Paint dries more slowly in cold, damp air, so the time printed on a can is only ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "a figure to be trusted if the clock used is accurate",
+     "a warning that furniture must be painted in summer",
+     "a promise that holds in rooms colder than usual",
+     "a rough guide to be checked against the surface itself"
+    ],
+    "answer": 3,
+    "explain": "기온과 습도에 따라 마르는 속도가 달라지므로 통에 적힌 시간은 대략의 기준일 뿐 표면을 직접 확인해야 한다. 시계가 정확해도 날씨 문제는 해결되지 않는다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "tacky",
+    "ko": "끈적한"
+   },
+   {
+    "en": "damp",
+    "ko": "습한"
+   },
+   {
+    "en": "rough",
+    "ko": "대략의"
+   }
+  ]
+ },
+ {
+  "id": "r1-4-05",
+  "part": "R1",
+  "set": 4,
+  "passage": "The woodpecker's habit of hammering on trees has long puzzled the people who hear it at dawn. Much of the pecking is a search for insects under the bark, or the digging of a hole for a nest. But some of the loudest drumming produces no food at all. The bird chooses a dry hollow branch, or even a metal gutter, and strikes it in rapid bursts. It seems that on such occasions the point is not to open anything but to ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "be heard by others of its kind over a long distance",
+     "sharpen its beak before the search for food begins",
+     "drive insects out of the metal and into the open",
+     "test whether the branch is strong enough to hold a nest"
+    ],
+    "answer": 0,
+    "explain": "속이 빈 가지나 금속 홈통을 골라 먹이 없이 두드리는 것은 소리를 멀리 전하기 위함이다. 금속에서 곤충을 몰아낸다는 것은 먹이가 나오지 않는다는 말과 어긋난다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "drum",
+    "ko": "두드리다"
+   },
+   {
+    "en": "hollow",
+    "ko": "속이 빈"
+   },
+   {
+    "en": "gutter",
+    "ko": "홈통"
+   }
+  ]
+ },
+ {
+  "id": "r1-4-06",
+  "part": "R1",
+  "set": 4,
+  "passage": "Many of us keep a drawer full of cables and chargers that no longer fit anything we own. We hold on to them on the theory that one might be needed someday. The theory is rarely tested, because when a need does arise we cannot find the right cable among the others and buy a new one. A friend of mine now labels each cord when it arrives and discards it along with its device. Her drawer is nearly empty, and for the first time it ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "holds every charger that she has ever bought",
+     "needs no labels on the few cords inside it",
+     "actually gives her what she is looking for",
+     "saves her the trouble of replacing old devices"
+    ],
+    "answer": 2,
+    "explain": "라벨을 붙이고 기기와 함께 버려 서랍이 거의 비었으므로 이제야 필요한 것을 찾을 수 있게 되었다. 라벨이 필요 없다는 것은 라벨을 붙인다는 말과 반대다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "arise",
+    "ko": "생기다"
+   },
+   {
+    "en": "discard",
+    "ko": "버리다"
+   },
+   {
+    "en": "cord",
+    "ko": "전선"
+   }
+  ]
+ },
+ {
+  "id": "r1-4-07",
+  "part": "R1",
+  "set": 4,
+  "passage": "Some museums have begun to set out chairs in front of certain paintings and to remove the long explanations that once hung beside them. A few visitors complain that they are left without help. The curators reply that a label is often read first and at length, after which the viewer glances at the picture only to confirm what was said. The pictures, they say, deserve more than that. By offering a seat and fewer words, they hope that people will ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "spend less time in each room of the building",
+     "look for themselves before being told what to see",
+     "learn many more facts about the lives of the painters",
+     "read the remaining labels with even greater care"
+    ],
+    "answer": 1,
+    "explain": "설명을 먼저 읽고 그림은 확인만 하는 문제를 고치려 의자를 놓고 글을 줄였으므로 스스로 먼저 보게 하려는 것이다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "curator",
+    "ko": "학예사"
+   },
+   {
+    "en": "glance",
+    "ko": "흘긋 보다"
+   }
+  ]
+ },
+ {
+  "id": "r1-4-08",
+  "part": "R1",
+  "set": 4,
+  "passage": "Our office recently began letting staff reply to customers with the help of a writing program that suggests whole sentences. The replies go out faster, and they contain fewer spelling mistakes than before. A manager noticed, however, that customers with unusual problems were receiving answers to the usual ones. The suggestions were smooth enough that a tired employee could accept them without checking. Nobody wanted to give up the program. The new rule is simple: the program may propose a reply, but a person must ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "correct its spelling before sending it to anyone",
+     "type every sentence again from the very beginning",
+     "refuse its suggestion whenever the customer's problem is common",
+     "confirm that it answers the question actually asked"
+    ],
+    "answer": 3,
+    "explain": "문제는 매끄러운 제안을 확인 없이 받아 특이한 문의에 흔한 답이 나간 것이므로 실제 질문에 답하는지 확인해야 한다. 맞춤법은 이미 나아졌다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "smooth",
+    "ko": "매끄러운"
+   },
+   {
+    "en": "propose",
+    "ko": "제안하다"
+   }
+  ]
+ },
+ {
+  "id": "r1-4-11",
+  "part": "R1",
+  "set": 4,
+  "passage": "Cycling to work has plenty to recommend it. For a short journey, it costs little once the bicycle has been bought, provides exercise without a separate trip to the gym, and avoids the search for parking. ____, it can be an unpleasant choice on a route where trucks pass close by and no lane is set aside for riders. A person weighing the change would do well to try the trip once on a quiet weekend before relying on it every day.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "For example",
+     "That said",
+     "As a result",
+     "In addition"
+    ],
+    "answer": 1,
+    "explain": "앞은 자전거 통근의 장점, 뒤는 위험한 경로에서의 단점이므로 That said가 맞다. In addition은 장점을 더할 때 쓰는 말이다.",
+    "tag": "연결어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "recommend",
+    "ko": "장점이 있다"
+   },
+   {
+    "en": "weigh",
+    "ko": "따져 보다"
+   }
+  ]
+ },
+ {
+  "id": "r1-4-12",
+  "part": "R1",
+  "set": 4,
+  "passage": "Salt does more in a kitchen than make food taste salty. A small amount can make bitter flavors seem milder, which is why some cooks add a pinch to cocoa or to strong greens. ____, it can draw water out of sliced vegetables, so that a cucumber salad salted an hour ahead will sit in a puddle by dinner. The same habit would spoil a dish meant to stay crisp. Knowing both effects helps a cook decide not only how much to add but when.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "Instead",
+     "Therefore",
+     "For instance",
+     "In addition"
+    ],
+    "answer": 3,
+    "explain": "쓴맛 완화에 이어 수분을 빼는 또 다른 작용을 더하므로 In addition이 맞다. Therefore는 쓴맛을 줄이기 때문에 물이 나온다는 인과가 되어 틀리다.",
+    "tag": "연결어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "pinch",
+    "ko": "한 꼬집"
+   },
+   {
+    "en": "puddle",
+    "ko": "물웅덩이"
+   }
+  ]
+ },
+ {
+  "id": "r2-4-02",
+  "part": "R2",
+  "set": 4,
+  "passage": "Hibernation is far more than an unusually long sleep.",
+  "questions": [
+   {
+    "prompt": "Identify the sentence that does not belong.",
+    "options": [
+     "The body temperature of some small mammals falls close to that of the cold air in their dens.",
+     "People who sleep poorly in winter are often advised to keep their bedrooms dark and quiet.",
+     "The heart may beat only a few times a minute, a tiny fraction of its ordinary rate.",
+     "By slowing down in this way, an animal can live for months on the fat it stored in autumn."
+    ],
+    "answer": 1,
+    "explain": "글은 동면 중 동물의 신체 변화를 다룬다. 사람의 겨울철 수면 조언은 잠이라는 소재만 같다.",
+    "tag": "흐름"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "mammal",
+    "ko": "포유류"
+   },
+   {
+    "en": "den",
+    "ko": "굴"
+   },
+   {
+    "en": "fraction",
+    "ko": "일부"
+   }
+  ]
+ },
+ {
+  "id": "r2-4-03",
+  "part": "R2",
+  "set": 4,
+  "passage": "A clearly written sign can spare a public building a great deal of confusion.",
+  "questions": [
+   {
+    "prompt": "Identify the sentence that does not belong.",
+    "options": [
+     "Visitors who see where to go have less need to stop staff and ask.",
+     "Short words and large letters help those who are in a hurry or reading in a second language.",
+     "Many old public buildings were built of local stone that has darkened over the years.",
+     "An arrow placed at the point where paths divide is worth more than a map at the entrance."
+    ],
+    "answer": 2,
+    "explain": "글은 안내 표지의 역할을 말한다. 오래된 건물의 석재 이야기는 공공건물이라는 소재만 같다.",
+    "tag": "흐름"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "spare",
+    "ko": "면하게 하다"
+   },
+   {
+    "en": "divide",
+    "ko": "갈라지다"
+   }
+  ]
+ },
+ {
+  "id": "r3-4-01",
+  "part": "R3",
+  "set": 4,
+  "passage": "A yawn has a reputation as a sign of boredom, which is hard on anyone who yawns during a friend's story. The evidence points to something less insulting. People yawn when they are tired, when they have just woken, and sometimes shortly before doing something that makes them nervous. Athletes have been seen yawning as they wait to compete. One proposal is that yawning helps the body shift from one state of alertness to another. No single explanation has won general acceptance, and the old idea that we yawn to take in more oxygen has found little support. What seems safe to say is that a yawn need not mean that the listener has lost interest.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Athletes yawn more often than other people do before a contest.",
+     "Scientists have shown that yawning supplies the body with oxygen.",
+     "Yawning does not necessarily show that a person is bored.",
+     "Yawning is a reliable sign that someone is about to fall asleep."
+    ],
+    "answer": 2,
+    "explain": "하품은 지루함 외에 피로, 각성 전환, 긴장 때도 나오므로 꼭 지루함의 표시는 아니라는 것이 요지다. 산소 공급설은 지지가 거의 없다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "insulting",
+    "ko": "모욕적인"
+   },
+   {
+    "en": "alertness",
+    "ko": "각성"
+   },
+   {
+    "en": "proposal",
+    "ko": "가설"
+   }
+  ]
+ },
+ {
+  "id": "r3-4-02",
+  "part": "R3",
+  "set": 4,
+  "passage": "Glass bottles that carry a small deposit were once ordinary in many places, and some towns are trying the idea again. The buyer pays a little extra and gets it back on returning the empty bottle. Collection alone, however, does not make the system worthwhile. A returned bottle has to be trucked to a plant, washed in hot water, inspected, and filled again, and glass is heavy. Where the dairy or brewery is nearby and each bottle makes many trips, the gain can be considerable. Where bottles travel hundreds of kilometers or are often broken or never returned, the advantage shrinks and may vanish. The deposit is only the beginning of the calculation.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Whether reusing bottles pays off depends on the conditions.",
+     "Deposits are too small to persuade buyers to return bottles.",
+     "Glass is always a better choice than other kinds of packaging.",
+     "Washing bottles uses more energy than making new ones does."
+    ],
+    "answer": 0,
+    "explain": "거리, 재사용 횟수 등에 따라 이점이 커지거나 사라진다는 것이 요지다. 세척이 새 병 제조보다 에너지를 더 쓴다는 비교는 없다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "deposit",
+    "ko": "보증금"
+   },
+   {
+    "en": "considerable",
+    "ko": "상당한"
+   },
+   {
+    "en": "vanish",
+    "ko": "사라지다"
+   }
+  ]
+ },
+ {
+  "id": "r3-4-03",
+  "part": "R3",
+  "set": 4,
+  "passage": "The exclamation mark has become a curious problem in office messages. Used once, it can make a short note sound friendly. Left out, the same note may strike the reader as cold, although the writer meant nothing by it. So people add one, and then, not wishing to seem less warm than before, add another to the next line. A sign that once marked surprise or strong feeling now often signals only that the sender is not annoyed. The result is that real urgency is harder to express. A colleague who writes that the server is down, followed by the usual mark, may be read no differently from one announcing that there are biscuits in the kitchen.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Office messages should never contain exclamation marks.",
+     "Frequent use has weakened the force of the exclamation mark.",
+     "Writers who omit the mark are usually annoyed with the reader.",
+     "The mark was first used to show friendliness at work."
+    ],
+    "answer": 1,
+    "explain": "친근함을 위해 자주 쓰다 보니 긴급함을 전하기 어려워졌다는 것이 요지다. 쓰지 말아야 한다는 주장은 없고, 원래는 놀람이나 강한 감정의 표시였다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "urgency",
+    "ko": "긴급함"
+   },
+   {
+    "en": "omit",
+    "ko": "생략하다"
+   },
+   {
+    "en": "annoyed",
+    "ko": "짜증 난"
+   }
+  ]
+ },
+ {
+  "id": "r3-4-06",
+  "part": "R3",
+  "set": 4,
+  "passage": "The Bellview Sports Center will change its booking rules on the first of March. Courts may be reserved through the app up to seven days ahead, instead of fourteen. A booking can be canceled without charge until four hours before the start time; later cancellations cost half the court fee. Those who fail to appear twice in one month will lose the right to reserve online for thirty days, though they may still book at the front desk. Group classes are not affected by these changes. Members who have already reserved dates in March under the old rules will keep their bookings and need not do anything further.",
+  "questions": [
+   {
+    "prompt": "Which of the following is correct according to the passage?",
+    "options": [
+     "Courts may now be reserved two weeks in advance.",
+     "People barred from online booking can still reserve at the desk.",
+     "Canceling a day before the start time costs half the fee.",
+     "Existing March bookings must be made again."
+    ],
+    "answer": 1,
+    "explain": "온라인 예약 권한을 잃어도 안내 데스크에서는 예약할 수 있다. 예약은 7일 전부터이고 4시간 전까지 무료 취소이며 기존 예약은 유지된다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "cancellation",
+    "ko": "취소"
+   },
+   {
+    "en": "affect",
+    "ko": "영향을 주다"
+   }
+  ]
+ },
+ {
+  "id": "r3-4-07",
+  "part": "R3",
+  "set": 4,
+  "passage": "Hi Marcus, I checked the storeroom as you asked. We have enough folding chairs for Friday, about ninety, but only six of the tables are usable; two have loose legs and one is missing altogether. I called the rental company, and they can deliver three tables on Thursday afternoon if we confirm by noon tomorrow. The alternative is to borrow from the school across the road, which costs nothing but would mean carrying them over ourselves. Ji-ho says the projector works, though its cable is frayed, so I have ordered a new one. Let me know which way you want to go on the tables.",
+  "questions": [
+   {
+    "prompt": "Which of the following is correct according to the passage?",
+    "options": [
+     "There are too few chairs for the event on Friday.",
+     "The school would charge more for lending its tables than the rental company.",
+     "A new projector has been ordered to replace a broken one.",
+     "The writer is waiting for Marcus to choose how to get more tables."
+    ],
+    "answer": 3,
+    "explain": "탁자를 빌릴 방법을 정해 달라고 요청한다. 의자는 충분하고 학교는 무료이며 주문한 것은 프로젝터가 아니라 케이블이다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "usable",
+    "ko": "쓸 만한"
+   },
+   {
+    "en": "altogether",
+    "ko": "아예"
+   },
+   {
+    "en": "frayed",
+    "ko": "해진"
+   }
+  ]
+ },
+ {
+  "id": "r3-4-09",
+  "part": "R3",
+  "set": 4,
+  "passage": "The annual Elmford Lantern Walk will take a different route this year because the old stone bridge is closed for repairs. Walkers will set off from the market square at seven, follow the river on the north bank, and finish at the school field rather than in the park. The new route is about a kilometer shorter and has no steps, so families with strollers should find it easier. Lantern-making sessions will be held as usual on the two Saturdays before the event. Candles are not permitted; battery lights may be bought at the square for a small sum, and the money will go to the bridge repair fund.",
+  "questions": [
+   {
+    "prompt": "Which of the following is correct according to the passage?",
+    "options": [
+     "The walk will end in the park as it has before.",
+     "Walkers are encouraged to carry candles in their lanterns.",
+     "This year's walk will be easier for people pushing strollers.",
+     "The lantern-making sessions have been canceled."
+    ],
+    "answer": 2,
+    "explain": "새 경로는 계단이 없어 유모차 가족에게 편하다. 종착점은 학교 운동장이고 초는 금지되며 만들기 수업은 예정대로 한다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "set off",
+    "ko": "출발하다"
+   },
+   {
+    "en": "stroller",
+    "ko": "유모차"
+   },
+   {
+    "en": "permit",
+    "ko": "허용하다"
+   }
+  ]
+ },
+ {
+  "id": "r3-4-10",
+  "part": "R3",
+  "set": 4,
+  "passage": "Bamboo can rise astonishingly fast; some kinds gain many centimeters in a single day during the growing season. A shoot does not thicken year by year as the trunk of an ordinary tree does. It emerges from the ground with roughly the width it will keep, and reaches its full height within a few months. What follows is a slower process in which the walls harden. A stem cut too soon is soft and likely to shrink, so builders usually wait several years. Because new shoots spring from the same underground network, cutting mature stems does not kill the plant, which is one reason growers can harvest a grove again and again.",
+  "questions": [
+   {
+    "prompt": "Which of the following is correct according to the passage?",
+    "options": [
+     "Its stem grows wider every year like an ordinary trunk.",
+     "A bamboo stem reaches full height well before it is ready for building.",
+     "Builders prefer stems cut in their first few months.",
+     "Harvesting mature stems usually destroys the whole plant."
+    ],
+    "answer": 1,
+    "explain": "몇 달 만에 다 자라지만 벽이 단단해지기까지 몇 년을 기다린다. 굵기는 거의 변하지 않고 베어도 식물은 죽지 않는다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "shoot",
+    "ko": "새순"
+   },
+   {
+    "en": "emerge",
+    "ko": "나오다"
+   },
+   {
+    "en": "grove",
+    "ko": "숲"
+   }
+  ]
+ },
+ {
+  "id": "r3-4-11",
+  "part": "R3",
+  "set": 4,
+  "passage": "Daniel Okoro coaches a youth football team on weekday evenings, a role he took on when no other parent would. He knew little about the game. During the first season he borrowed drills from videos and ran practices that looked impressive and tired everyone out. The children improved very little. The change came when he began ending each session by asking two players what they had found hard. Their answers were rarely what he had guessed. One could not tell where to stand; another was afraid of the ball. He now plans each week around these remarks, and he says that he talks far less than he used to.",
+  "questions": [
+   {
+    "prompt": "Which of the following is correct according to the passage?",
+    "options": [
+     "He volunteered because he had once played the game professionally.",
+     "The drills taken from videos led to rapid progress.",
+     "He speaks to the team more than he did at first.",
+     "Players' comments now shape what Okoro does at practice."
+    ],
+    "answer": 3,
+    "explain": "선수들이 어렵다고 한 점을 중심으로 주간 계획을 짠다. 그는 축구를 거의 몰랐고 영상 훈련의 효과는 적었으며 말수는 줄었다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "take on",
+    "ko": "맡다"
+   },
+   {
+    "en": "drill",
+    "ko": "훈련"
+   },
+   {
+    "en": "remark",
+    "ko": "말"
+   }
+  ]
+ },
+ {
+  "id": "r3-4-13",
+  "part": "R3",
+  "set": 4,
+  "passage": "To the editor: Your article reports that the town may remove the two benches outside the post office on Hill Street because shopkeepers say people linger there. Some do. My neighbor is one of them. She has a bad hip, and the walk from our building to the pharmacy is just long enough that she cannot manage it without sitting down once on the way. Without that seat she would not go by herself at all. I understand that a doorway crowded with idle people is no help to a business. Before anyone unscrews the bolts, though, I would ask the council to spend one morning there and count who sits down and for how long.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "The writer believes that nobody ever lingers on the benches.",
+     "The writer's neighbor has already stopped going to the pharmacy.",
+     "The writer wants people who need a rest considered before a decision.",
+     "The council has voted to keep the benches where they are."
+    ],
+    "answer": 2,
+    "explain": "철거 전에 누가 얼마나 앉는지 살펴 달라고 했으므로 쉬어야 하는 사람을 고려해 달라는 뜻이다. 머무는 사람이 있다는 것은 인정했고 결정은 아직 나지 않았다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "linger",
+    "ko": "머물다"
+   },
+   {
+    "en": "idle",
+    "ko": "빈둥거리는"
+   },
+   {
+    "en": "bolt",
+    "ko": "볼트"
+   }
+  ]
+ },
+ {
+  "id": "r3-4-14",
+  "part": "R3",
+  "set": 4,
+  "passage": "Last autumn, our neighborhood bakery stopped trying to keep every kind of bread in stock until closing time. By late afternoon the shelves now hold only two or three kinds, and a sign explains that the rest have sold out for the day. The owner, Ana Ruiz, says a few regulars grumbled at first. She used to bake enough that every variety was available at six, and much of it went to waste. These days she notes what runs out and when, and adjusts the next morning's batches. Customers who want a particular loaf can ask her to set one aside by phoning before noon.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "The bakery now closes earlier than it did before last autumn.",
+     "Regular customers can no longer get the loaf they want.",
+     "Ruiz bakes the same quantity of each kind every morning.",
+     "Ruiz accepts some empty shelves in order to throw away less bread."
+    ],
+    "answer": 3,
+    "explain": "전에는 끝까지 모든 빵을 갖추느라 많이 버렸으나 지금은 품절을 감수하고 양을 조절한다. 전화하면 원하는 빵을 남겨 둘 수 있다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "regular",
+    "ko": "단골"
+   },
+   {
+    "en": "batch",
+    "ko": "한 번 굽는 양"
+   },
+   {
+    "en": "set aside",
+    "ko": "따로 두다"
+   }
+  ]
+ },
+ {
+  "id": "r3-4-15",
+  "part": "R3",
+  "set": 4,
+  "passage": "The language app that my cousin uses rewards her for studying every day with a count of unbroken days. She was proud when it passed two hundred. Lately, though, I have watched her open it a few minutes before midnight, pick the easiest review lesson she can find, tap through it, and close it. The number goes up, and she puts the phone away for the night. When I asked what she had learned that week, she thought for a while and mentioned a word for spoon. She does not want to stop, she told me, because losing the count after all that time would feel dreadful.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "Keeping the count going has come to matter more to her than learning.",
+     "She is planning to delete the app as soon as the count reaches a round number.",
+     "The app offers no lessons other than easy reviews.",
+     "Her ability in the language has improved greatly this week."
+    ],
+    "answer": 0,
+    "explain": "자정 직전 가장 쉬운 복습만 누르고 닫으며 기록을 잃기 싫어서 계속한다고 했으므로 학습보다 연속 기록이 중요해진 것이다. 쉬운 수업만 있는 것이 아니라 그녀가 고르는 것이다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "unbroken",
+    "ko": "끊기지 않은"
+   },
+   {
+    "en": "dreadful",
+    "ko": "끔찍한"
+   }
+  ]
+ },
+ {
+  "id": "r3-4-16",
+  "part": "R3",
+  "set": 4,
+  "passage": "A landlord in our district has begun asking applicants for a room to fill in a form that runs to four pages. It requests not only proof of income and a reference from a previous landlord, which are usual, but also the names of friends, a list of weekend habits, and access to social media accounts. A tenants' group advises applicants to ask which items are required and how long the answers will be kept. Some people, the group admits, will hand over everything, because rooms are scarce and another applicant is always waiting. It is urging the council to set limits on what may be requested.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "The group objects to landlords asking applicants for any kind of proof of income.",
+     "The group doubts that individual applicants can easily refuse such requests.",
+     "The council has already limited what landlords may ask.",
+     "Most rooms in the district currently stand empty."
+    ],
+    "answer": 1,
+    "explain": "방이 부족해 결국 다 내주는 사람이 있다고 인정하고 의회에 제한을 요구하므로 개인이 거절하기 어렵다고 본다. 소득 증명 요구는 통상적이라고 했다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "applicant",
+    "ko": "지원자"
+   },
+   {
+    "en": "scarce",
+    "ko": "부족한"
+   },
+   {
+    "en": "urge",
+    "ko": "촉구하다"
+   }
+  ]
+ },
+ {
+  "id": "r3-4-17",
+  "part": "R3",
+  "set": 4,
+  "passage": "The chess club at Westfield Community Hall used to seat newcomers against whoever was free, and many of them did not return after a first evening. A retired member, Mr. Lindqvist, suggested a change. Beginners are now paired with each other for the first few weeks, and a stronger player sits nearby to answer questions when asked. Attendance by new members has since held up well. Some veterans had feared that the beginners would never improve if they were not beaten regularly. So far, several of them have asked on their own for a game against a better player once they felt ready.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "Veterans are no longer permitted to play against new members.",
+     "Beginners at the club have so far shown no wish at all to face stronger players.",
+     "Heavy early defeats may have discouraged some newcomers from coming back.",
+     "Mr. Lindqvist joined the club only after the change was made."
+    ],
+    "answer": 2,
+    "explain": "아무나와 붙였을 때 많은 초심자가 안 돌아왔고 초심자끼리 붙이자 참석이 유지되었으므로 초반 대패가 의욕을 꺾었을 수 있다. 준비되면 강자와의 대국을 스스로 요청한다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "pair",
+    "ko": "짝짓다"
+   },
+   {
+    "en": "veteran",
+    "ko": "고참"
+   },
+   {
+    "en": "discourage",
+    "ko": "낙담시키다"
+   }
+  ]
+ },
+ {
+  "id": "r4-4-01",
+  "part": "R4",
+  "set": 4,
+  "passage": "Notice to Allotment Holders: Water Use This Summer\n\nThe rain barrels at the north and south gates were both dry by the middle of July last year, and several of us ended up carrying water from home. The committee has discussed what to do, and here is what will change from June 1.\n\nThe mains tap will be open only before nine in the morning and after six in the evening. Water put on the soil at those hours soaks in; at noon much of it is lost to the sun. Sprinklers will no longer be allowed, though hoses held by hand and watering cans are fine. Plot holders who cannot come at those times may ask the secretary for an exception.\n\nWe are also ordering two more barrels, to be fed from the roof of the tool hut. These should be in place by late May. They will not solve the problem by themselves, so please consider covering bare earth with straw or grass cuttings. A heap of cuttings from the paths will be left beside the hut, free to anyone who wants them.\n\nNo one will be fined. We are relying on neighbors to remind one another, kindly, when they forget.",
+  "questions": [
+   {
+    "prompt": "Why was this notice written?",
+    "options": [
+     "To ask members to share the cost of buying new rain barrels",
+     "To announce fines for those who waste water",
+     "To explain how the site will try to save water in summer",
+     "To find volunteers to carry water from home"
+    ],
+    "answer": 2,
+    "explain": "여름 물 부족에 대비한 급수 시간, 살수기 금지, 빗물통 추가 등 절수 방침을 알리는 글이다. 벌금은 없다고 했다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "Which of the following is correct according to the notice?",
+    "options": [
+     "Watering by hand with a hose is still permitted.",
+     "The mains tap will be open at noon from June.",
+     "The new barrels will be filled from the tap.",
+     "Grass cuttings will be sold beside the tool hut."
+    ],
+    "answer": 0,
+    "explain": "손에 든 호스와 물뿌리개는 허용된다. 새 빗물통은 창고 지붕에서 물을 받고 풀 깎은 것은 무료다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "soak in",
+    "ko": "스며들다"
+   },
+   {
+    "en": "exception",
+    "ko": "예외"
+   },
+   {
+    "en": "cuttings",
+    "ko": "깎은 풀"
+   }
+  ]
+ },
+ {
+  "id": "r4-4-02",
+  "part": "R4",
+  "set": 4,
+  "passage": "A Center That Lends Quiet\n\nAsk people what a community center offers and most will say classes. At the Harlow Center, the most requested item last winter was a small room with a door.\n\nThe center has four such rooms, once used to store old newspapers. Since they were cleared out and fitted with a desk and a lamp, they have been booked almost without a break. Students prepare for examinations in them. A man in his fifties used one for a job interview held by video, because he had no quiet corner at home. A woman who works nights comes to sleep for an hour, which the staff have decided not to mind.\n\nThe director, Grace Mbeki, says the demand took her by surprise but should not have. Many residents live in shared flats where the kitchen table is the only surface. A dance class can be replaced by a video at home; a silent hour cannot.\n\nThe difficulty is that four rooms are too few, and some people are turned away. Mbeki is reluctant to charge for them, since those who could pay are the least likely to need them. She has instead limited each booking to two hours and is asking the council for money to divide a disused office into three more.",
+  "questions": [
+   {
+    "prompt": "What is the article mainly about?",
+    "options": [
+     "A fall in the number of people joining classes at a center",
+     "A community center's private rooms and the need they meet",
+     "A plan to charge residents for studying at a community center",
+     "The history of how newspapers were stored at the Harlow Center"
+    ],
+    "answer": 1,
+    "explain": "도서관의 작은 방이 큰 수요를 끌며 어떤 필요를 채우는지 다룬다. 요금 부과는 꺼린다고 했다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "What can be inferred from the article?",
+    "options": [
+     "The rooms are reserved for students preparing for exams.",
+     "Mbeki expects the demand to disappear before long.",
+     "The council has already agreed to pay for three more rooms.",
+     "Many users of the rooms lack a suitable space at home."
+    ],
+    "answer": 3,
+    "explain": "공유 주택에 살고 집에 조용한 구석이 없다는 사례들로 보아 집에 적당한 공간이 없는 이용자가 많다. 예산은 요청 중이다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "take by surprise",
+    "ko": "놀라게 하다"
+   },
+   {
+    "en": "reluctant",
+    "ko": "꺼리는"
+   },
+   {
+    "en": "disused",
+    "ko": "쓰지 않는"
+   }
+  ]
+ },
+ {
+  "id": "r4-4-03",
+  "part": "R4",
+  "set": 4,
+  "passage": "In Defense of the Wrong Turn\n\nMy phone now knows the way everywhere, and it is very good at it. I set off, a calm voice tells me when to turn, and I arrive without having noticed much between the two ends. Last month the battery died halfway to a friend's new house, and I had to find it from a half-remembered address.\n\nIt took twice as long. I passed a hardware shop I had been meaning to look for, a bakery I did not know existed, and the same red door three times. By the end I could have drawn the neighborhood. After a year of being guided around my own district, I could not have drawn that.\n\nI do not propose that anyone throw away a map. Someone rushing to a hospital should take the fastest route offered and be grateful. My complaint is narrower. We have come to treat every journey as that kind of journey, as though any minute not spent arriving were a minute lost. Some trips could afford to be slow, and we might learn something on them if, now and then, we looked up and guessed.",
+  "questions": [
+   {
+    "prompt": "What is the writer mainly arguing?",
+    "options": [
+     "Navigation on phones is too unreliable to be trusted.",
+     "People should give up maps when traveling in their own district.",
+     "The fastest route is rarely the best one in an emergency.",
+     "Finding one's own way can sometimes be worth the extra time."
+    ],
+    "answer": 3,
+    "explain": "때로는 스스로 길을 찾으며 느리게 가는 것이 배움이 된다는 주장이다. 지도를 버리자는 것은 아니며 응급 때는 빠른 길을 권한다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "What can be inferred about the writer?",
+    "options": [
+     "The writer had never visited the district before that day.",
+     "Searching for the house taught the writer more than guidance had.",
+     "The writer now refuses to carry a phone on any journey.",
+     "The writer arrived sooner than the phone would have predicted."
+    ],
+    "answer": 1,
+    "explain": "길을 헤맨 뒤 동네를 그릴 수 있게 되었지만 1년간 안내받을 때는 그러지 못했다. 자기 동네를 안내받아 다녔다고 했다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "set off",
+    "ko": "출발하다"
+   },
+   {
+    "en": "grateful",
+    "ko": "고마워하는"
+   },
+   {
+    "en": "narrow",
+    "ko": "범위가 좁은"
+   }
+  ]
+ },
+ {
+  "id": "r4-4-04",
+  "part": "R4",
+  "set": 4,
+  "passage": "From: Priya Nair\nTo: Customer Service, Lumen Home Goods\nSubject: Order of the standing lamp\n\nHello,\n\nI received the lamp I ordered on November 3, and I am writing about two things.\n\nFirst, the shade arrived with a crease down one side. I have attached a photograph. It is not torn, and the lamp itself works well, so I would rather not send the whole thing back. If you can post me a replacement shade, that would be ideal. I still have the packing box and can return the damaged one if you need it.\n\nSecond, my card statement shows two charges for delivery on the same day, each of the same amount. I ordered only the lamp, and the confirmation message lists a single delivery fee. Could you check whether this is an error and, if so, refund the extra charge to the same card?\n\nI should mention that I will be away from the 18th to the 25th, so anything sent during that week would sit on my doorstep. Before or after would be fine.\n\nThank you,\nPriya Nair",
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the email?",
+    "options": [
+     "To report a damaged part and a possible double charge",
+     "To ask for permission to return a lamp that does not work at all",
+     "To cancel an order made on November 3",
+     "To change the address for a future delivery"
+    ],
+    "answer": 0,
+    "explain": "갓의 구김과 배송비 이중 청구 두 가지를 알린다. 램프는 잘 작동하며 전체 반품은 원하지 않는다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "Which of the following is correct according to the email?",
+    "options": [
+     "The shade of the lamp has a large tear in it.",
+     "The confirmation message Ms. Nair received lists two separate delivery fees.",
+     "Ms. Nair would prefer that a new shade not arrive while she is away.",
+     "Ms. Nair has thrown away the packing box."
+    ],
+    "answer": 2,
+    "explain": "18일부터 25일까지 부재이므로 그 전이나 후에 보내 달라고 했다. 갓은 구겨졌을 뿐이고 확인 메시지에는 배송비가 하나다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "crease",
+    "ko": "구김"
+   },
+   {
+    "en": "statement",
+    "ko": "명세서"
+   },
+   {
+    "en": "doorstep",
+    "ko": "문 앞"
+   }
+  ]
+ },
+ {
+  "id": "r4-4-05",
+  "part": "R4",
+  "set": 4,
+  "passage": "Who Pays for Free Returns?\n\nOrder three pairs of shoes, keep one, send back two. Many online stores have made this so easy that some shoppers treat the hallway as a fitting room. The label is printed, the box is resealed, and it costs nothing. It is worth asking what \"nothing\" means.\n\nEach returned parcel must be collected, carried, opened, and examined. A pair of shoes in perfect condition may go back on sale. An item with a mark or a damaged box may be sold off cheaply or, in some cases, discarded, because checking and repacking it costs more than it is worth. A store does not absorb these expenses out of kindness. They are built into prices, so that the customer who orders one pair in the right size helps pay for the one who orders three.\n\nCharging for returns would be a blunt remedy, since clothes bought unseen often do not fit. Better measurements would do more. A few sellers now give the inside length of each shoe in centimeters and report whether earlier buyers found it small or large. Shoppers who have such information have less reason to order in threes, and the parcel that is never sent back is the cheapest of all.",
+  "questions": [
+   {
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     "The reasons why many online shoe stores are now losing their customers",
+     "A proposal to ban the return of items bought online",
+     "The hidden costs of free returns and a way to reduce them",
+     "The steps involved in repacking a damaged box"
+    ],
+    "answer": 2,
+    "explain": "무료 반품의 숨은 비용과 정확한 치수 정보로 줄이는 방법을 다룬다. 반품 금지나 요금 부과를 주장하지 않는다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "Every returned item is eventually sold again at full price.",
+     "Customers who seldom return goods still bear part of the cost.",
+     "The writer thinks a return fee is the best solution.",
+     "Stores currently pay for returns without raising prices."
+    ],
+    "answer": 1,
+    "explain": "비용이 가격에 반영되어 한 켤레만 주문하는 고객도 부담한다. 요금 부과는 거친 해결책이라고 했다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "absorb",
+    "ko": "(비용을) 떠안다"
+   },
+   {
+    "en": "blunt",
+    "ko": "거친, 둔한"
+   },
+   {
+    "en": "remedy",
+    "ko": "해결책"
+   }
+  ]
+ }
+]

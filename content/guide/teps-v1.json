@@ -1,0 +1,1217 @@
+{
+ "id": "teps-v1",
+ "title": "대화 어휘",
+ "summary": "앞뒤 말로 빈칸의 뜻을 우리말로 먼저 정하고, 덩어리째 맞는 보기를 고른다.",
+ "steps": [
+  {
+   "do": "두 사람의 말을 끝까지 읽기",
+   "seconds": 7,
+   "how": "빈칸 앞에서 멈추지 않는다. 이유, 사과, but 뒤처럼 상황을 정하는 말에 눈을 둔다."
+  },
+  {
+   "do": "빈칸 뜻을 우리말로 정하기",
+   "seconds": 3,
+   "how": "보기를 보기 전에 \"미루다, 참다, 바가지\"처럼 한마디로 정한다."
+  },
+  {
+   "do": "덩어리로 맞춰 보기",
+   "seconds": 4,
+   "how": "빈칸 앞뒤의 전치사, 목적어까지 붙여 읽는다. out of, up with, a처럼 남은 조각이 단서다."
+  },
+  {
+   "do": "모르면 지우고 넘기기",
+   "seconds": 2,
+   "how": "뜻이 반대거나 덩어리가 안 되는 보기를 지우고 남은 것을 고른다. 한 문항에 오래 머물지 않는다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "구동사 고르기",
+   "text": "A: {{y|Are we still on for the hike}} on Saturday?\nB: I'd hate to miss it, but {{g|my parents are visiting all weekend}}. Can I take a ____?",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "rain check",
+    "day off",
+    "head start",
+    "second look"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "앞말 읽기",
+     "say": "A가 토요일 약속이 그대로인지 묻는다."
+    },
+    {
+     "do": "뜻 먼저 정하기",
+     "say": "B는 부모님이 와서 못 간다. 빈칸은 \"다음에 하자\"는 뜻이어야 한다."
+    },
+    {
+     "do": "보기 대입",
+     "say": "take a rain check가 다음으로 미룬다는 말이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "반대",
+     "why": "take a day off는 일을 쉰다는 말이라 약속을 미루는 뜻이 없다."
+    },
+    {
+     "at": 2,
+     "tag": "뜻 없음",
+     "why": "head start는 남보다 앞선 출발이다."
+    },
+    {
+     "at": 3,
+     "tag": "비틀기",
+     "why": "take a second look은 다시 본다는 뜻이다."
+    }
+   ]
+  },
+  {
+   "title": "전치사까지 보기",
+   "text": "A: {{y|The heating's been making that noise}} since Monday.\nB: I know. {{g|I can't sleep}}, and I don't see why we should {{y|____}} it any longer. I'll call the landlord.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "put up with",
+    "come up with",
+    "keep up with",
+    "catch up with"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "앞말 읽기",
+     "say": "난방 소음이 며칠째 이어진다."
+    },
+    {
+     "do": "뜻 먼저 정하기",
+     "say": "잠을 못 자고 집주인에게 전화한다. 빈칸은 \"참다\"이다."
+    },
+    {
+     "do": "보기 대입",
+     "say": "네 보기가 up with로 끝난다. 동사가 갈라 준다. 참다는 put up with다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "뜻 다름",
+     "why": "come up with는 생각이나 해법을 내놓는다는 말이다."
+    },
+    {
+     "at": 2,
+     "tag": "뜻 다름",
+     "why": "keep up with는 뒤처지지 않고 따라간다는 말이다."
+    },
+    {
+     "at": 3,
+     "tag": "뜻 다름",
+     "why": "catch up with는 앞선 사람을 따라잡는다는 말이다."
+    }
+   ]
+  },
+  {
+   "title": "관용구의 낱말 하나",
+   "text": "A: {{y|I failed the driving theory test again.}} I'm so stupid.\nB: {{g|Lots of people need three tries.}} Don't ____ yourself up over it.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "pick",
+    "hold",
+    "beat",
+    "turn"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "앞말 읽기",
+     "say": "A가 시험에 떨어져 자신을 탓한다."
+    },
+    {
+     "do": "뜻 먼저 정하기",
+     "say": "B는 위로한다. \"자책하지 마\"가 들어갈 자리다."
+    },
+    {
+     "do": "덩어리 떠올리기",
+     "say": "beat oneself up이 자책하다이다. 뒤의 yourself up까지 맞는다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "비슷함",
+     "why": "pick on은 남을 괴롭힌다는 말이고 pick yourself up은 다시 일어난다는 말이다."
+    },
+    {
+     "at": 1,
+     "tag": "뜻 다름",
+     "why": "hold up은 지연시키다, 버티다라는 뜻이다."
+    },
+    {
+     "at": 3,
+     "tag": "뜻 다름",
+     "why": "turn yourself up은 쓰지 않는 말이다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "낱말 뜻만 더하기",
+   "bad": "\"그는 감기와 함께 내려온다\"로 읽고 come down with를 지운다.",
+   "good": "come down with a cold: 감기에 걸리다",
+   "why": "관용 표현은 낱말 뜻을 더해서는 답이 나오지 않는다."
+  },
+  {
+   "name": "전치사 하나 차이",
+   "bad": "I ran out of an old friend at the mall.",
+   "good": "I ran into an old friend at the mall.",
+   "why": "run out of는 떨어지다, run into는 우연히 만나다이다."
+  },
+  {
+   "name": "비슷한 동사 섞기",
+   "bad": "Let's do it a day.",
+   "good": "Let's call it a day.",
+   "why": "call it a day처럼 굳은 말은 동사를 마음대로 바꿔 쓰지 않는다."
+  },
+  {
+   "name": "대명사 위치",
+   "bad": "I'll put off it until Friday.",
+   "good": "I'll put it off until Friday.",
+   "why": "put off처럼 나뉘는 구동사는 대명사 목적어가 가운데에 온다. look after it처럼 안 나뉘는 것도 있다."
+  },
+  {
+   "name": "글자 그대로의 보기",
+   "bad": "Break a leg를 다리를 다치라는 말로 읽는다.",
+   "good": "공연이나 발표 전에 행운을 비는 말이다.",
+   "why": "상황과 동떨어진 직역 뜻은 오답이 되기 쉽다."
+  },
+  {
+   "name": "방향 착각",
+   "bad": "Beats me를 \"내가 이겼다\"로 읽는다.",
+   "good": "Beats me는 \"나도 모르겠다\"이다.",
+   "why": "짧은 맞장구는 통째로 뜻을 외운다."
+  },
+  {
+   "name": "get over와 get through",
+   "bad": "I finally got over all the paperwork.",
+   "good": "I finally got through all the paperwork.",
+   "why": "일을 끝까지 해치우는 것은 get through, 병이나 충격에서 벗어나는 것은 get over다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "하루 일과와 피곤함",
+   "lead": "통째로 뜻을 알아야 하는 말이다",
+   "view": "says",
+   "items": [
+    {
+     "en": "Let's {{y|call it a day}}.",
+     "ko": "오늘은 그만하자"
+    },
+    {
+     "en": "I'm completely {{y|wiped out}}.",
+     "ko": "완전히 녹초가 됐다"
+    },
+    {
+     "en": "I've been {{y|swamped}} all week.",
+     "ko": "일주일 내내 일에 치였다"
+    },
+    {
+     "en": "I've got {{y|a lot on my plate}}.",
+     "ko": "할 일이 산더미다"
+    },
+    {
+     "en": "I didn't {{y|sleep a wink}}.",
+     "ko": "한숨도 못 잤다"
+    },
+    {
+     "en": "I think I'll {{y|turn in}}.",
+     "ko": "이제 자야겠다"
+    }
+   ]
+  },
+  {
+   "title": "약속을 잡고 바꾸기",
+   "lead": "만나자는 말에 돌아오는 대답이다",
+   "view": "says",
+   "items": [
+    {
+     "en": "Can I {{y|take a rain check}}?",
+     "ko": "다음으로 미뤄도 될까"
+    },
+    {
+     "en": "{{y|Count me in}}.",
+     "ko": "나도 끼워 줘"
+    },
+    {
+     "en": "I'm afraid you'll have to {{y|count me out}}.",
+     "ko": "나는 빼야겠다"
+    },
+    {
+     "en": "Something {{y|came up}}.",
+     "ko": "갑자기 일이 생겼다"
+    },
+    {
+     "en": "Let's {{y|play it by ear}}.",
+     "ko": "상황 봐서 정하자"
+    },
+    {
+     "en": "Our plans are still {{y|up in the air}}.",
+     "ko": "아직 정해진 게 없다"
+    }
+   ]
+  },
+  {
+   "title": "깜빡함과 정신 팔림",
+   "lead": "잊었다, 몰랐다를 돌려 말한다",
+   "view": "says",
+   "items": [
+    {
+     "en": "It {{y|slipped my mind}}.",
+     "ko": "깜빡했다"
+    },
+    {
+     "en": "It's {{y|on the tip of my tongue}}.",
+     "ko": "생각날 듯 말 듯하다"
+    },
+    {
+     "en": "That doesn't {{y|ring a bell}}.",
+     "ko": "들어 본 기억이 없다"
+    },
+    {
+     "en": "I was {{y|miles away}}.",
+     "ko": "딴생각을 하고 있었다"
+    },
+    {
+     "en": "It went {{y|in one ear and out the other}}.",
+     "ko": "듣고도 바로 잊었다"
+    },
+    {
+     "en": "Thanks for {{y|jogging my memory}}.",
+     "ko": "덕분에 기억났다"
+    }
+   ]
+  },
+  {
+   "title": "돈과 쇼핑",
+   "lead": "가격 반응은 비쌈과 쌈을 먼저 가른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a rip-off",
+     "ko": "바가지",
+     "ex": "Ten dollars for plain water is a rip-off.",
+     "exKo": "맹물이 10달러면 바가지다."
+    },
+    {
+     "en": "a steal",
+     "ko": "거저나 다름없는 값",
+     "ex": "At half price, that jacket is a steal.",
+     "exKo": "반값이면 그 재킷은 거저다."
+    },
+    {
+     "en": "cost an arm and a leg",
+     "ko": "엄청나게 비싸다",
+     "ex": "Fixing the roof cost us an arm and a leg.",
+     "exKo": "지붕 수리에 큰돈이 들었다."
+    },
+    {
+     "en": "be on a tight budget",
+     "ko": "돈이 빠듯하다",
+     "ex": "I'm on a tight budget until payday.",
+     "exKo": "월급날까지 돈이 빠듯하다."
+    },
+    {
+     "en": "splurge on",
+     "ko": "~에 크게 쓰다",
+     "ex": "We splurged on a nice hotel for once.",
+     "exKo": "한 번쯤 좋은 호텔에 돈을 썼다."
+    },
+    {
+     "en": "foot the bill",
+     "ko": "비용을 내다",
+     "ex": "My uncle offered to foot the bill.",
+     "exKo": "삼촌이 비용을 내겠다고 했다."
+    }
+   ]
+  },
+  {
+   "title": "건강과 컨디션",
+   "lead": "병이 나는 말과 낫는 말을 묶는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "come down with",
+     "ko": "(병에) 걸리다",
+     "ex": "I think I'm coming down with a cold.",
+     "exKo": "감기에 걸리려는 것 같다."
+    },
+    {
+     "en": "under the weather",
+     "ko": "몸이 안 좋은",
+     "ex": "I'm a bit under the weather today.",
+     "exKo": "오늘 몸이 좀 안 좋다."
+    },
+    {
+     "en": "be on the mend",
+     "ko": "회복 중이다",
+     "ex": "Dad had the flu, but he's on the mend.",
+     "exKo": "아버지는 독감이었지만 낫는 중이다."
+    },
+    {
+     "en": "get over",
+     "ko": "(병, 충격에서) 벗어나다",
+     "ex": "It took me a week to get over that bug.",
+     "exKo": "그 병에서 낫는 데 일주일 걸렸다."
+    },
+    {
+     "en": "pass out",
+     "ko": "기절하다",
+     "ex": "It was so hot that I nearly passed out.",
+     "exKo": "너무 더워서 기절할 뻔했다."
+    },
+    {
+     "en": "wear off",
+     "ko": "(효과, 통증이) 사라지다",
+     "ex": "The medicine wore off by noon.",
+     "exKo": "정오쯤 약효가 떨어졌다."
+    }
+   ]
+  },
+  {
+   "title": "조언과 응원",
+   "lead": "상대 고민에 건네는 말이다",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|Hang in there}}.",
+     "ko": "조금만 버텨"
+    },
+    {
+     "en": "{{y|Go for it}}.",
+     "ko": "한번 해 봐"
+    },
+    {
+     "en": "You should {{y|sleep on it}}.",
+     "ko": "하룻밤 생각해 봐"
+    },
+    {
+     "en": "Don't {{y|beat yourself up}}.",
+     "ko": "너무 자책하지 마"
+    },
+    {
+     "en": "{{y|Break a leg}}.",
+     "ko": "(공연 전) 행운을 빌어"
+    },
+    {
+     "en": "{{y|Keep your chin up}}.",
+     "ko": "기운 내"
+    }
+   ]
+  },
+  {
+   "title": "동의, 거절, 모르겠음",
+   "lead": "짧은 맞장구의 방향을 가린다",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|You can say that again}}.",
+     "ko": "정말 맞는 말이다"
+    },
+    {
+     "en": "{{y|I couldn't agree more}}.",
+     "ko": "전적으로 동의한다"
+    },
+    {
+     "en": "{{y|Beats me}}.",
+     "ko": "나도 모르겠다"
+    },
+    {
+     "en": "{{y|No way}}.",
+     "ko": "말도 안 돼, 절대 안 돼"
+    },
+    {
+     "en": "{{y|Fair enough}}.",
+     "ko": "알겠어, 일리가 있네"
+    },
+    {
+     "en": "{{y|I'm not so sure about that}}.",
+     "ko": "글쎄, 동의하기 어렵다"
+    }
+   ]
+  },
+  {
+   "title": "직장과 학교",
+   "lead": "일이 어떻게 되어 가는지 묻고 답한다",
+   "view": "says",
+   "items": [
+    {
+     "en": "Can you {{y|fill me in}}?",
+     "ko": "무슨 일인지 알려 줘"
+    },
+    {
+     "en": "I'll {{y|keep you posted}}.",
+     "ko": "진행 상황을 계속 알려 줄게"
+    },
+    {
+     "en": "We're {{y|on the same page}}.",
+     "ko": "우리 생각이 같다"
+    },
+    {
+     "en": "We're {{y|back to square one}}.",
+     "ko": "처음으로 돌아갔다"
+    },
+    {
+     "en": "I'm still {{y|learning the ropes}}.",
+     "ko": "아직 일을 배우는 중이다"
+    },
+    {
+     "en": "Can you {{y|fill in for}} me?",
+     "ko": "내 일을 대신해 줄래"
+    }
+   ]
+  },
+  {
+   "title": "get 구동사",
+   "lead": "get은 뒤의 전치사가 뜻을 정한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "get along with",
+     "ko": "~와 잘 지내다",
+     "ex": "I get along with my new roommate.",
+     "exKo": "새 룸메이트와 잘 지낸다."
+    },
+    {
+     "en": "get by",
+     "ko": "그럭저럭 살아가다",
+     "ex": "We can get by on one income for now.",
+     "exKo": "당분간은 한 사람 수입으로 버틸 수 있다."
+    },
+    {
+     "en": "get away with",
+     "ko": "잘못하고도 무사하다",
+     "ex": "He can't get away with being late forever.",
+     "exKo": "그가 계속 지각하고 무사할 수는 없다."
+    },
+    {
+     "en": "get around to",
+     "ko": "(미루다가) 마침내 하다",
+     "ex": "I finally got around to cleaning the attic.",
+     "exKo": "드디어 다락을 청소했다."
+    },
+    {
+     "en": "get through",
+     "ko": "끝내다, 견뎌 내다",
+     "ex": "I have to get through these forms today.",
+     "exKo": "오늘 이 서류를 다 끝내야 한다."
+    },
+    {
+     "en": "get rid of",
+     "ko": "없애다",
+     "ex": "I can't get rid of this cough.",
+     "exKo": "이 기침이 떨어지지 않는다."
+    }
+   ]
+  },
+  {
+   "title": "take 구동사",
+   "lead": "take는 시작, 닮음, 인수를 자주 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "take up",
+     "ko": "(취미를) 시작하다",
+     "ex": "She took up pottery last spring.",
+     "exKo": "그녀는 지난봄 도예를 시작했다."
+    },
+    {
+     "en": "take after",
+     "ko": "(가족을) 닮다",
+     "ex": "Mina takes after her grandmother.",
+     "exKo": "미나는 할머니를 닮았다."
+    },
+    {
+     "en": "take over",
+     "ko": "넘겨받다",
+     "ex": "Can you take over while I eat?",
+     "exKo": "내가 먹는 동안 맡아 줄래?"
+    },
+    {
+     "en": "take to",
+     "ko": "~이 마음에 들게 되다",
+     "ex": "Our dog took to the new neighbor at once.",
+     "exKo": "개가 새 이웃을 금방 따랐다."
+    },
+    {
+     "en": "take back",
+     "ko": "(한 말을) 취소하다",
+     "ex": "I take back what I said about the movie.",
+     "exKo": "그 영화에 대해 한 말은 취소한다."
+    },
+    {
+     "en": "take it easy",
+     "ko": "쉬엄쉬엄 하다",
+     "ex": "Take it easy this weekend.",
+     "exKo": "이번 주말은 푹 쉬어."
+    }
+   ]
+  },
+  {
+   "title": "come 구동사",
+   "lead": "come은 생겨남과 마주침이 많다",
+   "view": "words",
+   "items": [
+    {
+     "en": "come across",
+     "ko": "우연히 발견하다",
+     "ex": "I came across my old diary yesterday.",
+     "exKo": "어제 옛 일기장을 우연히 찾았다."
+    },
+    {
+     "en": "come up with",
+     "ko": "(생각을) 내놓다",
+     "ex": "Who came up with that slogan?",
+     "exKo": "그 구호는 누가 생각해 냈어?"
+    },
+    {
+     "en": "come up",
+     "ko": "(일이) 생기다, 화제에 오르다",
+     "ex": "Your name came up at lunch.",
+     "exKo": "점심때 네 이야기가 나왔다."
+    },
+    {
+     "en": "come around",
+     "ko": "생각을 바꿔 받아들이다",
+     "ex": "Mom will come around eventually.",
+     "exKo": "엄마도 결국 받아들일 거다."
+    },
+    {
+     "en": "come through",
+     "ko": "(기대대로) 해 주다",
+     "ex": "You really came through for me.",
+     "exKo": "네가 정말 큰 힘이 되었다."
+    },
+    {
+     "en": "come off as",
+     "ko": "~한 인상을 주다",
+     "ex": "He can come off as rude at first.",
+     "exKo": "그는 처음에 무례해 보일 수 있다."
+    }
+   ]
+  },
+  {
+   "title": "turn 구동사 짝",
+   "lead": "뒤에 붙는 말 하나로 뜻이 갈린다",
+   "view": "pair",
+   "heads": [
+    "한쪽",
+    "다른 쪽"
+   ],
+   "items": [
+    {
+     "en": "turn down",
+     "form": "turn up",
+     "ko": "거절 / 나타남",
+     "ex": "He turned down the offer.",
+     "exKo": "그는 제안을 거절했다."
+    },
+    {
+     "en": "turn off",
+     "form": "turn on",
+     "ko": "끔 / 켬",
+     "ex": "Turn off the stove before you leave.",
+     "exKo": "나가기 전에 불을 꺼."
+    },
+    {
+     "en": "turn in",
+     "form": "turn out",
+     "ko": "제출 / 판명",
+     "ex": "I have to turn in my essay by noon.",
+     "exKo": "정오까지 글을 내야 한다."
+    },
+    {
+     "en": "turn into",
+     "form": "turn to",
+     "ko": "변함 / 기댐",
+     "ex": "The light rain turned into a storm.",
+     "exKo": "가랑비가 폭풍으로 변했다."
+    },
+    {
+     "en": "turn around",
+     "form": "turn over",
+     "ko": "호전 / 넘김",
+     "ex": "The new chef turned the place around.",
+     "exKo": "새 주방장이 가게를 되살렸다."
+    }
+   ]
+  },
+  {
+   "title": "put 구동사",
+   "lead": "put off와 put up with를 먼저 가른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "put off",
+     "ko": "미루다",
+     "ex": "Stop putting off that phone call.",
+     "exKo": "그 전화를 그만 미뤄."
+    },
+    {
+     "en": "put up with",
+     "ko": "참다",
+     "ex": "I can't put up with this noise.",
+     "exKo": "이 소음은 못 참겠다."
+    },
+    {
+     "en": "put up",
+     "ko": "재워 주다",
+     "ex": "My cousin can put us up for the night.",
+     "exKo": "사촌이 하룻밤 재워 줄 수 있다."
+    },
+    {
+     "en": "put together",
+     "ko": "조립하다, 만들다",
+     "ex": "It took an hour to put the desk together.",
+     "exKo": "책상 조립에 한 시간 걸렸다."
+    },
+    {
+     "en": "put out",
+     "ko": "(불을) 끄다",
+     "ex": "They put out the campfire before bed.",
+     "exKo": "그들은 자기 전에 모닥불을 껐다."
+    },
+    {
+     "en": "put aside",
+     "ko": "따로 모아 두다",
+     "ex": "I put aside a little money each month.",
+     "exKo": "매달 돈을 조금씩 모은다."
+    }
+   ]
+  },
+  {
+   "title": "bring과 go 구동사",
+   "lead": "bring은 꺼내 옴, go는 진행이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "bring up",
+     "ko": "(화제를) 꺼내다",
+     "ex": "Don't bring up my diet at dinner.",
+     "exKo": "저녁 자리에서 내 다이어트 이야기는 꺼내지 마."
+    },
+    {
+     "en": "bring about",
+     "ko": "(변화를) 일으키다",
+     "ex": "The new manager brought about big changes.",
+     "exKo": "새 관리자가 큰 변화를 일으켰다."
+    },
+    {
+     "en": "go over",
+     "ko": "검토하다",
+     "ex": "Let's go over the plan once more.",
+     "exKo": "계획을 한 번 더 검토하자."
+    },
+    {
+     "en": "go through",
+     "ko": "(힘든 일을) 겪다",
+     "ex": "She went through a rough year.",
+     "exKo": "그녀는 힘든 한 해를 겪었다."
+    },
+    {
+     "en": "go off",
+     "ko": "(알람이) 울리다",
+     "ex": "My alarm didn't go off this morning.",
+     "exKo": "오늘 아침 알람이 안 울렸다."
+    },
+    {
+     "en": "go with",
+     "ko": "어울리다, ~로 고르다",
+     "ex": "I'll go with the blue one.",
+     "exKo": "파란 것으로 할게."
+    }
+   ]
+  },
+  {
+   "title": "run과 break 구동사",
+   "lead": "뒤에 붙는 말까지 한 덩어리로 외운다",
+   "view": "words",
+   "items": [
+    {
+     "en": "run out of",
+     "ko": "~이 떨어지다",
+     "ex": "We've run out of printer paper.",
+     "exKo": "프린터 용지가 떨어졌다."
+    },
+    {
+     "en": "run into",
+     "ko": "우연히 만나다",
+     "ex": "I ran into my old coach downtown.",
+     "exKo": "시내에서 옛 코치를 마주쳤다."
+    },
+    {
+     "en": "run late",
+     "ko": "늦어지다",
+     "ex": "I'm running late, so start without me.",
+     "exKo": "늦어지니 먼저 시작해."
+    },
+    {
+     "en": "break down",
+     "ko": "고장 나다",
+     "ex": "Our car broke down on the highway.",
+     "exKo": "고속도로에서 차가 고장 났다."
+    },
+    {
+     "en": "break up",
+     "ko": "헤어지다, 해산하다",
+     "ex": "Did you hear that they broke up?",
+     "exKo": "그들이 헤어졌다는 말 들었어?"
+    },
+    {
+     "en": "break in",
+     "ko": "길들이다, 침입하다",
+     "ex": "I'm still breaking in these boots.",
+     "exKo": "이 부츠를 아직 길들이는 중이다."
+    }
+   ]
+  },
+  {
+   "title": "keep과 set 구동사",
+   "lead": "keep은 유지, set은 시작과 지연이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "keep an eye on",
+     "ko": "지켜보다",
+     "ex": "Could you keep an eye on my bag?",
+     "exKo": "내 가방 좀 봐 줄래?"
+    },
+    {
+     "en": "keep up with",
+     "ko": "뒤처지지 않다",
+     "ex": "I can't keep up with all these emails.",
+     "exKo": "이 많은 메일을 따라갈 수가 없다."
+    },
+    {
+     "en": "keep in touch",
+     "ko": "연락하고 지내다",
+     "ex": "Let's keep in touch after you move.",
+     "exKo": "이사 가도 연락하자."
+    },
+    {
+     "en": "set up",
+     "ko": "설치하다, 잡다",
+     "ex": "I'll set up a meeting for Friday.",
+     "exKo": "금요일 회의를 잡겠다."
+    },
+    {
+     "en": "set back",
+     "ko": "늦추다, 차질을 주다",
+     "ex": "The storm set us back two weeks.",
+     "exKo": "폭풍 때문에 2주 늦어졌다."
+    },
+    {
+     "en": "set off",
+     "ko": "출발하다",
+     "ex": "We set off before sunrise.",
+     "exKo": "우리는 해 뜨기 전에 출발했다."
+    }
+   ]
+  },
+  {
+   "title": "fall과 hold 구동사",
+   "lead": "fall은 무산과 의지, hold는 버팀이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "fall through",
+     "ko": "무산되다",
+     "ex": "The sale fell through at the last minute.",
+     "exKo": "거래가 막판에 무산됐다."
+    },
+    {
+     "en": "fall behind",
+     "ko": "뒤처지다",
+     "ex": "I've fallen behind on my reading.",
+     "exKo": "읽을거리가 밀렸다."
+    },
+    {
+     "en": "fall for",
+     "ko": "속아 넘어가다, 반하다",
+     "ex": "Don't fall for those prize emails.",
+     "exKo": "당첨 메일에 속지 마."
+    },
+    {
+     "en": "fall back on",
+     "ko": "(비상시) 기대다",
+     "ex": "At least I have savings to fall back on.",
+     "exKo": "적어도 기댈 저축은 있다."
+    },
+    {
+     "en": "hold on",
+     "ko": "잠깐 기다리다",
+     "ex": "Hold on while I find a pen.",
+     "exKo": "펜을 찾을 동안 기다려."
+    },
+    {
+     "en": "hold off",
+     "ko": "(잠시) 미루다",
+     "ex": "Let's hold off on buying a new sofa.",
+     "exKo": "새 소파 구입은 잠시 미루자."
+    }
+   ]
+  },
+  {
+   "title": "pull, call, pick 구동사",
+   "lead": "시험 보기에 함께 섞이기 쉬운 것들이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "pull off",
+     "ko": "(어려운 일을) 해내다",
+     "ex": "I never thought we could pull it off.",
+     "exKo": "우리가 해낼 줄은 몰랐다."
+    },
+    {
+     "en": "pull over",
+     "ko": "차를 길가에 대다",
+     "ex": "Pull over so I can check the map.",
+     "exKo": "지도를 보게 차를 세워 줘."
+    },
+    {
+     "en": "call off",
+     "ko": "취소하다",
+     "ex": "They called off the picnic.",
+     "exKo": "그들은 소풍을 취소했다."
+    },
+    {
+     "en": "call for",
+     "ko": "필요로 하다, 요구하다",
+     "ex": "Good news like this calls for a cake.",
+     "exKo": "이런 좋은 소식엔 케이크가 필요하다."
+    },
+    {
+     "en": "pick up",
+     "ko": "배우다, 데리러 가다",
+     "ex": "I picked up some Spanish on my trip.",
+     "exKo": "여행 중에 스페인어를 좀 익혔다."
+    },
+    {
+     "en": "pick on",
+     "ko": "괴롭히다",
+     "ex": "Stop picking on your brother.",
+     "exKo": "동생 좀 그만 괴롭혀."
+    }
+   ]
+  },
+  {
+   "title": "몸과 물건에 빗댄 말",
+   "lead": "글자 뜻과 다른 뜻을 가진 덩어리다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a piece of cake",
+     "ko": "아주 쉬운 일",
+     "ex": "The quiz was a piece of cake.",
+     "exKo": "그 시험은 식은 죽 먹기였다."
+    },
+    {
+     "en": "a pain in the neck",
+     "ko": "성가신 사람이나 일",
+     "ex": "Parking downtown is a pain in the neck.",
+     "exKo": "시내 주차는 골칫거리다."
+    },
+    {
+     "en": "get cold feet",
+     "ko": "막판에 겁먹다",
+     "ex": "He got cold feet before the speech.",
+     "exKo": "그는 연설 직전에 겁을 먹었다."
+    },
+    {
+     "en": "get the hang of",
+     "ko": "요령을 익히다",
+     "ex": "You'll soon get the hang of it.",
+     "exKo": "곧 요령이 생길 거다."
+    },
+    {
+     "en": "pull someone's leg",
+     "ko": "놀리다, 농담하다",
+     "ex": "Are you pulling my leg?",
+     "exKo": "나 놀리는 거야?"
+    },
+    {
+     "en": "see eye to eye",
+     "ko": "의견이 일치하다",
+     "ex": "We rarely see eye to eye on money.",
+     "exKo": "우리는 돈 문제에서 의견이 잘 안 맞는다."
+    }
+   ]
+  },
+  {
+   "title": "낱말 하나가 비는 말",
+   "lead": "덩어리째 외우면 바로 고른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "give someone a heads-up",
+     "ko": "미리 알려 주다",
+     "ex": "Thanks for giving me a heads-up.",
+     "exKo": "미리 알려 줘서 고맙다."
+    },
+    {
+     "en": "cut corners",
+     "ko": "대충 해서 아끼다",
+     "ex": "We can't cut corners on safety.",
+     "exKo": "안전에서 대충 넘어갈 수는 없다."
+    },
+    {
+     "en": "pull some strings",
+     "ko": "연줄을 쓰다",
+     "ex": "Maybe Jun can pull some strings.",
+     "exKo": "준이 힘을 써 줄지도 모른다."
+    },
+    {
+     "en": "spill the beans",
+     "ko": "비밀을 털어놓다",
+     "ex": "Who spilled the beans about the party?",
+     "exKo": "누가 파티 비밀을 말했어?"
+    },
+    {
+     "en": "hit the books",
+     "ko": "공부에 매달리다",
+     "ex": "Finals are near, so I'd better hit the books.",
+     "exKo": "기말이 가까우니 공부해야겠다."
+    },
+    {
+     "en": "bite off more than you can chew",
+     "ko": "능력 밖의 일을 맡다",
+     "ex": "I bit off more than I could chew.",
+     "exKo": "감당 못 할 일을 맡았다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "A: Did you water my plants?\nB: Oh no, it slipped my ____.",
+   "options": [
+    "head",
+    "mind",
+    "brain",
+    "thought"
+   ],
+   "answer": 1,
+   "why": "slip one's mind가 \"깜빡하다\"라는 덩어리다."
+  },
+  {
+   "q": "A: Do you want to keep working on this?\nB: No, we've done plenty. Let's ____ it a day.",
+   "options": [
+    "name",
+    "make",
+    "take",
+    "call"
+   ],
+   "answer": 3,
+   "why": "call it a day는 오늘 일을 그만한다는 말이다."
+  },
+  {
+   "q": "Half the class is ____ with the flu this week.",
+   "options": [
+    "coming up",
+    "going over",
+    "getting along",
+    "coming down"
+   ],
+   "answer": 3,
+   "why": "come down with는 병에 걸린다는 말이고 come up with는 생각을 내는 말이다."
+  },
+  {
+   "q": "A: Is there any milk?\nB: No, we ____ it this morning.",
+   "options": [
+    "ran into",
+    "ran over",
+    "ran out of",
+    "ran after"
+   ],
+   "answer": 2,
+   "why": "우유가 다 떨어진 상황이므로 run out of다."
+  },
+  {
+   "q": "A: We're going bowling after class. Interested?\nB: Sure, ____!",
+   "options": [
+    "count me out",
+    "never mind",
+    "beats me",
+    "count me in"
+   ],
+   "answer": 3,
+   "why": "Sure로 승낙했으므로 끼워 달라는 말이 온다."
+  },
+  {
+   "q": "A: Should we book a table or just walk in?\nB: Let's ____ and see how hungry everyone is.",
+   "options": [
+    "call it a day",
+    "break the ice",
+    "play it by ear",
+    "hit the books"
+   ],
+   "answer": 2,
+   "why": "그때 가서 정하자는 말은 play it by ear다."
+  },
+  {
+   "q": "A: Forty dollars for a phone cable? \nB: I know. I felt cheated. What a ____!",
+   "options": [
+    "steal",
+    "bargain",
+    "treat",
+    "rip-off"
+   ],
+   "answer": 3,
+   "why": "값이 지나치게 비싸다는 반응이므로 바가지다. steal은 아주 싸다는 말이다."
+  },
+  {
+   "q": "A: Did the flat you wanted work out?\nB: No, it ____ at the last minute.",
+   "options": [
+    "fell for",
+    "fell behind",
+    "fell back on",
+    "fell through"
+   ],
+   "answer": 3,
+   "why": "거래가 무산되는 것은 fall through다."
+  },
+  {
+   "q": "A: Could you ____ my laptop while I get a coffee?\nB: No problem.",
+   "options": [
+    "keep up with",
+    "look forward to",
+    "keep an eye on",
+    "catch sight of"
+   ],
+   "answer": 2,
+   "why": "자리를 비운 동안 지켜 달라는 부탁이다."
+  },
+  {
+   "q": "A: Kevin says he won't come to the reunion.\nB: Give him time. He'll ____.",
+   "options": [
+    "come around",
+    "come across",
+    "come off",
+    "come apart"
+   ],
+   "answer": 0,
+   "why": "지금은 반대해도 생각을 바꿀 것이라는 말이 come around다."
+  },
+  {
+   "q": "A: Did you take the job in Busan?\nB: No, I ____. The commute was too long.",
+   "options": [
+    "turned it up",
+    "turned it down",
+    "turned it in",
+    "turned it on"
+   ],
+   "answer": 1,
+   "why": "통근이 길어 거절했다. turn down이 거절이다."
+  },
+  {
+   "q": "A: How's your new position?\nB: Busy. I'm still learning the ____.",
+   "options": [
+    "strings",
+    "ropes",
+    "cords",
+    "threads"
+   ],
+   "answer": 1,
+   "why": "learn the ropes는 일하는 요령을 배운다는 말이다."
+  },
+  {
+   "q": "A: I can't decide whether to sell my car.\nB: There's no rush. Why not ____ it?",
+   "options": [
+    "sleep on",
+    "run into",
+    "look after",
+    "stand for"
+   ],
+   "answer": 0,
+   "why": "sleep on it은 하룻밤 두고 생각한다는 말이다."
+  },
+  {
+   "q": "A: Do you know why the library is closed?\nB: ____. There's no sign.",
+   "options": [
+    "Beats me",
+    "Count me in",
+    "Fair enough",
+    "Go for it"
+   ],
+   "answer": 0,
+   "why": "이유를 모른다는 대답은 Beats me다."
+  },
+  {
+   "q": "A: My alarm didn't ____, so I missed the bus.\nB: Again?",
+   "options": [
+    "go over",
+    "go off",
+    "go through",
+    "go with"
+   ],
+   "answer": 1,
+   "why": "알람이 울리는 것은 go off다."
+  },
+  {
+   "q": "A: Are you really moving to Iceland, or are you pulling my ____?\nB: I'm serious.",
+   "options": [
+    "arm",
+    "ear",
+    "leg",
+    "hand"
+   ],
+   "answer": 2,
+   "why": "pull someone's leg는 놀린다는 말이다."
+  },
+  {
+   "q": "A: I promised to cook for twenty people.\nB: Sounds like you've bitten off more than you can ____.",
+   "options": [
+    "eat",
+    "chew",
+    "swallow",
+    "hold"
+   ],
+   "answer": 1,
+   "why": "bite off more than you can chew가 정해진 모양이다."
+  },
+  {
+   "q": "A: Our hot water heater is making odd noises.\nB: Let's get it checked before it ____ completely.",
+   "options": [
+    "breaks down",
+    "breaks up",
+    "breaks in",
+    "breaks out"
+   ],
+   "answer": 0,
+   "why": "기계가 고장 나는 것은 break down이다."
+  },
+  {
+   "q": "A: I'm so nervous about my recital tonight.\nB: You've practiced a lot. ____!",
+   "options": [
+    "Break a leg",
+    "Beats me",
+    "No way",
+    "Take it back"
+   ],
+   "answer": 0,
+   "why": "공연 전에 행운을 비는 말이다."
+  },
+  {
+   "q": "A: Has the printer order arrived?\nB: Not yet. I'll ____ as soon as I hear anything.",
+   "options": [
+    "keep you waiting",
+    "take you up",
+    "keep you posted",
+    "put you off"
+   ],
+   "answer": 2,
+   "why": "소식을 계속 알려 주겠다는 말은 keep you posted다."
+  }
+ ]
+}

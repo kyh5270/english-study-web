@@ -1,0 +1,1262 @@
+{
+ "id": "vocab-adj",
+ "title": "글에 나오는 형용사",
+ "summary": "꾸밈을 받는 명사와 뒤의 전치사를 보고, 단서의 좋고 나쁨에 맞는 형용사를 고른다.",
+ "steps": [
+  {
+   "do": "무엇을 꾸미는지 본다",
+   "seconds": 7,
+   "how": "빈칸이 꾸미는 명사나 뒤의 to, about, toward를 먼저 찾는다."
+  },
+  {
+   "do": "좋은 말인지 정한다",
+   "seconds": 8,
+   "how": "because, so, but 같은 연결어 뒤의 단서로 칭찬인지 흠인지 정한다."
+  },
+  {
+   "do": "덩어리를 맞춘다",
+   "seconds": 10,
+   "how": "명사에 붙여 읽어 익숙한 것을 고른다. 닮은 철자가 있으면 어미를 하나씩 확인한다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "성실과 건성",
+   "text": "{{y|The inspector barely looked up from her phone}}, and after a ______ {{g|glance at the wiring}} she signed the form. {{p|Two weeks later a wiring fault caused a blackout}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "cursory",
+    "meticulous",
+    "lavish",
+    "sturdy"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "꾸미는 명사를 본다",
+     "say": "glance를 꾸민다. 어떻게 보았는지 묻는다."
+    },
+    {
+     "do": "단서를 찾는다",
+     "say": "전화기에서 눈도 거의 안 뗐고 나중에 고장이 났다."
+    },
+    {
+     "do": "묶음을 고른다",
+     "say": "건성 묶음의 a cursory glance다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "반대",
+     "why": "meticulous는 빈틈없이 꼼꼼하다는 말이다."
+    },
+    {
+     "at": 2,
+     "tag": "뜻 다름",
+     "why": "lavish는 호화롭다는 말이다."
+    },
+    {
+     "at": 3,
+     "tag": "대상",
+     "why": "sturdy는 물건이 튼튼할 때 쓴다."
+    }
+   ]
+  },
+  {
+   "title": "잠깐과 오래",
+   "text": "The bakery has sold the same loaf {{g|for sixty years}}, and it {{y|still sells out every morning}}. It is a ______ favorite, {{p|not a passing fashion}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "perennial",
+    "fleeting",
+    "provisional",
+    "momentous"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "때의 단서를 본다",
+     "say": "60년 동안 팔렸고 지금도 다 팔린다."
+    },
+    {
+     "do": "반대 말을 확인한다",
+     "say": "not a passing fashion이므로 잠깐 묶음은 뺀다."
+    },
+    {
+     "do": "덩어리를 고른다",
+     "say": "a perennial favorite가 늘 사랑받는 것이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "반대",
+     "why": "fleeting은 스치듯 잠깐인 것이다."
+    },
+    {
+     "at": 2,
+     "tag": "뜻 다름",
+     "why": "provisional은 나중에 바뀔 수 있는 잠정 상태다."
+    },
+    {
+     "at": 3,
+     "tag": "닮은꼴",
+     "why": "momentous는 중대하다는 말이다."
+    }
+   ]
+  },
+  {
+   "title": "닮은 철자",
+   "text": "{{y|He believes every story a stranger tells him}}, so {{g|his friends call him}} hopelessly ______. {{p|Last month he paid for a map to buried gold}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "credulous",
+    "credible",
+    "creditable",
+    "incredible"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "뜻을 먼저 정한다",
+     "say": "남의 말을 다 믿는 사람이다. 잘 속는다는 뜻이 필요하다."
+    },
+    {
+     "do": "어미를 가른다",
+     "say": "credible은 믿을 만한, credulous는 잘 믿는이다."
+    },
+    {
+     "do": "문장에 넣어 본다",
+     "say": "hopelessly credulous가 어울린다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "닮은꼴",
+     "why": "credible은 남이 믿을 만하다는 뜻이다."
+    },
+    {
+     "at": 2,
+     "tag": "닮은꼴",
+     "why": "creditable은 칭찬받을 만하다는 뜻이다."
+    },
+    {
+     "at": 3,
+     "tag": "닮은꼴",
+     "why": "incredible은 믿기 어렵게 놀랍다는 뜻이다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "disinterested",
+   "bad": "I am disinterested in golf, so I never watch it.",
+   "good": "I am uninterested in golf, so I never watch it.",
+   "why": "관심 없음은 uninterested가 표준이다. disinterested는 주로 이해관계가 없음을 뜻한다."
+  },
+  {
+   "name": "industrial과 industrious",
+   "bad": "She is a very industrial student.",
+   "good": "She is a very industrious student.",
+   "why": "industrial은 산업의, industrious는 부지런한이다."
+  },
+  {
+   "name": "childlike와 childish",
+   "bad": "Her childish wonder at the snow charmed us.",
+   "good": "Her childlike wonder at the snow charmed us.",
+   "why": "좋게 말하는 순수함은 childlike, 유치함을 탓할 때는 childish다."
+  },
+  {
+   "name": "complimentary",
+   "bad": "Their skills are complimentary, so they work well.",
+   "good": "Their skills are complementary, so they work well.",
+   "why": "서로 채워 주는 것은 complementary, 칭찬이나 무료는 complimentary다."
+  },
+  {
+   "name": "scarce의 자리",
+   "bad": "There is a scarce evidence for this.",
+   "good": "There is scant evidence for this.",
+   "why": "'증거가 거의 없다'는 보통 scant evidence라고 한다. scarce evidence도 쓰이지만 evidence는 셀 수 없어 어느 쪽이든 a를 붙이지 않는다."
+  },
+  {
+   "name": "partial의 두 뜻",
+   "bad": "I am partial in spicy food.",
+   "good": "I am partial to spicy food.",
+   "why": "무엇을 유난히 좋아한다는 뜻은 be partial to다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "말이 많고 적음",
+   "lead": "입이 열려 있는지 닫혀 있는지로 가른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a talkative neighbor",
+     "ko": "수다스러운 이웃",
+     "ex": "A talkative neighbor kept me at the gate for an hour.",
+     "exKo": "수다스러운 이웃 때문에 대문 앞에 한 시간 붙잡혔다."
+    },
+    {
+     "en": "a verbose report",
+     "ko": "말이 너무 많은 보고서",
+     "ex": "No one finished the verbose report, all ninety pages of it.",
+     "exKo": "90쪽이나 되는 장황한 보고서를 아무도 다 읽지 않았다."
+    },
+    {
+     "en": "a long-winded explanation",
+     "ko": "길고 지루한 설명",
+     "ex": "After a long-winded explanation, we still had no answer.",
+     "exKo": "장황한 설명을 듣고도 우리는 답을 얻지 못했다."
+    },
+    {
+     "en": "a taciturn man",
+     "ko": "원래 말수가 적은 사람",
+     "ex": "My grandfather was a taciturn man who rarely chatted.",
+     "exKo": "할아버지는 좀처럼 잡담하지 않는 과묵한 분이었다."
+    },
+    {
+     "en": "be reticent about",
+     "ko": "~에 대해 말을 아끼다",
+     "ex": "She is friendly but reticent about her private life.",
+     "exKo": "그녀는 상냥하지만 사생활에는 말을 아낀다."
+    },
+    {
+     "en": "a terse reply",
+     "ko": "짧고 쌀쌀한 대답",
+     "ex": "I sent three pages and got a terse reply: \"No.\"",
+     "exKo": "세 쪽을 보냈는데 돌아온 것은 \"No\"라는 짧은 대답이었다."
+    }
+   ]
+  },
+  {
+   "title": "말하는 솜씨와 태도",
+   "lead": "또렷한가, 직설적인가, 피하는가",
+   "view": "words",
+   "items": [
+    {
+     "en": "an articulate speaker",
+     "ko": "생각을 또렷이 말하는 사람",
+     "ex": "She is an articulate speaker who can explain anything simply.",
+     "exKo": "그녀는 무엇이든 쉽게 설명하는 달변가다."
+    },
+    {
+     "en": "a blunt assessment",
+     "ko": "돌려 말하지 않는 평가",
+     "ex": "He gave a blunt assessment: the plan would not work.",
+     "exKo": "그는 그 계획은 안 된다고 직설적으로 평가했다."
+    },
+    {
+     "en": "an outspoken critic of",
+     "ko": "~을 거침없이 비판하는 사람",
+     "ex": "An outspoken critic of the fee, she wrote to every member.",
+     "exKo": "요금에 대해 거침없는 비판자인 그녀는 모든 회원에게 편지를 썼다."
+    },
+    {
+     "en": "an evasive answer",
+     "ko": "핵심을 피하는 대답",
+     "ex": "When asked about the money, he gave an evasive answer.",
+     "exKo": "돈에 대해 묻자 그는 얼버무렸다."
+    },
+    {
+     "en": "an eloquent plea",
+     "ko": "마음을 움직이는 호소",
+     "ex": "Her eloquent plea for calm silenced the angry crowd.",
+     "exKo": "침착하자는 그녀의 호소에 성난 군중이 조용해졌다."
+    },
+    {
+     "en": "be forthright about",
+     "ko": "~을 숨김없이 밝히다",
+     "ex": "The seller was forthright about the car's past accidents.",
+     "exKo": "판매자는 차의 사고 이력을 숨김없이 밝혔다."
+    }
+   ]
+  },
+  {
+   "title": "진짜",
+   "lead": "속이 겉과 같다는 말이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a genuine leather bag",
+     "ko": "진짜 가죽 가방",
+     "ex": "It looks cheap, but it is a genuine leather bag.",
+     "exKo": "싸 보이지만 진짜 가죽 가방이다."
+    },
+    {
+     "en": "an authentic recipe",
+     "ko": "본고장 그대로의 요리법",
+     "ex": "The chef learned an authentic recipe from a village family.",
+     "exKo": "요리사는 마을의 한 가족에게서 정통 요리법을 배웠다."
+    },
+    {
+     "en": "a bona fide expert",
+     "ko": "자격을 제대로 갖춘 전문가",
+     "ex": "Unlike the online guessers, she is a bona fide expert.",
+     "exKo": "인터넷의 추측꾼들과 달리 그녀는 진짜 전문가다."
+    },
+    {
+     "en": "a legitimate concern",
+     "ko": "타당한 걱정",
+     "ex": "Parking is a legitimate concern, not just a complaint.",
+     "exKo": "주차는 단순한 불평이 아니라 타당한 걱정거리다."
+    },
+    {
+     "en": "a sincere apology",
+     "ko": "진심 어린 사과",
+     "ex": "A sincere apology would have ended the quarrel.",
+     "exKo": "진심 어린 사과였다면 다툼은 끝났을 것이다."
+    },
+    {
+     "en": "a veritable treasure trove",
+     "ko": "그야말로 보물 창고",
+     "ex": "The attic proved a veritable treasure trove of old photos.",
+     "exKo": "다락은 그야말로 옛 사진의 보물 창고였다."
+    }
+   ]
+  },
+  {
+   "title": "가짜와 속임",
+   "lead": "무엇이 가짜인지에 따라 짝이 정해진다",
+   "view": "words",
+   "items": [
+    {
+     "en": "counterfeit banknotes",
+     "ko": "위조지폐",
+     "ex": "The clerk was trained to spot counterfeit banknotes.",
+     "exKo": "직원은 위조지폐를 알아보는 훈련을 받았다."
+    },
+    {
+     "en": "a forged signature",
+     "ko": "위조한 서명",
+     "ex": "The bank rejected the check because of a forged signature.",
+     "exKo": "은행은 위조 서명 때문에 수표를 거절했다."
+    },
+    {
+     "en": "a bogus claim",
+     "ko": "엉터리 주장이나 허위 청구",
+     "ex": "The insurer refused to pay the bogus claim.",
+     "exKo": "보험사는 허위 청구에 지급을 거절했다."
+    },
+    {
+     "en": "a spurious correlation",
+     "ko": "겉보기뿐인 상관관계",
+     "ex": "The link between the two figures is a spurious correlation.",
+     "exKo": "두 수치의 연결은 겉보기뿐인 상관관계다."
+    },
+    {
+     "en": "a fraudulent transaction",
+     "ko": "사기 거래",
+     "ex": "Call us at once if you notice a fraudulent transaction.",
+     "exKo": "사기 거래를 발견하면 즉시 전화하라."
+    },
+    {
+     "en": "a phony accent",
+     "ko": "꾸며 낸 말투",
+     "ex": "He put on a phony accent to sound more refined.",
+     "exKo": "그는 세련돼 보이려고 가짜 억양을 썼다."
+    }
+   ]
+  },
+  {
+   "title": "성실하고 꼼꼼함",
+   "lead": "일을 대하는 태도를 높이 사는 말이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a diligent student",
+     "ko": "부지런한 학생",
+     "ex": "A diligent student, he reviews his notes every night.",
+     "exKo": "부지런한 학생인 그는 매일 밤 필기를 복습한다."
+    },
+    {
+     "en": "a conscientious worker",
+     "ko": "양심껏 일하는 사람",
+     "ex": "A conscientious worker, she checks even what no one sees.",
+     "exKo": "양심적인 그녀는 아무도 안 보는 것까지 확인한다."
+    },
+    {
+     "en": "meticulous attention to detail",
+     "ko": "세부까지 빈틈없는 주의",
+     "ex": "The model was built with meticulous attention to detail.",
+     "exKo": "그 모형은 세부까지 빈틈없이 공들여 만들어졌다."
+    },
+    {
+     "en": "be scrupulous about",
+     "ko": "~에 대해 한 치도 어김없다",
+     "ex": "He is scrupulous about returning every borrowed coin.",
+     "exKo": "그는 빌린 동전 하나까지 꼭 갚는다."
+    },
+    {
+     "en": "assiduous efforts",
+     "ko": "끈기 있게 들인 노력",
+     "ex": "Thanks to her assiduous efforts, the archive is now in order.",
+     "exKo": "그녀의 끈기 있는 노력으로 기록물이 정리됐다."
+    },
+    {
+     "en": "an industrious team",
+     "ko": "근면한 팀",
+     "ex": "The industrious team finished a week ahead of schedule.",
+     "exKo": "근면한 팀은 일정보다 한 주 먼저 끝냈다."
+    }
+   ]
+  },
+  {
+   "title": "건성과 대충",
+   "lead": "마음을 안 쓴 티가 나는 말이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a perfunctory apology",
+     "ko": "마지못해 하는 형식적 사과",
+     "ex": "He offered a perfunctory apology without even looking up.",
+     "exKo": "그는 고개도 들지 않고 형식적으로 사과했다."
+    },
+    {
+     "en": "a cursory glance",
+     "ko": "대충 훑어보기",
+     "ex": "Even a cursory glance shows that the totals are wrong.",
+     "exKo": "대충만 봐도 합계가 틀렸다."
+    },
+    {
+     "en": "slipshod work",
+     "ko": "엉성하게 한 일",
+     "ex": "Loose tiles and leaks were signs of slipshod work.",
+     "exKo": "들뜬 타일과 누수는 엉성한 공사의 표시였다."
+    },
+    {
+     "en": "lax security",
+     "ko": "느슨한 보안",
+     "ex": "Lax security allowed a stranger to walk into the office.",
+     "exKo": "느슨한 보안 탓에 낯선 사람이 사무실에 들어왔다."
+    },
+    {
+     "en": "be remiss in",
+     "ko": "~을 게을리하다",
+     "ex": "I have been remiss in not thanking you sooner.",
+     "exKo": "진작 감사하지 못한 것은 내 불찰이다."
+    },
+    {
+     "en": "in a haphazard way",
+     "ko": "되는대로, 마구잡이로",
+     "ex": "Files were stacked in a haphazard way, with no labels.",
+     "exKo": "서류가 이름표도 없이 마구잡이로 쌓여 있었다."
+    }
+   ]
+  },
+  {
+   "title": "공평함",
+   "lead": "어느 편도 들지 않는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "equitable distribution",
+     "ko": "공정한 분배",
+     "ex": "The charity aims for equitable distribution of food.",
+     "exKo": "그 자선 단체는 식량의 공정한 분배를 목표로 한다."
+    },
+    {
+     "en": "an even-handed approach",
+     "ko": "양쪽을 고르게 대하는 태도",
+     "ex": "Both teams praised the referee's even-handed approach.",
+     "exKo": "두 팀 모두 심판의 고른 태도를 칭찬했다."
+    },
+    {
+     "en": "unbiased advice",
+     "ko": "치우치지 않은 조언",
+     "ex": "She sells nothing, so she can give unbiased advice.",
+     "exKo": "그녀는 파는 것이 없으니 치우치지 않은 조언을 할 수 있다."
+    },
+    {
+     "en": "a dispassionate analysis",
+     "ko": "감정을 섞지 않은 분석",
+     "ex": "We need a dispassionate analysis, not an angry one.",
+     "exKo": "화난 분석이 아니라 냉정한 분석이 필요하다."
+    },
+    {
+     "en": "a disinterested observer",
+     "ko": "이해관계가 없는 관찰자",
+     "ex": "A disinterested observer should count the votes for the prize.",
+     "exKo": "이해관계 없는 사람이 상의 표를 세어야 한다."
+    },
+    {
+     "en": "an objective measure",
+     "ko": "객관적인 잣대",
+     "ex": "Test scores are one objective measure of progress.",
+     "exKo": "시험 점수는 발전을 재는 객관적 잣대 중 하나다."
+    }
+   ]
+  },
+  {
+   "title": "치우침",
+   "lead": "한쪽으로 기운 모양과 뒤의 전치사를 함께 본다",
+   "view": "words",
+   "items": [
+    {
+     "en": "be biased toward",
+     "ko": "~쪽으로 치우치다",
+     "ex": "The survey was biased toward people who own cars.",
+     "exKo": "그 조사는 차 있는 사람 쪽으로 치우쳤다."
+    },
+    {
+     "en": "be prejudiced against",
+     "ko": "~에 편견을 갖다",
+     "ex": "Some landlords are prejudiced against young tenants.",
+     "exKo": "일부 집주인은 젊은 세입자에게 편견이 있다."
+    },
+    {
+     "en": "be partial to",
+     "ko": "~을 유난히 좋아하다",
+     "ex": "I am partial to dark chocolate, I must admit.",
+     "exKo": "솔직히 나는 다크 초콜릿을 유난히 좋아한다."
+    },
+    {
+     "en": "a lopsided score",
+     "ko": "한쪽이 크게 앞선 점수",
+     "ex": "The match ended with a lopsided score of nine to one.",
+     "exKo": "경기는 9 대 1이라는 일방적인 점수로 끝났다."
+    },
+    {
+     "en": "a skewed sample",
+     "ko": "한쪽으로 쏠린 표본",
+     "ex": "Polling only gym members gives a skewed sample.",
+     "exKo": "헬스장 회원만 조사하면 표본이 쏠린다."
+    },
+    {
+     "en": "a one-sided account",
+     "ko": "한쪽 말만 담은 설명",
+     "ex": "His story is a one-sided account that ignores her reasons.",
+     "exKo": "그의 이야기는 그녀의 이유를 뺀 일방적 설명이다."
+    }
+   ]
+  },
+  {
+   "title": "잡히지 않음",
+   "lead": "손에 쥐기도, 뜻을 붙잡기도 어렵다",
+   "view": "words",
+   "items": [
+    {
+     "en": "an elusive goal",
+     "ko": "좀처럼 이루기 힘든 목표",
+     "ex": "A full night of sleep remains an elusive goal for new parents.",
+     "exKo": "푹 자는 것은 초보 부모에게 여전히 잡기 힘든 목표다."
+    },
+    {
+     "en": "intangible assets",
+     "ko": "형태 없는 자산",
+     "ex": "Trust and reputation are intangible assets of a company.",
+     "exKo": "신뢰와 평판은 회사의 무형 자산이다."
+    },
+    {
+     "en": "a nebulous concept",
+     "ko": "뜬구름 같은 개념",
+     "ex": "Happiness is too nebulous a concept to measure directly.",
+     "exKo": "행복은 직접 재기에는 너무 막연한 개념이다."
+    },
+    {
+     "en": "an ambiguous remark",
+     "ko": "두 가지로 읽히는 말",
+     "ex": "His ambiguous remark could be praise or criticism.",
+     "exKo": "그의 애매한 말은 칭찬일 수도 비판일 수도 있다."
+    },
+    {
+     "en": "a vague recollection",
+     "ko": "희미한 기억",
+     "ex": "I have only a vague recollection of my first school.",
+     "exKo": "첫 학교에 대해서는 희미한 기억만 있다."
+    },
+    {
+     "en": "an imperceptible change",
+     "ko": "알아챌 수 없는 변화",
+     "ex": "Each day there was an almost imperceptible change in the color.",
+     "exKo": "날마다 색이 거의 알아챌 수 없을 만큼 조금씩 달라졌다."
+    }
+   ]
+  },
+  {
+   "title": "튼튼함",
+   "lead": "충격을 받아도 버틴다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a robust economy",
+     "ko": "탄탄한 경제",
+     "ex": "A robust economy can absorb a rise in oil prices.",
+     "exKo": "탄탄한 경제는 유가 상승을 견딜 수 있다."
+    },
+    {
+     "en": "a sturdy table",
+     "ko": "튼튼한 탁자",
+     "ex": "We need a sturdy table that will not wobble.",
+     "exKo": "흔들리지 않는 튼튼한 탁자가 필요하다."
+    },
+    {
+     "en": "resilient children",
+     "ko": "금방 회복하는 아이들",
+     "ex": "Resilient children bounce back quickly from disappointment.",
+     "exKo": "회복력이 있는 아이들은 실망에서 금방 일어선다."
+    },
+    {
+     "en": "durable fabric",
+     "ko": "오래 견디는 천",
+     "ex": "Work clothes call for durable fabric that survives washing.",
+     "exKo": "작업복에는 세탁을 견디는 질긴 천이 필요하다."
+    },
+    {
+     "en": "a hardy plant",
+     "ko": "추위 따위에 강한 식물",
+     "ex": "Lavender is a hardy plant that survives cold winters.",
+     "exKo": "라벤더는 추운 겨울을 견디는 강한 식물이다."
+    },
+    {
+     "en": "be impervious to",
+     "ko": "~이 통하지 않다",
+     "ex": "He seems impervious to criticism and just carries on.",
+     "exKo": "그는 비판이 통하지 않는 듯 그냥 계속한다."
+    }
+   ]
+  },
+  {
+   "title": "약하고 아슬아슬함",
+   "lead": "무엇이 약한지에 따라 말이 다르다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a flimsy excuse",
+     "ko": "빈약한 핑계",
+     "ex": "\"My pen broke\" is a flimsy excuse for missing a deadline.",
+     "exKo": "\"펜이 부러졌다\"는 마감을 놓친 핑계로는 빈약하다."
+    },
+    {
+     "en": "a fragile truce",
+     "ko": "깨지기 쉬운 휴전",
+     "ex": "The two roommates have reached a fragile truce.",
+     "exKo": "두 룸메이트는 아슬아슬한 휴전에 이르렀다."
+    },
+    {
+     "en": "a frail old man",
+     "ko": "노쇠한 노인",
+     "ex": "A frail old man needed help climbing the steps.",
+     "exKo": "노쇠한 노인은 계단을 오르는 데 도움이 필요했다."
+    },
+    {
+     "en": "a tenuous link",
+     "ko": "희박한 연관성",
+     "ex": "There is only a tenuous link between the two events.",
+     "exKo": "두 사건의 연관성은 희박할 뿐이다."
+    },
+    {
+     "en": "a precarious position",
+     "ko": "위태로운 처지",
+     "ex": "With one client left, the firm is in a precarious position.",
+     "exKo": "고객이 하나만 남아 회사는 위태로운 처지다."
+    },
+    {
+     "en": "be vulnerable to",
+     "ko": "~에 취약하다",
+     "ex": "Older computers are vulnerable to attack.",
+     "exKo": "오래된 컴퓨터는 공격에 취약하다."
+    }
+   ]
+  },
+  {
+   "title": "잠깐",
+   "lead": "금방 지나가는 것을 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a fleeting glimpse",
+     "ko": "스치듯 본 모습",
+     "ex": "I caught a fleeting glimpse of the fox before it vanished.",
+     "exKo": "여우가 사라지기 전에 스치듯 보았다."
+    },
+    {
+     "en": "a transient population",
+     "ko": "잠시 머무는 인구",
+     "ex": "The town has a transient population of seasonal workers.",
+     "exKo": "그 마을에는 계절 노동자라는 유동 인구가 있다."
+    },
+    {
+     "en": "an ephemeral trend",
+     "ko": "하루살이 같은 유행",
+     "ex": "Online fame is often an ephemeral trend.",
+     "exKo": "인터넷의 명성은 흔히 잠깐의 유행이다."
+    },
+    {
+     "en": "a momentary lapse",
+     "ko": "한순간의 실수",
+     "ex": "A momentary lapse in attention caused the spill.",
+     "exKo": "한순간의 방심 때문에 쏟았다."
+    },
+    {
+     "en": "short-lived success",
+     "ko": "오래가지 못한 성공",
+     "ex": "The cafe enjoyed short-lived success and closed by spring.",
+     "exKo": "그 카페의 성공은 오래가지 못했고 봄에 문을 닫았다."
+    },
+    {
+     "en": "a provisional figure",
+     "ko": "나중에 바뀔 수 있는 잠정치",
+     "ex": "This is only a provisional figure; the final one comes later.",
+     "exKo": "이것은 잠정치일 뿐이고 확정치는 나중에 나온다."
+    }
+   ]
+  },
+  {
+   "title": "오래",
+   "lead": "길게 이어지거나 되풀이된다",
+   "view": "words",
+   "items": [
+    {
+     "en": "an enduring legacy",
+     "ko": "오래 남는 유산",
+     "ex": "The library is the teacher's most enduring legacy.",
+     "exKo": "도서관은 그 교사의 가장 오래 남는 유산이다."
+    },
+    {
+     "en": "a perennial favorite",
+     "ko": "해마다 변함없이 사랑받는 것",
+     "ex": "The apple pie is a perennial favorite at our fair.",
+     "exKo": "사과 파이는 우리 축제에서 늘 사랑받는다."
+    },
+    {
+     "en": "a chronic shortage",
+     "ko": "고질적인 부족",
+     "ex": "Rural clinics face a chronic shortage of nurses.",
+     "exKo": "시골 병원은 고질적인 간호사 부족을 겪는다."
+    },
+    {
+     "en": "a protracted dispute",
+     "ko": "질질 끄는 분쟁",
+     "ex": "The protracted dispute dragged on for six years.",
+     "exKo": "그 지루한 분쟁은 6년을 끌었다."
+    },
+    {
+     "en": "a long-standing tradition",
+     "ko": "오래 이어 온 전통",
+     "ex": "Giving rice cakes to neighbors is a long-standing tradition.",
+     "exKo": "이웃에게 떡을 돌리는 것은 오랜 전통이다."
+    },
+    {
+     "en": "an age-old question",
+     "ko": "아주 오래된 물음",
+     "ex": "Whether money brings joy is an age-old question.",
+     "exKo": "돈이 기쁨을 주는지는 아주 오래된 물음이다."
+    }
+   ]
+  },
+  {
+   "title": "넉넉함과 빠듯함",
+   "lead": "양이 남는지 모자라는지 본다",
+   "view": "words",
+   "items": [
+    {
+     "en": "ample time",
+     "ko": "넉넉한 시간",
+     "ex": "Leave early so that you have ample time to park.",
+     "exKo": "주차할 시간이 넉넉하도록 일찍 나서라."
+    },
+    {
+     "en": "abundant rainfall",
+     "ko": "풍부한 강우",
+     "ex": "Abundant rainfall makes the valley ideal for rice.",
+     "exKo": "비가 풍부해 그 골짜기는 벼농사에 알맞다."
+    },
+    {
+     "en": "copious notes",
+     "ko": "아주 많은 필기",
+     "ex": "She took copious notes and missed nothing.",
+     "exKo": "그녀는 필기를 아주 많이 해서 아무것도 놓치지 않았다."
+    },
+    {
+     "en": "scant evidence",
+     "ko": "거의 없는 증거",
+     "ex": "There is scant evidence that the pill improves memory.",
+     "exKo": "그 알약이 기억력을 높인다는 증거는 거의 없다."
+    },
+    {
+     "en": "scarce resources",
+     "ko": "모자라는 자원",
+     "ex": "Schools must share scarce resources such as lab space.",
+     "exKo": "학교는 실험실 같은 모자란 자원을 나눠 써야 한다."
+    },
+    {
+     "en": "a sparse population",
+     "ko": "드문 인구",
+     "ex": "Because of its sparse population, the area has one clinic.",
+     "exKo": "인구가 드물어 그 지역에는 병원이 하나뿐이다."
+    }
+   ]
+  },
+  {
+   "title": "해로움과 무해함",
+   "lead": "몸이나 일에 어떤 영향을 주는가",
+   "view": "words",
+   "items": [
+    {
+     "en": "be detrimental to",
+     "ko": "~에 해롭다",
+     "ex": "Skipping breakfast may be detrimental to concentration.",
+     "exKo": "아침을 거르면 집중력에 해로울 수 있다."
+    },
+    {
+     "en": "a deleterious effect",
+     "ko": "해로운 영향",
+     "ex": "Constant noise has a deleterious effect on sleep.",
+     "exKo": "계속되는 소음은 잠에 해로운 영향을 준다."
+    },
+    {
+     "en": "a benign tumor",
+     "ko": "양성 종양",
+     "ex": "The tests showed it was only a benign tumor.",
+     "exKo": "검사 결과 양성 종양일 뿐이었다."
+    },
+    {
+     "en": "noxious fumes",
+     "ko": "유독한 연기",
+     "ex": "Workers fled as noxious fumes filled the room.",
+     "exKo": "유독 가스가 차자 직원들이 대피했다."
+    },
+    {
+     "en": "an innocuous question",
+     "ko": "악의 없는 질문",
+     "ex": "An innocuous question about lunch started a huge argument.",
+     "exKo": "점심에 관한 무심한 질문이 큰 말다툼을 일으켰다."
+    },
+    {
+     "en": "a salutary lesson",
+     "ko": "쓰지만 도움이 되는 교훈",
+     "ex": "Losing the file was a salutary lesson about backups.",
+     "exKo": "파일을 날린 것은 백업에 관한 값진 교훈이었다."
+    }
+   ]
+  },
+  {
+   "title": "성격과 씀씀이",
+   "lead": "사람을 평가하는 말이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a gullible customer",
+     "ko": "잘 속는 손님",
+     "ex": "The ad targets gullible customers who believe in miracles.",
+     "exKo": "그 광고는 기적을 믿는 잘 속는 손님을 노린다."
+    },
+    {
+     "en": "a stubborn refusal",
+     "ko": "완강한 거절",
+     "ex": "His stubborn refusal to ask for help cost him hours.",
+     "exKo": "도움을 청하지 않는 고집 때문에 그는 몇 시간을 날렸다."
+    },
+    {
+     "en": "a frugal lifestyle",
+     "ko": "검소한 생활",
+     "ex": "Thanks to a frugal lifestyle, they paid off the house early.",
+     "exKo": "검소하게 산 덕에 그들은 집값을 일찍 갚았다."
+    },
+    {
+     "en": "be stingy with",
+     "ko": "~에 인색하다",
+     "ex": "He is rich but stingy with tips.",
+     "exKo": "그는 부자지만 팁에는 인색하다."
+    },
+    {
+     "en": "a lavish banquet",
+     "ko": "호화로운 연회",
+     "ex": "No expense was spared on the lavish banquet.",
+     "exKo": "호화로운 연회에는 비용을 아끼지 않았다."
+    },
+    {
+     "en": "an extravagant purchase",
+     "ko": "분에 넘치는 구매",
+     "ex": "A second watch seemed an extravagant purchase.",
+     "exKo": "두 번째 시계는 사치스러운 구매 같았다."
+    }
+   ]
+  },
+  {
+   "title": "닮은 철자 1",
+   "lead": "뿌리는 같아도 끝이 뜻을 바꾼다",
+   "view": "pair",
+   "heads": [
+    "왼쪽",
+    "오른쪽"
+   ],
+   "items": [
+    {
+     "en": "an industrial area",
+     "form": "an industrious worker",
+     "ko": "산업의/부지런한",
+     "ex": "The factories are all in an industrial area.",
+     "exKo": "공장은 모두 공업 지역에 있다."
+    },
+    {
+     "en": "an imaginary friend",
+     "form": "an imaginative story",
+     "ko": "가상/상상력",
+     "ex": "My daughter talks to an imaginary friend.",
+     "exKo": "내 딸은 상상 속 친구와 이야기한다."
+    },
+    {
+     "en": "a credible witness",
+     "form": "a credulous reader",
+     "ko": "믿을 만/잘 믿는",
+     "ex": "The police need a credible witness.",
+     "exKo": "경찰에게는 믿을 만한 목격자가 필요하다."
+    },
+    {
+     "en": "an ingenious device",
+     "form": "an ingenuous smile",
+     "ko": "기발/순진",
+     "ex": "This ingenious device folds into your pocket.",
+     "exKo": "이 기발한 기구는 접으면 주머니에 들어간다."
+    },
+    {
+     "en": "a literate adult",
+     "form": "a literal meaning",
+     "ko": "읽고 쓰는/글자 그대로",
+     "ex": "The literal meaning of an idiom can be misleading.",
+     "exKo": "숙어를 글자 그대로 풀면 뜻을 오해할 수 있다."
+    },
+    {
+     "en": "childlike wonder",
+     "form": "childish behavior",
+     "ko": "순수한/유치한",
+     "ex": "Stop this childish behavior and share the toys.",
+     "exKo": "유치한 행동 그만하고 장난감을 나눠 써라."
+    }
+   ]
+  },
+  {
+   "title": "닮은 철자 2",
+   "lead": "앞부분이 같아 눈이 속기 쉽다",
+   "view": "pair",
+   "heads": [
+    "왼쪽",
+    "오른쪽"
+   ],
+   "items": [
+    {
+     "en": "a momentary pause",
+     "form": "a momentous decision",
+     "ko": "잠깐/중대한",
+     "ex": "Moving abroad was a momentous decision for us.",
+     "exKo": "해외 이주는 우리에게 중대한 결정이었다."
+    },
+    {
+     "en": "a forceful argument",
+     "form": "forcible entry",
+     "ko": "설득력/강제",
+     "ex": "There was no sign of forcible entry.",
+     "exKo": "강제로 침입한 흔적은 없었다."
+    },
+    {
+     "en": "an exhaustive search",
+     "form": "an exhausting day",
+     "ko": "빠짐없는/지치는",
+     "ex": "After an exhaustive search, we found the ring.",
+     "exKo": "샅샅이 뒤진 끝에 반지를 찾았다."
+    },
+    {
+     "en": "an official notice",
+     "form": "an officious clerk",
+     "ko": "공식/참견하는",
+     "ex": "An officious clerk insisted on a third copy.",
+     "exKo": "참견 많은 직원이 사본을 하나 더 내라고 우겼다."
+    },
+    {
+     "en": "a judicial review",
+     "form": "a judicious choice",
+     "ko": "사법의/현명한",
+     "ex": "Buying the smaller car was a judicious choice.",
+     "exKo": "작은 차를 산 것은 현명한 선택이었다."
+    },
+    {
+     "en": "an intense debate",
+     "form": "an intensive course",
+     "ko": "격렬/집중적",
+     "ex": "I took an intensive course in Spanish.",
+     "exKo": "나는 스페인어 집중 과정을 들었다."
+    }
+   ]
+  },
+  {
+   "title": "닮은 철자 3",
+   "lead": "한 글자나 끝말로 갈린다",
+   "view": "pair",
+   "heads": [
+    "왼쪽",
+    "오른쪽"
+   ],
+   "items": [
+    {
+     "en": "a notable scientist",
+     "form": "a notorious thief",
+     "ko": "유명/악명",
+     "ex": "The town was once home to a notorious thief.",
+     "exKo": "그 마을에는 한때 악명 높은 도둑이 살았다."
+    },
+    {
+     "en": "contemptible cruelty",
+     "form": "a contemptuous look",
+     "ko": "경멸받을/경멸하는",
+     "ex": "She gave him a contemptuous look and left.",
+     "exKo": "그녀는 그를 깔보듯 보고 자리를 떴다."
+    },
+    {
+     "en": "be eligible to vote",
+     "form": "an illegible note",
+     "ko": "자격 있는/못 읽을",
+     "ex": "The doctor left an illegible note.",
+     "exKo": "의사는 알아볼 수 없는 메모를 남겼다."
+    },
+    {
+     "en": "a discreet inquiry",
+     "form": "three discrete stages",
+     "ko": "신중한/따로따로",
+     "ex": "The process has three discrete stages.",
+     "exKo": "그 과정은 뚜렷이 나뉜 세 단계가 있다."
+    },
+    {
+     "en": "a complimentary drink",
+     "form": "complementary skills",
+     "ko": "무료/서로 보완",
+     "ex": "The hotel offers a complimentary drink on arrival.",
+     "exKo": "호텔은 도착하면 무료 음료를 준다."
+    },
+    {
+     "en": "a definite date",
+     "form": "the definitive guide",
+     "ko": "확실한/가장 권위",
+     "ex": "We still have no definite date for the move.",
+     "exKo": "아직 이사 날짜가 확정되지 않았다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "I expected a long speech, but he is a ______ man and said only two words.",
+   "options": [
+    "talkative",
+    "taciturn",
+    "verbose",
+    "eloquent"
+   ],
+   "answer": 1,
+   "why": "두 마디만 했다는 단서는 말수가 적다는 뜻이다."
+  },
+  {
+   "q": "When asked who broke the window, the boy gave an ______ answer and changed the subject.",
+   "options": [
+    "articulate",
+    "eloquent",
+    "outspoken",
+    "evasive"
+   ],
+   "answer": 3,
+   "why": "화제를 돌렸으니 핵심을 피한 대답이다."
+  },
+  {
+   "q": "The painting was sold as an original, but experts proved the signature was ______.",
+   "options": [
+    "sincere",
+    "authentic",
+    "legitimate",
+    "forged"
+   ],
+   "answer": 3,
+   "why": "서명이 위조됐다는 말은 forged다."
+  },
+  {
+   "q": "The committee member owns no shares, so she is a ______ observer in this deal.",
+   "options": [
+    "prejudiced",
+    "partial",
+    "disinterested",
+    "skewed"
+   ],
+   "answer": 2,
+   "why": "지분이 없으니 이해관계 없는 관찰자다."
+  },
+  {
+   "q": "He gave a ______ apology, clearly only because his boss was watching.",
+   "options": [
+    "sincere",
+    "meticulous",
+    "lavish",
+    "perfunctory"
+   ],
+   "answer": 3,
+   "why": "마지못한 형식적 사과는 perfunctory다."
+  },
+  {
+   "q": "The sample was ______ toward office workers, since the calls were made at lunchtime to offices.",
+   "options": [
+    "immune",
+    "vulnerable",
+    "biased",
+    "reticent"
+   ],
+   "answer": 2,
+   "why": "toward와 함께 치우쳤다는 말은 biased다."
+  },
+  {
+   "q": "Proof of the theory has remained ______ despite decades of searching.",
+   "options": [
+    "durable",
+    "ample",
+    "robust",
+    "elusive"
+   ],
+   "answer": 3,
+   "why": "수십 년 찾아도 안 잡히니 elusive다."
+  },
+  {
+   "q": "Saying the bus was late is a ______ excuse when you live across the street.",
+   "options": [
+    "sturdy",
+    "frugal",
+    "frail",
+    "flimsy"
+   ],
+   "answer": 3,
+   "why": "빈약한 핑계는 a flimsy excuse다."
+  },
+  {
+   "q": "Nothing we say upsets him; he is completely ______ to insults.",
+   "options": [
+    "vulnerable",
+    "detrimental",
+    "impervious",
+    "prone"
+   ],
+   "answer": 2,
+   "why": "통하지 않는다는 말은 impervious to다."
+  },
+  {
+   "q": "The singer's fame proved ______; within a month nobody remembered her name.",
+   "options": [
+    "short-lived",
+    "long-standing",
+    "enduring",
+    "chronic"
+   ],
+   "answer": 0,
+   "why": "한 달 만에 잊혔으니 오래가지 못했다."
+  },
+  {
+   "q": "The hospital has a ______ shortage of beds that has lasted for years.",
+   "options": [
+    "momentary",
+    "chronic",
+    "fleeting",
+    "provisional"
+   ],
+   "answer": 1,
+   "why": "여러 해 이어진 부족은 chronic이다."
+  },
+  {
+   "q": "There is ______ time before the train leaves, so we can have a relaxed lunch.",
+   "options": [
+    "scant",
+    "ample",
+    "sparse",
+    "stingy"
+   ],
+   "answer": 1,
+   "why": "여유 있게 점심을 먹으니 시간이 넉넉하다."
+  },
+  {
+   "q": "Sitting all day can be ______ to your back.",
+   "options": [
+    "detrimental",
+    "innocuous",
+    "benign",
+    "impervious"
+   ],
+   "answer": 0,
+   "why": "to와 함께 해롭다는 말은 detrimental이다."
+  },
+  {
+   "q": "The manager is ______ about money and counts every paper clip.",
+   "options": [
+    "stingy",
+    "lavish",
+    "extravagant",
+    "gullible"
+   ],
+   "answer": 0,
+   "why": "클립까지 세는 것은 인색한 것이다."
+  },
+  {
+   "q": "Winning the case was a ______ event that changed the whole family's future.",
+   "options": [
+    "momentary",
+    "momentous",
+    "monetary",
+    "monotonous"
+   ],
+   "answer": 1,
+   "why": "온 가족의 앞날을 바꿨으니 중대한 일이다."
+  },
+  {
+   "q": "The guide made an ______ list of every plant in the park, leaving none out.",
+   "options": [
+    "exhausting",
+    "exhausted",
+    "exhaustive",
+    "exhaustible"
+   ],
+   "answer": 2,
+   "why": "하나도 빠뜨리지 않았다는 말은 exhaustive다."
+  },
+  {
+   "q": "The waiter brought a ______ dessert, so it was not on our bill.",
+   "options": [
+    "complementary",
+    "complimentary",
+    "compulsory",
+    "compliant"
+   ],
+   "answer": 1,
+   "why": "계산서에 없으니 무료로 준 것이다."
+  },
+  {
+   "q": "Please be ______; nobody else should know that we asked.",
+   "options": [
+    "discreet",
+    "discrete",
+    "distinct",
+    "distant"
+   ],
+   "answer": 0,
+   "why": "남이 모르게 하라는 말이니 신중해야 한다."
+  },
+  {
+   "q": "The handwriting on the form was so ______ that it had to be filled in again.",
+   "options": [
+    "illegible",
+    "eligible",
+    "illegal",
+    "ineligible"
+   ],
+   "answer": 0,
+   "why": "다시 써야 했으니 읽을 수 없는 것이다."
+  },
+  {
+   "q": "My uncle is the most ______ critic of the new parking fee and tells anyone who will listen.",
+   "options": [
+    "reticent",
+    "taciturn",
+    "outspoken",
+    "terse"
+   ],
+   "answer": 2,
+   "why": "누구에게나 말하니 거침없는 비판자다."
+  }
+ ]
+}

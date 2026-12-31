@@ -1,0 +1,1246 @@
+{
+ "id": "speak-read",
+ "title": "문장 읽기",
+ "summary": "준비 때 끊을 곳과 억양을 정하고, 핵심어에 힘을 줘 끝까지 읽는다",
+ "steps": [
+  {
+   "do": "글의 종류를 잡는다",
+   "seconds": 5,
+   "how": "광고, 안내 방송, 뉴스, 소개, 전화 자동 응답 중 무엇인지 첫 문장으로 정한다. 광고와 소개는 밝게, 나머지는 차분하게 읽는다."
+  },
+  {
+   "do": "끊을 곳을 정한다",
+   "seconds": 10,
+   "how": "쉼표와 마침표, 긴 주어 뒤, 긴 때와 장소 덩어리 앞에서 끊는다고 눈으로 /를 긋는다."
+  },
+  {
+   "do": "억양과 강세를 표시한다",
+   "seconds": 10,
+   "how": "나열과 질문을 찾아 올리고 내릴 곳을 정한다. 숫자, 이름, not, free처럼 힘줄 말을 고른다."
+  },
+  {
+   "do": "작은 소리로 읽어 본다",
+   "seconds": 20,
+   "how": "남은 시간에 처음부터 읽고, 숫자나 긴 낱말에서 걸리면 그 부분만 두 번 더 말한다. 처음 보는 이름은 보이는 대로 읽고 넘어간다."
+  },
+  {
+   "do": "45초 안에 차분히 읽는다",
+   "seconds": 45,
+   "how": "일정한 속도로 끝소리까지 낸다. 틀리면 그 구절만 다시 말하고 넘어간다. 문장을 처음부터 다시 읽지 않는다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "광고문 읽기",
+   "text": "Is your suitcase {{y|broken}} ↗ / or just {{g|worn out}}? ↘ //\nAt {{g|Harbor Luggage Clinic}}, / we fix {{y|wheels}}, ↗ / {{y|handles}}, ↗ / and {{g|zippers}} ↘ / while you wait. //\nThis month only, ↗ / students get {{g|fifteen percent off}}. ↘ //\nDrop by our shop / on the {{g|second floor}} / of Greenfield Station. ↘",
+   "walk": [
+    {
+     "do": "종류 잡기",
+     "say": "가게 광고다. 노란 표시는 올릴 말, 초록은 힘줄 말이다. 밝게 읽는다."
+    },
+    {
+     "do": "첫 문장",
+     "say": "or 질문이다. broken에서 올리고 worn out에서 내린다."
+    },
+    {
+     "do": "나열",
+     "say": "wheels와 handles는 올리고 zippers에서 내린다. 끝의 s는 모두 /z/다."
+    },
+    {
+     "do": "숫자",
+     "say": "fifteen은 뒤 음절 TEEN을 또렷하게 해 fifty와 가른다."
+    },
+    {
+     "do": "소리 점검",
+     "say": "fix의 f, floor의 f와 l, broken의 r을 천천히 낸다."
+    }
+   ]
+  },
+  {
+   "title": "안내 방송 읽기",
+   "text": "Attention, {{g|library visitors}}. ↘ //\nThe {{g|computer room}} / on the {{g|third floor}} / will close {{g|at five thirty}} today / for a software update. ↘ //\nIf you need to print {{y|anything}}, ↗ / please use the machines / next to the {{g|front desk}}. ↘ //\nThank you for your patience ↗ / while we make this change. ↘",
+   "walk": [
+    {
+     "do": "종류 잡기",
+     "say": "도서관 안내 방송이다. 차분하고 또렷하게 읽는다."
+    },
+    {
+     "do": "끊기",
+     "say": "긴 주어 The computer room on the third floor를 두 덩어리로 나눈다."
+    },
+    {
+     "do": "힘줄 말",
+     "say": "바뀐 사실이 핵심이다. 방 이름, 층, 시각에 힘을 준다."
+    },
+    {
+     "do": "머리말",
+     "say": "If로 시작하는 절 끝은 살짝 올리고 지시 문장 끝은 내린다."
+    },
+    {
+     "do": "소리 점검",
+     "say": "third의 th, floor의 f, close 끝의 /z/ 소리를 확인한다."
+    }
+   ]
+  },
+  {
+   "title": "뉴스 글 읽기",
+   "text": "In city news, ↗ / a {{g|free evening ferry}} / will begin service / {{g|next Saturday}}. ↘ //\nThe boat will stop at {{y|Mill Dock}}, ↗ / {{y|Fish Market}}, ↗ / and {{g|West Beach}}. ↘ //\nOfficials expect about {{g|three hundred}} riders a day. ↘ //\nHow long will the service last? ↘ / That depends on {{g|public demand}}. ↘",
+   "walk": [
+    {
+     "do": "종류 잡기",
+     "say": "지역 뉴스다. 머리말 In city news는 살짝 올리고 쉰다."
+    },
+    {
+     "do": "나열",
+     "say": "정류장 셋은 앞 둘을 올리고 West Beach에서 내린다."
+    },
+    {
+     "do": "질문",
+     "say": "How로 시작하는 의문사 질문이라 끝을 내린다."
+    },
+    {
+     "do": "힘줄 말",
+     "say": "free, 날짜, 인원수처럼 새 정보에 힘을 준다."
+    },
+    {
+     "do": "소리 점검",
+     "say": "ferry의 f와 r, riders의 r, three의 th를 확인한다."
+    }
+   ]
+  },
+  {
+   "title": "자동 응답과 소개 글",
+   "text": "Thank you for calling {{g|Maple Dental Clinic}}. ↘ //\nFor opening hours, ↗ / press {{g|one}}. ↘ //\nTo change an appointment, ↗ / press {{g|two}}. ↘ //\n\nTonight, ↗ / we are pleased to welcome / {{g|Dr. Lena Ford}}. ↘ //\nShe is a {{y|writer}}, ↗ / a {{y|gardener}}, ↗ / and a {{g|popular teacher}}. ↘",
+   "question": "두 글을 차례로 읽는다. 위는 치과의 전화 자동 응답, 아래는 행사의 연사 소개다.",
+   "walk": [
+    {
+     "do": "자동 응답 끊기",
+     "say": "For opening hours처럼 조건을 말한 곳에서 살짝 올리고 쉰 뒤, press one은 내린다."
+    },
+    {
+     "do": "번호",
+     "say": "누를 번호 one, two에 힘을 준다. 듣는 사람이 가장 알아야 할 말이다."
+    },
+    {
+     "do": "소개 첫 문장",
+     "say": "Tonight 뒤에서 쉬고, 이름 Dr. Lena Ford는 앞에서 잠깐 쉬었다가 또렷하게 읽는다."
+    },
+    {
+     "do": "소개 나열",
+     "say": "writer와 gardener는 올리고 popular teacher에서 내린다. 소개는 밝게 읽는다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "모든 질문을 올림",
+   "bad": "Where can you find us? ↗",
+   "good": "Where can you find us? ↘",
+   "why": "의문사로 묻는 말은 주로 끝을 내린다."
+  },
+  {
+   "name": "or 질문을 올림",
+   "bad": "Cash ↗ or card? ↗",
+   "good": "Cash ↗ or card? ↘",
+   "why": "둘 중 고르는 질문은 마지막을 내린다."
+  },
+  {
+   "name": "나열에서 모두 내림",
+   "bad": "apples, ↘ pears, ↘ and plums ↘",
+   "good": "apples, ↗ pears, ↗ and plums ↘",
+   "why": "앞 항목을 올려야 아직 더 있다고 들린다."
+  },
+  {
+   "name": "낱말마다 끊기",
+   "bad": "We / will / be / open / late.",
+   "good": "We will be open late. ↘",
+   "why": "낱말마다 쉬면 흐름이 끊기고 강세가 사라진다."
+  },
+  {
+   "name": "끝에 \"으\" 붙이기",
+   "bad": "lunch를 \"런치\", bus를 \"버스\"처럼 두 음절로",
+   "good": "lunch, bus를 한 음절로",
+   "why": "음절이 늘면 리듬이 어색해진다."
+  },
+  {
+   "name": "fifteen과 fifty",
+   "bad": "FIF-teen (fifty처럼 들린다)",
+   "good": "fif-TEEN / FIF-ty",
+   "why": "문장 끝이나 혼자 말할 때 -teen은 뒤에 강세를 준다."
+  },
+  {
+   "name": "모든 말에 힘주기",
+   "bad": "THE DOOR OF THE HALL",
+   "good": "the DOOR of the HALL",
+   "why": "the, of까지 세게 읽으면 핵심이 묻힌다."
+  },
+  {
+   "name": "처음부터 다시 읽기",
+   "bad": "틀릴 때마다 문장 첫머리로 돌아간다",
+   "good": "틀린 구절만 고치고 이어 간다",
+   "why": "45초가 모자라 뒤를 못 읽게 된다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "준비 45초 쓰는 순서",
+   "lead": "눈으로만 보지 말고 작은 소리로 읽는다",
+   "view": "chain",
+   "items": [
+    {
+     "en": "What is this about?",
+     "ko": "종류",
+     "ex": "This is a store announcement.",
+     "exKo": "이것은 매장 안내 방송이다."
+    },
+    {
+     "en": "Pause here / and here.",
+     "ko": "끊기",
+     "ex": "After lunch, we will begin.",
+     "exKo": "점심 뒤에 시작한다."
+    },
+    {
+     "en": "Which words go up?",
+     "ko": "억양",
+     "ex": "Coffee, ↗ tea, ↗ and juice. ↘",
+     "exKo": "커피, 차, 그리고 주스."
+    },
+    {
+     "en": "Say the hard words.",
+     "ko": "어려운 말",
+     "ex": "comfortable, vegetable, schedule",
+     "exKo": "편안한, 채소, 일정"
+    },
+    {
+     "en": "Read it once more.",
+     "ko": "한 번 더",
+     "ex": "Thank you for shopping with us.",
+     "exKo": "이용해 주어 고맙다."
+    }
+   ]
+  },
+  {
+   "title": "층, 순서, 범위와 기호",
+   "lead": "왼쪽 글자를 오른쪽 말로 읽는다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "the 2nd floor",
+     "ko": "층은 서수",
+     "form": "the second floor",
+     "ex": "The office is on the 2nd floor.",
+     "exKo": "사무실은 2층에 있다."
+    },
+    {
+     "en": "the 21st century",
+     "ko": "순번도 서수",
+     "form": "the twenty-first century",
+     "ex": "Welcome to the 21st century.",
+     "exKo": "21세기에 온 것을 환영한다."
+    },
+    {
+     "en": "in 2005",
+     "ko": "2000~2009년",
+     "form": "in two thousand five",
+     "ex": "The club opened in 2005.",
+     "exKo": "그 동호회는 2005년에 열었다."
+    },
+    {
+     "en": "9-5",
+     "ko": "범위는 to",
+     "form": "nine to five",
+     "ex": "We are open 9-5.",
+     "exKo": "9시부터 5시까지 연다."
+    },
+    {
+     "en": "Parks & Gardens",
+     "ko": "&는 and",
+     "form": "Parks and Gardens",
+     "ex": "Visit Lee Parks & Gardens.",
+     "exKo": "리 공원과 정원을 방문해 보라."
+    },
+    {
+     "en": "$1,250",
+     "ko": "천 단위 가격",
+     "form": "one thousand two hundred fifty dollars",
+     "ex": "The tour costs $1,250.",
+     "exKo": "여행 비용은 1,250달러다."
+    }
+   ]
+  },
+  {
+   "title": "쉬어 주는 곳",
+   "lead": "왼쪽 글을 오른쪽처럼 끊는다. /는 짧게, //는 길게",
+   "view": "swap",
+   "items": [
+    {
+     "en": "Hello, everyone. Welcome.",
+     "form": "Hello, / everyone. // Welcome.",
+     "ko": "쉼표, 마침표",
+     "ex": "Hello, everyone. Welcome.",
+     "exKo": "모두 반갑다. 환영한다."
+    },
+    {
+     "en": "If it rains, we will move inside.",
+     "form": "If it rains, / we will move inside.",
+     "ko": "앞에 놓인 절 뒤",
+     "ex": "If it rains, we will move inside.",
+     "exKo": "비가 오면 안으로 옮긴다."
+    },
+    {
+     "en": "For more details, visit our desk.",
+     "form": "For more details, / visit our desk.",
+     "ko": "머리말 뒤",
+     "ex": "For more details, visit our desk.",
+     "exKo": "자세한 내용은 안내대에 와서 알아보라."
+    },
+    {
+     "en": "The clinic on Pine Street is closed today.",
+     "form": "The clinic on Pine Street / is closed today.",
+     "ko": "긴 주어 뒤",
+     "ex": "The clinic on Pine Street is closed today.",
+     "exKo": "파인가의 병원은 오늘 쉰다."
+    },
+    {
+     "en": "We have a gift for anyone who signs up today.",
+     "form": "We have a gift / for anyone who signs up today.",
+     "ko": "긴 꾸밈말 앞",
+     "ex": "We have a gift for anyone who signs up today.",
+     "exKo": "오늘 가입하는 사람에게 선물을 준다."
+    }
+   ]
+  },
+  {
+   "title": "붙여서 읽는 덩어리",
+   "lead": "이 안에서는 쉬지 않는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "관사 + 형용사 + 명사",
+     "ko": "a brand-new menu",
+     "ex": "Try our brand-new menu.",
+     "exKo": "새 메뉴를 먹어 보라."
+    },
+    {
+     "en": "전치사 + 명사",
+     "ko": "at the front desk",
+     "ex": "Leave it at the front desk.",
+     "exKo": "안내대에 맡겨 달라."
+    },
+    {
+     "en": "of로 묶인 말",
+     "ko": "a wide range of goods",
+     "ex": "We sell a wide range of goods.",
+     "exKo": "우리는 다양한 상품을 판다."
+    },
+    {
+     "en": "조동사 + 동사",
+     "ko": "will be closed",
+     "ex": "The gate will be closed.",
+     "exKo": "문이 닫힐 예정이다."
+    },
+    {
+     "en": "동사 + 짝 부사",
+     "ko": "pick up / sign up for",
+     "ex": "You can sign up for it online.",
+     "exKo": "온라인으로 신청할 수 있다."
+    },
+    {
+     "en": "끝 자음 + 모음",
+     "ko": "이어서 낸다. 사이에서 쉬지 않는다",
+     "ex": "Order it online and pick it up at any of our shops.",
+     "exKo": "온라인으로 주문하고 우리 매장 어디서든 찾아가라."
+    }
+   ]
+  },
+  {
+   "title": "나열 억양",
+   "lead": "앞 항목은 올리고 마지막만 내린다",
+   "view": "tone",
+   "items": [
+    {
+     "en": "{{y|maps}}, ↗ {{y|guides}}, ↗ and {{g|tickets}} ↘",
+     "ko": "셋 나열",
+     "shape": "list"
+    },
+    {
+     "en": "We are open Monday, ↗ Wednesday, ↗ and Friday. ↘",
+     "ko": "요일 나열",
+     "shape": "list"
+    },
+    {
+     "en": "Bring a hat ↗ and a bottle of water. ↘",
+     "ko": "둘 나열",
+     "shape": "list"
+    },
+    {
+     "en": "You can walk, ↗ cycle, ↗ or take a boat. ↘",
+     "ko": "or로 늘어놓기",
+     "shape": "list"
+    }
+   ]
+  },
+  {
+   "title": "질문 억양",
+   "lead": "첫 낱말과 or를 보고 끝의 방향을 정한다",
+   "view": "tone",
+   "items": [
+    {
+     "en": "Are you tired of long lines? ↗",
+     "ko": "예, 아니요 질문",
+     "shape": "up"
+    },
+    {
+     "en": "Have you tried our app yet? ↗",
+     "ko": "Have, Do, Can 질문",
+     "shape": "up"
+    },
+    {
+     "en": "What are you waiting for? ↘",
+     "ko": "의문사 질문",
+     "shape": "down"
+    },
+    {
+     "en": "How can we help? ↘",
+     "ko": "How, Where, When",
+     "shape": "down"
+    },
+    {
+     "en": "Would you like it hot ↗ or cold? ↘",
+     "ko": "둘 중 고르기",
+     "shape": "or"
+    }
+   ]
+  },
+  {
+   "title": "안내 문장 억양",
+   "lead": "끝났으면 내리고, 이어지면 살짝 올린다",
+   "view": "tone",
+   "items": [
+    {
+     "en": "Thank you for your patience. ↘",
+     "ko": "평서문",
+     "shape": "down"
+    },
+    {
+     "en": "Please stay behind the yellow line. ↘",
+     "ko": "부탁, 지시",
+     "shape": "down"
+    },
+    {
+     "en": "Before you leave, ↗ please check your seat. ↘",
+     "ko": "머리말은 살짝 올림",
+     "shape": "up"
+    },
+    {
+     "en": "Starting next week, ↗ we will open at eight. ↘",
+     "ko": "때를 앞세울 때",
+     "shape": "up"
+    },
+    {
+     "en": "Come and see for yourself! ↘",
+     "ko": "광고의 권유",
+     "shape": "down"
+    }
+   ]
+  },
+  {
+   "title": "힘주어 읽는 말",
+   "lead": "뜻을 나르는 말은 크고 길게 낸다",
+   "view": "words",
+   "items": [
+    {
+     "en": "nouns and names",
+     "ko": "명사와 이름",
+     "ex": "The LIBRARY will OPEN a new ROOM.",
+     "exKo": "도서관이 새 방을 연다.",
+     "say": "The library will open a new room."
+    },
+    {
+     "en": "main verbs",
+     "ko": "본동사",
+     "ex": "We REPAIR and CLEAN watches.",
+     "exKo": "우리는 시계를 고치고 닦는다.",
+     "say": "We repair and clean watches."
+    },
+    {
+     "en": "adjectives, adverbs",
+     "ko": "형용사, 부사",
+     "ex": "It is COMPLETELY FREE.",
+     "exKo": "완전히 무료다.",
+     "say": "It is completely free."
+    },
+    {
+     "en": "numbers and dates",
+     "ko": "숫자와 날짜",
+     "ex": "Doors open at SIX on MAY TENTH.",
+     "exKo": "5월 10일 6시에 문을 연다.",
+     "say": "Doors open at six on May tenth."
+    },
+    {
+     "en": "not, never, only",
+     "ko": "뜻을 바꾸는 말. 대조하는 두 말에도 힘을 준다",
+     "ex": "We open not on MONday but on TUESday.",
+     "exKo": "월요일이 아니라 화요일에 연다.",
+     "say": "We open not on Monday but on Tuesday."
+    },
+    {
+     "en": "new, free, today",
+     "ko": "광고의 핵심어",
+     "ex": "Order TODAY and save.",
+     "exKo": "오늘 주문하고 돈을 아끼라.",
+     "say": "Order today and save."
+    }
+   ]
+  },
+  {
+   "title": "약하게 읽는 말",
+   "lead": "문장 속에서는 짧고 흐리게 낸다",
+   "view": "pair",
+   "heads": [
+    "혼자 읽을 때",
+    "문장 속에서"
+   ],
+   "items": [
+    {
+     "en": "to /tuː/",
+     "form": "/tə/",
+     "ko": "~로, ~하러",
+     "ex": "We want to thank you.",
+     "exKo": "감사를 전하고 싶다."
+    },
+    {
+     "en": "for /fɔːr/",
+     "form": "/fər/",
+     "ko": "~을 위해",
+     "ex": "This is for our members.",
+     "exKo": "회원을 위한 것이다."
+    },
+    {
+     "en": "of /ʌv/",
+     "form": "/əv/",
+     "ko": "~의",
+     "ex": "Most of the shops are open.",
+     "exKo": "가게 대부분이 열려 있다."
+    },
+    {
+     "en": "and /ænd/",
+     "form": "/ən/",
+     "ko": "그리고",
+     "ex": "Bread and butter are included.",
+     "exKo": "빵과 버터가 포함된다."
+    },
+    {
+     "en": "can /kæn/",
+     "ko": "할 수 있다. 부정 can't는 힘주어 /kænt/",
+     "form": "/kən/",
+     "ex": "You can pay online, but you can't pay by check.",
+     "exKo": "온라인으로는 낼 수 있지만 수표로는 낼 수 없다."
+    },
+    {
+     "en": "the /ðiː/",
+     "form": "/ðə/, 모음 앞은 /ði/",
+     "ko": "정관사",
+     "ex": "The elevator is by the door.",
+     "exKo": "승강기는 문 옆에 있다."
+    }
+   ]
+  },
+  {
+   "title": "숫자 읽기",
+   "lead": "왼쪽 글자를 오른쪽 말로 읽는다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "2027",
+     "form": "twenty twenty-seven",
+     "ko": "연도는 둘씩",
+     "ex": "The bridge opens in 2027.",
+     "exKo": "다리는 2027년에 열린다."
+    },
+    {
+     "en": "350",
+     "form": "three hundred (and) fifty",
+     "ko": "백 단위",
+     "ex": "The hall seats 350 people.",
+     "exKo": "강당은 350명이 앉는다."
+    },
+    {
+     "en": "2,400",
+     "form": "two thousand four hundred",
+     "ko": "천 단위",
+     "ex": "Over 2,400 visitors came.",
+     "exKo": "2,400명 넘게 왔다."
+    },
+    {
+     "en": "3.5",
+     "form": "three point five",
+     "ko": "소수점",
+     "ex": "The walk is 3.5 kilometers.",
+     "exKo": "걷는 길은 3.5킬로미터다."
+    },
+    {
+     "en": "20%",
+     "form": "twenty percent",
+     "ko": "비율",
+     "ex": "Save 20% on shoes.",
+     "exKo": "신발을 2할 싸게 살 수 있다."
+    },
+    {
+     "en": "13 / 30",
+     "form": "thir-TEEN / THIR-ty",
+     "ko": "강세 위치",
+     "ex": "Gate 13 closes in 30 minutes.",
+     "exKo": "13번 문은 30분 뒤 닫힌다."
+    }
+   ]
+  },
+  {
+   "title": "시간, 날짜, 가격",
+   "lead": "서수와 \"분\" 읽기를 미리 정해 둔다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "9:00 a.m.",
+     "form": "nine a.m.",
+     "ko": "정각",
+     "ex": "We open at 9:00 a.m.",
+     "exKo": "오전 9시에 연다."
+    },
+    {
+     "en": "6:05",
+     "form": "six oh five",
+     "ko": "0분대",
+     "ex": "The show starts at 6:05.",
+     "exKo": "공연은 6시 5분에 시작한다."
+    },
+    {
+     "en": "7:30 p.m.",
+     "form": "seven thirty p.m.",
+     "ko": "30분",
+     "ex": "Join us at 7:30 p.m.",
+     "exKo": "오후 7시 30분에 오라."
+    },
+    {
+     "en": "May 3",
+     "form": "May third",
+     "ko": "날짜는 서수",
+     "ex": "The fair begins on May 3.",
+     "exKo": "박람회는 5월 3일 시작한다."
+    },
+    {
+     "en": "$12.50",
+     "form": "twelve dollars and fifty cents / twelve fifty",
+     "ko": "가격",
+     "ex": "Lunch is only $12.50.",
+     "exKo": "점심은 12달러 50센트다."
+    },
+    {
+     "en": "Mon. to Fri.",
+     "form": "Monday to Friday",
+     "ko": "요일 약자",
+     "ex": "Open Mon. to Fri.",
+     "exKo": "월요일부터 금요일까지 연다."
+    }
+   ]
+  },
+  {
+   "title": "주소, 번호, 약어",
+   "lead": "번호는 주로 한 자리씩 끊어 읽는다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "Room 204",
+     "form": "room two oh four",
+     "ko": "방 번호",
+     "ex": "Please go to Room 204.",
+     "exKo": "204호로 가 달라."
+    },
+    {
+     "en": "555-0182",
+     "form": "five five five / oh one eight two",
+     "ko": "전화번호",
+     "ex": "Call us at 555-0182.",
+     "exKo": "555-0182로 전화해 달라."
+    },
+    {
+     "en": "42 Oak St.",
+     "form": "forty-two Oak Street",
+     "ko": "주소",
+     "ex": "Visit us at 42 Oak St.",
+     "exKo": "오크가 42번지로 오면 된다."
+    },
+    {
+     "en": "Dr. Green / Green Ave.",
+     "form": "Doctor Green / Green Avenue",
+     "ko": "줄임말",
+     "ex": "Dr. Green works on Green Ave.",
+     "exKo": "그린 박사는 그린가에서 일한다."
+    },
+    {
+     "en": "www.example.com",
+     "form": "double-u (세 번) dot example dot com",
+     "ko": "웹 주소",
+     "ex": "Go to www.example.com.",
+     "exKo": "그 웹사이트에 접속해 달라."
+    },
+    {
+     "en": "FAQ / ATM",
+     "form": "F-A-Q / A-T-M",
+     "ko": "글자 하나씩",
+     "ex": "There is an ATM near the exit.",
+     "exKo": "출구 근처에 현금 인출기가 있다."
+    }
+   ]
+  },
+  {
+   "title": "단어 강세",
+   "lead": "강세 자리를 틀리면 다른 말처럼 들린다",
+   "view": "words",
+   "items": [
+    {
+     "en": "ho-TEL",
+     "ko": "둘째 음절",
+     "ex": "Our hotel is near the station.",
+     "exKo": "우리 호텔은 역 근처다."
+    },
+    {
+     "en": "e-VENT",
+     "ko": "둘째 음절",
+     "ex": "The event is free.",
+     "exKo": "행사는 무료다."
+    },
+    {
+     "en": "CON-cert",
+     "ko": "첫째 음절",
+     "ex": "The concert starts soon.",
+     "exKo": "연주회가 곧 시작한다."
+    },
+    {
+     "en": "PHO-to / pho-TOG-ra-phy",
+     "ko": "낱말이 길어지면 옮겨 간다",
+     "ex": "He teaches photography.",
+     "exKo": "그는 사진술을 가르친다."
+    },
+    {
+     "en": "PARK-ing lot / BUS stop",
+     "ko": "두 낱말 명사는 주로 앞",
+     "ex": "The parking lot is full.",
+     "exKo": "주차장이 찼다."
+    },
+    {
+     "en": "Central PARK / MAIN Street",
+     "ko": "주로 뒤, Street가 붙으면 앞",
+     "ex": "Meet us in Central Park.",
+     "exKo": "센트럴 공원에서 만나자."
+    }
+   ]
+  },
+  {
+   "title": "r과 l",
+   "lead": "r은 혀끝이 안 닿고, l은 윗니 뒤에 닿는다",
+   "view": "pair",
+   "heads": [
+    "r",
+    "l"
+   ],
+   "items": [
+    {
+     "en": "right",
+     "form": "light",
+     "ko": "오른쪽 / 불빛",
+     "ex": "Turn right at the light.",
+     "exKo": "신호등에서 오른쪽으로 돌면 된다."
+    },
+    {
+     "en": "road",
+     "form": "load",
+     "ko": "길 / 짐",
+     "ex": "The road is closed today.",
+     "exKo": "오늘 길이 막힌다."
+    },
+    {
+     "en": "rate",
+     "form": "late",
+     "ko": "요금 / 늦은",
+     "ex": "We offer a low rate.",
+     "exKo": "낮은 요금을 제공한다."
+    },
+    {
+     "en": "correct",
+     "form": "collect",
+     "ko": "맞는 / 모으다",
+     "ex": "Please collect your bags.",
+     "exKo": "가방을 찾아가 달라."
+    },
+    {
+     "en": "arrive",
+     "form": "alive",
+     "ko": "도착 / 살아 있는",
+     "ex": "The train will arrive soon.",
+     "exKo": "열차가 곧 도착한다."
+    }
+   ]
+  },
+  {
+   "title": "f와 p, v와 b",
+   "lead": "f, v는 윗니를 아랫입술에 대고 바람을 낸다",
+   "view": "pair",
+   "heads": [
+    "f / v",
+    "p / b"
+   ],
+   "items": [
+    {
+     "en": "fan",
+     "form": "pan",
+     "ko": "선풍기 / 냄비",
+     "ex": "We sell every kind of fan.",
+     "exKo": "온갖 선풍기를 판다."
+    },
+    {
+     "en": "coffee",
+     "form": "copy",
+     "ko": "커피 / 복사",
+     "ex": "Free coffee is served.",
+     "exKo": "무료 커피를 제공한다."
+    },
+    {
+     "en": "vest",
+     "form": "best",
+     "ko": "조끼 / 최고",
+     "ex": "Staff wear a green vest.",
+     "exKo": "직원은 초록 조끼를 입는다."
+    },
+    {
+     "en": "van",
+     "form": "ban",
+     "ko": "승합차 / 금지",
+     "ex": "Our van will pick you up.",
+     "exKo": "우리 승합차가 데리러 간다."
+    }
+   ]
+  },
+  {
+   "title": "th 두 가지",
+   "lead": "혀끝을 윗니에 살짝 대고 바람을 낸다",
+   "view": "pair",
+   "heads": [
+    "th",
+    "섞이기 쉬운 소리"
+   ],
+   "items": [
+    {
+     "en": "think",
+     "form": "sink",
+     "ko": "생각 / 개수대",
+     "ex": "We think you will love it.",
+     "exKo": "마음에 들 것이다."
+    },
+    {
+     "en": "thank",
+     "form": "tank",
+     "ko": "감사 / 탱크",
+     "ex": "Thank you for waiting.",
+     "exKo": "기다려 주어 고맙다."
+    },
+    {
+     "en": "three",
+     "form": "tree",
+     "ko": "셋 / 나무",
+     "ex": "The tour takes three hours.",
+     "exKo": "관람은 세 시간 걸린다."
+    },
+    {
+     "en": "they",
+     "form": "day",
+     "ko": "그들 / 날",
+     "ex": "They open every day.",
+     "exKo": "그들은 매일 문을 연다."
+    },
+    {
+     "en": "mouth",
+     "form": "mouse",
+     "ko": "입 / 쥐",
+     "ex": "Cover your mouth, please.",
+     "exKo": "입을 가려 달라."
+    }
+   ]
+  },
+  {
+   "title": "끝소리에 \"으\" 붙이지 않기",
+   "lead": "왼쪽처럼 늘리지 말고 오른쪽처럼 닫는다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "런치 (lunch-ee)",
+     "form": "lunch",
+     "ko": "ch에서 멈춘다",
+     "ex": "Lunch is served at noon.",
+     "exKo": "점심은 정오에 나온다."
+    },
+    {
+     "en": "푸드 (food-uh)",
+     "form": "food",
+     "ko": "d를 가볍게",
+     "ex": "The food is fresh.",
+     "exKo": "음식이 신선하다."
+    },
+    {
+     "en": "북크 (book-uh)",
+     "form": "book",
+     "ko": "k를 터뜨리지 않아도 된다",
+     "ex": "Book your seat now.",
+     "exKo": "지금 자리를 예약하라."
+    },
+    {
+     "en": "체인지 (change-ee)",
+     "form": "change",
+     "ko": "j 소리로 끝",
+     "ex": "Times may change.",
+     "exKo": "시간은 바뀔 수 있다."
+    },
+    {
+     "en": "스트리트 (su-teu-ree-teu)",
+     "form": "street",
+     "ko": "자음 사이에 모음 없이",
+     "ex": "The shop is on King Street.",
+     "exKo": "가게는 킹가에 있다."
+    }
+   ]
+  },
+  {
+   "title": "-ed 세 가지 소리",
+   "lead": "바로 앞 소리가 정한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "/t/: asked, stopped, washed",
+     "ko": "p, k, s, sh, ch, f 뒤",
+     "ex": "We stopped at the gate.",
+     "exKo": "우리는 문 앞에 멈췄다."
+    },
+    {
+     "en": "/d/: opened, served, called",
+     "ko": "유성음과 모음 뒤",
+     "ex": "Dinner is served at seven.",
+     "exKo": "저녁은 7시에 나온다."
+    },
+    {
+     "en": "/ɪd/: needed, invited",
+     "ko": "t, d 뒤에서만 한 음절 늘어난다",
+     "ex": "You are invited to join us.",
+     "exKo": "함께해 달라고 초대한다."
+    },
+    {
+     "en": "closed /klouzd/",
+     "ko": "한 음절이다",
+     "ex": "The road is closed.",
+     "exKo": "길이 막혔다."
+    },
+    {
+     "en": "finished /ˈfɪnɪʃt/",
+     "ko": "두 음절이다",
+     "ex": "Work is nearly finished.",
+     "exKo": "공사는 거의 끝났다."
+    }
+   ]
+  },
+  {
+   "title": "-s 세 가지 소리",
+   "lead": "복수, 3인칭, 소유의 -s를 빠뜨리지 않는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "/s/: tickets, stops, books",
+     "ko": "p, t, k, f 뒤",
+     "ex": "Keep your tickets.",
+     "exKo": "표를 보관해 달라."
+    },
+    {
+     "en": "/z/: bags, opens, shoes",
+     "ko": "유성음과 모음 뒤",
+     "ex": "The store opens today.",
+     "exKo": "매장이 오늘 문을 연다."
+    },
+    {
+     "en": "/ɪz/: buses, watches, pages",
+     "ko": "s, z, sh, ch, j 소리 뒤",
+     "ex": "Buses leave every hour.",
+     "exKo": "버스는 매시간 떠난다."
+    },
+    {
+     "en": "guests' / children's",
+     "ko": "소유도 같은 규칙",
+     "ex": "The guests' lounge is upstairs.",
+     "exKo": "손님 휴게실은 위층이다."
+    }
+   ]
+  },
+  {
+   "title": "소리 나지 않는 글자",
+   "lead": "글자대로 읽으면 틀리는 말",
+   "view": "words",
+   "items": [
+    {
+     "en": "often /ˈɔːfən/",
+     "ko": "t 없이 읽어도 된다",
+     "ex": "We often hold sales.",
+     "exKo": "자주 할인한다."
+    },
+    {
+     "en": "listen, fasten",
+     "ko": "t를 내지 않는다",
+     "ex": "Please fasten your helmet.",
+     "exKo": "안전모 끈을 채워 달라."
+    },
+    {
+     "en": "island, aisle",
+     "ko": "s를 내지 않는다",
+     "ex": "Soup is in aisle four.",
+     "exKo": "수프는 4번 통로에 있다."
+    },
+    {
+     "en": "receipt",
+     "ko": "p를 내지 않는다",
+     "ex": "Please keep your receipt.",
+     "exKo": "영수증을 보관해 달라."
+    },
+    {
+     "en": "Wednesday /ˈwenzdeɪ/",
+     "ko": "첫 d를 내지 않는다",
+     "ex": "We are closed on Wednesday.",
+     "exKo": "수요일은 쉰다."
+    },
+    {
+     "en": "comfortable /ˈkʌmftəbəl/",
+     "ko": "주로 세 음절",
+     "ex": "Wear comfortable shoes.",
+     "exKo": "편한 신발을 신어 달라."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "어디서 끊는 것이 가장 자연스러운가? \"The bakery on Elm Road will open an hour early.\"",
+   "options": [
+    "The / bakery on Elm Road will open an hour early.",
+    "The bakery on Elm / Road will open an hour early.",
+    "The bakery on Elm Road / will open an hour early.",
+    "The bakery on Elm Road will / open an hour early."
+   ],
+   "answer": 2,
+   "why": "긴 주어가 끝나는 곳에서 끊는다."
+  },
+  {
+   "q": "\"We offer yoga, dance, and swimming.\" 억양이 맞는 것은?",
+   "options": [
+    "yoga ↗, dance ↗, swimming ↘",
+    "yoga ↘, dance ↘, swimming ↗",
+    "yoga ↘, dance ↗, swimming ↗",
+    "yoga ↗, dance ↘, swimming ↗"
+   ],
+   "answer": 0,
+   "why": "나열은 앞을 올리고 마지막을 내린다."
+  },
+  {
+   "q": "끝을 올려 읽는 문장은?",
+   "options": [
+    "Why wait any longer?",
+    "Where is our new shop?",
+    "How much does it cost?",
+    "Do you love fresh flowers?"
+   ],
+   "answer": 3,
+   "why": "Do로 시작하는 예, 아니요 질문은 끝을 올린다."
+  },
+  {
+   "q": "\"Would you prefer a morning class or an evening class?\" 알맞은 억양은?",
+   "options": [
+    "morning에서 내리고 evening에서 올린다",
+    "morning에서 올리고 evening에서 내린다",
+    "둘 다 올린다",
+    "둘 다 평평하게 읽는다"
+   ],
+   "answer": 1,
+   "why": "고르는 질문은 앞을 올리고 뒤를 내린다."
+  },
+  {
+   "q": "\"Parking is not free on weekends.\" 가장 힘주어야 할 말은?",
+   "options": [
+    "is",
+    "on",
+    "not"
+   ],
+   "answer": 2,
+   "why": "뜻을 뒤집는 not은 강하게 읽는다."
+  },
+  {
+   "q": "문장 속에서 주로 약하게 읽는 말은?",
+   "options": [
+    "museum",
+    "of",
+    "Saturday",
+    "free"
+   ],
+   "answer": 1,
+   "why": "of 같은 기능어는 약하게 읽는다."
+  },
+  {
+   "q": "\"For more information, please call us.\" 끊는 곳은?",
+   "options": [
+    "For / more information, please call us.",
+    "For more / information, please call us.",
+    "For more information, please / call us.",
+    "For more information, / please call us."
+   ],
+   "answer": 3,
+   "why": "머리말 뒤 쉼표에서 쉰다."
+  },
+  {
+   "q": "\"Room 308\"을 읽는 말로 알맞은 것은?",
+   "options": [
+    "room three oh eight",
+    "room thirty eighty",
+    "room three zero zero eight",
+    "room third eight"
+   ],
+   "answer": 0,
+   "why": "방 번호는 주로 끊어 읽고 0은 oh라 한다."
+  },
+  {
+   "q": "\"The sale ends on June 21.\" 날짜를 알맞게 읽은 것은?",
+   "options": [
+    "June two one",
+    "June twenty-first",
+    "June twenty-oneth",
+    "June the twelfth"
+   ],
+   "answer": 1,
+   "why": "날짜는 서수로 읽는다."
+  },
+  {
+   "q": "-ed가 /ɪd/로 나는 낱말은?",
+   "options": [
+    "walked",
+    "opened",
+    "painted",
+    "washed"
+   ],
+   "answer": 2,
+   "why": "t나 d 뒤의 -ed만 /ɪd/다."
+  },
+  {
+   "q": "끝의 -s가 /ɪz/로 나는 낱말은?",
+   "options": [
+    "seats",
+    "doors",
+    "maps",
+    "boxes"
+   ],
+   "answer": 3,
+   "why": "ks 뒤에서는 /ɪz/가 붙는다."
+  },
+  {
+   "q": "\"Please fasten your belt.\" fasten에서 소리 내지 않는 글자는?",
+   "options": [
+    "t",
+    "f",
+    "s",
+    "n"
+   ],
+   "answer": 0,
+   "why": "fasten의 t는 묵음이다."
+  },
+  {
+   "q": "\"Visit the new hotel near the concert hall.\" 강세 표시가 맞는 것은?",
+   "options": [
+    "HO-tel, con-CERT",
+    "ho-TEL, CON-cert",
+    "HO-tel, CON-cert",
+    "ho-TEL, con-CERT"
+   ],
+   "answer": 1,
+   "why": "hotel은 뒤, concert는 앞에 강세가 있다."
+  },
+  {
+   "q": "\"Before you board, please show your pass.\" board 뒤의 억양은?",
+   "options": [
+    "크게 내리고 길게 끊는다",
+    "끊지 않고 평평하게 잇는다",
+    "살짝 올리고 짧게 쉰다",
+    "질문처럼 크게 올린다"
+   ],
+   "answer": 2,
+   "why": "머리말은 이어진다는 뜻으로 살짝 올린다."
+  },
+  {
+   "q": "읽다가 \"comfortable\"에서 발음이 꼬였다. 알맞은 행동은?",
+   "options": [
+    "글 처음부터 다시 읽는다",
+    "말을 멈추고 시간이 끝나길 기다린다",
+    "그 낱말을 여러 번 되풀이한다",
+    "그 구절만 한 번 고쳐 말하고 이어 간다"
+   ],
+   "answer": 3,
+   "why": "흐름을 지키며 뒤까지 읽어야 한다."
+  },
+  {
+   "q": "\"Our food is fresh, local, and affordable.\" 마지막에 내려 읽는 말은?",
+   "options": [
+    "food",
+    "affordable",
+    "fresh",
+    "local"
+   ],
+   "answer": 1,
+   "why": "나열의 마지막 항목에서 내린다."
+  },
+  {
+   "q": "\"Our office is on the 3rd floor.\" 3rd를 알맞게 읽은 것은?",
+   "options": [
+    "three",
+    "third",
+    "thirteen",
+    "three r d"
+   ],
+   "answer": 1,
+   "why": "층은 서수로 읽는다."
+  },
+  {
+   "q": "\"You can park here, but you can't stay overnight.\" can과 can't 가운데 힘주어 읽는 쪽은?",
+   "options": [
+    "can't",
+    "can",
+    "두 말을 똑같이 약하게",
+    "둘 다 똑같이 세게"
+   ],
+   "answer": 0,
+   "why": "can은 약하게, 부정인 can't는 힘주어 읽는다."
+  },
+  {
+   "q": "\"The class is not on Friday but on Sunday.\" 가장 힘줄 말의 짝은?",
+   "options": [
+    "The, class",
+    "is, on",
+    "Friday, Sunday",
+    "but, on"
+   ],
+   "answer": 2,
+   "why": "대조하는 두 말에 힘을 준다."
+  },
+  {
+   "q": "\"For billing questions, press three.\" 알맞게 읽는 방법은?",
+   "options": [
+    "questions에서 크게 내리고 three를 올린다",
+    "낱말마다 쉰다",
+    "For 뒤에서 길게 쉰다",
+    "questions 뒤에서 살짝 올려 쉬고 three에서 내린다"
+   ],
+   "answer": 3,
+   "why": "조건을 말한 뒤 살짝 올리고 지시는 내려 읽는다."
+  }
+ ]
+}

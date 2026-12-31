@@ -6,7 +6,7 @@ const SIZES = [
   ['아이폰 사파리', 402, 660], ['아이폰 크롬과 브레이브', 402, 700], ['아이폰 설치형', 402, 874], ['아이폰 가로', 874, 340], ['작은 아이폰', 375, 550], ['글자를 키운 작은 아이폰', 320, 568],
   ['아이패드 세로', 834, 1100], ['아이패드 가로', 1210, 740], ['아이패드 화면 나누기', 420, 1000], ['PC', 1440, 900], ['작은 PC 창', 1100, 600],
 ] as const
-const PAGES = ['', 'speaking', 'teps', 'talk', 'writing', 'review', 'records', 'settings', 'calendar', 'listen', 'words/talk', 'words/teps/study', 'teps/drill/R4', 'talk/daily-01', 'writing/report-01']
+const PAGES = ['', 'speaking', 'teps', 'talk', 'writing', 'review', 'records', 'settings', 'calendar', 'listen', 'words/talk', 'words/teps/study', 'teps/drill/R4', 'talk/daily-01', 'writing/report-01', 'teps/guide', 'speaking/guide', 'teps/weak', 'teps/guide/teps-r3', 'teps/guide/teps-r3/try', 'teps/guide/teps-r3/trap', 'teps/guide/grammar-tense/words', 'teps/guide/teps-r1/words', 'teps/guide/vocab-idiom/words', 'speaking/guide/speak-picture/words', 'speaking/guide/speak-read/words', 'speaking/guide/speak-opinion/try', 'teps/guide/teps-g3/check']
 
 /** 글자나 단추의 가운데에 다른 것이 올라와 있으면 가려진 것이다. 스스로 흐르는 안쪽 영역은 뺀다. */
 const covered = (page: Page) => page.evaluate(() => {

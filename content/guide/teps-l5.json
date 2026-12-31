@@ -1,0 +1,932 @@
+{
+ "id": "teps-l5",
+ "title": "긴 담화",
+ "summary": "첫 번째는 뼈대, 두 번째는 두 질문이 묻는 곳의 조건과 숫자를 잡는다.",
+ "steps": [
+  {
+   "do": "첫 번째: 뼈대 적기",
+   "seconds": null,
+   "how": "화제, 흐름이 바뀌는 곳, 결론을 낱말로 4~5줄 적는다. 숫자와 날짜는 앞에 붙은 말까지 함께 적는다."
+  },
+  {
+   "do": "질문의 핵심 낱말 잡기",
+   "seconds": null,
+   "how": "두 질문의 종류와 핵심 낱말을 적는다. 하나를 놓쳤으면 조건, 변경, 이유를 넓게 표시해 둔다."
+  },
+  {
+   "do": "두 번째: 묻는 곳 듣기",
+   "seconds": null,
+   "how": "핵심 낱말이 나오는 곳을 앞뒤 한 문장까지 듣는다. unless, otherwise, except 뒤를 놓치지 않는다."
+  },
+  {
+   "do": "보기를 O, X로 지우기",
+   "seconds": null,
+   "how": "보기는 한 번만 들린다. 담화와 어긋나면 X, 맞으면 O, 모르겠으면 세모를 친다."
+  },
+  {
+   "do": "둘째 질문으로 넘어가기",
+   "seconds": null,
+   "how": "첫 문항에 답을 정했으면 바로 잊는다. 둘째 질문의 핵심 낱말로 눈을 옮긴다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "같은 담화, 첫째: 이유",
+   "text": "{{y|Welcome to the Birchfield community garden.}} I'll explain how the plots work this year. Each household may rent one plot. {{p|The fee is thirty dollars}}, and it covers water and the use of our tools. Plots were going to be assigned on the first Saturday of April, but {{g|because the soil is still too wet, we've pushed that back two weeks}}. Once you have a plot, you'll need to plant something in it by the end of May. Otherwise, it goes to the next person on the waiting list. There is one exception. If you're ill or away, let us know, and we'll hold the plot until July. You may grow flowers or vegetables, as you like. We only ask that you avoid tall plants along the south fence, since they shade your neighbors. Finally, we meet on the last Sunday of each month to clear shared paths. Attendance isn't required, but those who come get first choice of free seeds.",
+   "question": "Why has the assignment of plots been delayed?",
+   "options": [
+    "The waiting list is not yet complete.",
+    "The ground is not ready.",
+    "The fee has not been decided.",
+    "The water supply is shut off."
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "뼈대 적기",
+     "say": "garden, 1 plot, $30, 배정 4월 → 2주 뒤, 5월 말까지 심기, 예외, 남쪽 키 큰 것 X, 청소."
+    },
+    {
+     "do": "질문 확인",
+     "say": "Why + delayed다. 두 번째에서는 pushed back 주변의 because를 듣는다."
+    },
+    {
+     "do": "근거 잡기",
+     "say": "because the soil is still too wet. 보기에서는 soil이 ground로, too wet이 not ready로 바뀐다."
+    },
+    {
+     "do": "보기 지우기",
+     "say": "대기 명단, 요금, 물은 담화에 나오지만 지연의 이유가 아니다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "때 섞기",
+     "why": "대기 명단은 5월 말까지 안 심었을 때 나오는 말이다."
+    },
+    {
+     "at": 2,
+     "tag": "반대",
+     "why": "요금은 30달러로 정해져 있다."
+    },
+    {
+     "at": 3,
+     "tag": "글에 없음",
+     "why": "요금에 물값이 포함된다고 했을 뿐 끊겼다고 하지 않았다."
+    }
+   ]
+  },
+  {
+   "title": "같은 담화, 둘째: 일치",
+   "text": "{{y|Welcome to the Birchfield community garden.}} I'll explain how the plots work this year. Each household may rent one plot. The fee is thirty dollars, and {{p|it covers water and the use of our tools}}. Plots were going to be assigned on the first Saturday of April, but because the soil is still too wet, we've pushed that back two weeks. Once you have a plot, you'll need to plant something in it by the end of May. Otherwise, it goes to the next person on the waiting list. There is one exception. {{g|If you're ill or away, let us know, and we'll hold the plot until July.}} You may grow flowers or vegetables, as you like. We only ask that you avoid tall plants along the south fence, since they shade your neighbors. Finally, we meet on the last Sunday of each month to clear shared paths. {{p|Attendance isn't required}}, but those who come get first choice of free seeds.",
+   "question": "Which is correct about the garden?",
+   "options": [
+    "Members must attend the monthly cleanup.",
+    "A household may rent two plots if it grows flowers.",
+    "A member who is away can keep an unplanted plot for a while.",
+    "Members need to bring their own tools."
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "질문 확인",
+     "say": "Which is correct다. 보기마다 담화의 해당 부분과 맞춰 본다."
+    },
+    {
+     "do": "뼈대로 먼저 거르기",
+     "say": "적어 둔 1 plot, 청소는 선택, tools 포함과 어긋나는 것에 X를 친다."
+    },
+    {
+     "do": "예외 확인",
+     "say": "Otherwise 뒤에 exception이 있었다. 아프거나 집을 비우면 7월까지 자리를 둔다."
+    },
+    {
+     "do": "답 정하기",
+     "say": "ill or away가 who is away로, hold the plot until July가 keep for a while로 바뀌었다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "반대",
+     "why": "Attendance isn't required라고 했다."
+    },
+    {
+     "at": 1,
+     "tag": "반대",
+     "why": "한 가구에 한 칸이다. 꽃은 심는 것의 선택일 뿐이다."
+    },
+    {
+     "at": 3,
+     "tag": "반대",
+     "why": "요금에 도구 사용이 포함된다."
+    }
+   ]
+  },
+  {
+   "title": "강의: 원인과 결과",
+   "text": "{{y|You may have noticed narrow gaps across the surface of a long bridge, the kind that make your car go thump.}} They can look like a flaw, but they're there on purpose. {{g|Materials such as steel and concrete expand when they're warm and shrink when they're cold.}} Over a short distance the change is tiny. Over hundreds of meters, however, it can add up to many centimeters. {{g|Without somewhere to go, the expanding deck would push against itself and could crack or bend.}} So engineers leave joints that open in winter and close up in summer. {{p|The gaps do bring problems.}} Water and dirt can slip through and damage the supports below, which is why crews clean and replace the seals. Some newer short bridges are built without joints at all, {{p|letting the supports flex instead}}. That works well only up to a certain length.",
+   "question": "What is the main idea of the talk?",
+   "options": [
+    "Gaps in bridges are a planned way to handle changes in size.",
+    "Gaps in bridges are mainly signs of poor construction.",
+    "All modern bridges are now built without joints.",
+    "Water causes bridge materials to expand in summer."
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "화제 잡기",
+     "say": "gaps, bridge를 적는다. on purpose가 들리면 흠이 아니라는 반전이다."
+    },
+    {
+     "do": "원인과 결과",
+     "say": "따뜻하면 늘고 추우면 준다 → 틈이 없으면 갈라짐 → 그래서 joint."
+    },
+    {
+     "do": "단서 적기",
+     "say": "문제점은 물과 흙, 일부 짧은 다리는 joint 없음, only up to a certain length."
+    },
+    {
+     "do": "요지 고르기",
+     "say": "main idea는 전체를 덮어야 한다. 온도 변화에 대비한 의도된 틈이라는 보기다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "반대",
+     "why": "흠처럼 보이지만 일부러 만든 것이라고 했다."
+    },
+    {
+     "at": 2,
+     "tag": "너무 넓음",
+     "why": "일부 새 짧은 다리만 그렇고, 길이에 한계가 있다."
+    },
+    {
+     "at": 3,
+     "tag": "비틀기",
+     "why": "늘어나는 원인은 온기다. 물은 아래 구조를 상하게 한다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "조건을 빼고 고르기",
+   "bad": "환불이 된다는 말만 듣고 누구나 환불된다는 보기를 고른다.",
+   "good": "only if, unless, as long as 뒤의 조건이 붙은 보기를 고른다.",
+   "why": "조건 하나가 빠지면 틀린 보기가 된다."
+  },
+  {
+   "name": "예외를 놓치기",
+   "bad": "'every day'만 듣고 except Sunday를 흘린다.",
+   "good": "except, apart from이 들리면 바로 뒤를 적고 동그라미 친다.",
+   "why": "예외가 세부 질문의 답이 되기 쉽다."
+  },
+  {
+   "name": "숫자만 적기",
+   "bad": "up to 20을 20이라고만 적어 정확히 20인 보기를 고른다.",
+   "good": "up to, at least 같은 말까지 적는다. 예: ≤20, ≥20.",
+   "why": "숫자가 같아도 앞말이 다르면 뜻이 반대가 된다."
+  },
+  {
+   "name": "원래 일정 고르기",
+   "bad": "was going to be Friday를 듣고 Friday를 답한다.",
+   "good": "but 뒤의 새 일정을 적고 옛 일정에 X를 친다.",
+   "why": "바뀌기 전 정보가 오답으로 나오기 쉽다."
+  },
+  {
+   "name": "by와 until 섞기",
+   "bad": "stay until five를 늦어도 다섯 시 전에 나가라는 말로 읽는다.",
+   "good": "by는 그때까지 끝내기, until은 그때까지 계속이다.",
+   "why": "기한과 지속을 바꾼 보기는 그럴듯해 보인다."
+  },
+  {
+   "name": "첫 문항에 매달리기",
+   "bad": "첫 답을 고민하다 둘째 보기를 놓친다.",
+   "good": "답 하나를 정하고 바로 다음 질문으로 넘어간다.",
+   "why": "보기는 한 번만 들려 다시 들을 수 없다."
+  },
+  {
+   "name": "설명 순서를 일 순서로 알기",
+   "bad": "Before you sign, read the rules를 서명 후 읽기로 이해한다.",
+   "good": "before, after, once가 가리키는 앞뒤를 메모에 화살표로 적는다.",
+   "why": "말한 순서와 일어나는 순서가 다를 수 있다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "조건을 거는 말",
+   "lead": "조건을 잡는 말이다. 대개 뒤에 조건이 오지만 otherwise는 앞의 말이 조건이다.",
+   "view": "words",
+   "items": [
+    {
+     "en": "unless",
+     "ko": "~하지 않으면",
+     "ex": "Unless it rains, we will meet outside.",
+     "exKo": "비가 오지 않으면 밖에서 만난다."
+    },
+    {
+     "en": "only if",
+     "ko": "~할 때만",
+     "ex": "You can return it only if the seal is unbroken.",
+     "exKo": "봉인이 온전할 때만 반품할 수 있다."
+    },
+    {
+     "en": "as long as",
+     "ko": "~하기만 하면",
+     "ex": "Pets are welcome as long as they stay leashed.",
+     "exKo": "목줄만 하면 반려동물도 된다."
+    },
+    {
+     "en": "otherwise",
+     "ko": "그렇지 않으면",
+     "ex": "Save the file; otherwise, you may lose it.",
+     "exKo": "파일을 저장하라. 그렇지 않으면 잃을 수 있다."
+    },
+    {
+     "en": "provided that",
+     "ko": "~라는 조건이면",
+     "ex": "You may leave early provided that your work is done.",
+     "exKo": "일을 끝냈다면 일찍 가도 된다."
+    },
+    {
+     "en": "in case",
+     "ko": "~할 경우에 대비해",
+     "ex": "Take a coat in case it gets cold.",
+     "exKo": "추워질 때를 대비해 외투를 챙겨라."
+    }
+   ]
+  },
+  {
+   "title": "예외를 두는 말",
+   "lead": "전체 규칙에서 빠지는 것이 답이 된다.",
+   "view": "words",
+   "items": [
+    {
+     "en": "except for",
+     "ko": "~을 빼고",
+     "ex": "The shop is open daily except for Monday.",
+     "exKo": "월요일을 빼고 매일 연다."
+    },
+    {
+     "en": "apart from",
+     "ko": "~ 말고는",
+     "ex": "Apart from one typo, the report was fine.",
+     "exKo": "오타 하나 말고는 보고서가 괜찮았다."
+    },
+    {
+     "en": "other than",
+     "ko": "~ 말고는, ~ 외에는",
+     "ex": "No one other than staff may enter.",
+     "exKo": "직원 말고는 아무도 들어갈 수 없다."
+    },
+    {
+     "en": "excluding",
+     "ko": "~을 제외하고",
+     "ex": "The price is forty dollars, excluding tax.",
+     "exKo": "값은 세금을 제외하고 40달러다."
+    },
+    {
+     "en": "with one exception",
+     "ko": "한 가지만 빼고",
+     "ex": "All rooms are booked, with one exception.",
+     "exKo": "하나를 빼고 모든 방이 예약됐다."
+    },
+    {
+     "en": "does not apply to",
+     "ko": "~에는 적용되지 않는다",
+     "ex": "The discount does not apply to sale items.",
+     "exKo": "할인은 세일 상품에는 적용되지 않는다."
+    }
+   ]
+  },
+  {
+   "title": "숫자 앞의 말",
+   "lead": "방향이 반대인 말을 짝으로 외운다.",
+   "view": "pair",
+   "heads": [
+    "많은 쪽",
+    "적은 쪽"
+   ],
+   "items": [
+    {
+     "en": "at least ten",
+     "form": "at most ten",
+     "ko": "10의 하한과 상한",
+     "ex": "Bring at least ten copies.",
+     "exKo": "최소 열 부를 가져와라."
+    },
+    {
+     "en": "more than half",
+     "form": "less than half",
+     "ko": "절반 기준",
+     "ex": "Less than half of the seats are taken.",
+     "exKo": "좌석의 절반도 차지 않았다."
+    },
+    {
+     "en": "no fewer than five",
+     "form": "no more than five",
+     "ko": "5 기준",
+     "ex": "Pick no more than five.",
+     "exKo": "다섯 개를 넘지 않게 골라라."
+    },
+    {
+     "en": "just over an hour",
+     "form": "just under an hour",
+     "ko": "한 시간 앞뒤",
+     "ex": "The trip takes just under an hour.",
+     "exKo": "가는 데 한 시간이 조금 안 걸린다."
+    },
+    {
+     "en": "as many as 300",
+     "form": "as few as 3",
+     "ko": "많음, 적음 강조",
+     "ex": "As few as three people came.",
+     "exKo": "겨우 세 명이 왔다."
+    }
+   ]
+  },
+  {
+   "title": "한도와 어림수",
+   "lead": "숫자만 적으면 뜻을 잃는다.",
+   "view": "words",
+   "items": [
+    {
+     "en": "up to",
+     "ko": "최대 ~까지",
+     "ex": "Each tent sleeps up to four.",
+     "exKo": "텐트 하나에 최대 네 명이 잔다."
+    },
+    {
+     "en": "nearly",
+     "ko": "거의, 조금 모자람",
+     "ex": "Nearly a hundred people signed up.",
+     "exKo": "거의 백 명이 신청했다."
+    },
+    {
+     "en": "roughly",
+     "ko": "대략",
+     "ex": "The walk is roughly two miles.",
+     "exKo": "걷는 거리는 대략 2마일이다."
+    },
+    {
+     "en": "a third of",
+     "ko": "3분의 1",
+     "ex": "A third of the money went to repairs.",
+     "exKo": "돈의 3분의 1이 수리에 들었다."
+    },
+    {
+     "en": "twice as much as",
+     "ko": "~의 두 배",
+     "ex": "This one costs twice as much as that one.",
+     "exKo": "이것은 저것의 두 배 값이다."
+    },
+    {
+     "en": "per person",
+     "ko": "한 사람당",
+     "ex": "The charge is five dollars per person.",
+     "exKo": "요금은 한 사람당 5달러다."
+    }
+   ]
+  },
+  {
+   "title": "때와 기한의 말",
+   "lead": "끝내는 때인지, 이어지는 동안인지 가른다.",
+   "view": "time",
+   "items": [
+    {
+     "en": "by Friday",
+     "form": "send, finish",
+     "shape": "by",
+     "ko": "금요일까지 끝낸다",
+     "ex": "Send the form by Friday.",
+     "exKo": "금요일까지 서류를 보내라."
+    },
+    {
+     "en": "until Friday",
+     "form": "stay, keep",
+     "shape": "next",
+     "ko": "금요일까지 계속한다",
+     "ex": "The office stays closed until Friday.",
+     "exKo": "사무실은 금요일까지 계속 닫는다."
+    },
+    {
+     "en": "since March",
+     "form": "have p.p.",
+     "shape": "since",
+     "ko": "3월부터 지금까지",
+     "ex": "We have met here since March.",
+     "exKo": "3월부터 여기서 만나 왔다."
+    },
+    {
+     "en": "starting next week",
+     "form": "will + 원형",
+     "shape": "next",
+     "ko": "다음 주부터",
+     "ex": "Starting next week, classes will begin at six.",
+     "exKo": "다음 주부터 수업은 6시에 시작한다."
+    },
+    {
+     "en": "as of today",
+     "form": "현재형",
+     "shape": "now",
+     "ko": "오늘부로",
+     "ex": "As of today, the back gate is closed.",
+     "exKo": "오늘부로 뒷문은 닫는다."
+    },
+    {
+     "en": "originally",
+     "form": "was going to",
+     "shape": "past",
+     "ko": "원래는. 바뀌었다는 신호",
+     "ex": "We were originally going to meet on Sunday.",
+     "exKo": "원래는 일요일에 만나려 했다."
+    }
+   ]
+  },
+  {
+   "title": "바뀐 일정",
+   "lead": "옛 정보와 새 정보를 나눠 적는다.",
+   "view": "words",
+   "items": [
+    {
+     "en": "be moved to",
+     "ko": "~로 옮겨지다",
+     "ex": "The talk has been moved to Room 8.",
+     "exKo": "강연은 8호실로 옮겨졌다."
+    },
+    {
+     "en": "be pushed back",
+     "ko": "뒤로 미뤄지다",
+     "ex": "The start was pushed back an hour.",
+     "exKo": "시작이 한 시간 미뤄졌다."
+    },
+    {
+     "en": "be brought forward",
+     "ko": "앞당겨지다",
+     "ex": "The deadline has been brought forward to Monday.",
+     "exKo": "마감이 월요일로 앞당겨졌다."
+    },
+    {
+     "en": "instead of",
+     "ko": "~ 대신",
+     "ex": "We will walk instead of taking the van.",
+     "exKo": "밴을 타는 대신 걸어간다."
+    },
+    {
+     "en": "as planned",
+     "ko": "예정대로",
+     "ex": "The fair will go ahead as planned.",
+     "exKo": "박람회는 예정대로 열린다."
+    },
+    {
+     "en": "until further notice",
+     "ko": "따로 알릴 때까지",
+     "ex": "The pool is closed until further notice.",
+     "exKo": "따로 알릴 때까지 수영장은 닫는다."
+    }
+   ]
+  },
+  {
+   "title": "순서를 뒤집어 말하는 문장",
+   "lead": "말한 순서와 실제 순서를 맞춰 본다.",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|Before}} you paint, sand the surface.",
+     "ko": "사포질이 먼저, 칠이 나중"
+    },
+    {
+     "en": "Don't leave {{y|until}} you've signed out.",
+     "ko": "퇴실 기록 뒤에 나간다"
+    },
+    {
+     "en": "{{y|Once}} the dough rises, shape it.",
+     "ko": "부푼 다음에 모양을 만든다"
+    },
+    {
+     "en": "{{y|Only after}} the check can you drive.",
+     "ko": "점검이 끝나야 운전한다"
+    },
+    {
+     "en": "{{y|By the time}} we arrived, it had ended.",
+     "ko": "도착 전에 이미 끝났다"
+    },
+    {
+     "en": "Call us {{y|first}}, though.",
+     "ko": "다른 것보다 전화가 먼저"
+    }
+   ]
+  },
+  {
+   "title": "단계를 따라가기",
+   "lead": "설명 담화는 이 말마다 메모 줄을 바꾼다.",
+   "view": "chain",
+   "items": [
+    {
+     "en": "First",
+     "ko": "처음",
+     "ex": "First, wash the jar.",
+     "exKo": "먼저 병을 씻는다."
+    },
+    {
+     "en": "Then",
+     "ko": "다음",
+     "ex": "Then let it dry completely.",
+     "exKo": "그다음 완전히 말린다."
+    },
+    {
+     "en": "After that",
+     "ko": "그 뒤",
+     "ex": "After that, add the fruit.",
+     "exKo": "그 뒤에 과일을 넣는다."
+    },
+    {
+     "en": "While that happens",
+     "ko": "그동안",
+     "ex": "While that happens, boil the water.",
+     "exKo": "그동안 물을 끓인다."
+    },
+    {
+     "en": "Finally",
+     "ko": "마지막",
+     "ex": "Finally, close the lid.",
+     "exKo": "마지막으로 뚜껑을 닫는다."
+    }
+   ]
+  },
+  {
+   "title": "원인에서 결과로",
+   "lead": "뒤에 결과가 온다. 앞이 원인이다.",
+   "view": "road",
+   "items": [
+    {
+     "en": "As a result",
+     "ko": "그 결과",
+     "shape": "result",
+     "ex": "The road flooded. As a result, we were late.",
+     "exKo": "길이 물에 잠겼다. 그 결과 늦었다."
+    },
+    {
+     "en": "which means",
+     "ko": "그래서 ~라는 뜻",
+     "shape": "result",
+     "ex": "The oven is broken, which means no bread today.",
+     "exKo": "오븐이 고장 나서 오늘은 빵이 없다."
+    },
+    {
+     "en": "lead to",
+     "ko": "~로 이어지다",
+     "shape": "result",
+     "ex": "Poor sleep can lead to mistakes.",
+     "exKo": "잠이 부족하면 실수로 이어질 수 있다."
+    },
+    {
+     "en": "That way",
+     "ko": "그러면",
+     "shape": "result",
+     "ex": "Label the boxes. That way, nothing gets lost.",
+     "exKo": "상자에 이름표를 붙여라. 그러면 잃어버리지 않는다."
+    },
+    {
+     "en": "so that",
+     "ko": "~하도록",
+     "shape": "result",
+     "ex": "We start early so that everyone can leave by five.",
+     "exKo": "모두 5시까지 갈 수 있게 일찍 시작한다."
+    }
+   ]
+  },
+  {
+   "title": "원인을 말하는 말",
+   "lead": "바로 뒤에 원인이 온다. 이 덩어리는 문장 앞에도 뒤에도 놓인다.",
+   "view": "words",
+   "items": [
+    {
+     "en": "because of",
+     "ko": "~ 때문에",
+     "ex": "The match stopped because of the fog.",
+     "exKo": "안개 때문에 경기가 멈췄다."
+    },
+    {
+     "en": "due to",
+     "ko": "~로 인해",
+     "ex": "Delays are due to roadwork.",
+     "exKo": "지연은 도로 공사 때문이다."
+    },
+    {
+     "en": "thanks to",
+     "ko": "~ 덕분에",
+     "ex": "Thanks to the volunteers, we finished early.",
+     "exKo": "자원봉사자 덕분에 일찍 끝냈다."
+    },
+    {
+     "en": "result from",
+     "ko": "~에서 비롯되다",
+     "ex": "Most leaks result from worn seals.",
+     "exKo": "대부분의 누수는 닳은 패킹에서 비롯된다."
+    },
+    {
+     "en": "stem from",
+     "ko": "~에서 생기다",
+     "ex": "The confusion stems from two similar names.",
+     "exKo": "혼란은 비슷한 두 이름에서 생긴다."
+    },
+    {
+     "en": "owing to",
+     "ko": "~ 때문에. 격식체",
+     "ex": "Owing to illness, the speaker cannot come.",
+     "exKo": "병 때문에 연사가 올 수 없다."
+    }
+   ]
+  },
+  {
+   "title": "비교를 알리는 말",
+   "lead": "누가 더한지 화살표로 적는다.",
+   "view": "words",
+   "items": [
+    {
+     "en": "not as ~ as",
+     "ko": "~만큼 ~하지 않다",
+     "ex": "The new route is not as steep as the old one.",
+     "exKo": "새 길은 옛길만큼 가파르지 않다."
+    },
+    {
+     "en": "far more than",
+     "ko": "~보다 훨씬 많이",
+     "ex": "It uses far more power than a fan.",
+     "exKo": "선풍기보다 전력을 훨씬 많이 쓴다."
+    },
+    {
+     "en": "compared with",
+     "ko": "~와 비교해",
+     "ex": "Sales rose compared with last spring.",
+     "exKo": "지난봄과 비교해 판매가 늘었다."
+    },
+    {
+     "en": "whereas",
+     "ko": "반면에",
+     "ex": "Cats hunt alone, whereas wolves hunt together.",
+     "exKo": "고양이는 혼자, 늑대는 함께 사냥한다."
+    },
+    {
+     "en": "the same as",
+     "ko": "~와 같다",
+     "ex": "The fee is the same as last year.",
+     "exKo": "요금은 작년과 같다."
+    },
+    {
+     "en": "rather than",
+     "ko": "~보다는",
+     "ex": "We repair old desks rather than replace them.",
+     "exKo": "낡은 책상을 바꾸기보다 고친다."
+    }
+   ]
+  },
+  {
+   "title": "화자의 태도 읽기",
+   "lead": "추론 문항의 근거가 될 수 있는 말이다.",
+   "view": "says",
+   "items": [
+    {
+     "en": "I {{y|wouldn't go that far}}.",
+     "ko": "그 주장에 다 동의하지는 않는다"
+    },
+    {
+     "en": "It works, {{y|up to a point}}.",
+     "ko": "어느 정도까지만 효과가 있다"
+    },
+    {
+     "en": "{{y|Worth a try}}, I'd say.",
+     "ko": "권하는 편이다"
+    },
+    {
+     "en": "{{y|I'd think twice}} before buying it.",
+     "ko": "사기를 말리는 편이다"
+    },
+    {
+     "en": "The jury is {{y|still out}}.",
+     "ko": "아직 결론이 나지 않았다"
+    },
+    {
+     "en": "{{y|If anything}}, it got worse.",
+     "ko": "오히려 더 나빠졌다"
+    }
+   ]
+  },
+  {
+   "title": "두 질문의 유형",
+   "lead": "질문마다 다시 들을 곳이 다르다.",
+   "view": "says",
+   "items": [
+    {
+     "en": "What is the talk {{y|mainly}} about?",
+     "ko": "처음 화제와 마지막 정리"
+    },
+    {
+     "en": "{{y|According to}} the talk, why ~?",
+     "ko": "because 주변",
+     "ex": "According to the talk, why did the speaker close the shop?",
+     "exKo": "담화에 따르면 화자는 왜 가게를 닫았는가?"
+    },
+    {
+     "en": "{{y|When}} must members pay?",
+     "ko": "숫자와 by, until"
+    },
+    {
+     "en": "Which is {{y|correct}}?",
+     "ko": "보기마다 메모와 대조"
+    },
+    {
+     "en": "What can be {{y|inferred}}?",
+     "ko": "조건과 비교에서 따라 나오는 것"
+    },
+    {
+     "en": "What would the speaker {{y|most likely}} agree with?",
+     "ko": "화자의 평가와 마지막 권유"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "Refunds are given only if you keep the receipt. 영수증 없는 사람은?",
+   "options": [
+    "절반만 환불받는다",
+    "환불을 받을 수 없다",
+    "교환 대신 환불받는다",
+    "언제든 환불받는다"
+   ],
+   "answer": 1,
+   "why": "only if는 그 조건일 때만이라는 뜻이다."
+  },
+  {
+   "q": "Entry is free for members; others pay at most eight dollars. A non-member would pay ___.",
+   "options": [
+    "at least eight dollars",
+    "exactly eight dollars",
+    "nothing at all",
+    "eight dollars or less"
+   ],
+   "answer": 3,
+   "why": "at most eight은 8달러 이하다."
+  },
+  {
+   "q": "We were going to meet Tuesday, but the room isn't free, so it's Thursday now. When is the meeting?",
+   "options": [
+    "On Thursday",
+    "On Tuesday",
+    "On Wednesday",
+    "It has been canceled."
+   ],
+   "answer": 0,
+   "why": "but 뒤의 so it is Thursday now가 새 일정이다."
+  },
+  {
+   "q": "Please hand in your forms by the 10th. 10일에 내는 것과 12일에 내는 것은?",
+   "options": [
+    "둘 다 된다",
+    "둘 다 이르다",
+    "10일은 되고 12일은 늦다",
+    "12일부터 낼 수 있다"
+   ],
+   "answer": 2,
+   "why": "by는 그때까지 끝내야 한다는 뜻이다."
+  },
+  {
+   "q": "The library stays open until nine, except on Sundays. What can be inferred?",
+   "options": [
+    "It opens at nine every day.",
+    "On Sundays it may close at a different time.",
+    "It is closed all week except Sunday.",
+    "It stays open until nine on Sundays."
+   ],
+   "answer": 1,
+   "why": "일요일은 9시까지라는 규칙에서 빠진다."
+  },
+  {
+   "q": "Before you use the glue, clean both surfaces and let them dry. 가장 먼저 할 일은?",
+   "options": [
+    "접착제를 바른다",
+    "표면을 말린다",
+    "두 면을 붙인다",
+    "표면을 닦는다"
+   ],
+   "answer": 3,
+   "why": "닦고 말린 뒤에 접착제를 쓴다."
+  },
+  {
+   "q": "Unless we get ten sign-ups, the class won't run. Eight people have signed up so far. What is true now?",
+   "options": [
+    "The class cannot run without more people.",
+    "The class is sure to run.",
+    "The class has already been canceled.",
+    "Two people must drop out."
+   ],
+   "answer": 0,
+   "why": "10명이 안 되면 열리지 않는다. 아직 취소라고는 하지 않았다."
+  },
+  {
+   "q": "Sales didn't fall after the price rise. If anything, they went up. What happened?",
+   "options": [
+    "Sales dropped sharply.",
+    "Sales stayed exactly the same.",
+    "Sales actually rose.",
+    "The price was lowered again."
+   ],
+   "answer": 2,
+   "why": "If anything은 오히려라는 뜻이고 뒤가 실제 일이다."
+  },
+  {
+   "q": "The bus is late because of a parade, not the weather. Why is the bus late?",
+   "options": [
+    "It is snowing.",
+    "A parade is taking place.",
+    "The bus broke down.",
+    "The driver is new."
+   ],
+   "answer": 1,
+   "why": "not the weather로 날씨를 지웠다."
+  },
+  {
+   "q": "You can borrow up to three games, as long as you return them within a week. Which is correct?",
+   "options": [
+    "Borrowers must take three games.",
+    "Games may be kept for a month.",
+    "Borrowing costs three dollars.",
+    "Borrowing four games at once is not allowed."
+   ],
+   "answer": 3,
+   "why": "up to three는 최대 세 개다."
+  },
+  {
+   "q": "The new filter removes nearly all the dust, but it does nothing for smells. What can be inferred?",
+   "options": [
+    "The filter removes every kind of problem.",
+    "Dust causes most smells.",
+    "Another solution is needed for odors.",
+    "The filter makes smells worse."
+   ],
+   "answer": 2,
+   "why": "냄새에는 효과가 없다고 했다."
+  },
+  {
+   "q": "Some people call the trial a success. I wouldn't go that far. What does the speaker think?",
+   "options": [
+    "The results are not good enough to call it that.",
+    "The trial was a great success.",
+    "The trial never took place.",
+    "Everyone agrees it succeeded."
+   ],
+   "answer": 0,
+   "why": "그렇게까지 말하지는 않겠다는 유보다."
+  },
+  {
+   "q": "Tickets are cheaper online. Otherwise, you pay at the gate, where only cash is accepted. A visitor with only a card should ___.",
+   "options": [
+    "pay at the gate",
+    "buy a ticket online",
+    "come without a ticket",
+    "wait until closing time"
+   ],
+   "answer": 1,
+   "why": "정문은 현금만 받으니 카드만 있으면 온라인이 맞다."
+  },
+  {
+   "q": "The tour was brought forward from three o'clock to two. When does it start?",
+   "options": [
+    "At three",
+    "At four",
+    "At one",
+    "At two"
+   ],
+   "answer": 3,
+   "why": "앞당겨졌고 새 시각은 2시다."
+  },
+  {
+   "q": "두 번째 들을 때 첫 질문이 'Why was the event moved?'였다. 무엇을 기다려야 하나?",
+   "options": [
+    "행사의 참가비",
+    "마지막 인사말",
+    "moved 주변의 because나 so",
+    "처음 나온 사람 이름"
+   ],
+   "answer": 2,
+   "why": "질문이 묻는 것은 옮긴 이유다."
+  },
+  {
+   "q": "Heavy rain filled the drains, which led to flooding on Mill Lane. What caused the flooding?",
+   "options": [
+    "Drains full of rainwater",
+    "A broken water main",
+    "Melting snow",
+    "Work on the road"
+   ],
+   "answer": 0,
+   "why": "which led to 앞이 원인이다."
+  }
+ ]
+}

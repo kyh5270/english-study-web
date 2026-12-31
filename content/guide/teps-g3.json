@@ -1,0 +1,963 @@
+{
+ "id": "teps-g3",
+ "title": "오류 찾기",
+ "summary": "네 문장을 동사, 명사, 연결, 어순 순서로 훑고 고칠 말이 있는 문장을 고른다.",
+ "steps": [
+  {
+   "do": "네 문장의 동사를 본다",
+   "seconds": 14,
+   "how": "문장마다 주어와 동사를 짚는다. 수, 시제, 태를 본다. 때를 알리는 말이 있으면 맞춰 본다."
+  },
+  {
+   "do": "동사 뒤를 본다",
+   "seconds": 10,
+   "how": "타동사 뒤의 전치사, -ing와 to의 선택, 사역동사 뒤의 모양을 본다."
+  },
+  {
+   "do": "명사와 꾸밈말을 본다",
+   "seconds": 8,
+   "how": "셀 수 없는 명사에 -s나 a가 붙었는지, 비교급이 겹쳤는지, 형용사와 부사가 바뀌었는지 본다."
+  },
+  {
+   "do": "잇는 말과 어순을 본다",
+   "seconds": 10,
+   "how": "관계사, 접속사와 전치사, 간접의문문, 도치를 본다. 쉼표 뒤를 특히 살핀다."
+  },
+  {
+   "do": "고쳐 보고 확정한다",
+   "seconds": 6,
+   "how": "바꿔 쓸 말이 바로 떠오르면 답이다. 말투가 낯설 뿐이면 다시 본다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "대화에서 때 맞춰 보기",
+   "text": "A: {{p|Have you ever tried}} indoor skydiving?\nB: {{y|Yes, I have tried it}} {{g|last month}} with my cousins.\nA: Was it as scary as it sounds?\nB: Not really. {{p|The staff made us feel}} completely safe.",
+   "question": "틀린 문장을 고른다.",
+   "options": [
+    "A의 첫 말 (a)",
+    "B의 첫 말 (b)",
+    "A의 둘째 말 (c)",
+    "B의 둘째 말 (d)"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "동사 훑기",
+     "say": "A의 Have tried, B의 have tried를 짚고 때를 알리는 말과 맞춰 본다."
+    },
+    {
+     "do": "때 확인",
+     "say": "last month는 지나간 한때라 현재완료를 쓸 수 없다."
+    },
+    {
+     "do": "고치기",
+     "say": "I tried it last month로 바로 고쳐진다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "맞음",
+     "why": "경험을 묻는 Have you ever p.p.는 맞다."
+    },
+    {
+     "at": 2,
+     "tag": "맞음",
+     "why": "as ~ as 비교와 과거 Was가 맞다."
+    },
+    {
+     "at": 3,
+     "tag": "맞음",
+     "why": "made + 사람 + 원형(feel)이 맞고, feel 뒤에는 형용사 safe가 온다."
+    }
+   ]
+  },
+  {
+   "title": "글에서 관계사 찾기",
+   "text": "(a) {{p|Many coastal towns depend on}} lighthouses as tourist attractions.\n(b) Some of these towers were built more than a century ago.\n(c) {{y|The one in which visitors can climb}} {{g|it}} is especially popular.\n(d) {{p|Climbing to the top takes}} about ten minutes.",
+   "question": "틀린 문장을 고른다.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "동사 훑기",
+     "say": "depend, were built, is, takes. 수와 태에는 문제가 없다."
+    },
+    {
+     "do": "잇는 말",
+     "say": "(c)에 in which가 있고 뒤에 climb it이 온다."
+    },
+    {
+     "do": "고치기",
+     "say": "which visitors can climb로 쓴다. 관계사 뒤에 it이 또 오면 안 된다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "맞음",
+     "why": "depend on A as B로 맞게 쓰였다."
+    },
+    {
+     "at": 1,
+     "tag": "맞음",
+     "why": "탑은 지어진 것이라 수동이 맞다."
+    },
+    {
+     "at": 3,
+     "tag": "맞음",
+     "why": "-ing 주어는 단수라 takes가 맞다."
+    }
+   ]
+  },
+  {
+   "title": "대화 속 타동사",
+   "text": "A: {{p|I hear you're moving in with Dana.}}\nB: Yes, we {{y|discussed about}} {{g|it}} for weeks before deciding.\nA: {{p|How did you divide up}} the rooms?\nB: She took the big one, so I pay less.",
+   "question": "틀린 문장을 고른다.",
+   "options": [
+    "A의 첫 말 (a)",
+    "B의 첫 말 (b)",
+    "A의 둘째 말 (c)",
+    "B의 둘째 말 (d)"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "동사 훑기",
+     "say": "hear, discussed, did divide, took, pay를 짚는다."
+    },
+    {
+     "do": "동사 뒤",
+     "say": "discuss는 목적어를 바로 받는데 about이 붙어 있다."
+    },
+    {
+     "do": "고치기",
+     "say": "we discussed it for weeks로 고친다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "맞음",
+     "why": "I hear + 절과 move in with가 맞다."
+    },
+    {
+     "at": 2,
+     "tag": "맞음",
+     "why": "divide up은 나눠 갖다는 뜻으로 맞다."
+    },
+    {
+     "at": 3,
+     "tag": "맞음",
+     "why": "지난 선택은 took, 지금의 일은 pay로 맞다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "입에 익은 오류를 지나친다",
+   "bad": "We discussed about the menu.",
+   "good": "We discussed the menu.",
+   "why": "우리말의 \"~에 대해\" 때문에 about이 자연스럽게 들린다."
+  },
+  {
+   "name": "긴 주어 뒤 수 일치",
+   "bad": "The quality of the photos are poor.",
+   "good": "The quality of the photos is poor.",
+   "why": "바로 앞의 photos가 아니라 quality가 주어다."
+  },
+  {
+   "name": "when절의 will",
+   "bad": "I'll text you when I will arrive.",
+   "good": "I'll text you when I arrive.",
+   "why": "때와 조건의 부사절은 앞일도 현재형으로 쓴다."
+  },
+  {
+   "name": "부사절이 아닌데 고친다",
+   "bad": "I don't know when she will arrive.를 틀렸다고 고른다.",
+   "good": "맞는 문장이다. will을 그대로 둔다.",
+   "why": "\"언제 ~할지\"처럼 목적어인 절에서는 will을 쓴다."
+  },
+  {
+   "name": "맞는 말을 틀렸다고 고른다",
+   "bad": "They entered into a contract.를 틀렸다고 고른다.",
+   "good": "맞는 문장이다. into를 그대로 둔다.",
+   "why": "계약이나 협상을 시작할 때는 enter into가 맞다."
+  },
+  {
+   "name": "낯선 문장을 답으로 고른다",
+   "bad": "길고 어려운 문장을 그냥 고른다.",
+   "good": "고칠 말을 댈 수 있는 문장을 고른다.",
+   "why": "길이나 낱말이 어려운 것은 오류가 아니다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "숨은 수 일치",
+   "lead": "왼쪽이 틀린 모양, 오른쪽이 맞는 모양이다.",
+   "view": "swap",
+   "items": [
+    {
+     "en": "The number of visitors are",
+     "ko": "~의 수는 단수",
+     "form": "The number of visitors is",
+     "ex": "The number of visitors is rising.",
+     "exKo": "방문객 수가 늘고 있다."
+    },
+    {
+     "en": "A number of visitors is",
+     "ko": "여러 ~는 복수",
+     "form": "A number of visitors are",
+     "ex": "A number of seats are empty.",
+     "exKo": "여러 자리가 비었다."
+    },
+    {
+     "en": "Everyone have",
+     "ko": "every류는 단수",
+     "form": "Everyone has",
+     "ex": "Everyone has a locker.",
+     "exKo": "모두 사물함이 있다."
+    },
+    {
+     "en": "There is two reasons",
+     "ko": "뒤 명사에 맞춘다",
+     "form": "There are two reasons",
+     "ex": "There are two reasons for this.",
+     "exKo": "까닭은 둘이다."
+    },
+    {
+     "en": "Anyone who own a boat",
+     "ko": "관계절은 앞 명사",
+     "form": "Anyone who owns a boat",
+     "ex": "Anyone who owns a boat knows that.",
+     "exKo": "배가 있는 사람은 안다."
+    },
+    {
+     "en": "The news are good",
+     "ko": "s로 끝나도 단수",
+     "form": "The news is good",
+     "ex": "The news is good.",
+     "exKo": "좋은 소식이다."
+    }
+   ]
+  },
+  {
+   "title": "전치사가 끼면 틀리는 동사",
+   "lead": "왼쪽은 틀림. 목적어를 바로 받는다.",
+   "view": "swap",
+   "items": [
+    {
+     "en": "discuss about the plan",
+     "ko": "논의하다",
+     "form": "discuss the plan",
+     "ex": "Let's discuss the plan.",
+     "exKo": "계획을 논의하자."
+    },
+    {
+     "en": "marry with a chef",
+     "ko": "~와 결혼하다",
+     "form": "marry a chef",
+     "ex": "He married a chef.",
+     "exKo": "그는 요리사와 결혼했다."
+    },
+    {
+     "en": "enter into the room",
+     "ko": "들어가다",
+     "form": "enter the room",
+     "ex": "She entered the room quietly.",
+     "exKo": "그는 조용히 방에 들어갔다."
+    },
+    {
+     "en": "reach to the summit",
+     "ko": "~에 도착하다",
+     "form": "reach the summit",
+     "ex": "We reached the summit at noon.",
+     "exKo": "정오에 정상에 올랐다."
+    },
+    {
+     "en": "resemble with his father",
+     "ko": "닮다",
+     "form": "resemble his father",
+     "ex": "He resembles his father.",
+     "exKo": "그는 아버지를 닮았다."
+    },
+    {
+     "en": "attend at the class",
+     "ko": "참석하다",
+     "form": "attend the class",
+     "ex": "Did you attend the class?",
+     "exKo": "수업에 갔어?"
+    }
+   ]
+  },
+  {
+   "title": "셀 수 없는 명사",
+   "lead": "왼쪽은 틀림. a와 -s를 붙이지 않는다.",
+   "view": "swap",
+   "items": [
+    {
+     "en": "many informations",
+     "ko": "정보",
+     "form": "a lot of information",
+     "ex": "We need a lot of information.",
+     "exKo": "정보가 많이 필요하다."
+    },
+    {
+     "en": "an advice",
+     "ko": "조언",
+     "form": "a piece of advice",
+     "ex": "Let me give you a piece of advice.",
+     "exKo": "조언 하나 할게."
+    },
+    {
+     "en": "new equipments",
+     "ko": "장비",
+     "form": "new equipment",
+     "ex": "The gym has new equipment.",
+     "exKo": "체육관에 새 장비가 있다."
+    },
+    {
+     "en": "three furnitures",
+     "ko": "가구",
+     "form": "three pieces of furniture",
+     "ex": "We bought three pieces of furniture.",
+     "exKo": "가구 세 점을 샀다."
+    },
+    {
+     "en": "a heavy luggage",
+     "ko": "짐",
+     "form": "heavy luggage",
+     "ex": "Don't carry heavy luggage.",
+     "exKo": "무거운 짐을 들지 마라."
+    },
+    {
+     "en": "a lot of homeworks",
+     "ko": "숙제",
+     "form": "a lot of homework",
+     "ex": "I have a lot of homework.",
+     "exKo": "숙제가 많다."
+    }
+   ]
+  },
+  {
+   "title": "시제와 때의 충돌",
+   "lead": "때를 알리는 말 옆의 동사를 본다.",
+   "view": "swap",
+   "items": [
+    {
+     "en": "I have seen him yesterday.",
+     "ko": "지난 때는 과거",
+     "form": "I saw him yesterday.",
+     "ex": "I saw him yesterday.",
+     "exKo": "어제 그를 봤다."
+    },
+    {
+     "en": "I live here since 2020.",
+     "ko": "since는 완료",
+     "form": "I have lived here since 2020.",
+     "ex": "I have lived here since 2020.",
+     "exKo": "2020년부터 여기 산다."
+    },
+    {
+     "en": "If it will snow, we'll stay.",
+     "ko": "조건절은 현재",
+     "form": "If it snows, we'll stay.",
+     "ex": "If it snows, we'll stay in.",
+     "exKo": "눈이 오면 집에 있겠다."
+    },
+    {
+     "en": "When did you bought it?",
+     "ko": "did 뒤는 원형",
+     "form": "When did you buy it?",
+     "ex": "When did you buy it?",
+     "exKo": "언제 샀어?"
+    },
+    {
+     "en": "I am knowing her well.",
+     "ko": "상태는 -ing 안 씀",
+     "form": "I know her well.",
+     "ex": "I know her well.",
+     "exKo": "그를 잘 안다."
+    },
+    {
+     "en": "If I would have seen it,",
+     "ko": "과거 반대의 if절에 would have 안 씀",
+     "form": "If I had seen it,",
+     "ex": "If I had seen it, I would have told you.",
+     "exKo": "봤다면 말했을 것이다."
+    }
+   ]
+  },
+  {
+   "title": "태와 분사",
+   "lead": "하는 쪽인지 당하는 쪽인지 본다.",
+   "view": "swap",
+   "items": [
+    {
+     "en": "The accident was happened.",
+     "ko": "happen은 수동 없음",
+     "form": "The accident happened.",
+     "ex": "The accident happened at night.",
+     "exKo": "사고는 밤에 났다."
+    },
+    {
+     "en": "It is consisted of four parts.",
+     "ko": "consist of는 능동",
+     "form": "It consists of four parts.",
+     "ex": "The set consists of four parts.",
+     "exKo": "세트는 네 부분이다."
+    },
+    {
+     "en": "The form must submit today.",
+     "ko": "서류는 당하는 쪽",
+     "form": "The form must be submitted today.",
+     "ex": "The form must be submitted today.",
+     "exKo": "서류는 오늘 내야 한다."
+    },
+    {
+     "en": "I had my hair cutting.",
+     "ko": "맡긴 일은 p.p.",
+     "form": "I had my hair cut.",
+     "ex": "I had my hair cut.",
+     "exKo": "머리를 잘랐다."
+    },
+    {
+     "en": "I am interesting in art.",
+     "ko": "느끼는 사람은 p.p.",
+     "form": "I am interested in art.",
+     "ex": "I am interested in art.",
+     "exKo": "미술에 관심이 있다."
+    },
+    {
+     "en": "The trip was very tired.",
+     "ko": "일으키는 것은 -ing",
+     "form": "The trip was very tiring.",
+     "ex": "The trip was very tiring.",
+     "exKo": "여행은 무척 고됐다."
+    }
+   ]
+  },
+  {
+   "title": "-ing와 to가 바뀐 자리",
+   "lead": "동사 바로 뒤를 본다.",
+   "view": "swap",
+   "items": [
+    {
+     "en": "enjoy to swim",
+     "ko": "enjoy + -ing",
+     "form": "enjoy swimming",
+     "ex": "I enjoy swimming.",
+     "exKo": "수영을 즐긴다."
+    },
+    {
+     "en": "look forward to see you",
+     "ko": "to는 전치사",
+     "form": "look forward to seeing you",
+     "ex": "I look forward to seeing you.",
+     "exKo": "만나기를 기대한다."
+    },
+    {
+     "en": "suggested me to go",
+     "ko": "사람 + to 불가",
+     "form": "suggested that I go",
+     "ex": "He suggested that I go early.",
+     "exKo": "그는 일찍 가라고 했다."
+    },
+    {
+     "en": "worth to visit",
+     "ko": "worth + -ing",
+     "form": "worth visiting",
+     "ex": "The cave is worth visiting.",
+     "exKo": "그 동굴은 가 볼 만하다."
+    },
+    {
+     "en": "made me to wait",
+     "ko": "make + 원형",
+     "form": "made me wait",
+     "ex": "The delay made me wait.",
+     "exKo": "지연 때문에 기다렸다."
+    },
+    {
+     "en": "good at cook",
+     "ko": "전치사 뒤 -ing",
+     "form": "good at cooking",
+     "ex": "She is good at cooking.",
+     "exKo": "그는 요리를 잘한다."
+    }
+   ]
+  },
+  {
+   "title": "관계사 자리의 오류",
+   "lead": "뒤 문장에 빈자리가 있는지 본다.",
+   "view": "swap",
+   "items": [
+    {
+     "en": "the town which I grew up",
+     "ko": "빠진 말 없으면 where",
+     "form": "the town where I grew up",
+     "ex": "This is the town where I grew up.",
+     "exKo": "여기가 내가 자란 마을이다."
+    },
+    {
+     "en": "my bike, that is old,",
+     "ko": "쉼표 뒤 that 불가",
+     "form": "my bike, which is old,",
+     "ex": "My bike, which is old, still runs.",
+     "exKo": "낡은 내 자전거는 아직 굴러간다."
+    },
+    {
+     "en": "the thing what I want",
+     "ko": "what에 앞 명사 없음",
+     "form": "what I want",
+     "ex": "That is what I want.",
+     "exKo": "그게 내가 원하는 것이다."
+    },
+    {
+     "en": "a friend who he sings",
+     "ko": "주어가 겹침",
+     "form": "a friend who sings",
+     "ex": "I have a friend who sings.",
+     "exKo": "노래하는 친구가 있다."
+    },
+    {
+     "en": "two sons, both of them are tall",
+     "ko": "절 연결은 whom",
+     "form": "two sons, both of whom are tall",
+     "ex": "She has two sons, both of whom are tall.",
+     "exKo": "키 큰 아들이 둘 있다."
+    }
+   ]
+  },
+  {
+   "title": "접속사와 전치사 혼동",
+   "lead": "뒤가 명사인지 절인지 본다.",
+   "view": "swap",
+   "items": [
+    {
+     "en": "despite of the noise",
+     "ko": "despite에 of 없음",
+     "form": "despite the noise",
+     "ex": "I slept despite the noise.",
+     "exKo": "시끄러워도 잤다."
+    },
+    {
+     "en": "because the storm",
+     "ko": "명사 앞은 because of",
+     "form": "because of the storm",
+     "ex": "We stayed because of the storm.",
+     "exKo": "폭풍 때문에 머물렀다."
+    },
+    {
+     "en": "during I was away",
+     "ko": "절 앞은 while",
+     "form": "while I was away",
+     "ex": "He called while I was away.",
+     "exKo": "내가 없을 때 전화했다."
+    },
+    {
+     "en": "Although ~, but ~",
+     "ko": "접속사는 하나",
+     "form": "Although ~, ~",
+     "ex": "Although it was late, we walked.",
+     "exKo": "늦었지만 걸었다."
+    },
+    {
+     "en": "unless you don't hurry",
+     "ko": "unless에 부정 있음",
+     "form": "unless you hurry",
+     "ex": "We'll be late unless you hurry.",
+     "exKo": "서두르지 않으면 늦는다."
+    }
+   ]
+  },
+  {
+   "title": "비교와 꾸밈말",
+   "lead": "겹친 말과 바뀐 품사를 찾는다.",
+   "view": "swap",
+   "items": [
+    {
+     "en": "more cheaper",
+     "ko": "비교급 겹침",
+     "form": "much cheaper",
+     "ex": "This one is much cheaper.",
+     "exKo": "이게 훨씬 싸다."
+    },
+    {
+     "en": "Which do you like it better?",
+     "ko": "목적어가 겹침",
+     "form": "Which do you like better?",
+     "ex": "Which do you like better?",
+     "exKo": "어느 쪽이 더 좋아?"
+    },
+    {
+     "en": "She sings beautiful.",
+     "ko": "동사는 부사가 꾸밈",
+     "form": "She sings beautifully.",
+     "ex": "She sings beautifully.",
+     "exKo": "그는 아름답게 노래한다."
+    },
+    {
+     "en": "This soup smells sweetly.",
+     "ko": "감각동사 + 형용사",
+     "form": "This soup smells sweet.",
+     "ex": "This soup smells sweet.",
+     "exKo": "이 수프는 달콤한 냄새가 난다."
+    },
+    {
+     "en": "He arrived lately.",
+     "ko": "lately는 최근에",
+     "form": "He arrived late.",
+     "ex": "He arrived late again.",
+     "exKo": "그는 또 늦게 왔다."
+    },
+    {
+     "en": "enough big",
+     "ko": "enough는 뒤에",
+     "form": "big enough",
+     "ex": "The bag is big enough.",
+     "exKo": "가방은 충분히 크다."
+    }
+   ]
+  },
+  {
+   "title": "어순이 뒤바뀐 자리",
+   "lead": "말의 순서만 틀린 문장도 있다.",
+   "view": "swap",
+   "items": [
+    {
+     "en": "I wonder why is he upset.",
+     "ko": "간접의문 어순",
+     "form": "I wonder why he is upset.",
+     "ex": "I wonder why he is upset.",
+     "exKo": "그가 왜 화났는지 궁금하다."
+    },
+    {
+     "en": "Never I have been there.",
+     "ko": "부정어 도치",
+     "form": "Never have I been there.",
+     "ex": "Never have I been there.",
+     "exKo": "거기 가 본 적이 없다."
+    },
+    {
+     "en": "a such nice day",
+     "ko": "such a 순서",
+     "form": "such a nice day",
+     "ex": "It's such a nice day.",
+     "exKo": "날이 참 좋다."
+    },
+    {
+     "en": "Please turn off it.",
+     "ko": "대명사는 가운데",
+     "form": "Please turn it off.",
+     "ex": "Please turn it off.",
+     "exKo": "그것 좀 꺼 줘."
+    },
+    {
+     "en": "I like very much jazz.",
+     "ko": "동사와 목적어 붙임",
+     "form": "I like jazz very much.",
+     "ex": "I like jazz very much.",
+     "exKo": "재즈를 무척 좋아한다."
+    }
+   ]
+  },
+  {
+   "title": "헷갈리면 이 잣대",
+   "lead": "자주 비교되는 말의 가름법이다.",
+   "view": "words",
+   "items": [
+    {
+     "en": "what + 불완전한 절",
+     "ko": "앞에 명사 없음",
+     "ex": "Show me what you made.",
+     "exKo": "만든 것을 보여 줘."
+    },
+    {
+     "en": "접속사 that + 완전한 절",
+     "ko": "빠진 말 없음. 관계대명사 that 뒤에는 빈자리가 있다",
+     "ex": "I know that you made it.",
+     "exKo": "네가 만든 걸 안다."
+    },
+    {
+     "en": "the number of + 복수명사",
+     "ko": "단수 동사",
+     "ex": "The number of cars is falling.",
+     "exKo": "차의 수가 줄고 있다."
+    },
+    {
+     "en": "a number of + 복수명사",
+     "ko": "복수 동사",
+     "ex": "A number of cars are parked here.",
+     "exKo": "여러 대가 여기 서 있다."
+    },
+    {
+     "en": "suggest, insist that: 뜻부터 본다",
+     "ko": "\"~하자고, 하라고\"면 원형, 사실 주장이나 암시면 시제를 맞춘다",
+     "ex": "He insists that he locked it.",
+     "exKo": "그는 잠갔다고 우긴다. (사실 주장)"
+    }
+   ]
+  },
+  {
+   "title": "틀려 보여도 맞는 말",
+   "lead": "이 모양에 속아 답으로 고르지 않는다.",
+   "view": "words",
+   "items": [
+    {
+     "en": "enter into a contract",
+     "ko": "계약을 맺다. into가 맞다",
+     "ex": "They entered into a contract.",
+     "exKo": "그들은 계약을 맺었다."
+    },
+    {
+     "en": "If I were / I wish he were",
+     "ko": "가정법의 were",
+     "ex": "If I were taller, I'd join.",
+     "exKo": "키가 더 크면 들어갈 텐데."
+    },
+    {
+     "en": "demand that he be",
+     "ko": "원형 be가 맞다",
+     "ex": "They demand that he be heard.",
+     "exKo": "그의 말을 들으라고 요구한다."
+    },
+    {
+     "en": "The rest of the data are",
+     "ko": "data는 복수로도 쓴다",
+     "ex": "The data are stored safely.",
+     "exKo": "자료는 안전하게 보관된다."
+    },
+    {
+     "en": "I appreciate your helping",
+     "ko": "-ing 앞의 소유격",
+     "ex": "I appreciate your helping me.",
+     "exKo": "도와줘서 고마워."
+    },
+    {
+     "en": "had better not + 원형",
+     "ko": "not의 위치가 맞다",
+     "ex": "You had better not touch it.",
+     "exKo": "만지지 않는 게 좋아."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "A: Are you free on Saturday?",
+    "B: I should be. Why?",
+    "A: We need to discuss about the class reunion.",
+    "B: Sure. I'll bring the old photos."
+   ],
+   "answer": 2,
+   "why": "discuss는 about 없이 목적어를 바로 받는다."
+  },
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "Our city opened a tool library last year.",
+    "A number of residents now borrows drills and saws there.",
+    "Members pay a small yearly fee.",
+    "Those who return items late lose points."
+   ],
+   "answer": 1,
+   "why": "a number of + 복수명사는 복수 동사 borrow를 쓴다."
+  },
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "A: Your violin sounds different today.",
+    "B: I had the strings changed yesterday.",
+    "A: Was that at the shop near the station?",
+    "B: Yes. The owner gave me many useful advices."
+   ],
+   "answer": 3,
+   "why": "advice는 셀 수 없어 -s를 붙이지 않는다."
+  },
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "A: How long do you work at the bakery?",
+    "B: Since I finished school.",
+    "A: Do you still enjoy getting up so early?",
+    "B: Most days I do."
+   ],
+   "answer": 0,
+   "why": "지금까지 이어진 기간이라 How long have you worked로 쓴다."
+  },
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "Octopuses are skilled at hiding.",
+    "They can change color in less than a second.",
+    "Some even change the texture of their skin to looking like rocks.",
+    "This helps them avoid being eaten."
+   ],
+   "answer": 2,
+   "why": "목적을 나타내는 to 뒤에는 원형 look이 온다."
+  },
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "A: I'm going to the hardware store.",
+    "B: Could you pick up some paint while you will be there?",
+    "A: What color do you want?",
+    "B: The same white we used for the hall."
+   ],
+   "answer": 1,
+   "why": "때의 부사절에서는 while you are there로 쓴다."
+  },
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "The first bicycles had no pedals.",
+    "Riders pushed themselves along with their feet.",
+    "Later designs added pedals to the front wheel.",
+    "These early models was difficult to steer."
+   ],
+   "answer": 3,
+   "why": "주어 models가 복수라 were다."
+  },
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "A: Did you like the play?",
+    "B: Very much, especially the second half.",
+    "A: I wonder why was the theater so empty.",
+    "B: There was a big game on that night."
+   ],
+   "answer": 2,
+   "why": "간접의문문은 why the theater was 순서다."
+  },
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "Despite of its small size, the hummingbird travels great distances.",
+    "Before a long flight, it eats as much as it can.",
+    "The stored fat serves as fuel.",
+    "Few birds of its size can match this."
+   ],
+   "answer": 0,
+   "why": "despite 뒤에는 of를 붙이지 않는다."
+  },
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "A: I can't find the spare key.",
+    "B: Have you checked the drawer which we keep the batteries?",
+    "A: Not yet. I'll look now.",
+    "B: If it isn't there, try my coat pocket."
+   ],
+   "answer": 1,
+   "why": "뒤 문장이 완전하므로 where나 in which를 쓴다."
+  },
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "A public garden opened beside our station in spring.",
+    "It is divided into small plots for neighbors.",
+    "Each plot is large enough to grow several vegetables.",
+    "The waiting list has become more longer since then."
+   ],
+   "answer": 3,
+   "why": "longer에 more를 또 붙이지 않는다."
+  },
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "A: You look pleased.",
+    "B: My sketch was chosen for the poster.",
+    "A: That's wonderful news. You must be very exciting.",
+    "B: I am. I've been smiling all day."
+   ],
+   "answer": 2,
+   "why": "감정을 느끼는 사람에게는 excited를 쓴다."
+  },
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "Cork comes from the bark of a certain oak.",
+    "The bark can remove without cutting down the tree.",
+    "It slowly grows back over several years.",
+    "For this reason, cork is often called renewable."
+   ],
+   "answer": 1,
+   "why": "껍질은 벗겨지는 쪽이라 can be removed다."
+  },
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "A: The instructor suggested us to stretch first.",
+    "B: That makes sense. It's cold in here.",
+    "A: Do you want to use this mat?",
+    "B: No, thanks. I brought my own."
+   ],
+   "answer": 0,
+   "why": "suggest는 that we stretch나 stretching을 받는다."
+  },
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "A: Have you ever been to an escape room?",
+    "B: Once, with people from my dance group.",
+    "A: Did you get out in time?",
+    "B: Barely. Hardly we had opened the last lock when the bell rang."
+   ],
+   "answer": 3,
+   "why": "Hardly가 앞에 오면 had we opened 순서다."
+  },
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "Sleep helps the brain sort new information.",
+    "People who study late often remember less the next day.",
+    "A short nap, that can be taken after lunch, may also help.",
+    "Still, a nap cannot replace a full night of rest."
+   ],
+   "answer": 2,
+   "why": "쉼표 뒤의 관계절에는 that 대신 which를 쓴다."
+  },
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "A: Is the sofa still on sale?",
+    "B: It is, until the end of the week.",
+    "A: Great. Can you tell me how much is it with delivery?",
+    "B: Sure. Let me check the price list."
+   ],
+   "answer": 2,
+   "why": "간접의문문은 how much it is 순서다."
+  },
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "Because the heavy fog, the morning boats stayed in the harbor.",
+    "Passengers waited in the small café by the pier.",
+    "By noon the sky had cleared.",
+    "The first boat left shortly afterward."
+   ],
+   "answer": 0,
+   "why": "명사 앞에서는 because of를 쓴다."
+  },
+  {
+   "q": "틀린 부분이 있는 문장을 고른다.",
+   "options": [
+    "A: Did you hear that Yuri got married?",
+    "B: No! Who is the lucky person?",
+    "A: She married with a man from her hiking club.",
+    "B: I had no idea they were even dating."
+   ],
+   "answer": 2,
+   "why": "marry는 with 없이 목적어를 받는다."
+  }
+ ]
+}

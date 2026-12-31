@@ -5,8 +5,8 @@ import { settleWords } from './words'
 import { checkPrivate, readRecords, SyncError, whoOwns, writeRecords } from './github'
 
 type Row<K extends keyof Backup> = Backup[K] extends (infer T)[] ? T : never
-/** 화면 밝기나 목소리는 기기마다 다르게 쓰므로 목표와 하루 단어 수만 옮긴다. */
-const SHARED: readonly string[] = ['goal', 'newWords']
+/** 화면 밝기나 목소리는 기기마다 다르게 쓰므로 목표, 하루 단어 수, 공부법을 어디까지 봤는지만 옮긴다. */
+const SHARED: readonly string[] = ['goal', 'newWords', 'guide']
 const TRIES = 4
 
 const attemptKey = (a: Row<'attempts'>) => [a.at, a.track, a.part, a.unitId, a.question, a.mode, a.mock ?? ''].join('|')

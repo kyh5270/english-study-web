@@ -1,0 +1,1660 @@
+[
+ {
+  "id": "l1-3-01",
+  "part": "L1",
+  "set": 3,
+  "script": [
+   {
+    "who": "M",
+    "text": "The self-checkout keeps telling me there's an unexpected item in the bag area."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "No, the self-checkout lanes don't open until after nine.",
+     "Thanks, I'll move my things out of the bag area right away.",
+     "It did that to me too, but I see yours has stopped now.",
+     "It's probably your own tote. Press the button for personal bags."
+    ],
+    "answer": 3,
+    "explain": "계산대가 봉투 칸에 예상 밖의 물건이 있다고 계속 알리므로, 본인 가방 때문일 거라며 해결법을 알려 주는 말이 맞다. 내 짐을 치우겠다는 말은 문제를 겪는 사람과 듣는 사람의 처지가 뒤바뀐 것이다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "tote",
+    "ko": "큰 천 가방"
+   },
+   {
+    "en": "bag area",
+    "ko": "봉투 놓는 칸"
+   }
+  ]
+ },
+ {
+  "id": "l1-3-02",
+  "part": "L1",
+  "set": 3,
+  "script": [
+   {
+    "who": "W",
+    "text": "I hear you're going to be an usher at the theater this season."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "Yes, an usher helped me find my seat as soon as I got there.",
+     "I was one until last season ended, and I really enjoyed it.",
+     "Yes, and the best part is that I see the shows for free.",
+     "It's a great season, so I've already bought all my tickets."
+    ],
+    "answer": 2,
+    "explain": "극장 안내원을 하게 됐다는 말에 그렇다며 공연을 공짜로 볼 수 있다는 장점을 덧붙이는 대답이 맞다. 지난 시즌까지 했다는 말은 이번 시즌에 시작한다는 내용과 어긋난다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "usher",
+    "ko": "(극장) 좌석 안내원"
+   }
+  ]
+ },
+ {
+  "id": "l1-3-03",
+  "part": "L1",
+  "set": 3,
+  "script": [
+   {
+    "who": "M",
+    "text": "Do you mind if I record our interview instead of taking notes?"
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "The interview's not until three, so we have plenty of time.",
+     "Sure, I'll send you my recording as soon as the article's out.",
+     "Go ahead, as long as you delete the file once your article's out.",
+     "I did mind at first, but the recording turned out very clear."
+    ],
+    "answer": 2,
+    "explain": "녹음해도 되느냐는 허락 요청에 기사가 나간 뒤 파일을 지우는 조건으로 허락하는 말이 맞다. 녹음본을 보내 주겠다는 말은 녹음하는 사람과 녹음되는 사람의 처지가 뒤바뀐 것이다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "take notes",
+    "ko": "필기하다"
+   },
+   {
+    "en": "as long as",
+    "ko": "~하기만 하면"
+   }
+  ]
+ },
+ {
+  "id": "l1-3-04",
+  "part": "L1",
+  "set": 3,
+  "script": [
+   {
+    "who": "W",
+    "text": "Our landlord's replacing the elevator, so it'll be out for six weeks."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "Did you have to climb all those stairs the whole time?",
+     "Six weeks is a long time for you to be away from home.",
+     "I've noticed it's been running much more smoothly since.",
+     "How's your mother going to manage four flights of stairs?"
+    ],
+    "answer": 3,
+    "explain": "엘리베이터를 6주 동안 못 쓰게 된다는 소식에는 계단을 오르기 힘든 사람을 걱정하는 반응이 자연스럽다. 내내 계단을 올랐느냐는 말은 앞으로의 일을 지난 일로 받은 것이다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "be out",
+    "ko": "(기기가) 작동하지 않다"
+   },
+   {
+    "en": "flight of stairs",
+    "ko": "한 층의 계단"
+   }
+  ]
+ },
+ {
+  "id": "l1-3-05",
+  "part": "L1",
+  "set": 3,
+  "script": [
+   {
+    "who": "M",
+    "text": "I've been letting an AI tool write my replies to customers all week."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "It must be tiring to type out every one of them yourself.",
+     "Do you read them over before they go out?",
+     "Which customer wrote you a reply like that this week?",
+     "Are you going to try it, or do you still have your doubts?"
+    ],
+    "answer": 1,
+    "explain": "AI가 고객 답장을 대신 쓰게 했다는 말에는 보내기 전에 검토하는지 확인하는 반응이 가장 알맞다. 써 볼 것이냐는 말은 이미 한 주 내내 쓰고 있다는 점을 놓친 것이다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "read over",
+    "ko": "(실수가 없는지) 훑어보다"
+   },
+   {
+    "en": "go out",
+    "ko": "발송되다"
+   }
+  ]
+ },
+ {
+  "id": "l1-3-06",
+  "part": "L1",
+  "set": 3,
+  "script": [
+   {
+    "who": "W",
+    "text": "If I'd known the museum was free on Wednesdays, I wouldn't have paid yesterday."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "It was nice of them to let you in for nothing yesterday.",
+     "You should go on a Wednesday, then, since you haven't been yet.",
+     "I know, I can never remember which day the museum is closed.",
+     "Well, at least you beat the midweek crowds."
+    ],
+    "answer": 3,
+    "explain": "어제 돈을 내고 들어간 것을 아쉬워하므로, 그래도 수요일 인파는 피했다며 위로하는 말이 맞다. 수요일에 가 보라는 말은 아직 안 가 봤다고 전제해 어제 다녀온 사실과 어긋난다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "beat the crowds",
+    "ko": "붐비는 때를 피하다"
+   },
+   {
+    "en": "midweek",
+    "ko": "주중의"
+   }
+  ]
+ },
+ {
+  "id": "l1-3-07",
+  "part": "L1",
+  "set": 3,
+  "script": [
+   {
+    "who": "M",
+    "text": "The bike-share station outside my office never has an empty dock when I get there."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "The app lets you reserve one ten minutes ahead, you know.",
+     "I can usually find a bike there, as long as I arrive early.",
+     "Have you tried riding in, instead of taking your car to work?",
+     "It was like that for a while, until they removed the station."
+    ],
+    "answer": 0,
+    "explain": "반납할 빈 거치대가 없다는 불만이므로 앱으로 미리 거치대를 잡아 둘 수 있다고 알려 주는 말이 맞다. 일찍 가면 자전거가 있다는 말은 반납 문제를 빌리는 문제로 비껴간 것이다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "dock",
+    "ko": "(자전거) 거치대"
+   },
+   {
+    "en": "reserve",
+    "ko": "예약하다"
+   }
+  ]
+ },
+ {
+  "id": "l1-3-08",
+  "part": "L1",
+  "set": 3,
+  "script": [
+   {
+    "who": "W",
+    "text": "You've had that library e-book for three weeks. Aren't you going to finish it?"
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "It'll disappear from my reader on Friday whether I do or not.",
+     "I only borrowed it this morning, so I haven't started it yet.",
+     "Take your time. You can give it back once you're done with it.",
+     "The library's a short walk, so I'll drop it off in person."
+    ],
+    "answer": 0,
+    "explain": "다 안 읽을 거냐는 물음에, 읽든 못 읽든 금요일이면 기기에서 사라진다며 시간이 얼마 없음을 말하는 대답이 맞다. 천천히 읽고 돌려 달라는 말은 빌려준 사람이 할 말이라 처지가 뒤바뀌었다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "e-book",
+    "ko": "전자책"
+   },
+   {
+    "en": "whether ~ or not",
+    "ko": "~하든 안 하든"
+   }
+  ]
+ },
+ {
+  "id": "l1-3-09",
+  "part": "L1",
+  "set": 3,
+  "script": [
+   {
+    "who": "M",
+    "text": "I'd offer you a ride, but my car's charger died and the battery's nearly flat."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "You shouldn't charge. Most drivers don't ask for any money.",
+     "Thanks for the ride. I'm glad you got it charged in time.",
+     "Don't worry about it. The express bus stops right outside.",
+     "That's kind of you. I'll meet you by your car in five minutes."
+    ],
+    "answer": 2,
+    "explain": "태워 주고 싶지만 차를 충전하지 못했다는 말이므로, 신경 쓰지 말라며 버스를 타겠다는 대답이 맞다. 차 앞에서 만나자는 말은 태워 줄 수 없다는 내용을 놓친 것이다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "flat",
+    "ko": "(배터리가) 방전된"
+   },
+   {
+    "en": "express bus",
+    "ko": "급행버스"
+   }
+  ]
+ },
+ {
+  "id": "l1-3-10",
+  "part": "L1",
+  "set": 3,
+  "script": [
+   {
+    "who": "W",
+    "text": "That's the third time this month the office coffee fund has come up short."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "Was the coffee any better than what we had last month?",
+     "Maybe it's time we all paid by app, so there's a record.",
+     "Yes, I was glad to see there was some money left over.",
+     "Sorry, I'm a bit short of time, so I'll skip coffee today."
+    ],
+    "answer": 1,
+    "explain": "커피값 모금액이 또 모자란다는 말에는 기록이 남도록 앱으로 내자는 제안이 맞다. 시간이 부족하다는 말은 short를 다른 뜻으로 받아 돈 문제를 비껴간다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "come up short",
+    "ko": "모자라다"
+   },
+   {
+    "en": "fund",
+    "ko": "공동 기금"
+   }
+  ]
+ },
+ {
+  "id": "l2-3-01",
+  "part": "L2",
+  "set": 3,
+  "script": [
+   {
+    "who": "M",
+    "text": "Did you renew the parking permit for the van?"
+   },
+   {
+    "who": "W",
+    "text": "I went to, but the website wants a copy of the insurance."
+   },
+   {
+    "who": "M",
+    "text": "Isn't that in the folder I left on your desk?"
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "I left it there this morning, so you'll find it on the top.",
+     "That one expired in May. I need this year's.",
+     "I did renew it, and the new permit's already on the van.",
+     "Good, I'm glad the website accepted it without any trouble."
+    ],
+    "answer": 1,
+    "explain": "책상의 서류철에 보험 증서가 있지 않느냐는 물음에, 그건 5월에 만료된 것이라 올해 것이 필요하다고 답하는 것이 맞다. 갱신을 마쳤다는 말은 보험 증서가 없어 막혔다는 앞말과 모순된다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "permit",
+    "ko": "허가증"
+   },
+   {
+    "en": "expire",
+    "ko": "만료되다"
+   }
+  ]
+ },
+ {
+  "id": "l2-3-02",
+  "part": "L2",
+  "set": 3,
+  "script": [
+   {
+    "who": "W",
+    "text": "I think I'll skip the gym and just walk home tonight."
+   },
+   {
+    "who": "M",
+    "text": "It's supposed to start pouring around six."
+   },
+   {
+    "who": "W",
+    "text": "I've got an umbrella. A little rain won't hurt me."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "In that case, I'll see you at the gym once your class is over.",
+     "The forecast mentioned hail and strong gusts, too.",
+     "Thanks, but I brought my own, so you can hang on to yours.",
+     "Then you were smart to take a taxi home in weather like that."
+    ],
+    "answer": 1,
+    "explain": "비 좀 맞아도 괜찮다는 말에, 비만이 아니라 우박과 돌풍도 예보됐다며 다시 생각하게 하는 말이 맞다. 체육관에서 보자는 말은 오늘은 체육관을 거르겠다는 말과 어긋난다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "pour",
+    "ko": "비가 퍼붓다"
+   },
+   {
+    "en": "gust",
+    "ko": "돌풍"
+   }
+  ]
+ },
+ {
+  "id": "l2-3-03",
+  "part": "L2",
+  "set": 3,
+  "script": [
+   {
+    "who": "M",
+    "text": "The vending machine took my card but didn't give me anything."
+   },
+   {
+    "who": "W",
+    "text": "Did it show a charge on your banking app?"
+   },
+   {
+    "who": "M",
+    "text": "It did. Two dollars, just now."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "Take a photo and call the number on the side.",
+     "Then you should be fine, since you haven't paid for anything.",
+     "I usually pay with coins, so I've never downloaded that app.",
+     "Was it any good? I might get the same drink after lunch."
+    ],
+    "answer": 0,
+    "explain": "돈은 빠졌는데 물건이 안 나온 상황이 확인됐으므로 사진을 찍고 기계에 적힌 번호로 연락하라는 조언이 맞다. 돈을 안 냈으니 괜찮다는 말은 2달러가 청구됐다는 사실과 모순된다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "vending machine",
+    "ko": "자판기"
+   },
+   {
+    "en": "charge",
+    "ko": "청구액"
+   }
+  ]
+ },
+ {
+  "id": "l2-3-04",
+  "part": "L2",
+  "set": 3,
+  "script": [
+   {
+    "who": "W",
+    "text": "How's the new shared office space working out?"
+   },
+   {
+    "who": "M",
+    "text": "The desks are fine, but the phone booths are always taken."
+   },
+   {
+    "who": "W",
+    "text": "Couldn't you book one in advance?"
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "I did, and there was one free all afternoon, as usual.",
+     "The fee for renting a desk went up again last month.",
+     "Only members on the premium plan can do that.",
+     "I will, once I've decided whether to join that place."
+    ],
+    "answer": 2,
+    "explain": "통화 부스를 미리 예약할 수 없느냐는 물음에 상위 요금제 회원만 가능하다고 답하는 것이 맞다. 가입을 정한 뒤 예약하겠다는 말은 이미 그곳을 쓰고 있다는 사실과 어긋난다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "work out",
+    "ko": "(일이) 되어 가다"
+   },
+   {
+    "en": "premium plan",
+    "ko": "상위 요금제"
+   }
+  ]
+ },
+ {
+  "id": "l2-3-05",
+  "part": "L2",
+  "set": 3,
+  "script": [
+   {
+    "who": "M",
+    "text": "I've narrowed the wedding photographers down to two."
+   },
+   {
+    "who": "W",
+    "text": "Is one of them the woman who shot your cousin's?"
+   },
+   {
+    "who": "M",
+    "text": "Yes, but she costs nearly twice as much."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "Do her pictures seem twice as good to you?",
+     "So how did your pictures turn out? Are you happy with them?",
+     "Did your cousin mind paying for her to shoot your wedding?",
+     "Then go with her, since saving that much is well worth it."
+    ],
+    "answer": 0,
+    "explain": "두 배 가까이 비싼 사진가를 고민하므로 사진이 그만큼 더 좋아 보이는지 묻는 말이 맞다. 돈을 아낄 수 있으니 그쪽으로 하라는 말은 더 비싸다는 정보와 반대다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "narrow down",
+    "ko": "(후보를) 좁히다"
+   },
+   {
+    "en": "shoot",
+    "ko": "촬영하다"
+   }
+  ]
+ },
+ {
+  "id": "l2-3-06",
+  "part": "L2",
+  "set": 3,
+  "script": [
+   {
+    "who": "W",
+    "text": "The plumber can't come until next Tuesday."
+   },
+   {
+    "who": "M",
+    "text": "Can we manage that long with the kitchen tap like this?"
+   },
+   {
+    "who": "W",
+    "text": "It's dripping into a bucket, so I suppose so."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "Great, I'm glad he was able to come so much sooner than that.",
+     "I can stop by on Tuesday and have a look at it for you then.",
+     "Still, let's shut off the valve under the sink at night.",
+     "Then I'll call him off, now that it's finally stopped leaking."
+    ],
+    "answer": 2,
+    "explain": "수도꼭지가 새지만 양동이로 버티자는 말에, 그래도 밤에는 싱크대 밑 밸브를 잠그자는 보완책이 맞다. 새는 것이 멎었으니 취소하겠다는 말은 지금도 물이 떨어진다는 사실과 모순된다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "tap",
+    "ko": "수도꼭지"
+   },
+   {
+    "en": "shut off the valve",
+    "ko": "밸브를 잠그다"
+   }
+  ]
+ },
+ {
+  "id": "l2-3-07",
+  "part": "L2",
+  "set": 3,
+  "script": [
+   {
+    "who": "M",
+    "text": "I'm putting together a reference for Priya's scholarship application."
+   },
+   {
+    "who": "W",
+    "text": "That's nice. Have you got much to say?"
+   },
+   {
+    "who": "M",
+    "text": "Plenty. The trouble is it's only allowed to be one page."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "Try adding more about her grades, so that it fills the page.",
+     "Stick to two or three examples that really show what she's like.",
+     "Thanks, I'd be grateful if you could keep mine to one page.",
+     "Did she end up getting it? She must have been so thrilled."
+    ],
+    "answer": 1,
+    "explain": "할 말은 많은데 한 쪽 분량이라는 고민이므로 그를 잘 보여 주는 사례 두세 개에 집중하라는 조언이 맞다. 내용을 더해 쪽을 채우라는 말은 할 말이 넘친다는 사정과 반대다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "reference",
+    "ko": "추천서"
+   },
+   {
+    "en": "stick to",
+    "ko": "~에 국한하다"
+   }
+  ]
+ },
+ {
+  "id": "l2-3-08",
+  "part": "L2",
+  "set": 3,
+  "script": [
+   {
+    "who": "W",
+    "text": "Our flight's been pushed back three hours."
+   },
+   {
+    "who": "M",
+    "text": "There goes the dinner reservation."
+   },
+   {
+    "who": "W",
+    "text": "The restaurant's open until eleven, though."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "Certainly. We open at five, and we have a table for two.",
+     "Was the food worth the wait? I've heard such good things.",
+     "Good, then we'll get there well ahead of our original time.",
+     "Then I'll call and ask for a later table."
+    ],
+    "answer": 3,
+    "explain": "식당이 밤 11시까지 한다는 말은 늦게라도 갈 수 있다는 뜻이므로 전화해 늦은 자리를 부탁하겠다는 대답이 맞다. 자리가 있다고 안내하는 말은 식당 직원의 말이라 처지가 뒤바뀌었다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "push back",
+    "ko": "(시간을) 뒤로 미루다"
+   },
+   {
+    "en": "There goes ~.",
+    "ko": "~은 물 건너갔군."
+   }
+  ]
+ },
+ {
+  "id": "l2-3-09",
+  "part": "L2",
+  "set": 3,
+  "script": [
+   {
+    "who": "M",
+    "text": "Have you tried the grocery app's substitutions?"
+   },
+   {
+    "who": "W",
+    "text": "Once. They swapped my oat milk for coffee creamer."
+   },
+   {
+    "who": "M",
+    "text": "You can turn that option off, you know."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "And have it just drop the item? I might do that.",
+     "I turned it off last month, so I got just what I'd chosen.",
+     "Sure, I can show you where to find the setting on your phone.",
+     "I'd rather not. I've never ordered groceries through an app."
+    ],
+    "answer": 0,
+    "explain": "대체 상품 기능을 끌 수 있다는 말에, 그러면 품절품을 그냥 빼느냐고 확인하며 고려해 보겠다는 대답이 맞다. 앱으로 주문해 본 적이 없다는 말은 한 번 써 봤다는 앞말과 모순된다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "substitution",
+    "ko": "대체(품)"
+   },
+   {
+    "en": "swap A for B",
+    "ko": "A를 B로 바꾸다"
+   }
+  ]
+ },
+ {
+  "id": "l2-3-10",
+  "part": "L2",
+  "set": 3,
+  "script": [
+   {
+    "who": "W",
+    "text": "I'm thinking of asking to work from home on Fridays."
+   },
+   {
+    "who": "M",
+    "text": "Has anyone else on your team managed to get that?"
+   },
+   {
+    "who": "W",
+    "text": "One person, but she'd been there for five years."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Choose the most appropriate response.",
+    "options": [
+     "Then it shouldn't be hard, since everyone else has it.",
+     "I'll think it over, but you've only just joined my team.",
+     "So how have your Fridays at home been going up to now?",
+     "You could propose a trial month to start with."
+    ],
+    "answer": 3,
+    "explain": "선례가 5년 근속자 한 명뿐이라 걱정하므로 우선 한 달 시범으로 제안해 보라는 조언이 맞다. 다들 하고 있으니 어렵지 않겠다는 말은 한 명만 얻어 냈다는 사실과 어긋난다.",
+    "tag": "응답 고르기"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "trial",
+    "ko": "시험 기간"
+   },
+   {
+    "en": "manage to",
+    "ko": "용케 ~하다"
+   }
+  ]
+ },
+ {
+  "id": "l3-3-01",
+  "part": "L3",
+  "set": 3,
+  "script": [
+   {
+    "who": "W",
+    "text": "Did you see the notice about the laundry room?"
+   },
+   {
+    "who": "M",
+    "text": "The one about the new card system?"
+   },
+   {
+    "who": "W",
+    "text": "Yes. Coins won't work after the first of the month."
+   },
+   {
+    "who": "M",
+    "text": "I've still got a whole jar of them."
+   },
+   {
+    "who": "W",
+    "text": "The office will trade them for credit on a card, up to the fifteenth."
+   },
+   {
+    "who": "M",
+    "text": "Then I'd better count them this weekend."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "What are the man and woman mainly discussing?",
+    "options": [
+     "Repeated damage to the machines in the laundry room",
+     "A change in how to pay for the laundry machines",
+     "Whether to buy a washing machine of their own",
+     "The hours during which the office is open"
+    ],
+    "answer": 1,
+    "explain": "세탁기 결제가 동전에서 카드로 바뀌는 것과 남은 동전 처리를 이야기한다. 동전 병은 언급되지만 큰 물건을 사려고 모으는 이야기는 아니다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "credit",
+    "ko": "충전 금액"
+   },
+   {
+    "en": "trade A for B",
+    "ko": "A를 B로 바꾸다"
+   }
+  ]
+ },
+ {
+  "id": "l3-3-02",
+  "part": "L3",
+  "set": 3,
+  "script": [
+   {
+    "who": "M",
+    "text": "I've been letting the meeting software write our minutes."
+   },
+   {
+    "who": "W",
+    "text": "Has it been accurate?"
+   },
+   {
+    "who": "M",
+    "text": "The wording's fine. It's who said what that goes wrong."
+   },
+   {
+    "who": "W",
+    "text": "That could get awkward if it gives you someone else's promise."
+   },
+   {
+    "who": "M",
+    "text": "It already did. I was down for a report I never offered to write."
+   },
+   {
+    "who": "W",
+    "text": "So someone should check the names before it goes round."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "What is the conversation mainly about?",
+    "options": [
+     "The difficulty of finding someone to write a report",
+     "A colleague who failed to write a report she had promised",
+     "Errors in how automatic minutes assign statements to people",
+     "The poor wording of messages sent by the software"
+    ],
+    "answer": 2,
+    "explain": "자동 회의록이 발언자를 잘못 연결하는 문제를 이야기한다. 문장 표현은 괜찮다고 했으므로 문구가 나쁘다는 것은 아니다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "minutes",
+    "ko": "회의록"
+   },
+   {
+    "en": "be down for",
+    "ko": "~의 담당으로 적혀 있다"
+   }
+  ]
+ },
+ {
+  "id": "l3-3-03",
+  "part": "L3",
+  "set": 3,
+  "script": [
+   {
+    "who": "W",
+    "text": "Are you going to the night market on Saturday?"
+   },
+   {
+    "who": "M",
+    "text": "I'd like to, but parking there is hopeless."
+   },
+   {
+    "who": "W",
+    "text": "They're running a free shuttle from the high school this year."
+   },
+   {
+    "who": "M",
+    "text": "How late does it go?"
+   },
+   {
+    "who": "W",
+    "text": "Last bus back is at eleven."
+   },
+   {
+    "who": "M",
+    "text": "That's plenty. I'll be asleep on my feet by ten."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "What does the woman say about this year's night market?",
+    "options": [
+     "A free shuttle will run from a school.",
+     "Parking at the site has been expanded.",
+     "It will close at ten in the evening.",
+     "Visitors must reserve a bus seat."
+    ],
+    "answer": 0,
+    "explain": "여자는 올해 고등학교에서 무료 셔틀이 다닌다고 말한다. 10시는 남자가 졸릴 시각일 뿐 야시장 마감 시각이 아니다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "hopeless",
+    "ko": "가망 없는"
+   },
+   {
+    "en": "asleep on one's feet",
+    "ko": "선 채로 졸 만큼 피곤한"
+   }
+  ]
+ },
+ {
+  "id": "l3-3-04",
+  "part": "L3",
+  "set": 3,
+  "script": [
+   {
+    "who": "M",
+    "text": "I took the espresso machine back to the shop."
+   },
+   {
+    "who": "W",
+    "text": "Did they give you a refund?"
+   },
+   {
+    "who": "M",
+    "text": "No, the thirty days had passed."
+   },
+   {
+    "who": "W",
+    "text": "Oh, so you're stuck with it?"
+   },
+   {
+    "who": "M",
+    "text": "Not quite. They're sending it to the maker for repair, free of charge."
+   },
+   {
+    "who": "W",
+    "text": "How long will you be without your coffee?"
+   },
+   {
+    "who": "M",
+    "text": "Around three weeks, but they've lent me a small one."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "What will the shop do for the man?",
+    "options": [
+     "Return the money he paid for it",
+     "Sell him a smaller machine at a discount",
+     "Replace it with a new model in three weeks",
+     "Have the machine repaired at no cost"
+    ],
+    "answer": 3,
+    "explain": "가게는 제조사에 보내 무료로 수리해 준다고 했다. 30일이 지나 환불은 안 되고, 작은 기계는 판 것이 아니라 빌려준 것이다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "be stuck with",
+    "ko": "~을 떠안다"
+   },
+   {
+    "en": "free of charge",
+    "ko": "무료로"
+   }
+  ]
+ },
+ {
+  "id": "l3-3-05",
+  "part": "L3",
+  "set": 3,
+  "script": [
+   {
+    "who": "W",
+    "text": "How was the pottery sale?"
+   },
+   {
+    "who": "M",
+    "text": "I sold fourteen bowls."
+   },
+   {
+    "who": "W",
+    "text": "Fourteen! That must have covered your clay for the year."
+   },
+   {
+    "who": "M",
+    "text": "It would have, if I hadn't bought a print from the next stall. And a lamp."
+   },
+   {
+    "who": "W",
+    "text": "Don't tell me you came home with less than you started with."
+   },
+   {
+    "who": "M",
+    "text": "Let's talk about something else."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "What can be inferred about the man?",
+    "options": [
+     "He plans to stop making pottery this year.",
+     "He made just enough to pay for his clay.",
+     "He spent more at the sale than he earned there.",
+     "He did not manage to sell much of his pottery."
+    ],
+    "answer": 2,
+    "explain": "가져간 것보다 적게 들고 왔느냐는 말에 화제를 돌리자고 하므로 번 돈보다 더 썼음을 알 수 있다. 그릇은 열네 개나 팔았으므로 판매가 부진한 것은 아니다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "cover",
+    "ko": "(비용을) 충당하다"
+   },
+   {
+    "en": "stall",
+    "ko": "가판대"
+   }
+  ]
+ },
+ {
+  "id": "l3-3-06",
+  "part": "L3",
+  "set": 3,
+  "script": [
+   {
+    "who": "M",
+    "text": "Could I leave a bit early on Thursday?"
+   },
+   {
+    "who": "W",
+    "text": "Is it the school thing again?"
+   },
+   {
+    "who": "M",
+    "text": "My daughter's concert. It starts at four."
+   },
+   {
+    "who": "W",
+    "text": "The client call's at three thirty."
+   },
+   {
+    "who": "M",
+    "text": "I could join from my phone for the first part."
+   },
+   {
+    "who": "W",
+    "text": "From the school hallway? I'd rather Ravi took your section."
+   },
+   {
+    "who": "M",
+    "text": "I'll send him my notes tonight."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "What can be inferred from the conversation?",
+    "options": [
+     "The man will present his section from the school.",
+     "The woman refuses to let the man attend the concert.",
+     "The woman will move the call to a later time.",
+     "A colleague will likely cover the man's part of the call."
+    ],
+    "answer": 3,
+    "explain": "여자는 학교 복도에서 참여하기보다 Ravi가 맡는 편이 낫다고 하고 남자는 자료를 넘기겠다고 하므로 그의 부분은 Ravi가 맡을 것이다. 여자가 조퇴를 막은 것은 아니다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "join",
+    "ko": "(통화에) 참여하다"
+   },
+   {
+    "en": "section",
+    "ko": "담당 부분"
+   }
+  ]
+ },
+ {
+  "id": "l3-3-07",
+  "part": "L3",
+  "set": 3,
+  "script": [
+   {
+    "who": "W",
+    "text": "I've been looking into adopting a retired guide dog."
+   },
+   {
+    "who": "M",
+    "text": "Aren't there waiting lists for those?"
+   },
+   {
+    "who": "W",
+    "text": "About a year. The bigger hurdle is that someone has to be home most of the day."
+   },
+   {
+    "who": "M",
+    "text": "You work from home, though."
+   },
+   {
+    "who": "W",
+    "text": "Three days a week. The other two I'm in until seven."
+   },
+   {
+    "who": "M",
+    "text": "Could your brother take those?"
+   },
+   {
+    "who": "W",
+    "text": "I haven't dared to ask him yet."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "What is the conversation mainly about?",
+    "options": [
+     "The woman's plan to change her working schedule",
+     "Whether the woman can meet the conditions for adopting a dog",
+     "A disagreement between the woman and her brother about a pet",
+     "How guide dogs are trained before they retire"
+    ],
+    "answer": 1,
+    "explain": "은퇴한 안내견 입양 조건, 특히 집에 사람이 있어야 한다는 조건을 여자가 맞출 수 있는지 이야기한다. 근무 일정은 조건을 따지는 가운데 나온 것일 뿐 바꾸겠다는 계획은 없다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "hurdle",
+    "ko": "장애물"
+   },
+   {
+    "en": "dare to",
+    "ko": "감히 ~하다"
+   }
+  ]
+ },
+ {
+  "id": "l3-3-08",
+  "part": "L3",
+  "set": 3,
+  "script": [
+   {
+    "who": "M",
+    "text": "The museum wants to borrow my grandfather's radio for an exhibit."
+   },
+   {
+    "who": "W",
+    "text": "That's wonderful. For how long?"
+   },
+   {
+    "who": "M",
+    "text": "Eight months. They'll insure it and pick it up themselves."
+   },
+   {
+    "who": "W",
+    "text": "So what's stopping you?"
+   },
+   {
+    "who": "M",
+    "text": "It's the one thing my mother still switches on every morning."
+   },
+   {
+    "who": "W",
+    "text": "Ah. Have you asked how she feels?"
+   },
+   {
+    "who": "M",
+    "text": "She says it's up to me, in that voice of hers."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "What does the man imply about his mother?",
+    "options": [
+     "She would probably prefer that the radio stayed at home.",
+     "She is worried that the museum will not insure the radio.",
+     "She has not used the radio for some months.",
+     "She is eager to see the radio displayed in public."
+    ],
+    "answer": 0,
+    "explain": "어머니가 매일 아침 켜는 물건이고 '네가 알아서 해'라고 특유의 말투로 말했다는 것은 내심 보내기 싫어한다는 뜻이다. 보험은 박물관이 들어 주므로 걱정거리가 아니다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "be up to",
+    "ko": "~에게 달려 있다"
+   },
+   {
+    "en": "insure",
+    "ko": "보험에 들다"
+   }
+  ]
+ },
+ {
+  "id": "l3-3-09",
+  "part": "L3",
+  "set": 3,
+  "script": [
+   {
+    "who": "W",
+    "text": "I hear you've signed up to teach an evening class."
+   },
+   {
+    "who": "M",
+    "text": "Basic bookkeeping, for people starting small businesses."
+   },
+   {
+    "who": "W",
+    "text": "Are you nervous?"
+   },
+   {
+    "who": "M",
+    "text": "Less about the material than about filling two hours."
+   },
+   {
+    "who": "W",
+    "text": "Give them their own receipts to sort. That'll eat up an hour."
+   },
+   {
+    "who": "M",
+    "text": "Now that's something I can work with."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "What does the woman suggest the man do?",
+    "options": [
+     "Shorten each class to a single hour",
+     "Spend more time preparing the course material",
+     "Have students organize their own receipts",
+     "Lend students his business records"
+    ],
+    "answer": 2,
+    "explain": "여자는 수강생이 자기 영수증을 분류하게 하라고 제안한다. 수업을 한 시간으로 줄이라는 것이 아니라 그 활동이 한 시간을 채운다는 뜻이다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "bookkeeping",
+    "ko": "부기"
+   },
+   {
+    "en": "eat up",
+    "ko": "(시간을) 잡아먹다"
+   }
+  ]
+ },
+ {
+  "id": "l3-3-10",
+  "part": "L3",
+  "set": 3,
+  "script": [
+   {
+    "who": "M",
+    "text": "Are we still getting the solar panels?"
+   },
+   {
+    "who": "W",
+    "text": "I've had a second look at the numbers."
+   },
+   {
+    "who": "M",
+    "text": "And?"
+   },
+   {
+    "who": "W",
+    "text": "At our usage, they'd take twelve years to pay for themselves."
+   },
+   {
+    "who": "M",
+    "text": "The salesman said seven."
+   },
+   {
+    "who": "W",
+    "text": "He assumed we'd be home using the power at midday."
+   },
+   {
+    "who": "M",
+    "text": "Which we never are."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "According to the woman, why is the salesman's estimate wrong?",
+    "options": [
+     "It leaves out the cost of installing the panels.",
+     "It assumes they use electricity at home during the day.",
+     "It is based on a house with a much larger roof than theirs.",
+     "It assumes the price of electricity will fall."
+    ],
+    "answer": 1,
+    "explain": "판매원은 두 사람이 낮에 집에서 전기를 쓴다고 가정했다는 것이 이유다. 설치비나 지붕 크기는 언급되지 않는다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "pay for itself",
+    "ko": "본전을 뽑다"
+   },
+   {
+    "en": "usage",
+    "ko": "사용량"
+   }
+  ]
+ },
+ {
+  "id": "l4-3-01",
+  "part": "L4",
+  "set": 3,
+  "script": [
+   {
+    "who": "N",
+    "text": "Attention, shoppers. From next Monday, the two self-checkout lanes nearest the entrance will accept cards and phones only. If you prefer to pay with cash, please use the staffed counters or the single self-checkout machine beside the flower stand, which will continue to take notes and coins. We know some of you will find this a nuisance. The change lets us spend less time refilling machines and more time helping you on the shop floor. Staff in green vests will be on hand all week to answer questions."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "What can customers who pay with cash still do?",
+    "options": [
+     "Pay a staff member wearing a green vest",
+     "Use one self-checkout machine near the flower stand",
+     "Use the two lanes closest to the entrance",
+     "Use any lane once a staff member approves it"
+    ],
+    "answer": 1,
+    "explain": "현금 손님은 직원 계산대나 꽃 판매대 옆 무인 계산기 한 대를 쓸 수 있다. 입구 쪽 두 대는 카드와 휴대전화만 받고, 초록 조끼 직원은 질문에 답하는 역할이다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "staffed counter",
+    "ko": "직원이 있는 계산대"
+   },
+   {
+    "en": "nuisance",
+    "ko": "성가신 일"
+   }
+  ]
+ },
+ {
+  "id": "l4-3-02",
+  "part": "L4",
+  "set": 3,
+  "script": [
+   {
+    "who": "N",
+    "text": "When a heat wave hits a city, the temperature is not the same on every street. A block of dark roofs and parking lots can be several degrees warmer than a tree-lined neighborhood a short walk away, and it stays warm long after sunset. That second point matters more than people realize. A hot afternoon is hard, but the body can cope if it gets a cool night to recover. So when planners decide where to plant first, they should ask not only where it gets hottest, but where it never cools down."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "What is the speaker's main point?",
+    "options": [
+     "People adapt to heat waves better than planners expect.",
+     "City temperatures should be measured only in the afternoon.",
+     "Tree planting should consider where heat lingers at night.",
+     "Replacing dark roofs matters more than planting trees."
+    ],
+    "answer": 2,
+    "explain": "화자는 가장 더운 곳뿐 아니라 밤에도 식지 않는 곳을 고려해 나무를 심어야 한다고 주장한다. 낮 더위도 언급하지만 핵심은 회복할 서늘한 밤의 중요성이다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "cope",
+    "ko": "견디다"
+   },
+   {
+    "en": "sunset",
+    "ko": "일몰"
+   }
+  ]
+ },
+ {
+  "id": "l4-3-03",
+  "part": "L4",
+  "set": 3,
+  "script": [
+   {
+    "who": "N",
+    "text": "Hello, Ms. Haddad. This is Marcus calling from Bellfield Framing. The frame you chose for your map has come in, but I'm not happy with it. The corner joints don't quite meet, and you'd see that once it was on the wall. I've sent it back and asked for a replacement, which should be here in ten days. If you need something to hang before your party on Saturday, I can lend you a plain black frame at no charge. Just let me know by Thursday."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "Why has the speaker returned the frame?",
+    "options": [
+     "It is the wrong color for the map.",
+     "It is too large to hang on that wall.",
+     "It arrived too late for the party.",
+     "Its corners are not properly joined."
+    ],
+    "answer": 3,
+    "explain": "모서리 이음새가 딱 맞지 않아 돌려보냈다고 한다. 검은 액자는 임시로 빌려주는 것이지 색이 잘못 온 것이 아니다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "joint",
+    "ko": "이음새"
+   },
+   {
+    "en": "replacement",
+    "ko": "교체품"
+   }
+  ]
+ },
+ {
+  "id": "l4-3-04",
+  "part": "L4",
+  "set": 3,
+  "script": [
+   {
+    "who": "N",
+    "text": "Here's something I didn't expect when I gave up my car. I assumed the hard part would be the big things, like visiting my parents or carrying home a bookshelf. Those turned out to be easy, because they're rare and I can plan for them, or hire a van. What catches me out are the tiny errands: the forgotten lemon, the prescription ready at a quarter to six. None of them is serious. But each one now asks whether I really want it badly enough to walk twenty minutes, and quite often, it turns out, I don't."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "What can be inferred about the speaker?",
+    "options": [
+     "The speaker has found it almost impossible to visit family members without owning a car.",
+     "The speaker regrets not planning large purchases more carefully.",
+     "The speaker now goes without some minor things rather than fetch them.",
+     "The speaker intends to buy another car before long."
+    ],
+    "answer": 2,
+    "explain": "사소한 심부름은 20분을 걸을 만큼 원하는지 따지게 되고 종종 그렇지 않다고 하므로 일부는 그냥 포기한다. 부모 방문 같은 큰 일은 오히려 쉽다고 했다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "catch out",
+    "ko": "(허점을 찔러) 난처하게 하다"
+   },
+   {
+    "en": "errand",
+    "ko": "심부름, 볼일"
+   }
+  ]
+ },
+ {
+  "id": "l4-3-05",
+  "part": "L4",
+  "set": 3,
+  "script": [
+   {
+    "who": "N",
+    "text": "Good evening. Tonight the council approved a one-year trial of later opening hours at the Ferndale branch library. From March, it will stay open until ten on weekdays. The catch is that after six there will be no librarian at the desk. Members will let themselves in with their cards, borrow books using the machines, and use the study tables. Supporters say this serves people who work days. Some residents, however, point out that the help many older users rely on will not be available in those hours."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "What concern have some residents raised?",
+    "options": [
+     "No one will be there in the evening to assist users.",
+     "The trial will end up costing more than the council expects.",
+     "The library will close earlier during the day.",
+     "Older members will be refused entry cards."
+    ],
+    "answer": 0,
+    "explain": "6시 이후에는 사서가 없어 많은 노년 이용자가 의지하는 도움을 받을 수 없다는 우려다. 낮 시간 단축이나 비용 문제는 언급되지 않는다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "trial",
+    "ko": "시범 운영"
+   },
+   {
+    "en": "catch",
+    "ko": "숨은 문제, 조건"
+   }
+  ]
+ },
+ {
+  "id": "l4-3-06",
+  "part": "L4",
+  "set": 3,
+  "script": [
+   {
+    "who": "N",
+    "text": "Before you start your placement with us, a word about photographs. You will see things on site that you want to show your friends: a beam being lifted, the view from the fourth floor. Please don't. It isn't that we think you'd mean any harm. A picture can show a client's address, a colleague who hasn't agreed to appear, or a safety rail that happens to be off for thirty seconds. If you need an image for your college report, ask your supervisor, who will take it for you."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the talk?",
+    "options": [
+     "To invite trainees to photograph the building's progress",
+     "To explain how to write a report for a college course",
+     "To warn trainees that the safety rails are often missing",
+     "To ask trainees not to take their own pictures on site"
+    ],
+    "answer": 3,
+    "explain": "현장 실습생에게 직접 사진을 찍지 말고 필요하면 감독관에게 부탁하라고 당부한다. 안전 난간 이야기는 사진이 문제 되는 예일 뿐이다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "placement",
+    "ko": "현장 실습"
+   },
+   {
+    "en": "site",
+    "ko": "공사 현장"
+   }
+  ]
+ },
+ {
+  "id": "l5-3-01",
+  "part": "L5",
+  "set": 3,
+  "script": [
+   {
+    "who": "N",
+    "text": "Many students now watch recorded lectures at one and a half times normal speed, or faster. When I first heard this, I disapproved. Surely something is lost. The research I've seen is more forgiving than I was: at moderately higher speeds, scores on tests taken soon afterward often hold up surprisingly well. So is the matter settled? Not quite. A lecture delivered at normal pace has gaps in it, and students use those gaps. They glance back at a diagram, guess what comes next, or notice that they didn't follow. Speed the recording up and the words may still be understood, while the room to do anything with them shrinks. My suggestion isn't that you slow everything down. Race through the parts you already know, by all means. But when an idea is new, pause the video and try to say it back in your own words. The time you saved earlier is there to be spent."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "What is the speaker's main point?",
+    "options": [
+     "Recorded lectures ought to be watched only at their original speed.",
+     "Students should adjust their pace and leave time to process new ideas.",
+     "Faster playback always causes students to get much lower test scores.",
+     "Students learn more from diagrams than from a lecturer's explanation."
+    ],
+    "answer": 1,
+    "explain": "아는 부분은 빨리 넘기되 새로운 개념에서는 멈추고 자기 말로 되뇌라는 주장이다. 모두 원래 속도로 보라는 것은 아니며 시험 점수는 의외로 유지된다고 했다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "What does the speaker mean by saying the saved time is there to be spent?",
+    "options": [
+     "It should be used to think about unfamiliar material.",
+     "It is too short to make a real difference.",
+     "It should be used to watch additional lectures.",
+     "It is best kept for resting before a test."
+    ],
+    "answer": 0,
+    "explain": "빨리 넘겨 아낀 시간을 새로운 개념에서 멈추고 곱씹는 데 쓰라는 뜻이다. 강의를 더 보라는 말은 없다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "forgiving",
+    "ko": "너그러운"
+   },
+   {
+    "en": "hold up",
+    "ko": "유지되다"
+   },
+   {
+    "en": "playback",
+    "ko": "재생"
+   }
+  ]
+ },
+ {
+  "id": "l5-3-02",
+  "part": "L5",
+  "set": 3,
+  "script": [
+   {
+    "who": "N",
+    "text": "Before we take any votes, here is what happened with the reusable container scheme that our food court ran over the summer. The idea was simple: diners paid a small deposit, took their meal in a sturdy box, and got the money back when they returned it. Uptake was better than we feared; about a third of takeaway meals went out in the boxes. The disappointment was what happened next. Nearly four boxes in ten never came back, and a box lost after one or two uses is worse for waste than the paper it replaced. When we asked people why, few said they wanted to keep them. Most had carried the box back to the office, and the only return point was here on the ground floor. So my recommendation is not to raise the deposit, as some have proposed. It is to put return bins in the lobbies of the three office buildings, and then measure again in the spring."
+   }
+  ],
+  "questions": [
+   {
+    "prompt": "According to the speaker, why did many boxes fail to come back?",
+    "options": [
+     "The deposit was too high for most diners to pay.",
+     "Returning them was inconvenient for people in offices.",
+     "The boxes broke after they had been used once or twice.",
+     "Diners wanted to keep the boxes for use at home."
+    ],
+    "answer": 1,
+    "explain": "대부분 사무실로 가져갔는데 반납처가 1층 한 곳뿐이었다는 것이 이유다. 가지고 싶었다는 사람은 거의 없었고 상자 파손은 언급되지 않는다.",
+    "tag": "세부"
+   },
+   {
+    "prompt": "What can be inferred about the speaker's view of raising the deposit?",
+    "options": [
+     "It would probably push diners back toward using paper packaging.",
+     "It would be the quickest way to reduce waste.",
+     "It would not deal with the main reason for the losses.",
+     "It should be tried after the return bins are removed."
+    ],
+    "answer": 2,
+    "explain": "원인이 반납의 불편함이므로 보증금 인상 대신 반납함 설치를 권한다. 인상이 종이 포장을 늘린다는 말은 하지 않았다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "deposit",
+    "ko": "보증금"
+   },
+   {
+    "en": "uptake",
+    "ko": "이용률"
+   },
+   {
+    "en": "sturdy",
+    "ko": "튼튼한"
+   }
+  ]
+ }
+]

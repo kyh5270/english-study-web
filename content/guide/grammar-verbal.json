@@ -1,0 +1,1052 @@
+{
+ "id": "grammar-verbal",
+ "title": "준동사",
+ "summary": "앞 동사가 뒤 모양을 정하고, 의미상 주어와의 관계가 -ing와 p.p.를 가른다.",
+ "steps": [
+  {
+   "do": "보기에서 유형 확인",
+   "seconds": 3,
+   "how": "보기가 한 동사의 to, -ing, p.p. 모양이면 준동사 문제다. 빈칸 자리에 진짜 동사가 이미 있는지 본다."
+  },
+  {
+   "do": "빈칸 앞말 확인",
+   "seconds": 5,
+   "how": "앞이 동사면 to인지 -ing인지, 사역이나 지각동사면 원형인지 본다. to 앞에서는 전치사 to인지 따진다."
+  },
+  {
+   "do": "의미상 주어와 관계",
+   "seconds": 5,
+   "how": "그 동작을 누가 하는지 찾는다. 스스로 하면 -ing나 능동, 당하면 p.p.나 be p.p.다."
+  },
+  {
+   "do": "때와 부정 확인",
+   "seconds": 4,
+   "how": "본동사보다 앞선 일임을 드러낼 때 to have p.p.나 having p.p.를 쓴다. remember, deny 뒤에서는 -ing만으로도 앞선 일이 된다. not은 to나 -ing 바로 앞에 둔다."
+  },
+  {
+   "do": "넣어서 다시 읽기",
+   "seconds": 3,
+   "how": "목적어 유무, 주어 자리까지 맞는지 문장 전체를 한 번 읽는다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "대화형: 전치사 to",
+   "text": "A: You start at the new branch on Monday, right?\nB: Yes. I'm not {{y|used to}} _____ so early, though. {{g|My old shift began at noon}}.",
+   "question": "빈칸에 알맞은 것은?",
+   "options": [
+    "get up",
+    "getting up",
+    "have got up",
+    "got up"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "앞말 보기",
+     "say": "be not used to가 보인다. 이때 to는 전치사다."
+    },
+    {
+     "do": "뜻 확인",
+     "say": "예전 근무는 정오에 시작했으니 일찍 일어나는 데 익숙하지 않다는 말이다."
+    },
+    {
+     "do": "모양 고르기",
+     "say": "전치사 뒤이므로 getting up이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "원형",
+     "why": "used to + 원형은 be 없이 \"예전에 ~했다\"는 뜻일 때다"
+    },
+    {
+     "at": 2,
+     "tag": "원형",
+     "why": "전치사 to 뒤에 have p.p.는 올 수 없다"
+    },
+    {
+     "at": 3,
+     "tag": "과거형",
+     "why": "전치사 뒤에는 과거형 동사가 올 수 없다"
+    }
+   ]
+  },
+  {
+   "title": "문장형: 분사구문",
+   "text": "_____ {{y|in simple language}}, {{g|the leaflet}} can be understood even by young children.",
+   "question": "빈칸에 알맞은 것은?",
+   "options": [
+    "Writing",
+    "To write",
+    "Written",
+    "Having written"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "구조 확인",
+     "say": "콤마 뒤에 주어와 동사가 있다. 앞은 분사구문 자리다."
+    },
+    {
+     "do": "주어 찾기",
+     "say": "뒤 주어는 the leaflet이다. 안내문은 글을 쓰지 않고 쓰인다."
+    },
+    {
+     "do": "모양 고르기",
+     "say": "당하는 관계이므로 p.p.인 Written이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "능동",
+     "why": "안내문이 무언가를 쓴다는 뜻이 된다"
+    },
+    {
+     "at": 1,
+     "tag": "목적",
+     "why": "\"쓰기 위해\"가 되어 뒤 내용과 이어지지 않는다"
+    },
+    {
+     "at": 3,
+     "tag": "능동",
+     "why": "having p.p.는 능동이다. write 뒤 목적어가 없고, 안내문은 쓰이는 쪽이다"
+    }
+   ]
+  },
+  {
+   "title": "오류 찾기: 지각과 감정",
+   "text": "(a) Our class visited a small glass workshop on Friday.\n(b) We watched an old craftsman {{y|shape}} a vase over the fire.\n(c) His hands moved so quickly that everyone looked {{p|amazed}}.\n(d) Several students said the visit was the most {{g|interested}} part of the term.",
+   "question": "문법상 틀린 문장은?",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 3,
+   "walk": [
+    {
+     "do": "동사 뒤 확인",
+     "say": "(b)의 watched + 사람 + shape는 지각동사 뒤 원형이라 맞다."
+    },
+    {
+     "do": "감정 분사 확인",
+     "say": "(c)의 amazed는 사람이 느끼는 것이라 맞다."
+    },
+    {
+     "do": "(d) 판단",
+     "say": "the visit은 흥미를 주는 쪽이다. interesting이어야 한다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "정상",
+     "why": "과거의 때 on Friday와 visited가 맞는다"
+    },
+    {
+     "at": 1,
+     "tag": "정상",
+     "why": "watch + 목적어 + 원형은 옳다"
+    },
+    {
+     "at": 2,
+     "tag": "정상",
+     "why": "looked 뒤의 amazed는 사람의 감정이다"
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "to 뒤는 늘 원형?",
+   "bad": "I look forward to see you.",
+   "good": "I look forward to seeing you.",
+   "why": "look forward to의 to는 전치사라 -ing가 온다."
+  },
+  {
+   "name": "suggest + 사람 + to",
+   "bad": "She suggested me to take the bus.",
+   "good": "She suggested that I take the bus.",
+   "why": "suggest는 목적어 + to를 받지 않는다. suggest taking도 된다."
+  },
+  {
+   "name": "감정 분사 방향",
+   "bad": "I was very boring during the talk.",
+   "good": "I was very bored during the talk.",
+   "why": "사람이 느끼면 -ed다. boring이면 내가 남을 지루하게 한다는 뜻이다."
+  },
+  {
+   "name": "수동이 된 사역동사",
+   "bad": "He was made wait outside.",
+   "good": "He was made to wait outside.",
+   "why": "make, see, hear가 수동이 되면 원형 앞에 to가 살아난다."
+  },
+  {
+   "name": "주어가 다른 분사구문",
+   "bad": "Opening the box, a letter fell out.",
+   "good": "When I opened the box, a letter fell out.",
+   "why": "분사의 주어는 원칙상 뒤 주어와 같아야 한다. 편지가 상자를 연 것이 아니다."
+  },
+  {
+   "name": "remember의 두 뜻",
+   "bad": "Remember locking the door before you leave.",
+   "good": "Remember to lock the door before you leave.",
+   "why": "앞으로 할 일은 to, 이미 한 일은 -ing다."
+  },
+  {
+   "name": "to 안의 not",
+   "bad": "He promised to not be late.",
+   "good": "He promised not to be late.",
+   "why": "시험에서는 not to 순서를 고른다. to not도 구어에서는 쓰인다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "뒤에 to가 오는 동사",
+   "lead": "바람, 결정, 약속은 주로 to + 원형이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "decide, plan, agree",
+     "ko": "결정, 계획, 동의",
+     "ex": "We agreed to meet at six.",
+     "exKo": "우리는 6시에 만나기로 했다."
+    },
+    {
+     "en": "want, hope, expect",
+     "ko": "원함, 희망, 예상",
+     "ex": "I hope to hear from you soon.",
+     "exKo": "곧 소식 듣기를 바란다."
+    },
+    {
+     "en": "refuse, offer, promise",
+     "ko": "거절, 제안, 약속",
+     "ex": "He refused to sign the form.",
+     "exKo": "그는 서류에 서명하기를 거절했다."
+    },
+    {
+     "en": "afford, manage, fail",
+     "ko": "여유, 해냄, 실패",
+     "ex": "I can't afford to move this year.",
+     "exKo": "올해는 이사할 여유가 없다."
+    },
+    {
+     "en": "pretend, tend, seem",
+     "ko": "척, 경향, ~인 듯",
+     "ex": "She pretended not to notice.",
+     "exKo": "그녀는 못 본 척했다."
+    },
+    {
+     "en": "learn, wait, deserve",
+     "ko": "배움, 기다림, 자격",
+     "ex": "You deserve to take a break.",
+     "exKo": "너는 쉴 자격이 있다."
+    }
+   ]
+  },
+  {
+   "title": "뒤에 -ing가 오는 동사 1",
+   "lead": "끝냄, 피함, 미룸은 -ing다",
+   "view": "words",
+   "items": [
+    {
+     "en": "finish, quit, give up",
+     "ko": "끝냄, 그만둠",
+     "ex": "He quit drinking coffee at night.",
+     "exKo": "그는 밤에 커피 마시는 것을 끊었다."
+    },
+    {
+     "en": "avoid, escape, miss",
+     "ko": "피함, 놓침",
+     "ex": "I avoid driving downtown.",
+     "exKo": "나는 시내 운전을 피한다."
+    },
+    {
+     "en": "postpone, put off, delay",
+     "ko": "미룸",
+     "ex": "They put off painting the fence.",
+     "exKo": "그들은 울타리 칠하기를 미뤘다."
+    },
+    {
+     "en": "enjoy, mind, appreciate",
+     "ko": "즐김, 꺼림, 고마움",
+     "ex": "Would you mind waiting here?",
+     "exKo": "여기서 기다려 줄래요?"
+    },
+    {
+     "en": "deny, admit",
+     "ko": "부인, 인정",
+     "ex": "She denied reading my diary.",
+     "exKo": "그녀는 내 일기를 읽은 것을 부인했다."
+    }
+   ]
+  },
+  {
+   "title": "뒤에 -ing가 오는 동사 2",
+   "lead": "생각, 제안, 반복도 -ing다",
+   "view": "words",
+   "items": [
+    {
+     "en": "consider, imagine",
+     "ko": "고려, 상상",
+     "ex": "We are considering buying a van.",
+     "exKo": "우리는 승합차를 살까 고려 중이다."
+    },
+    {
+     "en": "suggest, recommend",
+     "ko": "제안, 권함",
+     "ex": "I suggest taking the early train.",
+     "exKo": "이른 기차를 타는 것이 좋겠다."
+    },
+    {
+     "en": "keep, practice",
+     "ko": "계속, 연습",
+     "ex": "Keep stirring until it boils.",
+     "exKo": "끓을 때까지 계속 저어라."
+    },
+    {
+     "en": "risk, involve",
+     "ko": "위험 감수, 수반",
+     "ex": "The job involves lifting boxes.",
+     "exKo": "그 일은 상자 드는 것을 포함한다."
+    },
+    {
+     "en": "can't stand, resist",
+     "ko": "못 견딤(to도 됨), 못 참음",
+     "ex": "I can't resist buying old maps.",
+     "exKo": "나는 옛 지도를 사지 않고는 못 배긴다."
+    }
+   ]
+  },
+  {
+   "title": "to와 -ing로 뜻이 갈린다",
+   "lead": "to는 앞으로 할 일, -ing는 한 일이 많다",
+   "view": "pair",
+   "heads": [
+    "to + 원형",
+    "-ing"
+   ],
+   "items": [
+    {
+     "en": "remember to call",
+     "ko": "할 일 / 한 일",
+     "form": "remember calling",
+     "ex": "I remember calling her last night.",
+     "exKo": "어젯밤 그녀에게 전화한 기억이 있다."
+    },
+    {
+     "en": "forget to pay",
+     "ko": "깜빡 안 함 / 한 일을 잊음",
+     "form": "forget paying",
+     "ex": "Don't forget to pay the rent.",
+     "exKo": "집세 내는 것을 잊지 마라."
+    },
+    {
+     "en": "regret to say",
+     "ko": "유감 / 후회",
+     "form": "regret saying",
+     "ex": "We regret to say the show is sold out.",
+     "exKo": "유감스럽게도 공연은 만석이다."
+    },
+    {
+     "en": "try to open",
+     "ko": "애씀 / 시험 삼아",
+     "form": "try opening",
+     "ex": "If it sticks, try pushing harder.",
+     "exKo": "걸리면 더 세게 밀어 봐라."
+    },
+    {
+     "en": "stop to rest",
+     "ko": "하려고 / 그만",
+     "form": "stop resting",
+     "ex": "We stopped to rest by the lake.",
+     "exKo": "우리는 쉬려고 호숫가에 멈췄다."
+    },
+    {
+     "en": "mean to help",
+     "ko": "의도 / 뜻함",
+     "form": "mean waiting",
+     "ex": "Missing the bus means waiting an hour.",
+     "exKo": "버스를 놓치면 한 시간 기다려야 한다."
+    }
+   ]
+  },
+  {
+   "title": "to가 전치사인 표현",
+   "lead": "to 뒤에 -ing나 명사가 온다",
+   "view": "words",
+   "items": [
+    {
+     "en": "look forward to -ing",
+     "ko": "~을 고대하다",
+     "ex": "I look forward to working with you.",
+     "exKo": "함께 일하게 되기를 기대한다."
+    },
+    {
+     "en": "be used to / accustomed to -ing",
+     "ko": "~에 익숙하다",
+     "ex": "I'm used to eating late.",
+     "exKo": "나는 늦게 먹는 데 익숙하다."
+    },
+    {
+     "en": "object to / be opposed to -ing",
+     "ko": "~에 반대하다",
+     "ex": "They object to paying extra.",
+     "exKo": "그들은 추가 요금에 반대한다."
+    },
+    {
+     "en": "be committed to / devoted to -ing",
+     "ko": "~에 전념하다",
+     "ex": "We are committed to reducing waste.",
+     "exKo": "우리는 쓰레기를 줄이는 데 힘쓴다."
+    },
+    {
+     "en": "when it comes to -ing",
+     "ko": "~에 관해서라면",
+     "ex": "When it comes to cooking, ask Min.",
+     "exKo": "요리라면 민에게 물어라."
+    },
+    {
+     "en": "contribute to -ing",
+     "ko": "~에 기여하다",
+     "ex": "Walking contributes to sleeping well.",
+     "exKo": "걷기는 잘 자는 데 도움이 된다."
+    }
+   ]
+  },
+  {
+   "title": "통째로 외우는 -ing 표현",
+   "lead": "모양이 굳어 있다",
+   "view": "words",
+   "items": [
+    {
+     "en": "can't help -ing / can't help but + 원형",
+     "ko": "~하지 않을 수 없다",
+     "ex": "I couldn't help laughing.",
+     "exKo": "웃지 않을 수 없었다."
+    },
+    {
+     "en": "be worth -ing",
+     "ko": "~할 가치가 있다",
+     "ex": "That museum is worth visiting.",
+     "exKo": "그 박물관은 가 볼 만하다."
+    },
+    {
+     "en": "have trouble / difficulty -ing",
+     "ko": "~하는 데 애먹다",
+     "ex": "I had trouble finding the gate.",
+     "exKo": "출입구를 찾느라 애먹었다."
+    },
+    {
+     "en": "spend + 시간 + -ing",
+     "ko": "~하며 시간을 쓰다",
+     "ex": "He spent the morning fixing his bike.",
+     "exKo": "그는 오전을 자전거 고치는 데 썼다."
+    },
+    {
+     "en": "be busy -ing",
+     "ko": "~하느라 바쁘다",
+     "ex": "She is busy packing.",
+     "exKo": "그녀는 짐 싸느라 바쁘다."
+    },
+    {
+     "en": "it is no use -ing",
+     "ko": "~해도 소용없다",
+     "ex": "It's no use arguing with him.",
+     "exKo": "그와 다퉈 봐야 소용없다."
+    }
+   ]
+  },
+  {
+   "title": "목적어 + to 원형 동사",
+   "lead": "사람에게 시키거나 바라는 동사다",
+   "view": "words",
+   "items": [
+    {
+     "en": "ask / tell / remind A to",
+     "ko": "부탁, 지시, 상기",
+     "ex": "Remind me to water the plants.",
+     "exKo": "화초에 물 주라고 알려 줘."
+    },
+    {
+     "en": "want / expect A to",
+     "ko": "원함, 예상",
+     "ex": "I didn't expect him to stay.",
+     "exKo": "그가 머물 줄은 몰랐다."
+    },
+    {
+     "en": "advise / encourage / persuade A to",
+     "ko": "조언, 격려, 설득",
+     "ex": "She persuaded me to join.",
+     "exKo": "그녀는 나를 설득해 가입하게 했다."
+    },
+    {
+     "en": "allow / enable A to",
+     "ko": "허락, 가능하게 함",
+     "ex": "The app enables users to share lists.",
+     "exKo": "그 앱은 목록을 공유하게 해 준다."
+    },
+    {
+     "en": "force / require / cause A to",
+     "ko": "강요, 요구, 원인",
+     "ex": "The rain forced us to turn back.",
+     "exKo": "비 때문에 우리는 돌아서야 했다."
+    }
+   ]
+  },
+  {
+   "title": "사역동사 뒤 모양",
+   "lead": "목적어가 하면 원형(get은 to), 당하면 p.p.다. let만은 당할 때 be p.p.를 쓴다",
+   "view": "pair",
+   "heads": [
+    "원형이나 to",
+    "p.p.나 -ing"
+   ],
+   "items": [
+    {
+     "en": "make him apologize",
+     "ko": "시킴 / 되게 함",
+     "form": "make myself understood",
+     "ex": "I couldn't make myself understood.",
+     "exKo": "내 말을 이해시키지 못했다."
+    },
+    {
+     "en": "have a plumber check it",
+     "ko": "맡김",
+     "form": "have it checked",
+     "ex": "I had a plumber check the pipe.",
+     "exKo": "배관공에게 관을 점검하게 했다."
+    },
+    {
+     "en": "get him to help",
+     "ko": "설득 / 끝냄",
+     "form": "get the job done",
+     "ex": "I finally got him to help.",
+     "exKo": "마침내 그가 돕게 만들었다."
+    },
+    {
+     "en": "let the dog run",
+     "ko": "허락",
+     "form": "let it be known",
+     "ex": "We let the dog run in the yard.",
+     "exKo": "개가 마당에서 뛰게 두었다."
+    },
+    {
+     "en": "help me (to) move",
+     "ko": "도움(to는 생략 가능) / keep은 A -ing로 상태 유지",
+     "form": "keep me waiting",
+     "ex": "Sorry to keep you waiting.",
+     "exKo": "기다리게 해서 미안하다."
+    }
+   ]
+  },
+  {
+   "title": "지각동사 뒤 모양",
+   "lead": "see, hear, watch, feel, notice",
+   "view": "words",
+   "items": [
+    {
+     "en": "see A + 원형",
+     "ko": "처음부터 끝까지 봄",
+     "ex": "I saw him cross the street.",
+     "exKo": "그가 길을 건너는 것을 봤다."
+    },
+    {
+     "en": "see A + -ing",
+     "ko": "하는 중인 것을 봄",
+     "ex": "I saw him waiting at the corner.",
+     "exKo": "그가 모퉁이에서 기다리는 것을 봤다."
+    },
+    {
+     "en": "hear A + p.p.",
+     "ko": "당하는 것을 들음",
+     "ex": "I heard my name called.",
+     "exKo": "내 이름이 불리는 것을 들었다."
+    },
+    {
+     "en": "be seen + to 원형 / -ing",
+     "ko": "수동에서는 원형 불가",
+     "ex": "He was seen to leave early.",
+     "exKo": "그가 일찍 떠나는 것이 목격됐다."
+    }
+   ]
+  },
+  {
+   "title": "감정 분사",
+   "lead": "주는 쪽은 -ing, 느끼는 쪽은 -ed다",
+   "view": "pair",
+   "heads": [
+    "감정을 준다",
+    "감정을 느낀다"
+   ],
+   "items": [
+    {
+     "en": "boring",
+     "ko": "지루한",
+     "form": "bored",
+     "ex": "I was bored because the talk was boring.",
+     "exKo": "강연이 지루해서 나는 따분했다."
+    },
+    {
+     "en": "surprising",
+     "ko": "놀라운",
+     "form": "surprised",
+     "ex": "The price was surprising.",
+     "exKo": "가격이 놀라웠다."
+    },
+    {
+     "en": "confusing",
+     "ko": "헷갈리는",
+     "form": "confused",
+     "ex": "I'm confused about the new rules.",
+     "exKo": "새 규칙이 헷갈린다."
+    },
+    {
+     "en": "disappointing",
+     "ko": "실망스러운",
+     "form": "disappointed",
+     "ex": "The ending was disappointing.",
+     "exKo": "결말이 실망스러웠다."
+    },
+    {
+     "en": "tiring",
+     "ko": "피곤한",
+     "form": "tired",
+     "ex": "It was a tiring trip.",
+     "exKo": "피곤한 여행이었다."
+    },
+    {
+     "en": "embarrassing",
+     "ko": "민망한",
+     "form": "embarrassed",
+     "ex": "He looked embarrassed.",
+     "exKo": "그는 민망해 보였다."
+    }
+   ]
+  },
+  {
+   "title": "분사구문 만들기",
+   "lead": "왼쪽 절을 오른쪽처럼 줄인다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "When I walked in, I saw her.",
+     "ko": "능동은 -ing",
+     "form": "Walking in, I saw her.",
+     "ex": "Walking in, I saw her at the desk.",
+     "exKo": "들어서면서 책상에 있는 그녀를 봤다."
+    },
+    {
+     "en": "Because it was built of wood, it burned.",
+     "ko": "수동은 p.p.",
+     "form": "Built of wood, it burned.",
+     "ex": "Built of wood, the hut burned quickly.",
+     "exKo": "나무로 지어져 오두막은 빨리 탔다."
+    },
+    {
+     "en": "After he had eaten, he left.",
+     "ko": "앞선 일",
+     "form": "Having eaten, he left.",
+     "ex": "Having eaten already, I ordered only tea.",
+     "exKo": "이미 먹어서 차만 시켰다."
+    },
+    {
+     "en": "Because I did not know the way, I asked.",
+     "ko": "부정은 앞에 not",
+     "form": "Not knowing the way, I asked.",
+     "ex": "Not knowing the way, I asked a guard.",
+     "exKo": "길을 몰라 경비원에게 물었다."
+    },
+    {
+     "en": "If the weather permits, we will hike.",
+     "ko": "주어가 다르면 남김",
+     "form": "Weather permitting, we will hike.",
+     "ex": "Weather permitting, we will eat outside.",
+     "exKo": "날씨가 괜찮으면 밖에서 먹는다."
+    }
+   ]
+  },
+  {
+   "title": "굳은 분사 표현과 with",
+   "lead": "뒤 주어와 달라도 쓴다",
+   "view": "words",
+   "items": [
+    {
+     "en": "judging from / by",
+     "ko": "~으로 판단하면",
+     "ex": "Judging from the noise, they are home.",
+     "exKo": "소리로 보아 그들은 집에 있다."
+    },
+    {
+     "en": "generally speaking",
+     "ko": "일반적으로 말해",
+     "ex": "Generally speaking, mornings are quiet.",
+     "exKo": "대체로 아침은 조용하다."
+    },
+    {
+     "en": "considering / given",
+     "ko": "~을 고려하면",
+     "ex": "Considering his age, he runs fast.",
+     "exKo": "나이를 생각하면 그는 빨리 달린다."
+    },
+    {
+     "en": "with + 명사 + -ing",
+     "ko": "~한 채로(능동)",
+     "ex": "She sat with the radio playing.",
+     "exKo": "그녀는 라디오를 켜 둔 채 앉았다."
+    },
+    {
+     "en": "with + 명사 + p.p.",
+     "ko": "~한 채로(수동)",
+     "ex": "He slept with his arms crossed.",
+     "exKo": "그는 팔짱을 낀 채 잤다."
+    },
+    {
+     "en": "there being no + 명사",
+     "ko": "~이 없어서",
+     "ex": "There being no bus, we walked.",
+     "exKo": "버스가 없어서 우리는 걸었다."
+    }
+   ]
+  },
+  {
+   "title": "의미상 주어",
+   "lead": "준동사의 동작을 하는 사람을 밝힌다",
+   "view": "pair",
+   "heads": [
+    "for / of + 목적격",
+    "-ing 앞 소유격, 목적격"
+   ],
+   "items": [
+    {
+     "en": "easy for me to read",
+     "ko": "주어 표시",
+     "form": "mind my sitting here",
+     "ex": "Do you mind my sitting here?",
+     "exKo": "제가 여기 앉아도 될까요?"
+    },
+    {
+     "en": "important for us to rest",
+     "ko": "행위자",
+     "form": "the chance of it raining",
+     "ex": "Is there any chance of it raining?",
+     "exKo": "비 올 가능성이 있니?"
+    },
+    {
+     "en": "kind of you to wait",
+     "ko": "사람 성격은 of",
+     "form": "thank you for waiting",
+     "ex": "It was kind of you to wait.",
+     "exKo": "기다려 주다니 친절하다."
+    },
+    {
+     "en": "careless of him to forget",
+     "ko": "of / -ing",
+     "form": "upset about him forgetting",
+     "ex": "It was careless of him to forget.",
+     "exKo": "잊다니 그는 부주의했다."
+    }
+   ]
+  },
+  {
+   "title": "완료와 수동 모양",
+   "lead": "때와 당함에 따라 모양이 바뀐다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "seems to be ill",
+     "ko": "앞선 때",
+     "form": "seems to have been ill",
+     "ex": "He seems to have been ill last week.",
+     "exKo": "그는 지난주에 아팠던 듯하다."
+    },
+    {
+     "en": "proud of winning",
+     "ko": "앞선 일",
+     "form": "proud of having won",
+     "ex": "She is proud of having won the prize.",
+     "exKo": "그녀는 상을 탄 것을 자랑스러워한다."
+    },
+    {
+     "en": "want to invite",
+     "ko": "당함",
+     "form": "want to be invited",
+     "ex": "Everyone wants to be invited.",
+     "exKo": "누구나 초대받고 싶어 한다."
+    },
+    {
+     "en": "hate interrupting",
+     "ko": "당함",
+     "form": "hate being interrupted",
+     "ex": "I hate being interrupted.",
+     "exKo": "나는 말이 끊기는 것이 싫다."
+    },
+    {
+     "en": "claims to help others",
+     "ko": "앞선 당함",
+     "form": "claims to have been helped",
+     "ex": "He claims to have been helped by strangers.",
+     "exKo": "그는 낯선 사람들의 도움을 받았다고 주장한다."
+    }
+   ]
+  },
+  {
+   "title": "to 부정사 짝 표현",
+   "lead": "결과, 목적, 정도를 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "too + 형용사 + to",
+     "ko": "너무 ~해서 못 한다",
+     "ex": "The box is too heavy to lift.",
+     "exKo": "상자가 너무 무거워 들 수 없다."
+    },
+    {
+     "en": "형용사 + enough to",
+     "ko": "~할 만큼 충분히",
+     "ex": "He is tall enough to reach it.",
+     "exKo": "그는 거기 닿을 만큼 키가 크다."
+    },
+    {
+     "en": "in order to / so as not to",
+     "ko": "~하려고 / 않으려고",
+     "ex": "I left early so as not to be late.",
+     "exKo": "늦지 않으려고 일찍 나왔다."
+    },
+    {
+     "en": "only to + 원형",
+     "ko": "결국 ~했을 뿐",
+     "ex": "We rushed there only to find it closed.",
+     "exKo": "서둘러 갔지만 닫혀 있었다."
+    },
+    {
+     "en": "be likely / bound to",
+     "ko": "~할 듯 / ~하게 되어 있다",
+     "ex": "Prices are likely to rise.",
+     "exKo": "가격이 오를 듯하다."
+    },
+    {
+     "en": "의문사 + to",
+     "ko": "~해야 할지",
+     "ex": "I don't know where to park.",
+     "exKo": "어디에 주차할지 모르겠다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "A: Is the printer fixed?\nB: Not yet. I've asked a technician _____ this afternoon.",
+   "options": [
+    "coming",
+    "come",
+    "to come",
+    "came"
+   ],
+   "answer": 2,
+   "why": "ask는 목적어 뒤에 to + 원형을 받는다."
+  },
+  {
+   "q": "We couldn't afford _____ a taxi every day.",
+   "options": [
+    "to take",
+    "taking",
+    "take",
+    "to taking"
+   ],
+   "answer": 0,
+   "why": "afford 뒤에는 to + 원형이 온다."
+  },
+  {
+   "q": "A: Why is your jacket wet?\nB: I kept _____ even after the rain started.",
+   "options": [
+    "to walk",
+    "walk",
+    "walked",
+    "walking"
+   ],
+   "answer": 3,
+   "why": "keep 뒤에는 -ing가 온다."
+  },
+  {
+   "q": "Residents object to _____ a parking lot next to the school.",
+   "options": [
+    "build",
+    "building",
+    "be built",
+    "have built"
+   ],
+   "answer": 1,
+   "why": "object to의 to는 전치사다. 뒤에 목적어가 있어 능동 -ing다."
+  },
+  {
+   "q": "A: Did you mail the card?\nB: Yes, I clearly remember _____ it into the box.",
+   "options": [
+    "to drop",
+    "dropping",
+    "drop",
+    "to be dropped"
+   ],
+   "answer": 1,
+   "why": "이미 한 일을 기억하면 -ing다."
+  },
+  {
+   "q": "The coach had the players _____ two extra laps.",
+   "options": [
+    "to run",
+    "ran",
+    "to be running",
+    "run"
+   ],
+   "answer": 3,
+   "why": "선수들이 직접 뛰므로 have + 사람 뒤에 원형이 온다."
+  },
+  {
+   "q": "I need to get my glasses _____ before the trip.",
+   "options": [
+    "repaired",
+    "repair",
+    "to repair",
+    "repairing"
+   ],
+   "answer": 0,
+   "why": "안경은 수리를 당하므로 p.p.다."
+  },
+  {
+   "q": "The suspect was made _____ his bag at the desk.",
+   "options": [
+    "open",
+    "opened",
+    "to open",
+    "opening"
+   ],
+   "answer": 2,
+   "why": "make가 수동이 되면 to + 원형이 온다."
+  },
+  {
+   "q": "_____ from the top of the tower, the cars looked like toys.",
+   "options": [
+    "Seeing",
+    "To see",
+    "Having seen",
+    "Seen"
+   ],
+   "answer": 3,
+   "why": "뒤 주어 the cars는 보이는 쪽이다."
+  },
+  {
+   "q": "_____ what to say, I simply smiled.",
+   "options": [
+    "Not knowing",
+    "Knowing not",
+    "Not known",
+    "To not be known"
+   ],
+   "answer": 0,
+   "why": "내가 모르는 것이라 -ing이고 not은 앞에 둔다."
+  },
+  {
+   "q": "A: How was the lecture?\nB: Honestly, the second half was pretty _____.",
+   "options": [
+    "confused",
+    "confuse",
+    "confusing",
+    "to confuse"
+   ],
+   "answer": 2,
+   "why": "강의가 혼란을 주는 쪽이라 -ing다."
+  },
+  {
+   "q": "It was generous _____ your spare ticket.",
+   "options": [
+    "for you giving me",
+    "of you to give me",
+    "you to give me",
+    "of you giving to me"
+   ],
+   "answer": 1,
+   "why": "generous처럼 성격을 말하면 of + 목적격 + to다."
+  },
+  {
+   "q": "The old bridge is believed _____ over two hundred years ago.",
+   "options": [
+    "to have been built",
+    "to build",
+    "to be building",
+    "having built"
+   ],
+   "answer": 0,
+   "why": "믿는 때보다 앞서 지어졌으므로 to have been p.p.다."
+  },
+  {
+   "q": "A: You look exhausted.\nB: I spent all night _____ for the exam.",
+   "options": [
+    "to study",
+    "study",
+    "studying",
+    "studied"
+   ],
+   "answer": 2,
+   "why": "spend + 시간 뒤에는 -ing가 온다."
+  },
+  {
+   "q": "With her phone _____, Jina couldn't call anyone.",
+   "options": [
+    "switches off",
+    "switched off",
+    "switch off",
+    "to switch off"
+   ],
+   "answer": 1,
+   "why": "전화기는 꺼지는 쪽이라 p.p.다."
+  },
+  {
+   "q": "_____ no seats left, we stood at the back.",
+   "options": [
+    "Being",
+    "It being",
+    "There were",
+    "There being"
+   ],
+   "answer": 3,
+   "why": "there is 절을 줄이면 There being이다."
+  },
+  {
+   "q": "문법상 틀린 문장은?\n(a) I meant to reply sooner.\n(b) But my laptop stopped working on Sunday.\n(c) A friend offered lending me hers.\n(d) I was glad to accept.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "why": "offer 뒤에는 to lend가 와야 한다."
+  },
+  {
+   "q": "문법상 틀린 문장은?\n(a) Our neighbor enjoys growing herbs.\n(b) She often lets my son pick some mint.\n(c) He is always exciting to visit her garden.\n(d) Yesterday she showed him how to dry the leaves.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "why": "아들이 느끼는 감정이므로 excited여야 한다."
+  },
+  {
+   "q": "문법상 틀린 문장은?\n(a) Many people find it hard to fall asleep.\n(b) Experts advise them to avoid bright screens at night.\n(c) Some also recommend reading a paper book.\n(d) Others are used to listen to soft music in bed.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 3,
+   "why": "\"익숙하다\"의 be used to 뒤에는 listening이 온다."
+  }
+ ]
+}

@@ -3,6 +3,8 @@ import { describe, expect, it } from 'vitest'
 import { z } from 'zod'
 import { SCENES, speakingUnit, talkScene, talkWord, tepsUnit, writingTask, writingWord, type WordEntry } from '../src/domain/content'
 import { wordCount } from '../src/domain/diff'
+import { itemLine, lesson, LESSON_TITLE, LESSONS, plain } from '../src/domain/guide'
+import { TOPICS } from '../src/domain/weak'
 import { TEPS_PART, TEPS_PARTS_LIST, TEPS_SECTIONS, type TepsSectionId } from '../src/domain/exam-spec'
 import { sectionItems } from '../src/domain/teps'
 import { findExample } from '../src/domain/words'
@@ -20,7 +22,7 @@ describe('TEPS', () => {
   const questions = teps.flatMap((u) => u.questions.map((q) => ({ u, q })))
   it('세트마다 파트별 문항 수가 규격과 같다', () => {
     unique(teps.map((u) => u.id))
-    for (const set of [1, 2]) {
+    for (const set of [1, 2, 3, 4]) {
       for (const id of Object.keys(TEPS_SECTIONS) as TepsSectionId[]) expect(sectionItems(teps, id, set)).toHaveLength(TEPS_SECTIONS[id].questions)
       for (const part of TEPS_PARTS_LIST) expect(teps.filter((u) => u.set === set && u.part === part).reduce((n, u) => n + u.questions.length, 0)).toBe(TEPS_PART[part].questions)
     }
@@ -33,7 +35,7 @@ describe('TEPS', () => {
     }
     const longest = questions.filter(({ q }) => q.options[q.answer]!.length === Math.max(...q.options.map((o) => o.length))).length
     expect(longest / questions.length).toBeLessThan(0.4)
-    for (const set of [1, 2]) for (const id of Object.keys(TEPS_SECTIONS) as TepsSectionId[]) {
+    for (const set of [1, 2, 3, 4]) for (const id of Object.keys(TEPS_SECTIONS) as TepsSectionId[]) {
       const key = sectionItems(teps, id, set).map((i) => i.unit.questions[i.question]!.answer).join('')
       expect(key).not.toMatch(/(\d{4})\1{2}|(\d)\2{5}/)
     }
@@ -49,9 +51,9 @@ describe('TEPS', () => {
   })
 })
 describe('토익 스피킹', () => {
-  it('모의 네 세트가 모두 11문항이고 연습 문항이 60개 이상이다', () => {
+  it('모의 여덟 세트가 모두 11문항이고 연습 문항이 60개 이상이다', () => {
     unique(speaking.map((u) => u.id))
-    for (const mock of [1, 2, 3, 4]) expect(mockSteps(speaking, mock).at(-1)?.number).toBe(11)
+    for (const mock of [1, 2, 3, 4, 5, 6, 7, 8]) expect(mockSteps(speaking, mock).at(-1)?.number).toBe(11)
     const drill = speaking.filter((u) => u.mock === null).reduce((n, u) => n + ('questions' in u ? u.questions.length : 1), 0)
     expect(drill).toBeGreaterThanOrEqual(60)
   })
@@ -83,5 +85,31 @@ describe('개별 단어', () => {
       expect(w.ex, w.en).not.toMatch(/[가-힣]/)
       expect(`${w.ko}${w.exKo}`, w.en).toMatch(/[가-힣]/)
     }
+  })
+})
+describe('공부법', () => {
+  const lessons = readdirSync('content/guide').map((f) => ({ file: f, data: lesson.parse(JSON.parse(readFileSync(`content/guide/${f}`, 'utf8'))) }))
+  const grams = (text: string) => { const w = plain(text).toLowerCase().replace(/[^a-z' ]/g, ' ').split(/\s+/).filter(Boolean); return w.slice(7).map((_, i) => w.slice(i, i + 8).join(' ')) }
+  it('목록의 단원이 모두 있고, 세부 약점이 있는 단원으로 이어진다', () => {
+    const ids = [...LESSONS.teps, ...LESSONS.speaking].flatMap((g) => g.ids).sort()
+    expect(lessons.map((l) => l.file.replace('.json', ''))).toEqual(ids)
+    expect(lessons.map((l) => l.data.id)).toEqual(ids)
+    expect(Object.keys(LESSON_TITLE).sort()).toEqual(ids)
+    expect(TOPICS.filter((t) => !ids.includes(t.lesson))).toEqual([])
+  })
+  it('외울 말이 단원 안에서 겹치지 않고, 읽어 줄 문장이 영어다', () => {
+    for (const { data } of lessons) {
+      const items = data.cards.flatMap((c) => c.items)
+      unique(items.map((i) => `${i.en}|${i.form ?? ''}`.toLowerCase()))
+      for (const i of items) expect(itemLine(i).text, `${data.id} ${i.en}`).not.toMatch(/[가-힣]/)
+    }
+  })
+  it('시험 문항의 문장을 미리 보여 주지 않는다', () => {
+    const exam = new Set(teps.flatMap((u) => [u.passage ?? '', ...(u.script ?? []).map((l) => l.text)]).flatMap(grams))
+    const shown = lessons.flatMap(({ data }) => [...data.worked.map((w) => w.text), ...data.cards.flatMap((c) => c.items.map((i) => i.ex ?? i.en)), ...data.checks.map((c) => c.q)])
+    expect(shown.filter((t) => grams(t).some((g) => exam.has(g)))).toEqual([])
+  })
+  it('확인 문제의 정답 자리가 한쪽으로 몰리지 않는다', () => {
+    for (const { data } of lessons) for (const n of [0, 1, 2, 3]) expect(data.checks.filter((c) => c.answer === n).length, data.id).toBeLessThanOrEqual(data.checks.length * 0.6)
   })
 })

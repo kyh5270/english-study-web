@@ -1,0 +1,1210 @@
+{
+ "id": "speak-picture",
+ "title": "사진 묘사",
+ "summary": "장소, 중심 인물, 주변, 느낌 순서로 자리와 동작을 이어 말한다.",
+ "steps": [
+  {
+   "do": "준비: 장소와 첫 문장",
+   "seconds": 10,
+   "how": "어디인지 먼저 정하고 This picture was taken in 뒤에 붙일 낱말을 속으로 말한다. 장소를 모르면 in을 빼고 This picture was taken indoors(밖이면 outdoors)라고 말한다."
+  },
+  {
+   "do": "준비: 중심 인물",
+   "seconds": 20,
+   "how": "가장 크게 보이는 사람 한두 명을 고른다. 동작 하나, 옷이나 자세 하나를 영어로 정한다."
+  },
+  {
+   "do": "준비: 주변과 느낌",
+   "seconds": 15,
+   "how": "앞, 뒤, 왼쪽, 오른쪽 중 두 곳의 물건이나 사람을 고르고 마지막 느낌 문장을 정한다."
+  },
+  {
+   "do": "답: 장소",
+   "seconds": 4,
+   "how": "장소 한 문장으로 바로 시작한다. 확실하지 않으면 This looks like를 쓴다."
+  },
+  {
+   "do": "답: 중심 인물",
+   "seconds": 14,
+   "how": "가운데나 앞의 사람부터 말한다. 자리, 누구, 동작, 옷 순서로 두세 문장을 잇는다."
+  },
+  {
+   "do": "답: 주변과 느낌",
+   "seconds": 12,
+   "how": "다른 자리 두 곳을 한 문장씩 말하고 It looks like나 Overall로 닫는다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "우체국 창구",
+   "question": "사진: 우체국 안. 가운데 창구에서 파란 셔츠를 입은 직원이 저울에 상자를 올린다. 손님 여자는 카드를 꺼낸다. 뒤에는 상자가 쌓인 선반, 오른쪽에는 줄을 선 남자 두 명이 있다.",
+   "text": "This picture was taken at a post office. {{y|In the middle of the picture,}} a clerk in a blue shirt is putting a box on a scale. {{y|Across the counter,}} a woman is taking a card out of her wallet, {{g|probably to pay for the package}}. {{y|In the background,}} many boxes are stacked on the shelves. {{y|On the right side,}} two men are waiting in line. {{y|Overall,}} it seems to be a busy day.",
+   "walk": [
+    {
+     "do": "장소 정하기",
+     "say": "창구와 상자가 보이니 post office다. 첫 문장은 고민 없이 This picture was taken at으로 시작한다."
+    },
+    {
+     "do": "중심 고르기",
+     "say": "저울에 상자를 올리는 직원이 가장 눈에 띈다. 동작은 is putting, 옷은 in a blue shirt로 붙인다."
+    },
+    {
+     "do": "짝 인물",
+     "say": "맞은편 손님은 Across the counter로 잇고 probably to pay로 까닭을 짧게 덧붙인다."
+    },
+    {
+     "do": "주변",
+     "say": "뒤의 상자는 물건이니 are stacked, 오른쪽 사람들은 are waiting in line."
+    },
+    {
+     "do": "닫기",
+     "say": "줄이 있으니 busy라고 느낌을 말하고 끝낸다."
+    }
+   ]
+  },
+  {
+   "title": "자전거 수리점",
+   "question": "사진: 작은 가게. 앞쪽에 앞치마를 두른 남자가 무릎을 꿇고 자전거 바퀴를 고친다. 옆에 공구함이 열려 있다. 뒤 벽에는 타이어가 걸려 있고, 왼쪽에는 헬멧을 든 여자가 서서 지켜본다.",
+   "text": "This looks like a bicycle repair shop. {{y|In the foreground,}} a man wearing an apron is kneeling on the floor and fixing a wheel. {{y|Next to him,}} there is an open toolbox. {{y|On the left side,}} a woman is holding a helmet and watching him carefully, {{g|so the bike is probably hers}}. {{y|Behind them,}} some tires are hanging on the wall. {{y|It looks like}} she is waiting for him to finish.",
+   "walk": [
+    {
+     "do": "장소 정하기",
+     "say": "간판이 없어도 타이어와 공구가 보인다. This looks like a bicycle repair shop."
+    },
+    {
+     "do": "중심 동작",
+     "say": "무릎 꿇기는 is kneeling, 고치기는 is fixing이다. 두 동작을 and로 묶는다."
+    },
+    {
+     "do": "바로 옆 물건",
+     "say": "공구함은 there is로 말하면 동사를 고를 일이 없다."
+    },
+    {
+     "do": "두 번째 사람",
+     "say": "든 것은 is holding, 보는 것은 is watching. 자전거 주인일 것이라는 추측을 so로 잇는다."
+    },
+    {
+     "do": "닫기",
+     "say": "It looks like 뒤에 주어와 동사를 붙여 상황을 정리한다."
+    }
+   ]
+  },
+  {
+   "title": "악기 상점",
+   "question": "사진: 악기 가게. 가운데에서 노란 스웨터를 입은 여자아이가 의자에 앉아 기타를 쳐 보고 있다. 옆에는 직원이 몸을 숙여 손가락 위치를 알려 준다. 벽에는 기타가 줄지어 걸려 있고 오른쪽 앞에는 피아노가 있다.",
+   "text": "This picture was taken in a music store. {{y|In the center,}} a girl in a yellow sweater is sitting on a stool and trying out a guitar. {{y|Beside her,}} a staff member is bending over to show her where to put her fingers. {{y|Along the wall,}} several guitars are hanging in a row. {{y|On the right,}} I can see a black piano. {{y|Overall,}} she looks very focused. {{g|Since someone is showing her what to do,}} she may be a beginner.",
+   "walk": [
+    {
+     "do": "장소와 중심",
+     "say": "기타가 벽에 가득하니 music store다. 중심은 앉아 있는 아이다."
+    },
+    {
+     "do": "동작 두 개",
+     "say": "is sitting과 is trying out. 시험 삼아 쳐 보는 것은 try out이 딱 맞는다."
+    },
+    {
+     "do": "어려운 동작",
+     "say": "손가락 위치를 알려 주는 장면은 show her where to put her fingers로 풀어 말한다."
+    },
+    {
+     "do": "벽과 구석",
+     "say": "줄지어 걸린 것은 are hanging in a row, 구석의 큰 물건은 I can see."
+    },
+    {
+     "do": "느낌",
+     "say": "표정은 focused로 말한다. 직원이 알려 주는 것을 근거로 초보자일 수 있다고 may로 말한다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "be를 빼먹기",
+   "bad": "A man standing next to a car.",
+   "good": "A man is standing next to a car.",
+   "why": "is가 없으면 문장이 아니라 긴 명사 덩어리가 된다."
+  },
+  {
+   "name": "입는 중과 입고 있음",
+   "bad": "A woman is putting on a red jacket.",
+   "good": "A woman is wearing a red jacket.",
+   "why": "put on은 입는 동작이다. 이미 입은 모습은 wear로 말한다."
+  },
+  {
+   "name": "there is와 복수",
+   "bad": "There is many chairs in the room.",
+   "good": "There are many chairs in the room.",
+   "why": "뒤의 명사가 복수면 there are를 쓴다."
+  },
+  {
+   "name": "물건에 능동 진행형",
+   "bad": "Many books are stacking on the desk.",
+   "good": "Many books are stacked on the desk.",
+   "why": "책은 스스로 쌓지 않는다. 놓인 상태는 p.p.로 말한다."
+  },
+  {
+   "name": "나열만 하는 답",
+   "bad": "I see a man. I see a table. I see a bag. I see a tree.",
+   "good": "On the left, a man is sitting at a table, and there is a bag next to his chair.",
+   "why": "자리와 동작으로 잇지 않으면 내용이 이어지지 않는다."
+  },
+  {
+   "name": "한 사람에 시간 다 쓰기",
+   "bad": "The man has short hair, black hair, glasses, a white shirt, blue pants, brown shoes.",
+   "good": "The man with glasses is reading a menu. Behind him, a waiter is clearing a table.",
+   "why": "옷은 한두 개면 충분하다. 남은 시간은 다른 자리에 쓴다."
+  },
+  {
+   "name": "모르는 낱말에서 멈추기",
+   "bad": "He is using a, um, a, how do you say.",
+   "good": "He is using some kind of tool to fix the chair.",
+   "why": "some kind of tool처럼 넓은 말로 넘어가면 흐름이 끊기지 않는다."
+  },
+  {
+   "name": "두 장에 같은 마무리",
+   "bad": "두 사진 모두 It looks like a busy day.",
+   "good": "첫 장은 It seems to be a busy day. 둘째 장은 People seem to be enjoying their free time.",
+   "why": "마무리를 두세 개 외워 두고 장면에 맞춰 바꾼다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "말하는 순서",
+   "lead": "네 칸을 차례로 채우면 30초가 찬다",
+   "view": "chain",
+   "items": [
+    {
+     "en": "This picture shows",
+     "ko": "장소",
+     "ex": "This picture shows a small flower shop.",
+     "exKo": "이 사진은 작은 꽃집을 보여 준다."
+    },
+    {
+     "en": "The main person is",
+     "ko": "중심",
+     "ex": "The main person is a man who is wrapping some flowers.",
+     "exKo": "중심 인물은 꽃을 포장하는 남자다."
+    },
+    {
+     "en": "Around him,",
+     "ko": "주변",
+     "ex": "Around him, I can see some pots on the shelves.",
+     "exKo": "그의 주위로 선반 위의 화분들이 보인다."
+    },
+    {
+     "en": "Overall, it seems",
+     "ko": "느낌",
+     "ex": "Overall, it seems like a quiet morning.",
+     "exKo": "전체적으로 조용한 아침 같다."
+    }
+   ]
+  },
+  {
+   "title": "장소를 여는 첫 문장",
+   "lead": "확실하면 앞의 말, 애매하면 This looks like",
+   "view": "words",
+   "items": [
+    {
+     "en": "This picture was taken in",
+     "ko": "~(안)에서 찍혔다",
+     "ex": "This picture was taken in an office.",
+     "exKo": "이 사진은 사무실에서 찍혔다."
+    },
+    {
+     "en": "This picture was taken at",
+     "ko": "~(지점)에서 찍혔다",
+     "ex": "This picture was taken at a train station.",
+     "exKo": "이 사진은 기차역에서 찍혔다."
+    },
+    {
+     "en": "This is a picture of",
+     "ko": "~의 사진이다",
+     "ex": "This is a picture of a busy street.",
+     "exKo": "이것은 붐비는 거리 사진이다."
+    },
+    {
+     "en": "This looks like",
+     "ko": "~인 것 같다",
+     "ex": "This looks like a waiting room.",
+     "exKo": "대기실인 것 같다."
+    },
+    {
+     "en": "This seems to be",
+     "ko": "~으로 보인다",
+     "ex": "This seems to be a hotel lobby.",
+     "exKo": "호텔 로비로 보인다."
+    },
+    {
+     "en": "This picture was taken outdoors.",
+     "ko": "밖에서 찍혔다. 안이면 indoors",
+     "ex": "This picture was taken outdoors, maybe in a park.",
+     "exKo": "밖에서 찍힌 사진이고 공원 같다."
+    }
+   ]
+  },
+  {
+   "title": "자리를 여는 말",
+   "lead": "자리를 먼저 말하고 그곳의 사람이나 물건을 잇는다",
+   "view": "place",
+   "items": [
+    {
+     "shape": "left",
+     "en": "On the left side of the picture,",
+     "ko": "왼쪽에",
+     "ex": "On the left side of the picture, a boy is drinking water.",
+     "exKo": "사진 왼쪽에서 남자아이가 물을 마신다."
+    },
+    {
+     "shape": "middle",
+     "en": "In the middle of the picture,",
+     "ko": "가운데에",
+     "ex": "In the middle of the picture, two people are shaking hands.",
+     "exKo": "가운데에서 두 사람이 악수한다."
+    },
+    {
+     "en": "On the right side / On the far right,",
+     "ko": "오른쪽에 / 맨 오른쪽에",
+     "shape": "right",
+     "ex": "On the far right, there is a vending machine.",
+     "exKo": "맨 오른쪽에는 자판기가 있다."
+    },
+    {
+     "shape": "front",
+     "en": "In the foreground,",
+     "ko": "맨 앞에",
+     "ex": "In the foreground, a dog is lying on the grass.",
+     "exKo": "맨 앞에 개가 잔디에 누워 있다."
+    },
+    {
+     "en": "In the background / In the distance,",
+     "ko": "뒤쪽에 / 저 멀리에",
+     "shape": "back",
+     "ex": "In the distance, I can see tall buildings.",
+     "exKo": "저 멀리 높은 건물들이 보인다."
+    },
+    {
+     "en": "At the top of the picture / In the upper left corner,",
+     "ko": "위쪽에 / 왼쪽 위 구석에",
+     "shape": "back",
+     "ex": "In the upper left corner, there is a round clock.",
+     "exKo": "왼쪽 위 구석에 둥근 시계가 있다."
+    }
+   ]
+  },
+  {
+   "title": "사람이나 물건 사이 자리",
+   "lead": "무엇을 기준으로 어디인지 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "next to / beside",
+     "ko": "~ 옆에",
+     "ex": "A suitcase is standing next to the bench.",
+     "exKo": "여행 가방이 벤치 옆에 서 있다."
+    },
+    {
+     "en": "behind",
+     "ko": "~ 뒤에",
+     "ex": "A man is standing behind the counter.",
+     "exKo": "남자가 계산대 뒤에 서 있다."
+    },
+    {
+     "en": "in front of",
+     "ko": "~ 앞에",
+     "ex": "A girl is waiting in front of the door.",
+     "exKo": "여자아이가 문 앞에서 기다린다."
+    },
+    {
+     "en": "across from",
+     "ko": "~ 맞은편에",
+     "ex": "A woman is sitting across from him.",
+     "exKo": "여자가 그의 맞은편에 앉아 있다."
+    },
+    {
+     "en": "between A and B",
+     "ko": "A와 B 사이에",
+     "ex": "There is a lamp between the two chairs.",
+     "exKo": "두 의자 사이에 전등이 있다."
+    },
+    {
+     "en": "above / under",
+     "ko": "~ 위쪽에 / 아래에",
+     "ex": "A clock is hanging above the door.",
+     "exKo": "시계가 문 위쪽에 걸려 있다."
+    }
+   ]
+  },
+  {
+   "title": "자세",
+   "lead": "사람이 어떻게 있는지 be -ing로 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "is standing",
+     "ko": "서 있다",
+     "ex": "A woman is standing by the window.",
+     "exKo": "여자가 창가에 서 있다."
+    },
+    {
+     "en": "is sitting on",
+     "ko": "~에 앉아 있다",
+     "ex": "A man is sitting on the steps.",
+     "exKo": "남자가 계단에 앉아 있다."
+    },
+    {
+     "en": "is kneeling",
+     "ko": "무릎을 꿇고 있다",
+     "ex": "A worker is kneeling to check a pipe.",
+     "exKo": "작업자가 무릎을 꿇고 관을 살핀다."
+    },
+    {
+     "en": "is bending over",
+     "ko": "몸을 숙이고 있다",
+     "ex": "A man is bending over to pick up a box.",
+     "exKo": "남자가 상자를 들려고 몸을 숙인다."
+    },
+    {
+     "en": "is leaning against",
+     "ko": "~에 기대어 있다",
+     "ex": "A boy is leaning against a tree.",
+     "exKo": "남자아이가 나무에 기대어 있다."
+    },
+    {
+     "en": "is crouching",
+     "ko": "쪼그려 앉아 있다",
+     "ex": "A girl is crouching to tie her shoe.",
+     "exKo": "여자아이가 쪼그려 신발 끈을 묶는다."
+    }
+   ]
+  },
+  {
+   "title": "손으로 하는 동작",
+   "lead": "중심 인물의 손부터 본다",
+   "view": "words",
+   "items": [
+    {
+     "en": "is holding",
+     "ko": "들고 있다",
+     "ex": "He is holding a clipboard.",
+     "exKo": "그는 서류판을 들고 있다."
+    },
+    {
+     "en": "is carrying",
+     "ko": "들고(메고) 옮긴다",
+     "ex": "She is carrying a large bag on her shoulder.",
+     "exKo": "그녀는 큰 가방을 어깨에 메고 있다."
+    },
+    {
+     "en": "is reaching for",
+     "ko": "~을 잡으려 손을 뻗는다",
+     "ex": "A man is reaching for a jar on the top shelf.",
+     "exKo": "남자가 맨 위 칸의 병으로 손을 뻗는다."
+    },
+    {
+     "en": "is pointing at",
+     "ko": "~을 가리킨다",
+     "ex": "A guide is pointing at a map.",
+     "exKo": "안내원이 지도를 가리킨다."
+    },
+    {
+     "en": "is handing A to B",
+     "ko": "A를 B에게 건넨다",
+     "ex": "A clerk is handing a receipt to a customer.",
+     "exKo": "직원이 손님에게 영수증을 건넨다."
+    },
+    {
+     "en": "is trying on",
+     "ko": "입어 보거나 써 보고 있다",
+     "ex": "A woman is trying on a pair of glasses.",
+     "exKo": "여자가 안경을 써 보고 있다."
+    }
+   ]
+  },
+  {
+   "title": "일하거나 살피는 동작",
+   "lead": "여러 장면에 바로 붙여 쓸 수 있는 동사",
+   "view": "words",
+   "items": [
+    {
+     "en": "is looking at",
+     "ko": "~을 보고 있다",
+     "ex": "They are looking at a computer screen.",
+     "exKo": "그들은 컴퓨터 화면을 보고 있다."
+    },
+    {
+     "en": "is typing on",
+     "ko": "~으로 입력한다",
+     "ex": "A man is typing on a laptop.",
+     "exKo": "남자가 노트북을 치고 있다."
+    },
+    {
+     "en": "is talking with",
+     "ko": "~와 이야기한다",
+     "ex": "A nurse is talking with a patient.",
+     "exKo": "간호사가 환자와 이야기한다."
+    },
+    {
+     "en": "is examining / is browsing",
+     "ko": "자세히 살핀다 / 둘러본다",
+     "ex": "A customer is browsing in the book section.",
+     "exKo": "손님이 책 코너를 둘러보고 있다."
+    },
+    {
+     "en": "is arranging",
+     "ko": "정리해 놓는다",
+     "ex": "A woman is arranging some flowers.",
+     "exKo": "여자가 꽃을 정리한다."
+    },
+    {
+     "en": "is loading",
+     "ko": "(짐을) 싣는다",
+     "ex": "A man is loading boxes into a truck.",
+     "exKo": "남자가 트럭에 상자를 싣는다."
+    }
+   ]
+  },
+  {
+   "title": "함께 하는 동작",
+   "lead": "두 명 이상이면 They are로 묶는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "are shaking hands",
+     "ko": "악수한다",
+     "ex": "Two people are shaking hands.",
+     "exKo": "두 사람이 악수한다."
+    },
+    {
+     "en": "are having a conversation",
+     "ko": "대화한다",
+     "ex": "Some people are having a conversation.",
+     "exKo": "몇 사람이 대화한다."
+    },
+    {
+     "en": "are waiting in line",
+     "ko": "줄 서서 기다린다",
+     "ex": "Several customers are waiting in line.",
+     "exKo": "손님 몇 명이 줄을 서 있다."
+    },
+    {
+     "en": "are gathered around",
+     "ko": "~ 주위에 모여 있다",
+     "ex": "Some students are gathered around a table.",
+     "exKo": "학생들이 탁자 주위에 모여 있다."
+    },
+    {
+     "en": "are facing each other",
+     "ko": "마주 보고 있다",
+     "ex": "Two women are facing each other.",
+     "exKo": "두 여자가 마주 보고 있다."
+    }
+   ]
+  },
+  {
+   "title": "옷과 차림",
+   "lead": "wearing, in, with로 사람 뒤에 붙인다",
+   "view": "words",
+   "items": [
+    {
+     "en": "wearing an apron",
+     "ko": "앞치마를 두른",
+     "ex": "A man wearing an apron is cutting bread.",
+     "exKo": "앞치마를 두른 남자가 빵을 썬다."
+    },
+    {
+     "en": "in a striped shirt",
+     "ko": "줄무늬 셔츠를 입은",
+     "ex": "A boy in a striped shirt is running.",
+     "exKo": "줄무늬 셔츠를 입은 아이가 달린다."
+    },
+    {
+     "en": "with a backpack",
+     "ko": "배낭을 멘",
+     "ex": "A woman with a backpack is reading a sign.",
+     "exKo": "배낭을 멘 여자가 표지판을 읽는다."
+    },
+    {
+     "en": "wearing a safety helmet",
+     "ko": "안전모를 쓴",
+     "ex": "Workers wearing safety helmets are talking.",
+     "exKo": "안전모를 쓴 작업자들이 이야기한다."
+    },
+    {
+     "en": "in uniform",
+     "ko": "제복을 입은",
+     "ex": "A man in uniform is checking tickets.",
+     "exKo": "제복 입은 남자가 표를 확인한다."
+    },
+    {
+     "en": "with her hair tied back",
+     "ko": "머리를 묶은",
+     "ex": "A chef with her hair tied back is tasting soup.",
+     "exKo": "머리를 묶은 요리사가 국을 맛본다."
+    }
+   ]
+  },
+  {
+   "title": "물건이 놓인 모양",
+   "lead": "물건은 주로 are + p.p.로 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "are lined up",
+     "ko": "줄지어 있다",
+     "ex": "Bicycles are lined up along the fence.",
+     "exKo": "자전거가 울타리를 따라 줄지어 있다."
+    },
+    {
+     "en": "are stacked on",
+     "ko": "~ 위에 쌓여 있다",
+     "ex": "Some plates are stacked on the counter.",
+     "exKo": "접시가 조리대에 쌓여 있다."
+    },
+    {
+     "en": "are displayed",
+     "ko": "진열되어 있다",
+     "ex": "Many shoes are displayed on the shelves.",
+     "exKo": "신발이 선반에 진열되어 있다."
+    },
+    {
+     "en": "are scattered",
+     "ko": "흩어져 있다",
+     "ex": "Papers are scattered on the floor.",
+     "exKo": "종이가 바닥에 흩어져 있다."
+    },
+    {
+     "en": "is placed on",
+     "ko": "~에 놓여 있다",
+     "ex": "A vase is placed on the table.",
+     "exKo": "꽃병이 탁자에 놓여 있다."
+    },
+    {
+     "en": "is parked",
+     "ko": "주차되어 있다",
+     "ex": "A van is parked by the curb.",
+     "exKo": "승합차가 도로 가에 주차되어 있다."
+    }
+   ]
+  },
+  {
+   "title": "모습과 당하는 동작",
+   "lead": "물건은 주로 p.p.다. hanging처럼 -ing도 있다",
+   "view": "pair",
+   "items": [
+    {
+     "en": "is hanging a picture",
+     "ko": "걸기",
+     "form": "A picture is hanging",
+     "ex": "A picture is hanging on the wall.",
+     "exKo": "그림이 벽에 걸려 있다."
+    },
+    {
+     "en": "is stacking chairs",
+     "ko": "쌓기",
+     "form": "Chairs are stacked",
+     "ex": "Chairs are stacked in the corner.",
+     "exKo": "의자가 구석에 쌓여 있다."
+    },
+    {
+     "en": "is parking a car",
+     "ko": "주차",
+     "form": "A car is parked",
+     "ex": "A car is parked in front of the house.",
+     "exKo": "차가 집 앞에 주차되어 있다."
+    },
+    {
+     "en": "is setting the table",
+     "ko": "상 차리기",
+     "form": "The table is set",
+     "ex": "The table is set for four people.",
+     "exKo": "식탁이 네 사람 몫으로 차려져 있다."
+    }
+   ],
+   "heads": [
+    "사람이 함",
+    "물건이 놓임"
+   ]
+  },
+  {
+   "title": "실내 장소의 낱말 1",
+   "lead": "가게와 식당",
+   "view": "words",
+   "items": [
+    {
+     "en": "at the checkout counter",
+     "ko": "계산대에서",
+     "ex": "A woman is paying at the checkout counter.",
+     "exKo": "여자가 계산대에서 값을 치른다."
+    },
+    {
+     "en": "a shopping cart",
+     "ko": "쇼핑 카트",
+     "ex": "A man is pushing a shopping cart.",
+     "exKo": "남자가 카트를 민다."
+    },
+    {
+     "en": "shelves full of goods",
+     "ko": "물건이 가득한 선반",
+     "ex": "There are shelves full of goods behind them.",
+     "exKo": "그들 뒤에 물건 가득한 선반이 있다."
+    },
+    {
+     "en": "a waiter taking an order",
+     "ko": "주문받는 종업원",
+     "ex": "I can see a waiter taking an order.",
+     "exKo": "주문받는 종업원이 보인다."
+    },
+    {
+     "en": "a tray of food",
+     "ko": "음식 쟁반",
+     "ex": "She is carrying a tray of food.",
+     "exKo": "그녀는 음식 쟁반을 나른다."
+    }
+   ]
+  },
+  {
+   "title": "실내 장소의 낱말 2",
+   "lead": "사무실, 교실, 병원",
+   "view": "words",
+   "items": [
+    {
+     "en": "a cubicle",
+     "ko": "칸막이 자리",
+     "ex": "A man is working in his cubicle.",
+     "exKo": "남자가 칸막이 자리에서 일한다."
+    },
+    {
+     "en": "a whiteboard",
+     "ko": "화이트보드",
+     "ex": "A woman is writing on a whiteboard.",
+     "exKo": "여자가 화이트보드에 쓴다."
+    },
+    {
+     "en": "raise one's hand",
+     "ko": "손을 들다",
+     "ex": "A student is raising her hand.",
+     "exKo": "학생이 손을 들고 있다."
+    },
+    {
+     "en": "a reception desk",
+     "ko": "접수대",
+     "ex": "Some people are standing at the reception desk.",
+     "exKo": "사람들이 접수대에 서 있다."
+    },
+    {
+     "en": "a filing cabinet",
+     "ko": "서류함",
+     "ex": "A filing cabinet is next to the door.",
+     "exKo": "서류함이 문 옆에 있다."
+    }
+   ]
+  },
+  {
+   "title": "바깥 장소의 낱말",
+   "lead": "거리, 공원, 물가",
+   "view": "words",
+   "items": [
+    {
+     "en": "a sidewalk",
+     "ko": "인도",
+     "ex": "People are walking on the sidewalk.",
+     "exKo": "사람들이 인도를 걷는다."
+    },
+    {
+     "en": "a crosswalk / a bus stop",
+     "ko": "횡단보도 / 버스 정류장",
+     "ex": "Some people are waiting at a bus stop.",
+     "exKo": "몇 사람이 버스 정류장에서 기다린다."
+    },
+    {
+     "en": "a street vendor / a stall",
+     "ko": "노점상 / 가판대",
+     "ex": "A street vendor is selling snacks at a stall.",
+     "exKo": "노점상이 가판대에서 간식을 판다."
+    },
+    {
+     "en": "a railing / a fence",
+     "ko": "난간 / 울타리",
+     "ex": "A couple is leaning on the railing.",
+     "exKo": "두 사람이 난간에 기대어 있다."
+    },
+    {
+     "en": "an awning / a signboard",
+     "ko": "차양 / 간판",
+     "ex": "There is a signboard under the green awning.",
+     "exKo": "초록 차양 아래에 간판이 있다."
+    },
+    {
+     "en": "a bench / a street lamp",
+     "ko": "긴 의자 / 가로등",
+     "ex": "A bench is placed next to a street lamp.",
+     "exKo": "긴 의자가 가로등 옆에 놓여 있다."
+    }
+   ]
+  },
+  {
+   "title": "날씨와 분위기",
+   "lead": "마지막 문장 재료",
+   "view": "words",
+   "items": [
+    {
+     "en": "It looks like they are",
+     "ko": "~하는 것 같다",
+     "ex": "It looks like they are preparing for an event.",
+     "exKo": "그들은 행사를 준비하는 것 같다."
+    },
+    {
+     "en": "It seems to be a busy",
+     "ko": "바쁜 ~인 것 같다",
+     "ex": "It seems to be a busy morning.",
+     "exKo": "바쁜 아침인 것 같다."
+    },
+    {
+     "en": "It looks sunny / cold because",
+     "ko": "맑아 / 추워 보인다. 까닭을 붙인다",
+     "ex": "It looks cold because people are wearing thick coats.",
+     "exKo": "사람들이 두꺼운 외투를 입어 추워 보인다."
+    },
+    {
+     "en": "a relaxed atmosphere",
+     "ko": "느긋한 분위기",
+     "ex": "Overall, there is a relaxed atmosphere.",
+     "exKo": "전체적으로 느긋한 분위기다."
+    },
+    {
+     "en": "Everyone looks",
+     "ko": "모두 ~해 보인다",
+     "ex": "Everyone looks cheerful and comfortable.",
+     "exKo": "모두 즐겁고 편안해 보인다."
+    },
+    {
+     "en": "People seem to be enjoying",
+     "ko": "~을 즐기는 것 같다",
+     "ex": "People seem to be enjoying their free time.",
+     "exKo": "사람들이 여가를 즐기는 것 같다."
+    }
+   ]
+  },
+  {
+   "title": "막혔을 때 하는 말",
+   "lead": "멈추지 말고 넓은 말로 넘어간다",
+   "view": "words",
+   "items": [
+    {
+     "en": "some kind of",
+     "ko": "어떤 종류의",
+     "ex": "He is holding some kind of tool.",
+     "exKo": "그는 무슨 도구를 들고 있다."
+    },
+    {
+     "en": "something like",
+     "ko": "~ 같은 것",
+     "ex": "She is carrying something like a basket.",
+     "exKo": "그녀는 바구니 같은 것을 들고 있다."
+    },
+    {
+     "en": "I am not sure, but",
+     "ko": "잘 모르지만",
+     "ex": "I am not sure, but they may be tourists.",
+     "exKo": "잘 모르지만 관광객일 수 있다."
+    },
+    {
+     "en": "I can also see",
+     "ko": "~도 보인다",
+     "ex": "I can also see some trees behind the building.",
+     "exKo": "건물 뒤에 나무도 보인다."
+    },
+    {
+     "en": "Another thing I notice is",
+     "ko": "또 눈에 띄는 것은",
+     "ex": "Another thing I notice is a red umbrella.",
+     "exKo": "또 눈에 띄는 것은 빨간 우산이다."
+    },
+    {
+     "en": "a thing for carrying bags",
+     "ko": "이름을 모르면 쓰임으로 풀어 말한다",
+     "ex": "A man is pushing a thing for carrying bags.",
+     "exKo": "남자가 짐 나르는 것을 민다."
+    }
+   ]
+  },
+  {
+   "title": "자주 쓰게 될 동작",
+   "lead": "사람마다 be -ing 하나를 붙인다",
+   "view": "words",
+   "items": [
+    {
+     "en": "is walking / is crossing",
+     "ko": "걷는다 / 건넌다",
+     "ex": "A man is crossing the street.",
+     "exKo": "남자가 길을 건넌다."
+    },
+    {
+     "en": "is reading / is writing",
+     "ko": "읽는다 / 쓴다",
+     "ex": "A woman is writing in a notebook.",
+     "exKo": "여자가 공책에 쓰고 있다."
+    },
+    {
+     "en": "is eating / is drinking",
+     "ko": "먹는다 / 마신다",
+     "ex": "A boy is eating a sandwich.",
+     "exKo": "남자아이가 샌드위치를 먹는다."
+    },
+    {
+     "en": "is cooking / is cleaning",
+     "ko": "요리한다 / 청소한다",
+     "ex": "A man is cleaning a window.",
+     "exKo": "남자가 창문을 닦는다."
+    },
+    {
+     "en": "is taking a picture / is talking on the phone",
+     "ko": "사진을 찍는다 / 통화한다",
+     "ex": "A tourist is taking a picture.",
+     "exKo": "관광객이 사진을 찍는다."
+    },
+    {
+     "en": "is riding a bike / is pushing a stroller",
+     "ko": "자전거를 탄다 / 유모차를 민다",
+     "ex": "A woman is pushing a stroller.",
+     "exKo": "여자가 유모차를 밀고 있다."
+    }
+   ]
+  },
+  {
+   "title": "동작과 상태",
+   "lead": "움직이는 중인지 이미 된 상태인지 가린다",
+   "view": "pair",
+   "items": [
+    {
+     "en": "is putting on",
+     "ko": "입기",
+     "form": "is wearing",
+     "ex": "He is wearing a black cap.",
+     "exKo": "그는 검은 모자를 쓰고 있다."
+    },
+    {
+     "en": "is getting on",
+     "ko": "타기",
+     "form": "is on",
+     "ex": "Some passengers are on the train.",
+     "exKo": "승객 몇 명이 기차에 타 있다."
+    },
+    {
+     "en": "is picking up",
+     "ko": "들기",
+     "form": "is holding",
+     "ex": "A girl is holding a paper cup.",
+     "exKo": "여자아이가 종이컵을 들고 있다."
+    },
+    {
+     "en": "is sitting down",
+     "ko": "앉기",
+     "form": "is seated",
+     "ex": "An old man is seated by the window.",
+     "exKo": "노인이 창가에 앉아 있다."
+    }
+   ],
+   "heads": [
+    "하는 동작",
+    "이미 된 상태"
+   ]
+  },
+  {
+   "title": "중심 인물 없이 여러 명",
+   "lead": "수를 먼저 말하고 한 명씩 자리나 옷으로 가리킨다",
+   "view": "words",
+   "items": [
+    {
+     "en": "There are several people in this picture.",
+     "ko": "사진에 여러 사람이 있다",
+     "ex": "There are several people in this picture.",
+     "exKo": "이 사진에는 여러 사람이 있다."
+    },
+    {
+     "en": "One of them is",
+     "ko": "그중 한 명은",
+     "ex": "One of them is reading a map.",
+     "exKo": "그중 한 명은 지도를 읽고 있다."
+    },
+    {
+     "en": "Another person is",
+     "ko": "또 한 사람은",
+     "ex": "Another person is talking on the phone.",
+     "exKo": "또 한 사람은 통화 중이다."
+    },
+    {
+     "en": "the man on the left",
+     "ko": "왼쪽의 남자",
+     "ex": "The man on the left is carrying a box.",
+     "exKo": "왼쪽 남자가 상자를 나른다."
+    },
+    {
+     "en": "the other woman",
+     "ko": "다른 여자(둘 중 남은 쪽)",
+     "ex": "The other woman is taking notes.",
+     "exKo": "다른 여자는 받아 적고 있다."
+    },
+    {
+     "en": "a person wearing a red cap",
+     "ko": "빨간 모자를 쓴 사람(성별이 불분명할 때)",
+     "ex": "A person wearing a red cap is riding a bike.",
+     "exKo": "빨간 모자를 쓴 사람이 자전거를 탄다."
+    }
+   ]
+  },
+  {
+   "title": "there is와 there are",
+   "lead": "하나이거나 셀 수 없는 말이면 is, 여럿이면 are를 쓴다",
+   "view": "words",
+   "items": [
+    {
+     "en": "There is a + 단수 명사",
+     "ko": "~이 하나 있다",
+     "ex": "There is a clock on the wall.",
+     "exKo": "벽에 시계가 있다."
+    },
+    {
+     "en": "There are some people -ing",
+     "ko": "~하는 사람들이 있다",
+     "ex": "There are some people sitting at the tables.",
+     "exKo": "탁자에 앉아 있는 사람들이 있다."
+    },
+    {
+     "en": "There are a few + 복수 명사",
+     "ko": "~이 몇 개 있다",
+     "ex": "There are a few bags under the desk.",
+     "exKo": "책상 밑에 가방이 몇 개 있다."
+    },
+    {
+     "en": "There is a man who is -ing",
+     "ko": "~하는 남자가 있다",
+     "ex": "There is a man who is painting a fence.",
+     "exKo": "울타리를 칠하는 남자가 있다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "사진 묘사의 첫 문장으로 가장 알맞은 것은? (치과 대기실 사진)",
+   "options": [
+    "I will describe many things that I can see now.",
+    "This picture was taken in a waiting room at a clinic.",
+    "There is a man and there is a chair and a plant.",
+    "Waiting room, clinic, some people."
+   ],
+   "answer": 1,
+   "why": "장소를 완전한 문장 하나로 먼저 잡는다."
+  },
+  {
+   "q": "A man is ___ a ladder against the wall. (사다리를 벽에 기대어 세우는 중)",
+   "options": [
+    "leaned",
+    "lean",
+    "leaning",
+    "to lean"
+   ],
+   "answer": 2,
+   "why": "남자가 지금 하는 동작이므로 is leaning이다."
+  },
+  {
+   "q": "Several cups are ___ on the shelf. (층층이 쌓인 모습)",
+   "options": [
+    "stacked",
+    "stacking",
+    "stack",
+    "stacks"
+   ],
+   "answer": 0,
+   "why": "컵은 쌓인 상태이므로 are stacked다."
+  },
+  {
+   "q": "이미 안경을 쓴 여자를 말할 때 알맞은 것은?",
+   "options": [
+    "A woman putting on glasses is reading.",
+    "A woman is wear glasses and reading.",
+    "A woman glasses is reading.",
+    "A woman wearing glasses is reading."
+   ],
+   "answer": 3,
+   "why": "착용한 상태는 wearing이다."
+  },
+  {
+   "q": "답의 순서로 가장 자연스러운 것은?",
+   "options": [
+    "느낌, 옷 색깔, 장소, 날씨",
+    "장소, 중심 인물, 주변, 느낌",
+    "주변, 느낌, 중심 인물, 장소",
+    "옷 색깔, 주변, 장소, 중심 인물"
+   ],
+   "answer": 1,
+   "why": "큰 것에서 시작해 중심, 주변, 느낌으로 가면 듣는 사람이 따라오기 쉽다."
+  },
+  {
+   "q": "There ___ two bicycles next to the entrance.",
+   "options": [
+    "are",
+    "is",
+    "be",
+    "has"
+   ],
+   "answer": 0,
+   "why": "two bicycles가 복수라 there are다."
+  },
+  {
+   "q": "사진 맨 뒤의 산을 말할 때 알맞은 시작은?",
+   "options": [
+    "In the foreground,",
+    "Next to me,",
+    "In the background,",
+    "At the bottom of my seat,"
+   ],
+   "answer": 2,
+   "why": "뒤쪽은 in the background다."
+  },
+  {
+   "q": "도구 이름이 떠오르지 않는다. 가장 좋은 대처는?",
+   "options": [
+    "(이름이 떠오를 때까지 말을 멈춘다)",
+    "He is using a, um, um.",
+    "I do not know this word, so I will stop.",
+    "He is using some kind of tool."
+   ],
+   "answer": 3,
+   "why": "넓은 말로 바꾸면 문장이 끊기지 않는다."
+  },
+  {
+   "q": "한 여자가 높은 선반의 상자를 잡으려 팔을 뻗었다. 알맞은 문장은?",
+   "options": [
+    "A woman is arriving at a box.",
+    "A woman is reaching for a box.",
+    "A woman is reached a box.",
+    "A woman reaching to box."
+   ],
+   "answer": 1,
+   "why": "손을 뻗는 동작은 is reaching for다."
+  },
+  {
+   "q": "A woman is sitting ___ a man, facing him.",
+   "options": [
+    "across from",
+    "between",
+    "above",
+    "along"
+   ],
+   "answer": 0,
+   "why": "마주 앉은 자리는 across from이다."
+  },
+  {
+   "q": "30초 답으로 가장 잘 짜인 것은?",
+   "options": [
+    "중심 인물의 옷만 일곱 문장",
+    "I see로 시작해 물건 이름만 열 개",
+    "장소 한 문장, 중심 인물 두세 문장, 다른 자리 두 문장, 느낌 한 문장",
+    "장소를 세 번 바꿔 말한 뒤 느낌 한 문장"
+   ],
+   "answer": 2,
+   "why": "여러 자리를 동작과 함께 이어 말해야 내용이 고르다."
+  },
+  {
+   "q": "Some people are ___ in line to buy tickets.",
+   "options": [
+    "waited",
+    "wait",
+    "to wait",
+    "waiting"
+   ],
+   "answer": 3,
+   "why": "지금 기다리는 모습이므로 are waiting이다."
+  },
+  {
+   "q": "손님이 무슨 일을 하는지 확실하지 않다. 가장 알맞은 말은?",
+   "options": [
+    "She is certainly a famous doctor.",
+    "She may be asking for directions.",
+    "She must asking directions.",
+    "She maybe ask direction."
+   ],
+   "answer": 1,
+   "why": "추측은 may be -ing로 말한다."
+  },
+  {
+   "q": "Bags ___ on the bench next to him.",
+   "options": [
+    "have placed",
+    "are placing",
+    "have been placed",
+    "is placed"
+   ],
+   "answer": 2,
+   "why": "가방은 놓인 것이므로 수동형이고 주어가 복수다."
+  },
+  {
+   "q": "다음 중 두 문장을 가장 잘 이은 것은?",
+   "options": [
+    "A man is sitting on a bench, and his dog is lying next to him.",
+    "A man sitting bench. Dog. Next.",
+    "A man is sitting on a bench, next to dog is lying him.",
+    "A man is sit on a bench and dog lie."
+   ],
+   "answer": 0,
+   "why": "각 절에 주어와 be -ing가 갖춰져 있다."
+  },
+  {
+   "q": "마지막 문장으로 가장 알맞은 것은? (짐을 싸는 사람들, 빈 책장)",
+   "options": [
+    "It looks like move.",
+    "I like moving very much.",
+    "That is all, I cannot say more.",
+    "It looks like they are moving to a new place."
+   ],
+   "answer": 3,
+   "why": "본 것에서 상황을 추측해 완전한 문장으로 닫는다."
+  },
+  {
+   "q": "어느 가게인지 알 수 없지만 실내 사진이다. 첫 문장으로 알맞은 것은?",
+   "options": [
+    "I do not know where this is.",
+    "This picture was taken indoors.",
+    "This picture was taken in indoor.",
+    "Indoors picture is this."
+   ],
+   "answer": 1,
+   "why": "장소를 모르면 indoors로 바로 시작한다."
+  },
+  {
+   "q": "비슷한 크기의 사람 다섯 명이 나온 사진이다. 가장 알맞은 시작은?",
+   "options": [
+    "The main person is everyone.",
+    "There is several people in this picture.",
+    "There are several people in this picture.",
+    "Several people picture."
+   ],
+   "answer": 2,
+   "why": "중심 인물이 없으면 there are로 수를 먼저 말한다."
+  },
+  {
+   "q": "There ___ some people waiting at the bus stop.",
+   "options": [
+    "are",
+    "is",
+    "be",
+    "has"
+   ],
+   "answer": 0,
+   "why": "some people이 복수라 are다."
+  },
+  {
+   "q": "성별이 잘 보이지 않는 사람이 초록 배낭을 메고 걷는다. 알맞은 말은?",
+   "options": [
+    "A man or woman, I cannot say, walking.",
+    "He or she backpack green.",
+    "Someone is walk with green bag.",
+    "A person with a green backpack is walking."
+   ],
+   "answer": 3,
+   "why": "a person with로 가리키면 성별을 정하지 않아도 된다."
+  }
+ ]
+}

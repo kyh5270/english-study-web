@@ -1,0 +1,1300 @@
+{
+ "id": "vocab-collocb",
+ "title": "동사와 명사 짝 2",
+ "cards": [
+  {
+   "title": "뉴스가 나가고 퍼짐",
+   "lead": "머리기사는 make, 성명은 issue한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "make headlines",
+     "ko": "크게 보도되다",
+     "ex": "The tiny village made headlines with its giant pumpkin.",
+     "exKo": "그 작은 마을은 거대한 호박으로 크게 보도됐다."
+    },
+    {
+     "en": "issue a statement",
+     "ko": "성명을 내다",
+     "ex": "The museum issued a statement about the missing vase.",
+     "exKo": "박물관은 사라진 꽃병에 관해 성명을 냈다."
+    },
+    {
+     "en": "run a story",
+     "ko": "기사를 싣다",
+     "ex": "The local paper ran a story on the library's reopening.",
+     "exKo": "지역 신문이 도서관 재개관 기사를 실었다."
+    },
+    {
+     "en": "leak information",
+     "ko": "정보를 흘리다",
+     "ex": "Someone leaked information about the new design.",
+     "exKo": "누군가 새 디자인 정보를 흘렸다."
+    },
+    {
+     "en": "hold a press conference",
+     "ko": "기자 회견을 열다",
+     "ex": "The organizers held a press conference at noon.",
+     "exKo": "주최 측은 정오에 기자 회견을 열었다."
+    },
+    {
+     "en": "spark controversy",
+     "ko": "논란을 촉발하다",
+     "ex": "The plan to remove the fountain sparked controversy.",
+     "exKo": "분수를 없애는 계획이 논란을 불렀다."
+    }
+   ]
+  },
+  {
+   "title": "보도 뒤의 반응",
+   "lead": "비판은 draw, 추측은 fuel한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "draw criticism",
+     "ko": "비판을 받다",
+     "ex": "The fare increase drew criticism from riders.",
+     "exKo": "요금 인상은 승객의 비판을 받았다."
+    },
+    {
+     "en": "fuel speculation",
+     "ko": "추측을 부추기다",
+     "ex": "His sudden absence fueled speculation about his health.",
+     "exKo": "갑작스러운 불참이 건강 이상설을 부추겼다."
+    },
+    {
+     "en": "deny allegations",
+     "ko": "혐의나 주장을 부인하다",
+     "ex": "The supplier denied allegations of false labeling.",
+     "exKo": "납품업체는 허위 표시 주장을 부인했다."
+    },
+    {
+     "en": "address concerns",
+     "ko": "우려에 답하다, 대응하다",
+     "ex": "The meeting was held to address parents' concerns.",
+     "exKo": "학부모의 우려에 답하려고 회의를 열었다."
+    },
+    {
+     "en": "retract a claim",
+     "ko": "주장을 철회하다",
+     "ex": "The author retracted the claim after checking the data.",
+     "exKo": "저자는 자료를 확인한 뒤 주장을 거둬들였다."
+    },
+    {
+     "en": "provoke an outcry",
+     "ko": "거센 항의를 부르다",
+     "ex": "Cutting down the old oaks provoked a public outcry.",
+     "exKo": "오래된 참나무를 벤 일이 거센 항의를 불렀다."
+    }
+   ]
+  },
+  {
+   "title": "연구를 진행함",
+   "lead": "가설은 formulate, 자료는 collect한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "carry out an experiment",
+     "ko": "실험을 하다",
+     "ex": "Students carried out an experiment on plant growth.",
+     "exKo": "학생들은 식물 성장 실험을 했다."
+    },
+    {
+     "en": "formulate a hypothesis",
+     "ko": "가설을 세우다",
+     "ex": "First, formulate a hypothesis that can be tested.",
+     "exKo": "먼저 검증할 수 있는 가설을 세워라."
+    },
+    {
+     "en": "collect data",
+     "ko": "자료를 모으다",
+     "ex": "Sensors collect data on soil moisture every hour.",
+     "exKo": "감지기가 매시간 토양 수분 자료를 모은다."
+    },
+    {
+     "en": "draw a conclusion",
+     "ko": "결론을 끌어내다",
+     "ex": "The sample is too small to draw any firm conclusion.",
+     "exKo": "표본이 작아 확실한 결론을 내기 어렵다."
+    },
+    {
+     "en": "publish findings",
+     "ko": "연구 결과를 발표하다",
+     "ex": "The team will publish its findings next spring.",
+     "exKo": "연구팀은 내년 봄 결과를 발표한다."
+    },
+    {
+     "en": "secure funding",
+     "ko": "연구비를 확보하다",
+     "ex": "The lab secured funding for three more years.",
+     "exKo": "연구실은 3년 치 연구비를 더 확보했다."
+    }
+   ]
+  },
+  {
+   "title": "연구가 밝혀내는 것",
+   "lead": "빛은 shed, 길은 pave한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "shed light on",
+     "ko": "~을 밝혀 주다",
+     "ex": "Old diaries shed light on daily life in the village.",
+     "exKo": "옛 일기는 마을의 일상을 밝혀 준다."
+    },
+    {
+     "en": "yield results",
+     "ko": "성과를 내다",
+     "ex": "Years of testing finally yielded useful results.",
+     "exKo": "여러 해의 시험이 마침내 쓸 만한 성과를 냈다."
+    },
+    {
+     "en": "lend support to",
+     "ko": "(주장에) 힘을 실어 주다",
+     "ex": "The new survey lends support to the earlier theory.",
+     "exKo": "새 조사는 앞선 이론에 힘을 실어 준다."
+    },
+    {
+     "en": "pave the way for",
+     "ko": "~의 길을 열다",
+     "ex": "The discovery paved the way for cheaper batteries.",
+     "exKo": "그 발견은 더 싼 전지의 길을 열었다."
+    },
+    {
+     "en": "make a breakthrough",
+     "ko": "돌파구를 찾다",
+     "ex": "Engineers made a breakthrough in water filtration.",
+     "exKo": "기술자들이 정수 기술의 돌파구를 찾았다."
+    },
+    {
+     "en": "call A into question",
+     "ko": "A에 의문을 제기하다",
+     "ex": "The new results call the old method into question.",
+     "exKo": "새 결과는 옛 방법에 의문을 던진다."
+    }
+   ]
+  },
+  {
+   "title": "정책을 만들고 시행",
+   "lead": "법안은 draft, 정책은 implement한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "implement a policy",
+     "ko": "정책을 시행하다",
+     "ex": "Schools will implement the new lunch policy in March.",
+     "exKo": "학교들은 3월에 새 급식 정책을 시행한다."
+    },
+    {
+     "en": "draft a bill",
+     "ko": "법안 초안을 쓰다",
+     "ex": "Lawmakers are drafting a bill on bicycle safety.",
+     "exKo": "의원들이 자전거 안전 법안을 만들고 있다."
+    },
+    {
+     "en": "pass a law",
+     "ko": "법을 통과시키다",
+     "ex": "The assembly passed a law requiring smoke alarms.",
+     "exKo": "의회는 화재경보기를 의무화하는 법을 통과시켰다."
+    },
+    {
+     "en": "introduce a measure",
+     "ko": "조치를 도입하다",
+     "ex": "The city introduced measures to reduce noise at night.",
+     "exKo": "시는 야간 소음을 줄이는 조치를 도입했다."
+    },
+    {
+     "en": "allocate funds",
+     "ko": "예산을 배정하다",
+     "ex": "The council allocated funds for new bus shelters.",
+     "exKo": "의회는 새 버스 정류장에 예산을 배정했다."
+    },
+    {
+     "en": "take effect",
+     "ko": "(법, 약이) 효력을 내다",
+     "ex": "The parking ban takes effect on the first of June.",
+     "exKo": "주차 금지는 6월 1일부터 시행된다."
+    }
+   ]
+  },
+  {
+   "title": "규제를 풀고 조이고 바꿈",
+   "lead": "법은 repeal, 판결은 overturn한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "repeal a law",
+     "ko": "법을 폐지하다",
+     "ex": "Voters want to repeal the law on shop hours.",
+     "exKo": "유권자들은 영업시간 법을 없애길 원한다."
+    },
+    {
+     "en": "overturn a ruling",
+     "ko": "판결이나 판정을 뒤집다",
+     "ex": "A higher court overturned the ruling.",
+     "exKo": "상급 법원이 그 판결을 뒤집었다."
+    },
+    {
+     "en": "relax restrictions",
+     "ko": "규제를 완화하다",
+     "ex": "Officials relaxed restrictions once the drought ended.",
+     "exKo": "가뭄이 끝나자 당국은 제한을 완화했다."
+    },
+    {
+     "en": "tighten regulations",
+     "ko": "규정을 강화하다",
+     "ex": "The agency tightened regulations on food labels.",
+     "exKo": "기관은 식품 표시 규정을 강화했다."
+    },
+    {
+     "en": "grant permission",
+     "ko": "허가하다",
+     "ex": "The owner granted permission to film in the garden.",
+     "exKo": "주인은 정원 촬영을 허가했다."
+    },
+    {
+     "en": "phase out subsidies",
+     "ko": "보조금을 단계적으로 없애다",
+     "ex": "The plan would phase out fuel subsidies over ten years.",
+     "exKo": "그 계획은 10년에 걸쳐 연료 보조금을 없앤다."
+    }
+   ]
+  },
+  {
+   "title": "경제를 움직임",
+   "lead": "수요는 stimulate, 물가는 curb한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "boost the economy",
+     "ko": "경제를 북돋우다",
+     "ex": "Officials hope the festival will boost the local economy.",
+     "exKo": "당국은 축제가 지역 경제를 살리길 바란다."
+    },
+    {
+     "en": "stimulate demand",
+     "ko": "수요를 자극하다",
+     "ex": "Lower prices failed to stimulate demand.",
+     "exKo": "값을 내려도 수요가 살아나지 않았다."
+    },
+    {
+     "en": "curb inflation",
+     "ko": "물가 상승을 억제하다",
+     "ex": "The bank acted quickly to curb inflation.",
+     "exKo": "은행은 물가를 잡으려 신속히 움직였다."
+    },
+    {
+     "en": "raise interest rates",
+     "ko": "금리를 올리다",
+     "ex": "Raising interest rates makes borrowing more expensive.",
+     "exKo": "금리를 올리면 대출 비용이 커진다."
+    },
+    {
+     "en": "run a deficit",
+     "ko": "적자를 내다",
+     "ex": "The city has run a deficit for three straight years.",
+     "exKo": "시는 3년 연속 적자를 냈다."
+    },
+    {
+     "en": "enter a recession",
+     "ko": "경기 침체에 들어서다",
+     "ex": "Spending falls sharply when a country enters a recession.",
+     "exKo": "나라가 침체에 들어서면 소비가 급감한다."
+    }
+   ]
+  },
+  {
+   "title": "기업과 시장",
+   "lead": "발판은 gain, 파산은 file for다",
+   "view": "words",
+   "items": [
+    {
+     "en": "launch a product",
+     "ko": "제품을 출시하다",
+     "ex": "The company plans to launch the product in the fall.",
+     "exKo": "회사는 가을에 제품을 내놓을 계획이다."
+    },
+    {
+     "en": "gain a foothold",
+     "ko": "발판을 마련하다",
+     "ex": "The brand struggled to gain a foothold overseas.",
+     "exKo": "그 상표는 해외에서 자리 잡기 어려웠다."
+    },
+    {
+     "en": "corner the market",
+     "ko": "시장을 독차지하다",
+     "ex": "One farm has nearly cornered the market in rare herbs.",
+     "exKo": "한 농장이 희귀 허브 시장을 거의 독차지했다."
+    },
+    {
+     "en": "go out of business",
+     "ko": "폐업하다",
+     "ex": "Many small shops went out of business that winter.",
+     "exKo": "그 겨울 많은 작은 가게가 문을 닫았다."
+    },
+    {
+     "en": "file for bankruptcy",
+     "ko": "파산 신청을 하다",
+     "ex": "The airline filed for bankruptcy last month.",
+     "exKo": "그 항공사는 지난달 파산을 신청했다."
+    },
+    {
+     "en": "drive up prices",
+     "ko": "값을 끌어올리다",
+     "ex": "A poor harvest drove up the price of coffee.",
+     "exKo": "흉작이 커피값을 끌어올렸다."
+    }
+   ]
+  },
+  {
+   "title": "환경을 해침",
+   "lead": "피해는 wreak, 폐수는 discharge한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "discharge waste",
+     "ko": "폐수나 폐기물을 내보내다",
+     "ex": "The plant was fined for discharging waste into the river.",
+     "exKo": "공장은 강에 폐수를 내보내 벌금을 물었다."
+    },
+    {
+     "en": "release pollutants",
+     "ko": "오염 물질을 배출하다",
+     "ex": "Old engines release more pollutants into the air.",
+     "exKo": "낡은 엔진은 오염 물질을 더 내뿜는다."
+    },
+    {
+     "en": "disrupt an ecosystem",
+     "ko": "생태계를 교란하다",
+     "ex": "A single invasive fish species can disrupt an entire ecosystem.",
+     "exKo": "침입종 물고기 한 종이 생태계 전체를 흔들 수 있다."
+    },
+    {
+     "en": "clear a forest",
+     "ko": "숲을 밀어 없애다",
+     "ex": "Farmers cleared the forest to plant more crops.",
+     "exKo": "농부들은 작물을 더 심으려 숲을 밀었다."
+    },
+    {
+     "en": "contaminate drinking water",
+     "ko": "식수를 오염시키다",
+     "ex": "Leaking tanks can contaminate drinking water.",
+     "exKo": "새는 저장 탱크는 식수를 오염시킬 수 있다."
+    },
+    {
+     "en": "wreak havoc on",
+     "ko": "~에 큰 피해를 주다",
+     "ex": "The storm wreaked havoc on the coastal wetlands.",
+     "exKo": "폭풍은 해안 습지를 쑥대밭으로 만들었다."
+    }
+   ]
+  },
+  {
+   "title": "환경을 지킴",
+   "lead": "에너지는 conserve, 동력은 harness한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "conserve energy",
+     "ko": "에너지를 아끼다",
+     "ex": "Turn off idle screens to conserve energy.",
+     "exKo": "안 쓰는 화면을 꺼서 에너지를 아껴라."
+    },
+    {
+     "en": "harness wind power",
+     "ko": "풍력을 이용하다",
+     "ex": "The island harnesses wind power for most of its needs.",
+     "exKo": "그 섬은 필요한 전기 대부분을 풍력으로 얻는다."
+    },
+    {
+     "en": "preserve a habitat",
+     "ko": "서식지를 보존하다",
+     "ex": "The fence helps preserve the birds' nesting habitat.",
+     "exKo": "울타리는 새 번식지 보존에 도움이 된다."
+    },
+    {
+     "en": "dispose of waste",
+     "ko": "폐기물을 처리하다",
+     "ex": "Labs must dispose of chemical waste safely.",
+     "exKo": "연구실은 화학 폐기물을 안전하게 처리해야 한다."
+    },
+    {
+     "en": "offset emissions",
+     "ko": "배출량을 상쇄하다",
+     "ex": "The firm plants trees to offset its emissions.",
+     "exKo": "회사는 배출량을 상쇄하려 나무를 심는다."
+    },
+    {
+     "en": "restore wetlands",
+     "ko": "습지를 복원하다",
+     "ex": "Volunteers are working to restore the wetlands.",
+     "exKo": "자원봉사자들이 습지를 되살리고 있다."
+    }
+   ]
+  },
+  {
+   "title": "병에 걸리고 다침",
+   "lead": "병은 contract, 부상은 sustain한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "contract a disease",
+     "ko": "병에 걸리다",
+     "ex": "Travelers can contract the disease from unsafe water.",
+     "exKo": "여행자는 오염된 물로 그 병에 걸릴 수 있다."
+    },
+    {
+     "en": "run a fever",
+     "ko": "열이 나다",
+     "ex": "The baby has been running a fever since last night.",
+     "exKo": "아기가 어젯밤부터 열이 난다."
+    },
+    {
+     "en": "develop symptoms",
+     "ko": "증상이 나타나다",
+     "ex": "Stay home if you develop any symptoms.",
+     "exKo": "증상이 나타나면 집에 있어라."
+    },
+    {
+     "en": "suffer a stroke",
+     "ko": "뇌졸중을 겪다",
+     "ex": "He suffered a stroke but recovered most of his speech.",
+     "exKo": "뇌졸중을 겪었지만 말은 거의 되찾았다."
+    },
+    {
+     "en": "sustain an injury",
+     "ko": "(격식) 부상을 입다",
+     "ex": "The cyclist sustained a minor injury in the fall.",
+     "exKo": "자전거 선수는 넘어져 가벼운 부상을 입었다."
+    },
+    {
+     "en": "spread an infection",
+     "ko": "감염을 퍼뜨리다",
+     "ex": "Unwashed hands can easily spread an infection.",
+     "exKo": "씻지 않은 손은 감염을 쉽게 퍼뜨린다."
+    }
+   ]
+  },
+  {
+   "title": "진료와 치료",
+   "lead": "진단은 make, 수술은 undergo다",
+   "view": "words",
+   "items": [
+    {
+     "en": "make a diagnosis",
+     "ko": "진단을 내리다",
+     "ex": "The doctor needs more tests to make a diagnosis.",
+     "exKo": "의사는 진단하려면 검사가 더 필요하다."
+    },
+    {
+     "en": "prescribe medication",
+     "ko": "약을 처방하다",
+     "ex": "Only a licensed doctor can prescribe this medication.",
+     "exKo": "이 약은 면허 있는 의사만 처방한다."
+    },
+    {
+     "en": "administer a vaccine",
+     "ko": "백신을 접종하다",
+     "ex": "Nurses will administer the vaccine at the gym.",
+     "exKo": "간호사들이 체육관에서 백신을 접종한다."
+    },
+    {
+     "en": "undergo surgery",
+     "ko": "수술을 받다",
+     "ex": "She will undergo knee surgery on Monday.",
+     "exKo": "그는 월요일에 무릎 수술을 받는다."
+    },
+    {
+     "en": "relieve pain",
+     "ko": "통증을 덜다",
+     "ex": "A warm compress may relieve the pain.",
+     "exKo": "온찜질이 통증을 덜어 줄 수 있다."
+    },
+    {
+     "en": "make a full recovery",
+     "ko": "완전히 회복하다",
+     "ex": "He is expected to make a full recovery.",
+     "exKo": "그는 완전히 회복할 것으로 보인다."
+    }
+   ]
+  },
+  {
+   "title": "건강 습관과 몸",
+   "lead": "lead는 생활, build up은 쌓이는 힘이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "lead a sedentary life",
+     "ko": "앉아서 지내다",
+     "ex": "People who lead a sedentary life should walk daily.",
+     "exKo": "주로 앉아 지내는 사람은 매일 걸어야 한다."
+    },
+    {
+     "en": "maintain a healthy weight",
+     "ko": "건강한 체중을 유지하다",
+     "ex": "Diet and exercise help you maintain a healthy weight.",
+     "exKo": "식단과 운동은 건강한 체중 유지를 돕는다."
+    },
+    {
+     "en": "boost the immune system",
+     "ko": "면역 체계를 강화하다",
+     "ex": "Enough sleep may help boost the immune system.",
+     "exKo": "충분한 잠은 면역 강화에 도움이 될 수 있다."
+    },
+    {
+     "en": "build up a tolerance",
+     "ko": "내성이 생기다",
+     "ex": "Over time, the body builds up a tolerance to caffeine.",
+     "exKo": "시간이 지나면 몸에 카페인 내성이 생긴다."
+    },
+    {
+     "en": "have a checkup",
+     "ko": "건강 검진을 받다",
+     "ex": "I have a checkup at the dentist once a year.",
+     "exKo": "나는 1년에 한 번 치과 검진을 받는다."
+    },
+    {
+     "en": "take a dose of",
+     "ko": "~을 한 회분 먹다",
+     "ex": "Take one dose of the syrup after each meal.",
+     "exKo": "식사 뒤마다 시럽을 한 번씩 먹어라."
+    }
+   ]
+  },
+  {
+   "title": "형용사+명사: 수와 변화",
+   "lead": "큰 다수는 vast, 급한 상승은 sharp다",
+   "view": "words",
+   "items": [
+    {
+     "en": "the vast majority",
+     "ko": "대다수",
+     "ex": "The vast majority of members voted to stay.",
+     "exKo": "대다수 회원이 남는 쪽에 표를 던졌다."
+    },
+    {
+     "en": "a sharp rise",
+     "ko": "급격한 상승",
+     "ex": "A sharp rise in rent forced many tenants to move.",
+     "exKo": "집세가 급등해 많은 세입자가 이사했다."
+    },
+    {
+     "en": "a steady decline",
+     "ko": "꾸준한 감소",
+     "ex": "The town has seen a steady decline in population.",
+     "exKo": "그 도시는 인구가 꾸준히 줄었다."
+    },
+    {
+     "en": "a narrow margin",
+     "ko": "근소한 차이",
+     "ex": "The proposal passed by a narrow margin.",
+     "exKo": "그 안은 근소한 차이로 통과됐다."
+    },
+    {
+     "en": "a sizable portion",
+     "ko": "상당한 부분",
+     "ex": "Rent takes up a sizable portion of my income.",
+     "exKo": "집세가 내 수입의 상당 부분을 차지한다."
+    },
+    {
+     "en": "a negligible effect",
+     "ko": "무시할 만한 영향",
+     "ex": "The change had a negligible effect on sales.",
+     "exKo": "그 변화는 판매에 거의 영향이 없었다."
+    }
+   ]
+  },
+  {
+   "title": "형용사+명사: 평가",
+   "lead": "증거는 compelling, 오류는 glaring이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "compelling evidence",
+     "ko": "설득력 있는 증거",
+     "ex": "The study offers compelling evidence that naps help.",
+     "exKo": "그 연구는 낮잠이 좋다는 강한 증거를 준다."
+    },
+    {
+     "en": "conclusive proof",
+     "ko": "결정적 증거",
+     "ex": "There is no conclusive proof that the herb works.",
+     "exKo": "그 약초가 듣는다는 결정적 증거는 없다."
+    },
+    {
+     "en": "a sound argument",
+     "ko": "타당한 논거",
+     "ex": "She made a sound argument for hiring more staff.",
+     "exKo": "그는 인력 충원의 타당한 논거를 댔다."
+    },
+    {
+     "en": "a glaring error",
+     "ko": "눈에 확 띄는 오류",
+     "ex": "The report contained a glaring error on page one.",
+     "exKo": "보고서 첫 쪽에 뻔한 오류가 있었다."
+    },
+    {
+     "en": "a pressing issue",
+     "ko": "시급한 문제",
+     "ex": "Water supply is the most pressing issue in the region.",
+     "exKo": "그 지역의 가장 시급한 문제는 물 공급이다."
+    },
+    {
+     "en": "a far-reaching reform",
+     "ko": "영향이 큰 개혁",
+     "ex": "The school system needs a far-reaching reform.",
+     "exKo": "학교 제도에는 큰 개혁이 필요하다."
+    }
+   ]
+  },
+  {
+   "title": "형용사+명사: 피해",
+   "lead": "해로운 영향은 adverse, 결과는 dire다",
+   "view": "words",
+   "items": [
+    {
+     "en": "adverse effects",
+     "ko": "부작용, 악영향",
+     "ex": "Few patients reported adverse effects from the drug.",
+     "exKo": "그 약의 부작용을 말한 환자는 드물었다."
+    },
+    {
+     "en": "dire consequences",
+     "ko": "심각한 결과",
+     "ex": "Ignoring the leak could have dire consequences.",
+     "exKo": "누수를 방치하면 심각한 결과가 올 수 있다."
+    },
+    {
+     "en": "irreversible damage",
+     "ko": "되돌릴 수 없는 피해",
+     "ex": "Strong sunlight can cause irreversible damage to the eyes.",
+     "exKo": "강한 햇빛은 눈에 영구적 손상을 줄 수 있다."
+    },
+    {
+     "en": "stringent regulations",
+     "ko": "엄격한 규정",
+     "ex": "The plant operates under stringent safety regulations.",
+     "exKo": "공장은 엄격한 안전 규정 아래 돌아간다."
+    },
+    {
+     "en": "a prolonged drought",
+     "ko": "오랜 가뭄",
+     "ex": "A prolonged drought left the reservoir nearly empty.",
+     "exKo": "오랜 가뭄으로 저수지가 거의 말랐다."
+    },
+    {
+     "en": "a chronic shortage",
+     "ko": "만성적 부족",
+     "ex": "Rural clinics face a chronic shortage of nurses.",
+     "exKo": "시골 병원은 만성적 간호사 부족을 겪는다."
+    }
+   ]
+  },
+  {
+   "title": "부사+형용사: 의존과 정도",
+   "lead": "의존은 heavily, 경쟁은 fiercely다",
+   "view": "words",
+   "items": [
+    {
+     "en": "heavily dependent on",
+     "ko": "~에 크게 의존하는",
+     "ex": "The town is heavily dependent on tourism.",
+     "exKo": "그 도시는 관광에 크게 의존한다."
+    },
+    {
+     "en": "fiercely competitive",
+     "ko": "경쟁이 치열한",
+     "ex": "The phone market is fiercely competitive.",
+     "exKo": "전화기 시장은 경쟁이 치열하다."
+    },
+    {
+     "en": "densely populated",
+     "ko": "인구가 빽빽한",
+     "ex": "Disease spreads fast in densely populated areas.",
+     "exKo": "인구가 밀집한 곳에서는 병이 빨리 퍼진다."
+    },
+    {
+     "en": "vitally important",
+     "ko": "극히 중요한",
+     "ex": "It is vitally important to wash your hands.",
+     "exKo": "손 씻기는 극히 중요하다."
+    },
+    {
+     "en": "sorely needed",
+     "ko": "절실히 필요한",
+     "ex": "The donation will pay for sorely needed equipment.",
+     "exKo": "기부금으로 절실한 장비를 산다."
+    },
+    {
+     "en": "highly effective",
+     "ko": "효과가 매우 큰",
+     "ex": "The program proved highly effective with beginners.",
+     "exKo": "그 과정은 초보자에게 효과가 매우 컸다."
+    }
+   ]
+  },
+  {
+   "title": "부사+형용사: 태도와 관계",
+   "lead": "반대는 strongly, 연결은 closely다",
+   "view": "words",
+   "items": [
+    {
+     "en": "strongly opposed to",
+     "ko": "~에 강하게 반대하는",
+     "ex": "Residents are strongly opposed to the new road.",
+     "exKo": "주민들은 새 도로에 강하게 반대한다."
+    },
+    {
+     "en": "closely linked to",
+     "ko": "~와 밀접하게 연결된",
+     "ex": "Poor sleep is closely linked to low concentration.",
+     "exKo": "수면 부족은 집중력 저하와 밀접하다."
+    },
+    {
+     "en": "painfully aware of",
+     "ko": "~을 뼈저리게 아는",
+     "ex": "We are painfully aware of the shortage of space.",
+     "exKo": "우리는 공간 부족을 뼈저리게 안다."
+    },
+    {
+     "en": "virtually impossible",
+     "ko": "사실상 불가능한",
+     "ex": "Without a map, the trail is virtually impossible to find.",
+     "exKo": "지도 없이는 그 길을 찾기가 사실상 불가능하다."
+    },
+    {
+     "en": "severely limited",
+     "ko": "몹시 제한된",
+     "ex": "Access to the island is severely limited in winter.",
+     "exKo": "겨울에는 섬에 가기가 몹시 어렵다."
+    },
+    {
+     "en": "utterly absurd",
+     "ko": "완전히 터무니없는",
+     "ex": "The rumor that the school will close is utterly absurd.",
+     "exKo": "학교가 문 닫는다는 소문은 터무니없다."
+    }
+   ]
+  },
+  {
+   "title": "철자가 닮은 동사",
+   "lead": "첫 글자나 가운데 몇 글자를 확인한다",
+   "view": "pair",
+   "heads": [
+    "왼쪽",
+    "오른쪽"
+   ],
+   "items": [
+    {
+     "en": "emit",
+     "form": "omit",
+     "ko": "내뿜다 / 빠뜨림",
+     "ex": "Please don't omit your phone number from the form.",
+     "exKo": "서식에 전화번호를 빠뜨리지 마라."
+    },
+    {
+     "en": "access",
+     "form": "assess",
+     "ko": "접속 / 평가",
+     "ex": "Inspectors will assess the damage to the bridge.",
+     "exKo": "조사관들이 다리 피해를 평가한다."
+    },
+    {
+     "en": "prescribe",
+     "form": "subscribe",
+     "ko": "처방 / 구독",
+     "ex": "My doctor prescribed an ointment for the rash.",
+     "exKo": "의사가 발진에 연고를 처방했다."
+    },
+    {
+     "en": "eliminate",
+     "form": "illuminate",
+     "ko": "제거 / 밝히다",
+     "ex": "Small lamps illuminate the path at night.",
+     "exKo": "작은 등이 밤에 길을 밝힌다."
+    },
+    {
+     "en": "conform",
+     "form": "confirm",
+     "ko": "따르다 / 확인",
+     "ex": "All helmets must conform to safety standards.",
+     "exKo": "모든 안전모는 안전 기준에 맞아야 한다."
+    },
+    {
+     "en": "industrial",
+     "form": "industrious",
+     "ko": "산업의 / 근면한",
+     "ex": "She is an industrious student who rarely misses class.",
+     "exKo": "그는 거의 결석하지 않는 부지런한 학생이다."
+    }
+   ]
+  },
+  {
+   "title": "뜻이 가까운 명사와 형용사",
+   "lead": "무엇을 가리키는 말인지 가른다",
+   "view": "pair",
+   "heads": [
+    "왼쪽",
+    "오른쪽"
+   ],
+   "items": [
+    {
+     "en": "effective",
+     "form": "efficient",
+     "ko": "효과적 / 효율적",
+     "ex": "The new heater is efficient and uses little power.",
+     "exKo": "새 난방기는 효율이 좋아 전기를 적게 쓴다."
+    },
+    {
+     "en": "epidemic",
+     "form": "pandemic",
+     "ko": "지역 유행병 / 세계적 대유행",
+     "ex": "A flu epidemic closed several schools in the county.",
+     "exKo": "독감 유행으로 군의 학교 몇 곳이 문 닫았다."
+    },
+    {
+     "en": "symptom",
+     "form": "syndrome",
+     "ko": "증상 / 증후군",
+     "ex": "A dry cough is a common symptom.",
+     "exKo": "마른기침은 흔한 증상이다."
+    },
+    {
+     "en": "policy",
+     "form": "politics",
+     "ko": "정책 / 정치",
+     "ex": "The library has a strict policy on late returns.",
+     "exKo": "도서관은 연체에 엄격한 정책을 둔다."
+    },
+    {
+     "en": "treatment",
+     "form": "cure",
+     "ko": "치료 / 완치법",
+     "ex": "There is no cure for the common cold.",
+     "exKo": "감기에는 완치법이 없다."
+    },
+    {
+     "en": "drought",
+     "form": "famine",
+     "ko": "가뭄 / 기근",
+     "ex": "The drought ruined crops and later led to famine.",
+     "exKo": "가뭄이 작물을 망치고 뒤에 기근을 불렀다."
+    }
+   ]
+  }
+ ],
+ "summary": "빈칸 옆의 명사나 형용사를 보고, 글에서 함께 다니는 짝을 고른다.",
+ "steps": [
+  {
+   "do": "글의 분야와 방향 잡기",
+   "seconds": 5,
+   "how": "뉴스, 연구, 정책, 건강 가운데 무엇인지, 좋아지는지 나빠지는지 본다."
+  },
+  {
+   "do": "짝이 되는 말 찾기",
+   "seconds": 3,
+   "how": "빈칸이 동사면 목적어, 형용사면 뒤 명사, 부사면 뒤 형용사를 본다."
+  },
+  {
+   "do": "보기를 붙여 읽기",
+   "seconds": 4,
+   "how": "뜻이 비슷해도 함께 쓰지 않으면 지운다. 큰 비는 heavy rain이지 strong rain이 아니다."
+  },
+  {
+   "do": "닮은 철자 확인",
+   "seconds": 2,
+   "how": "access와 assess, emit와 omit처럼 닮은 보기는 글자를 끝까지 읽는다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "연구 글의 동사",
+   "text": "For years, no one knew why the old bridge paint lasted so long. {{g|A chemical analysis}} has now {{y|____ light on}} the mystery, {{g|showing that the paint contained fish oil}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "shed",
+    "dropped",
+    "poured",
+    "spread"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "방향 잡기",
+     "say": "까닭을 몰랐다가 분석으로 알게 됐다."
+    },
+    {
+     "do": "짝 찾기",
+     "say": "____ light on 꼴이다."
+    },
+    {
+     "do": "붙여 읽기",
+     "say": "shed light on이 \"밝혀 주다\"다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "짝 아님",
+     "why": "drop은 떨어뜨린다는 말로 light on과 덩어리가 안 된다."
+    },
+    {
+     "at": 2,
+     "tag": "짝 아님",
+     "why": "pour는 액체를 붓는 말이라 light on과 덩어리가 안 된다."
+    },
+    {
+     "at": 3,
+     "tag": "짝 아님",
+     "why": "spread light on이라는 덩어리는 쓰지 않는다."
+    }
+   ]
+  },
+  {
+   "title": "형용사와 명사 짝",
+   "text": "Shoppers have noticed that coffee costs much more than it did in spring. Experts blame {{g|a poor harvest}}, which led to {{y|a ____ rise}} in the {{g|price}} of beans.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "sharp",
+    "strict",
+    "keen",
+    "pointed"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "방향 잡기",
+     "say": "값이 많이 올랐다."
+    },
+    {
+     "do": "짝 찾기",
+     "say": "빈칸 뒤 명사가 rise다."
+    },
+    {
+     "do": "붙여 읽기",
+     "say": "a sharp rise가 급등이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "대상",
+     "why": "strict는 규칙이나 사람이 엄하다는 말이다."
+    },
+    {
+     "at": 2,
+     "tag": "대상",
+     "why": "keen은 관심이 강하거나 감각이 예민할 때 쓴다."
+    },
+    {
+     "at": 3,
+     "tag": "대상",
+     "why": "pointed는 말이나 눈길이 누군가를 겨냥할 때 쓴다."
+    }
+   ]
+  },
+  {
+   "title": "건강 글의 동사",
+   "text": "The clinic warns hikers about ticks. {{g|People who are bitten}} may {{y|____ a serious disease}}, though {{g|early treatment usually helps}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "contract",
+    "contact",
+    "contain",
+    "conduct"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "방향 잡기",
+     "say": "진드기에 물리면 병에 걸릴 수 있다는 경고다."
+    },
+    {
+     "do": "짝 찾기",
+     "say": "목적어가 a serious disease다."
+    },
+    {
+     "do": "철자 확인",
+     "say": "contract a disease가 \"병에 걸리다\"다. 닮은 낱말에 속지 않는다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "철자",
+     "why": "contact는 연락한다는 말이다."
+    },
+    {
+     "at": 2,
+     "tag": "철자",
+     "why": "contain은 담고 있거나 억제한다는 말이다."
+    },
+    {
+     "at": 3,
+     "tag": "철자",
+     "why": "conduct는 조사나 실험을 수행한다는 말이다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "비와 차량의 형용사",
+   "bad": "Strong rain and big traffic delayed the buses.",
+   "good": "Heavy rain and heavy traffic delayed the buses.",
+   "why": "비와 차량의 양은 heavy로 쓴다."
+  },
+  {
+   "name": "effect와 affect",
+   "bad": "The new rule will take affect in May.",
+   "good": "The new rule will take effect in May.",
+   "why": "\"시행되다\"는 take effect다."
+  },
+  {
+   "name": "make와 do 연구",
+   "bad": "Scientists made research on sleep.",
+   "good": "Scientists did research on sleep.",
+   "why": "research는 do나 conduct와 쓰고 관사 a를 붙이지 않는다."
+  },
+  {
+   "name": "dependent의 부사",
+   "bad": "The farm is heavy dependent on rain.",
+   "good": "The farm is heavily dependent on rain.",
+   "why": "형용사 dependent는 부사 heavily로 강조한다."
+  },
+  {
+   "name": "경제의 economic",
+   "bad": "Buying in bulk is more economic.",
+   "good": "Buying in bulk is more economical.",
+   "why": "아끼는 것은 economical, 경제에 관한 것은 economic이다."
+  },
+  {
+   "name": "raise와 rise의 꼴",
+   "bad": "The bank rose interest rates again.",
+   "good": "The bank raised interest rates again.",
+   "why": "목적어 interest rates가 있으니 raise의 과거형 raised다."
+  }
+ ],
+ "checks": [
+  {
+   "q": "The paper ____ a front-page story about the school's robotics team.",
+   "options": [
+    "drove",
+    "ran",
+    "walked",
+    "flew"
+   ],
+   "answer": 1,
+   "why": "신문이 기사를 싣는 것은 run a story다."
+  },
+  {
+   "q": "The sudden closure of the pool ____ an outcry from families.",
+   "options": [
+    "invoked",
+    "convoked",
+    "revoked",
+    "provoked"
+   ],
+   "answer": 3,
+   "why": "항의를 부르는 것은 provoke an outcry다. 나머지는 철자가 닮았다."
+  },
+  {
+   "q": "The researchers must ____ funding before they can begin the field study.",
+   "options": [
+    "cure",
+    "obscure",
+    "endure",
+    "secure"
+   ],
+   "answer": 3,
+   "why": "연구비를 확보하는 것은 secure funding이다."
+  },
+  {
+   "q": "The new findings ____ the way for safer and cheaper water filters.",
+   "options": [
+    "floor",
+    "brick",
+    "pave",
+    "cement"
+   ],
+   "answer": 2,
+   "why": "pave the way for는 길을 연다는 말이다."
+  },
+  {
+   "q": "The town will ____ the new recycling policy starting in April.",
+   "options": [
+    "complement",
+    "compliment",
+    "supplement",
+    "implement"
+   ],
+   "answer": 3,
+   "why": "정책 시행은 implement다."
+  },
+  {
+   "q": "The smoking ban ____ effect on the first day of next month.",
+   "options": [
+    "makes",
+    "does",
+    "takes",
+    "holds"
+   ],
+   "answer": 2,
+   "why": "법이 시행되는 것은 take effect다."
+  },
+  {
+   "q": "Many residents hope the council will ____ the law that bans street vendors.",
+   "options": [
+    "repel",
+    "repay",
+    "repeat",
+    "repeal"
+   ],
+   "answer": 3,
+   "why": "법을 폐지하는 것은 repeal이다."
+  },
+  {
+   "q": "The small brewery was unable to ____ a foothold in the national market.",
+   "options": [
+    "take in",
+    "climb",
+    "catch",
+    "gain"
+   ],
+   "answer": 3,
+   "why": "발판을 마련하는 것은 gain a foothold다."
+  },
+  {
+   "q": "The factory was ordered to stop ____ waste into the lake.",
+   "options": [
+    "dismissing",
+    "disposing",
+    "discharging",
+    "dislodging"
+   ],
+   "answer": 2,
+   "why": "폐기물을 내보내는 것은 discharge다. dispose는 of가 필요하다."
+  },
+  {
+   "q": "Severe floods ____ havoc on farms across the valley last autumn.",
+   "options": [
+    "wreaked",
+    "reeked",
+    "raked",
+    "wrecked"
+   ],
+   "answer": 0,
+   "why": "wreak havoc on이 덩어리다. 나머지는 소리나 철자가 닮았다."
+  },
+  {
+   "q": "The goalkeeper ____ a knee injury during practice and will miss two games.",
+   "options": [
+    "maintained",
+    "sustained",
+    "contained",
+    "retained"
+   ],
+   "answer": 1,
+   "why": "부상을 입다는 sustain an injury다."
+  },
+  {
+   "q": "My father is scheduled to ____ heart surgery early next week.",
+   "options": [
+    "undertake",
+    "undergo",
+    "overtake",
+    "overcome"
+   ],
+   "answer": 1,
+   "why": "수술을 받는 것은 undergo surgery다."
+  },
+  {
+   "q": "Some people ____ up a tolerance to the medicine after a few weeks.",
+   "options": [
+    "build",
+    "raise",
+    "grow",
+    "heap"
+   ],
+   "answer": 0,
+   "why": "build up a tolerance가 내성이 생긴다는 말이다."
+  },
+  {
+   "q": "The bill passed by a ____ margin, with only two more votes for it than against.",
+   "options": [
+    "narrow",
+    "nervous",
+    "short",
+    "strict"
+   ],
+   "answer": 0,
+   "why": "근소한 차이는 a narrow margin이다."
+  },
+  {
+   "q": "The photo alone is not ____ proof that the car was there that night.",
+   "options": [
+    "exclusive",
+    "conclusive",
+    "inclusive",
+    "elusive"
+   ],
+   "answer": 1,
+   "why": "결정적 증거는 conclusive proof다."
+  },
+  {
+   "q": "Cheap imports may have ____ effects on local growers.",
+   "options": [
+    "averse",
+    "diverse",
+    "adverse",
+    "reverse"
+   ],
+   "answer": 2,
+   "why": "악영향은 adverse effects다. averse는 싫어한다는 말이다."
+  },
+  {
+   "q": "The region is ____ dependent on a single crop.",
+   "options": [
+    "heavy",
+    "heavily",
+    "widely",
+    "thickly"
+   ],
+   "answer": 1,
+   "why": "의존이 크다는 말은 heavily dependent다."
+  },
+  {
+   "q": "With so little time, finishing all six chapters tonight is ____ impossible.",
+   "options": [
+    "virtually",
+    "virtuously",
+    "visually",
+    "vitally"
+   ],
+   "answer": 0,
+   "why": "virtually impossible은 사실상 불가능하다는 말이다."
+  },
+  {
+   "q": "Before approving the loan, the bank will ____ the value of the property.",
+   "options": [
+    "assess",
+    "access",
+    "assert",
+    "assign"
+   ],
+   "answer": 0,
+   "why": "가치를 평가하는 것은 assess다."
+  },
+  {
+   "q": "A new heat pump is far more ____ than our old boiler, so bills should fall.",
+   "options": [
+    "sufficient",
+    "proficient",
+    "efficient",
+    "deficient"
+   ],
+   "answer": 2,
+   "why": "적게 써서 일을 잘하는 것은 efficient다."
+  }
+ ]
+}

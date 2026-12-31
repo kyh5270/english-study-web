@@ -21,7 +21,7 @@ export const tepsUnit = z.strictObject({
   id,
   part: z.enum(TEPS_PARTS),
   /** 0은 사용자가 더한 문항이라 모의시험에 나오지 않는다. */
-  set: z.union([z.literal(0), z.literal(1), z.literal(2)]),
+  set: z.number().int().min(0).max(4),
   script: z.array(z.strictObject({ who: z.enum(['M', 'W', 'N']), text })).optional(),
   passage: text.optional(),
   questions: z.array(tepsQuestion).min(1).max(2),
@@ -33,10 +33,12 @@ export type TepsQuestion = z.infer<typeof tepsQuestion>
 export const SCENES = [
   'cafe', 'park', 'meeting', 'market', 'bus-stop', 'library', 'kitchen',
   'airport', 'construction', 'classroom', 'beach', 'crossing', 'garden', 'clothing-store',
+  'hair-salon', 'laundromat', 'platform', 'museum', 'bike-shop', 'harbor', 'flower-shop', 'street-music', 'pharmacy', 'bookstore',
+  'gym', 'farm', 'copy-room', 'playground', 'picnic', 'moving-day', 'painting', 'restaurant', 'camping', 'snow-day',
 ] as const
 export type SceneId = (typeof SCENES)[number]
 
-const spokenBase = { id, mock: z.number().int().min(1).max(4).nullable(), title: text, expressions: z.array(expression).min(2).max(5) }
+const spokenBase = { id, mock: z.number().int().min(1).max(8).nullable(), title: text, expressions: z.array(expression).min(2).max(5) }
 const answered = z.strictObject({ question: text, sample: text })
 
 export const speakingUnit = z.discriminatedUnion('part', [

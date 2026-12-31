@@ -222,6 +222,13 @@ textarea.short { min-height: 7rem; }
 .dots { display: flex; flex-wrap: wrap; gap: var(--s2); }
 .dots button { min-width: 38px; height: 38px; padding: 0 var(--s1); border: 0; border-radius: 12px; background: var(--sunken); font-family: var(--num); font-size: 0.9rem; cursor: pointer; }
 .dots button.done { background: var(--f-soft); color: var(--f-text); }
+.dots button.flag { box-shadow: inset 0 -5px 0 var(--review); }
+.exam-sheet h2 { font-size: 1rem; margin: var(--s2) 0; }
+.study-doors { display: grid; gap: var(--s3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.door-card { display: grid; gap: var(--s1); padding: var(--s4) var(--s5); border-radius: var(--r); background: var(--f); color: var(--on-f); text-decoration: none; font-weight: 500; }
+.door-card strong { font-size: 1.25rem; letter-spacing: -0.03em; }
+.door-card.soft { background: var(--f-soft); color: var(--ink); }
+.verdict .btn.guess, .verdict.ok .btn.guess:hover { background: transparent; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
 .dots button[aria-current] { background: var(--ink); color: var(--bg); }
 
 .scroll { overflow-x: auto; }

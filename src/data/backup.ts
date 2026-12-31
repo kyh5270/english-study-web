@@ -28,7 +28,7 @@ export const backupSchema = z.object({
   stars: z.array(z.object({ id: z.string(), at: z.number() })).default([]),
   marks: z.array(z.object({ day: z.string(), activity: z.enum(ACTIVITIES), at: z.number().optional() })).default([]),
   gone: z.array(z.object({ id: z.string(), at: z.number() })).default([]),
-  settings: z.array(z.object({ key: z.enum(['goal', 'theme', 'lastBackup', 'newWords', 'wordTrack', 'slashes', 'accent', 'speed', 'voice', 'listen', 'cues', 'cover', 'coverSeen', 'studyArea']), value: z.unknown(), at: z.number().optional() })),
+  settings: z.array(z.object({ key: z.enum(['goal', 'theme', 'lastBackup', 'newWords', 'wordTrack', 'slashes', 'accent', 'speed', 'voice', 'listen', 'cues', 'cover', 'coverSeen', 'studyArea', 'guide']), value: z.unknown(), at: z.number().optional() })),
 })
 
 export type Backup = z.infer<typeof backupSchema>

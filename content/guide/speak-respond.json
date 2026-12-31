@@ -1,0 +1,1215 @@
+{
+ "id": "speak-respond",
+ "title": "질문 응답",
+ "summary": "질문의 말을 받아 첫 문장에 답하고, 이유와 내 경험으로 잇는다.",
+ "steps": [
+  {
+   "do": "준비: 질문을 첫 문장으로",
+   "seconds": 3,
+   "how": "how often, when 같은 물음말을 잡고 질문 낱말을 I 문장에 옮긴다. 못 알아들었으면 화면의 질문 글을 다시 읽는다."
+  },
+  {
+   "do": "5, 6번 답: 바로 대답",
+   "seconds": 5,
+   "how": "묻는 것에 먼저 답한다. 둘을 물으면 둘 다 말한다. Have you는 have로, Do you는 do로, Did you는 did로 받는다."
+  },
+  {
+   "do": "5, 6번 답: 한 가지 덧붙임",
+   "seconds": 10,
+   "how": "이유, 때, 함께하는 사람 가운데 하나를 골라 한두 문장을 더한다."
+  },
+  {
+   "do": "7번 답: 입장과 첫 이유",
+   "seconds": 13,
+   "how": "30초 답이다. 고른 쪽을 말하고 mainly because로 이유를 잇는다."
+  },
+  {
+   "do": "7번 답: 경험이나 예",
+   "seconds": 12,
+   "how": "For example이나 The last time으로 내 경우를 두 문장 말한다."
+  },
+  {
+   "do": "7번 답: 마무리",
+   "seconds": 5,
+   "how": "남는 시간에 That is why로 입장을 다시 말한다. 시간이 모자라면 문장을 끝내고 멈추며 앞 내용을 되풀이하지 않는다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "계단 이용: 5번과 7번",
+   "question": "상황: 건강 단체의 전화 설문. 5번(15초) How often do you take the stairs instead of the elevator, and where?\n7번(30초) Would you like your building to encourage people to use the stairs? Why or why not?",
+   "text": "I take the stairs about three times a week, mostly at my office. I work on the fourth floor, {{g|so it is an easy way to move a little after lunch}}.\nYes, I would like that, {{y|mainly because}} {{g|many office workers sit all day}}. {{y|For example,}} I usually spend eight hours at my desk. {{y|If}} there were bright signs or music in the stairway, I would use it more often, maybe two or three times a day. {{y|That way,}} {{g|people could exercise without paying for a gym}}. {{y|So}} I think it is a really simple and useful idea.",
+   "walk": [
+    {
+     "do": "물음말 두 개",
+     "say": "how often와 where를 잡는다. three times a week와 at my office를 한 문장에 담는다."
+    },
+    {
+     "do": "5번 덧붙임",
+     "say": "층수와 점심 뒤라는 때를 더해 15초를 채운다."
+    },
+    {
+     "do": "7번 입장",
+     "say": "Yes, I would like that로 질문의 would를 그대로 받는다."
+    },
+    {
+     "do": "예와 결과",
+     "say": "내 근무 시간을 예로 들고 That way로 좋은 결과를 말한다."
+    },
+    {
+     "do": "닫기",
+     "say": "So I think로 한 문장만 닫고 새 이유를 열지 않는다."
+    }
+   ]
+  },
+  {
+   "title": "도시락: 6번과 7번",
+   "question": "상황: 동료가 식생활에 대해 묻는다. 6번(15초) When was the last time you brought a lunch box, and what was in it?\n7번(30초) If a friend wanted to start bringing lunch from home, what would you suggest?",
+   "text": "The last time I brought a lunch box was last Thursday. It had rice, some fried eggs, and a few fresh vegetables. {{g|I made it because I wanted to save money.}}\nI would suggest starting with just two days a week. {{y|The main reason is that}} {{g|cooking every morning can be tiring}}. {{y|For instance,}} he can cook extra food on the weekend and keep it in the refrigerator. {{y|Then}} he only needs a few minutes to pack it. {{y|Also,}} {{g|a small, light box is better because it is easy to carry}} on a crowded train.",
+   "walk": [
+    {
+     "do": "때 말하기",
+     "say": "The last time I brought ~ was로 질문의 말을 그대로 뒤집는다. 과거형이다."
+    },
+    {
+     "do": "내용",
+     "say": "두 번째 질문 what was in it은 It had로 바로 받는다."
+    },
+    {
+     "do": "추천 열기",
+     "say": "what would you suggest는 I would suggest -ing로 받는다."
+    },
+    {
+     "do": "이유와 방법",
+     "say": "이유 하나를 말한 뒤 친구가 실제로 할 일을 순서대로 말한다."
+    },
+    {
+     "do": "남는 시간",
+     "say": "Also로 작은 조언 하나를 더해 30초를 채운다."
+    }
+   ]
+  },
+  {
+   "title": "휴대전화 수리점: 7번",
+   "question": "상황: 지역 조사 전화. 7번(30초) When you pick a phone repair shop, which matters more to you, price or speed? Why?",
+   "text": "For me, speed is more important than price. {{y|The main reason is that}} {{g|I use my phone all day for work}}. {{y|If}} the shop is fast, I do not have to go without it for long. {{y|For example,}} last winter my screen broke, and a shop near my office fixed it in one hour. {{y|While they were working,}} I had lunch next door. {{y|So}} I would pay a little more for quick service.",
+   "walk": [
+    {
+     "do": "둘 중 하나",
+     "say": "price or speed는 하나를 고른다. 둘 다 좋다고 하지 않는다."
+    },
+    {
+     "do": "첫 문장",
+     "say": "For me, A is more important than B로 질문의 낱말을 그대로 쓴다."
+    },
+    {
+     "do": "이유",
+     "say": "하루 종일 전화를 쓴다는 구체적인 까닭을 고른다."
+    },
+    {
+     "do": "경험",
+     "say": "last winter로 때를 정하고 과거형으로 말한다."
+    },
+    {
+     "do": "닫기",
+     "say": "값을 조금 더 낼 수 있다고 말해 입장을 다시 확인한다."
+    }
+   ]
+  },
+  {
+   "title": "요리 수업: 아니라고 답하기",
+   "text": "No, I haven't, {{y|but}} I often watch cooking videos at home. {{g|I learn one or two easy dishes from them every month.}}\nNo, I don't think I would, {{y|mainly because}} {{g|I get home late on weekdays}}. {{y|For example,}} last week I worked until nine o'clock on three days. {{y|Also,}} most classes are held on a fixed day, {{g|so I would probably miss quite a few of them}}. {{y|That is why}} I prefer learning from short videos, {{g|because I can watch them at home whenever I have time}}.",
+   "question": "상황: 여가 조사 전화. 5번(15초) Have you ever taken a cooking class?\n7번(30초) Would you join a cooking class at a community center? Why or why not?",
+   "walk": [
+    {
+     "do": "have로 받기",
+     "say": "Have you ever에는 No, I haven't로 받는다. but 뒤에 대신 하는 일을 붙인다."
+    },
+    {
+     "do": "No도 괜찮다",
+     "say": "7번은 Would you라서 No, I don't think I would로 받는다. 이유가 바로 떠오르는 쪽이다."
+    },
+    {
+     "do": "이유와 예",
+     "say": "늦은 퇴근을 이유로 들고 지난주 일을 과거형으로 말한다."
+    },
+    {
+     "do": "대안으로 닫기",
+     "say": "짧은 영상이 낫다고 말해 입장을 다시 확인한다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "질문 하나만 대답",
+   "bad": "I go swimming twice a week.",
+   "good": "I go swimming twice a week, usually at the public pool near my house.",
+   "why": "how often와 where를 함께 물으면 둘 다 말해야 답이 완성된다."
+  },
+  {
+   "name": "15초에 긴 도입",
+   "bad": "Well, that is a very interesting question. Let me think about it.",
+   "good": "I usually watch videos on my phone, mostly on the subway.",
+   "why": "준비 3초, 답 15초라 첫 문장이 바로 답이어야 한다."
+  },
+  {
+   "name": "시제 놓치기",
+   "bad": "The last time I visit a bank is last month.",
+   "good": "The last time I visited a bank was last month.",
+   "why": "지난 일이므로 visited와 was를 쓴다."
+  },
+  {
+   "name": "빈도의 말 순서",
+   "bad": "I once a week go to the market.",
+   "good": "I go to the market once a week.",
+   "why": "once a week 같은 덩어리는 주로 문장 끝에 둔다."
+  },
+  {
+   "name": "suggest 뒤의 모양",
+   "bad": "I suggest you to join a club.",
+   "good": "I suggest joining a club.",
+   "why": "suggest 뒤에는 -ing나 that절이 온다. to 부정사를 바로 잇지 않는다."
+  },
+  {
+   "name": "이유 없는 30초",
+   "bad": "Yes, I like it. It is good. It is very nice. I really like it.",
+   "good": "Yes, I do, mainly because it saves time. For example, I can order while I am on the bus.",
+   "why": "같은 말을 반복하면 내용이 늘지 않는다. 이유와 예를 넣는다."
+  },
+  {
+   "name": "질문과 다른 답",
+   "bad": "I like coffee. Coffee shops are very popular in my country.",
+   "good": "I would choose a quiet cafe because I often study there.",
+   "why": "내가 무엇을 고를지 물었으면 일반 이야기 대신 내 선택을 말한다."
+  },
+  {
+   "name": "묻는 모양과 다른 대답",
+   "bad": "Have you ever gone fishing? Yes, I do.",
+   "good": "Yes, I have. I went with my uncle last summer.",
+   "why": "Have you ever는 have로 받고, 때를 말하면 과거형으로 바꾼다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "15초 답의 뼈대",
+   "lead": "답, 덧붙임이 기본이고 뜸은 막힐 때만 짧게 쓴다",
+   "view": "chain",
+   "items": [
+    {
+     "en": "Well, let me see.",
+     "ko": "뜸",
+     "ex": "Well, let me see. I usually take the bus.",
+     "exKo": "음, 보자. 주로 버스를 탄다."
+    },
+    {
+     "en": "I usually",
+     "ko": "답",
+     "ex": "I usually take a walk after dinner.",
+     "exKo": "나는 주로 저녁 먹고 걷는다."
+    },
+    {
+     "en": "Most of the time,",
+     "ko": "덧붙임",
+     "ex": "Most of the time, my sister comes along.",
+     "exKo": "대개 언니가 함께 간다."
+    },
+    {
+     "en": "It helps me",
+     "ko": "좋은 점",
+     "ex": "It helps me sleep well.",
+     "exKo": "잠을 잘 자게 해 준다."
+    }
+   ]
+  },
+  {
+   "title": "30초 답의 뼈대",
+   "lead": "입장, 이유, 예, 닫기 순서로 말한다",
+   "view": "chain",
+   "items": [
+    {
+     "en": "I would say",
+     "ko": "입장",
+     "ex": "I would say a small shop is better.",
+     "exKo": "작은 가게가 낫다고 하겠다."
+    },
+    {
+     "en": "That is mainly because",
+     "ko": "이유",
+     "ex": "That is mainly because the staff remember me.",
+     "exKo": "주로 직원이 나를 기억하기 때문이다."
+    },
+    {
+     "en": "For instance,",
+     "ko": "예",
+     "ex": "For instance, the owner often saves fresh bread for me.",
+     "exKo": "예를 들어 주인이 자주 새 빵을 남겨 둔다."
+    },
+    {
+     "en": "That is why",
+     "ko": "닫기",
+     "ex": "That is why I keep going there.",
+     "exKo": "그래서 계속 그곳에 간다."
+    }
+   ]
+  },
+  {
+   "title": "질문을 첫 문장으로",
+   "lead": "질문의 동사를 그대로 가져와 I로 시작한다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "How often do you cook?",
+     "ko": "빈도",
+     "form": "I cook twice a week.",
+     "ex": "I cook twice a week, mostly on weekends.",
+     "exKo": "일주일에 두 번, 주로 주말에 요리한다."
+    },
+    {
+     "en": "Where do you study?",
+     "ko": "장소",
+     "form": "I study at a cafe.",
+     "ex": "I study at a cafe near my office.",
+     "exKo": "회사 근처 카페에서 공부한다."
+    },
+    {
+     "en": "When did you last travel?",
+     "ko": "때",
+     "form": "I last traveled in May.",
+     "ex": "I last traveled in May, to the east coast.",
+     "exKo": "5월에 동해안으로 여행한 게 마지막이다."
+    },
+    {
+     "en": "Who do you shop with?",
+     "ko": "사람",
+     "form": "I shop with my mother.",
+     "ex": "I usually shop with my mother.",
+     "exKo": "주로 어머니와 장을 본다."
+    },
+    {
+     "en": "How long do you exercise?",
+     "ko": "길이",
+     "form": "I exercise for an hour.",
+     "ex": "I exercise for about an hour each time.",
+     "exKo": "한 번에 한 시간쯤 운동한다."
+    }
+   ],
+   "heads": [
+    "질문",
+    "첫 문장"
+   ]
+  },
+  {
+   "title": "얼마나 자주",
+   "lead": "첫 문장 끝에 붙인다",
+   "view": "words",
+   "items": [
+    {
+     "en": "once or twice a week",
+     "ko": "일주일에 한두 번",
+     "ex": "I order food once or twice a week.",
+     "exKo": "일주일에 한두 번 음식을 시킨다."
+    },
+    {
+     "en": "every other day",
+     "ko": "하루걸러 한 번",
+     "ex": "I go jogging every other day.",
+     "exKo": "하루걸러 조깅한다."
+    },
+    {
+     "en": "almost every day",
+     "ko": "거의 매일",
+     "ex": "I check the weather almost every day.",
+     "exKo": "거의 매일 날씨를 확인한다."
+    },
+    {
+     "en": "a few times a month",
+     "ko": "한 달에 몇 번",
+     "ex": "I visit my parents a few times a month.",
+     "exKo": "한 달에 몇 번 부모님을 뵙는다."
+    },
+    {
+     "en": "not very often",
+     "ko": "그리 자주는 아니다",
+     "ex": "I do not go to museums very often.",
+     "exKo": "박물관에 그리 자주 가지 않는다."
+    },
+    {
+     "en": "whenever I have time",
+     "ko": "시간 날 때마다",
+     "ex": "I read whenever I have time.",
+     "exKo": "시간 날 때마다 읽는다."
+    }
+   ]
+  },
+  {
+   "title": "언제",
+   "lead": "때를 정하면 시제가 정해진다",
+   "view": "words",
+   "items": [
+    {
+     "en": "The last time I ~ was",
+     "ko": "마지막으로 ~한 것은",
+     "ex": "The last time I went camping was in October.",
+     "exKo": "마지막으로 캠핑 간 것은 10월이었다."
+    },
+    {
+     "en": "about two weeks ago",
+     "ko": "두 주쯤 전에",
+     "ex": "I got a haircut about two weeks ago.",
+     "exKo": "두 주쯤 전에 머리를 잘랐다."
+    },
+    {
+     "en": "right after work",
+     "ko": "퇴근 직후에",
+     "ex": "I usually exercise right after work.",
+     "exKo": "주로 퇴근하고 바로 운동한다."
+    },
+    {
+     "en": "before going to bed",
+     "ko": "자기 전에",
+     "ex": "I stretch before going to bed.",
+     "exKo": "자기 전에 몸을 푼다."
+    },
+    {
+     "en": "on weekend mornings",
+     "ko": "주말 아침에",
+     "ex": "I clean my room on weekend mornings.",
+     "exKo": "주말 아침에 방을 청소한다."
+    },
+    {
+     "en": "I don't do it often, but when I do,",
+     "ko": "자주는 안 하지만 할 때는",
+     "ex": "I don't do it often, but when I do, I usually go with a friend.",
+     "exKo": "자주는 안 하지만 할 때는 주로 친구와 간다."
+    }
+   ]
+  },
+  {
+   "title": "어디에서",
+   "lead": "장소 뒤에 가까움을 덧붙이면 길어진다",
+   "view": "words",
+   "items": [
+    {
+     "en": "near my house",
+     "ko": "집 근처에서",
+     "ex": "I buy bread at a shop near my house.",
+     "exKo": "집 근처 가게에서 빵을 산다."
+    },
+    {
+     "en": "on my way home",
+     "ko": "집에 가는 길에",
+     "ex": "I pick up fruit on my way home.",
+     "exKo": "집에 가는 길에 과일을 산다."
+    },
+    {
+     "en": "within walking distance",
+     "ko": "걸어갈 거리에",
+     "ex": "There is a park within walking distance.",
+     "exKo": "걸어갈 거리에 공원이 있다."
+    },
+    {
+     "en": "in the downtown area",
+     "ko": "시내에",
+     "ex": "I usually meet friends in the downtown area.",
+     "exKo": "주로 시내에서 친구를 만난다."
+    },
+    {
+     "en": "from home",
+     "ko": "집에서(일, 주문)",
+     "ex": "I often order things from home.",
+     "exKo": "자주 집에서 물건을 주문한다."
+    }
+   ]
+  },
+  {
+   "title": "이유 잇기",
+   "lead": "15초를 채우는 두 번째 문장이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "mainly because",
+     "ko": "주로 ~ 때문에",
+     "ex": "I go there, mainly because it is cheap.",
+     "exKo": "주로 싸기 때문에 거기 간다."
+    },
+    {
+     "en": "so that I can",
+     "ko": "~할 수 있도록",
+     "ex": "I get up early so that I can avoid traffic.",
+     "exKo": "길이 막히지 않게 일찍 일어난다."
+    },
+    {
+     "en": "because of",
+     "ko": "~ 때문에(뒤는 명사)",
+     "ex": "I stay home because of the cold weather.",
+     "exKo": "추운 날씨 때문에 집에 머문다."
+    },
+    {
+     "en": "since",
+     "ko": "~이니까",
+     "ex": "Since I live alone, I cook simple meals.",
+     "exKo": "혼자 사니까 간단히 요리한다."
+    },
+    {
+     "en": "to save time",
+     "ko": "시간을 아끼려고",
+     "ex": "I shop online to save time.",
+     "exKo": "시간을 아끼려고 온라인에서 산다."
+    }
+   ]
+  },
+  {
+   "title": "결과와 비교",
+   "lead": "이유 뒤에 붙여 한 문장 더 만든다",
+   "view": "words",
+   "items": [
+    {
+     "en": "That way, I can",
+     "ko": "그러면 ~할 수 있다",
+     "ex": "That way, I can relax in the evening.",
+     "exKo": "그러면 저녁에 쉴 수 있다."
+    },
+    {
+     "en": "rather than",
+     "ko": "~하기보다는",
+     "ex": "I walk rather than take a taxi.",
+     "exKo": "택시를 타기보다 걷는다."
+    },
+    {
+     "en": "As a result,",
+     "ko": "그 결과",
+     "ex": "As a result, I spend less money.",
+     "exKo": "그 결과 돈을 덜 쓴다."
+    },
+    {
+     "en": "Thanks to that,",
+     "ko": "그 덕분에",
+     "ex": "Thanks to that, I feel much healthier.",
+     "exKo": "그 덕분에 훨씬 건강한 느낌이다."
+    },
+    {
+     "en": "otherwise",
+     "ko": "그러지 않으면",
+     "ex": "I set an alarm; otherwise, I would oversleep.",
+     "exKo": "알람을 맞추지 않으면 늦잠을 잔다."
+    }
+   ]
+  },
+  {
+   "title": "좋아하는 것과 선호",
+   "lead": "which, favorite, prefer에 답한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "I prefer A to B",
+     "ko": "B보다 A가 좋다",
+     "ex": "I prefer trains to buses.",
+     "exKo": "버스보다 기차가 좋다."
+    },
+    {
+     "en": "My favorite is",
+     "ko": "가장 좋아하는 것은",
+     "ex": "My favorite is a warm bean soup.",
+     "exKo": "가장 좋아하는 것은 따뜻한 콩 수프다."
+    },
+    {
+     "en": "I would rather",
+     "ko": "차라리 ~하겠다",
+     "ex": "I would rather stay in than go out.",
+     "exKo": "나가느니 집에 있겠다."
+    },
+    {
+     "en": "I am into",
+     "ko": "~에 빠져 있다",
+     "ex": "I am into hiking these days.",
+     "exKo": "요즘 등산에 빠져 있다."
+    },
+    {
+     "en": "I am not a big fan of",
+     "ko": "~을 그리 안 좋아한다",
+     "ex": "I am not a big fan of loud places.",
+     "exKo": "시끄러운 곳을 그리 안 좋아한다."
+    },
+    {
+     "en": "Among the three, I think ~ matters the most.",
+     "ko": "셋 중에는 ~이 가장 중요하다",
+     "ex": "Among the three, I think location matters the most.",
+     "exKo": "셋 중에는 위치가 가장 중요하다고 본다."
+    }
+   ]
+  },
+  {
+   "title": "추천과 조언",
+   "lead": "What would you suggest에 답한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "I would recommend -ing",
+     "ko": "~하길 권한다",
+     "ex": "I would recommend visiting in spring.",
+     "exKo": "봄에 가길 권한다."
+    },
+    {
+     "en": "You should try",
+     "ko": "~을 해 봐",
+     "ex": "You should try the noodle shop by the station.",
+     "exKo": "역 옆 국수집에 가 봐."
+    },
+    {
+     "en": "If I were you, I would",
+     "ko": "나라면 ~하겠다",
+     "ex": "If I were you, I would book early.",
+     "exKo": "나라면 일찍 예약하겠다."
+    },
+    {
+     "en": "It is a good idea to",
+     "ko": "~하는 게 좋다",
+     "ex": "It is a good idea to read the reviews first.",
+     "exKo": "먼저 후기를 읽는 게 좋다."
+    },
+    {
+     "en": "make sure to",
+     "ko": "꼭 ~해",
+     "ex": "Make sure to bring a warm jacket.",
+     "exKo": "따뜻한 겉옷을 꼭 챙겨."
+    }
+   ]
+  },
+  {
+   "title": "30초 답 늘리기",
+   "lead": "새 이유를 억지로 찾지 않고 늘린다",
+   "view": "words",
+   "items": [
+    {
+     "en": "For example, last week I",
+     "ko": "예를 들어 지난주에",
+     "ex": "For example, last week I ordered a book at midnight.",
+     "exKo": "예를 들어 지난주에 자정에 책을 주문했다."
+    },
+    {
+     "en": "Also,",
+     "ko": "또한",
+     "ex": "Also, it is free to cancel.",
+     "exKo": "또 취소가 무료다."
+    },
+    {
+     "en": "On the other hand,",
+     "ko": "반면에",
+     "ex": "On the other hand, big stores are too crowded.",
+     "exKo": "반면에 큰 가게는 너무 붐빈다."
+    },
+    {
+     "en": "That means",
+     "ko": "그러면 ~이 된다",
+     "ex": "That means I do not have to wait in line.",
+     "exKo": "그러면 줄 서지 않아도 된다."
+    },
+    {
+     "en": "Even so,",
+     "ko": "그래도",
+     "ex": "Even so, I still prefer the old shop.",
+     "exKo": "그래도 옛 가게가 좋다."
+    },
+    {
+     "en": "especially",
+     "ko": "특히",
+     "ex": "I enjoy walking, especially at night.",
+     "exKo": "특히 밤에 걷는 것이 좋다."
+    }
+   ]
+  },
+  {
+   "title": "말감: 먹고 마시기",
+   "lead": "음식, 카페, 요리 질문에 쓴다",
+   "view": "words",
+   "items": [
+    {
+     "en": "grab a quick bite",
+     "ko": "간단히 때우다",
+     "ex": "I grab a quick bite near the station.",
+     "exKo": "역 근처에서 간단히 먹는다."
+    },
+    {
+     "en": "cook for myself",
+     "ko": "직접 해 먹다",
+     "ex": "I try to cook for myself on weekdays.",
+     "exKo": "평일에는 직접 해 먹으려 한다."
+    },
+    {
+     "en": "try a new place",
+     "ko": "새 가게에 가 보다",
+     "ex": "We try a new place every month.",
+     "exKo": "다달이 새 가게에 가 본다."
+    },
+    {
+     "en": "reasonably priced",
+     "ko": "값이 적당한",
+     "ex": "The food there is reasonably priced.",
+     "exKo": "그곳 음식은 값이 적당하다."
+    },
+    {
+     "en": "eat healthy food",
+     "ko": "몸에 좋게 먹다",
+     "ex": "I want to eat healthy food during the week.",
+     "exKo": "주중에는 몸에 좋게 먹고 싶다."
+    }
+   ]
+  },
+  {
+   "title": "말감: 쇼핑과 돈",
+   "lead": "가게, 온라인, 선물 질문에 쓴다",
+   "view": "words",
+   "items": [
+    {
+     "en": "compare prices",
+     "ko": "값을 비교하다",
+     "ex": "I can compare prices in a few seconds.",
+     "exKo": "몇 초면 값을 비교할 수 있다."
+    },
+    {
+     "en": "get a discount",
+     "ko": "할인받다",
+     "ex": "I get a discount with a member card.",
+     "exKo": "회원 카드로 할인받는다."
+    },
+    {
+     "en": "try it on",
+     "ko": "입어 보다",
+     "ex": "I like to try it on before buying.",
+     "exKo": "사기 전에 입어 보는 게 좋다."
+    },
+    {
+     "en": "be delivered to my door",
+     "ko": "문 앞에 배달되다",
+     "ex": "It is delivered to my door the next day.",
+     "exKo": "다음 날 문 앞에 온다."
+    },
+    {
+     "en": "within my budget",
+     "ko": "예산 안에서",
+     "ex": "I choose something within my budget.",
+     "exKo": "예산 안에서 고른다."
+    }
+   ]
+  },
+  {
+   "title": "말감: 건강과 여가",
+   "lead": "운동, 취미, 주말 질문에 쓴다",
+   "view": "words",
+   "items": [
+    {
+     "en": "stay in shape",
+     "ko": "몸매와 체력을 지키다",
+     "ex": "I swim to stay in shape.",
+     "exKo": "체력을 지키려 수영한다."
+    },
+    {
+     "en": "relieve stress",
+     "ko": "스트레스를 풀다",
+     "ex": "Playing the drums relieves stress.",
+     "exKo": "드럼 치면 스트레스가 풀린다."
+    },
+    {
+     "en": "get some fresh air",
+     "ko": "바람을 쐬다",
+     "ex": "I go out to get some fresh air.",
+     "exKo": "바람 쐬러 나간다."
+    },
+    {
+     "en": "spend time with",
+     "ko": "~와 시간을 보내다",
+     "ex": "I spend time with my family on Sundays.",
+     "exKo": "일요일에는 가족과 보낸다."
+    },
+    {
+     "en": "take a break from",
+     "ko": "~에서 잠시 벗어나다",
+     "ex": "It helps me take a break from screens.",
+     "exKo": "화면에서 잠시 벗어나게 해 준다."
+    }
+   ]
+  },
+  {
+   "title": "말감: 집, 동네, 이동",
+   "lead": "교통, 이웃, 생활 질문에 쓴다",
+   "view": "words",
+   "items": [
+    {
+     "en": "commute by subway",
+     "ko": "지하철로 통근하다",
+     "ex": "I commute by subway every weekday.",
+     "exKo": "평일마다 지하철로 통근한다."
+    },
+    {
+     "en": "avoid heavy traffic",
+     "ko": "심한 정체를 피하다",
+     "ex": "I leave early to avoid heavy traffic.",
+     "exKo": "정체를 피하려 일찍 나선다."
+    },
+    {
+     "en": "a quiet neighborhood",
+     "ko": "조용한 동네",
+     "ex": "I live in a quiet neighborhood.",
+     "exKo": "조용한 동네에 산다."
+    },
+    {
+     "en": "convenient public transportation",
+     "ko": "편한 대중교통",
+     "ex": "We have convenient public transportation.",
+     "exKo": "대중교통이 편하다."
+    },
+    {
+     "en": "do household chores",
+     "ko": "집안일을 하다",
+     "ex": "I do household chores on Saturday.",
+     "exKo": "토요일에 집안일을 한다."
+    }
+   ]
+  },
+  {
+   "title": "말감: 휴대전화와 배움",
+   "lead": "앱, 기기, 공부 질문에 쓴다",
+   "view": "words",
+   "items": [
+    {
+     "en": "look up information",
+     "ko": "정보를 찾아보다",
+     "ex": "I look up information on my phone.",
+     "exKo": "휴대전화로 정보를 찾는다."
+    },
+    {
+     "en": "set a reminder",
+     "ko": "알림을 맞추다",
+     "ex": "I set a reminder for bill payments.",
+     "exKo": "요금 납부 알림을 맞춰 둔다."
+    },
+    {
+     "en": "keep in touch with",
+     "ko": "~와 연락하며 지내다",
+     "ex": "I keep in touch with old classmates.",
+     "exKo": "옛 동창과 연락하며 지낸다."
+    },
+    {
+     "en": "take an online course",
+     "ko": "온라인 강의를 듣다",
+     "ex": "I take an online course at night.",
+     "exKo": "밤에 온라인 강의를 듣는다."
+    },
+    {
+     "en": "easy to use",
+     "ko": "쓰기 쉬운",
+     "ex": "The app is simple and easy to use.",
+     "exKo": "그 앱은 단순하고 쓰기 쉽다."
+    }
+   ]
+  },
+  {
+   "title": "아니라고 답하기와 경험 답",
+   "lead": "No여도 된다. 뒤에 이유나 대신 하는 일을 붙인다",
+   "view": "words",
+   "items": [
+    {
+     "en": "No, I don't think I would, mainly because",
+     "ko": "아니, 안 할 것 같다. 주로",
+     "ex": "No, I don't think I would, mainly because it is too expensive.",
+     "exKo": "아니, 안 할 것 같다. 주로 너무 비싸서다."
+    },
+    {
+     "en": "Not really. I rarely ~ because",
+     "ko": "별로. ~은 거의 안 한다",
+     "ex": "Not really. I rarely watch TV because I get home late.",
+     "exKo": "별로. 늦게 들어와서 TV는 거의 안 본다."
+    },
+    {
+     "en": "I hardly ever",
+     "ko": "거의 ~하지 않는다",
+     "ex": "I hardly ever buy coffee outside.",
+     "exKo": "밖에서 커피를 거의 사지 않는다."
+    },
+    {
+     "en": "I have never tried it, but I would like to.",
+     "ko": "안 해 봤지만 해 보고 싶다",
+     "ex": "I have never tried it, but I would like to. It looks fun.",
+     "exKo": "안 해 봤지만 해 보고 싶다. 재미있어 보인다."
+    },
+    {
+     "en": "No, I haven't, but",
+     "ko": "아니, 안 해 봤다. 하지만",
+     "ex": "No, I haven't, but my brother has.",
+     "exKo": "아니, 안 해 봤다. 하지만 남동생은 해 봤다."
+    },
+    {
+     "en": "Yes, I have. Last month I",
+     "ko": "해 봤다. 지난달에",
+     "ex": "Yes, I have. Last month I went camping by a lake.",
+     "exKo": "해 봤다. 지난달에 호숫가로 캠핑을 갔다."
+    }
+   ]
+  },
+  {
+   "title": "첫 문장: 얼마, 언제, 무엇",
+   "lead": "질문 모양을 듣자마자 오른쪽 첫 문장을 낸다",
+   "view": "swap",
+   "heads": [
+    "질문",
+    "첫 문장"
+   ],
+   "items": [
+    {
+     "en": "How much do you spend on ~?",
+     "ko": "돈",
+     "form": "I usually spend about ~ on it.",
+     "ex": "I usually spend about ten dollars on it.",
+     "exKo": "보통 거기에 10달러쯤 쓴다."
+    },
+    {
+     "en": "How long does it take?",
+     "ko": "걸리는 시간",
+     "form": "It takes about ~.",
+     "ex": "It takes about twenty minutes.",
+     "exKo": "20분쯤 걸린다."
+    },
+    {
+     "en": "How long have you been -ing?",
+     "ko": "해 온 기간",
+     "form": "I have been -ing for about ~.",
+     "ex": "I have been doing it for about a year.",
+     "exKo": "1년쯤 해 왔다."
+    },
+    {
+     "en": "What time do you ~?",
+     "ko": "시각",
+     "form": "I usually ~ at around ~.",
+     "ex": "I usually do it at around eight.",
+     "exKo": "보통 8시쯤 한다."
+    },
+    {
+     "en": "What kind of ~ do you ~?",
+     "ko": "종류",
+     "form": "I mostly ~.",
+     "ex": "I mostly watch cooking videos.",
+     "exKo": "주로 요리 영상을 본다."
+    },
+    {
+     "en": "How far is ~ from your home?",
+     "ko": "거리",
+     "form": "It is about a ~-minute walk.",
+     "ex": "It is about a ten-minute walk from my home.",
+     "exKo": "집에서 걸어서 10분쯤이다."
+    }
+   ]
+  },
+  {
+   "title": "첫 문장: 방법, 추천, 묘사",
+   "lead": "질문의 낱말을 그대로 받아 연다",
+   "view": "swap",
+   "heads": [
+    "질문",
+    "첫 문장"
+   ],
+   "items": [
+    {
+     "en": "How do you usually find out about ~?",
+     "ko": "알게 되는 길",
+     "form": "I usually find out through ~.",
+     "ex": "I usually find out through online reviews.",
+     "exKo": "주로 온라인 후기로 알게 된다."
+    },
+    {
+     "en": "What is the best place to ~?",
+     "ko": "가장 좋은 곳. time도 같다",
+     "form": "I think the best place is ~ because ~.",
+     "ex": "I think the best place is the library because it is quiet.",
+     "exKo": "조용해서 도서관이 가장 좋다고 본다."
+    },
+    {
+     "en": "Would you recommend it to a friend?",
+     "ko": "권할지",
+     "form": "Yes, I would, because ~. / No, I would not.",
+     "ex": "No, I would not, because it is too crowded.",
+     "exKo": "아니, 너무 붐벼서 권하지 않겠다."
+    },
+    {
+     "en": "What would you improve about ~?",
+     "ko": "고칠 점",
+     "form": "I think it would be better if ~.",
+     "ex": "I think it would be better if there were more seats.",
+     "exKo": "자리가 더 있으면 좋겠다."
+    },
+    {
+     "en": "Describe your favorite ~.",
+     "ko": "묘사",
+     "form": "It is a ~ near ~, and it has ~.",
+     "ex": "It is a small shop near my office, and it has fresh bread.",
+     "exKo": "회사 근처 작은 가게이고 갓 구운 빵이 있다."
+    }
+   ]
+  },
+  {
+   "title": "이유에 돌려쓸 형용사",
+   "lead": "It is ~ 하나면 이유가 바로 나온다",
+   "view": "words",
+   "items": [
+    {
+     "en": "convenient",
+     "ko": "편리한",
+     "ex": "It is convenient because it is open late.",
+     "exKo": "늦게까지 열어 편리하다."
+    },
+    {
+     "en": "affordable",
+     "ko": "값이 부담 없는",
+     "ex": "The classes there are affordable.",
+     "exKo": "그곳 수업은 값이 부담 없다."
+    },
+    {
+     "en": "relaxing",
+     "ko": "편안하게 해 주는",
+     "ex": "Walking by the river is relaxing.",
+     "exKo": "강가를 걸으면 편안해진다."
+    },
+    {
+     "en": "close to",
+     "ko": "~에서 가까운",
+     "ex": "The gym is close to my office.",
+     "exKo": "체육관이 회사에서 가깝다."
+    },
+    {
+     "en": "crowded / fresh",
+     "ko": "붐비는 / 신선한",
+     "ex": "The market is crowded, but the fruit is fresh.",
+     "exKo": "시장은 붐비지만 과일이 신선하다."
+    },
+    {
+     "en": "time-consuming",
+     "ko": "시간이 많이 드는",
+     "ex": "Cooking every day is time-consuming.",
+     "exKo": "날마다 요리하는 것은 시간이 많이 든다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "How often do you visit a bakery? 첫 문장으로 가장 알맞은 것은?",
+   "options": [
+    "Yes, I often visit bakery is good.",
+    "I visit a bakery about twice a week.",
+    "Bakeries are very popular these days.",
+    "How often? Well, the bakery."
+   ],
+   "answer": 1,
+   "why": "질문의 동사를 받아 빈도를 바로 말한다."
+  },
+  {
+   "q": "The last time I ___ a concert was in August.",
+   "options": [
+    "go to",
+    "have gone to",
+    "went to",
+    "am going to"
+   ],
+   "answer": 2,
+   "why": "지난 8월의 일이므로 과거형이다."
+  },
+  {
+   "q": "Where and when do you usually read? 가장 완성된 답은?",
+   "options": [
+    "I usually read in bed, right before I go to sleep.",
+    "I usually read in bed.",
+    "I usually read at night.",
+    "Reading is my favorite thing."
+   ],
+   "answer": 0,
+   "why": "장소와 때를 둘 다 담아야 한다."
+  },
+  {
+   "q": "I take the bus ___ drive, because parking is hard.",
+   "options": [
+    "so that",
+    "because of",
+    "that way",
+    "rather than"
+   ],
+   "answer": 3,
+   "why": "운전하기보다 버스를 탄다는 비교다."
+  },
+  {
+   "q": "I record the class ___ I can listen to it again.",
+   "options": [
+    "rather than",
+    "so that",
+    "because of",
+    "even so"
+   ],
+   "answer": 1,
+   "why": "목적을 말하며 뒤에 주어와 동사가 왔다."
+  },
+  {
+   "q": "15초 답에서 가장 알맞은 구성은?",
+   "options": [
+    "인사와 질문 반복에 10초를 쓴다.",
+    "이유 세 가지를 모두 말한다.",
+    "물음에 바로 답하고 이유나 때를 한 문장 덧붙인다.",
+    "답 없이 일반적인 상황부터 설명한다."
+   ],
+   "answer": 2,
+   "why": "짧은 답은 직접 대답과 덧붙임 하나면 찬다."
+  },
+  {
+   "q": "What would you suggest to someone visiting your town? 첫 문장으로 알맞은 것은?",
+   "options": [
+    "I would recommend visiting the old market.",
+    "I would recommend to visit the old market.",
+    "I suggest you to visit the old market.",
+    "Recommend is the old market visit."
+   ],
+   "answer": 0,
+   "why": "recommend 뒤에는 -ing가 온다."
+  },
+  {
+   "q": "I shop online. ___, I do not have to carry heavy bags.",
+   "options": [
+    "Even so",
+    "On the other hand",
+    "Rather than",
+    "That way"
+   ],
+   "answer": 3,
+   "why": "앞 행동의 좋은 결과를 잇는 말이다."
+  },
+  {
+   "q": "Which do you prefer, paper maps or phone maps? 알맞은 것은?",
+   "options": [
+    "I prefer phone maps than paper maps.",
+    "I prefer phone maps to paper maps.",
+    "I prefer more phone maps.",
+    "Both are maps, so it depends on maps."
+   ],
+   "answer": 1,
+   "why": "prefer A to B로 쓴다."
+  },
+  {
+   "q": "30초 답에서 이유를 말한 뒤 이어 가기 가장 좋은 것은?",
+   "options": [
+    "So yes. Yes, I think yes.",
+    "Another question is about price.",
+    "For example, last month I waited for forty minutes.",
+    "That is all about my answer."
+   ],
+   "answer": 2,
+   "why": "내 경험 하나가 이유를 분명하게 하고 시간을 채운다."
+  },
+  {
+   "q": "I exercise ___ day. If I work out today, I rest tomorrow.",
+   "options": [
+    "every other",
+    "each two",
+    "other every",
+    "every the other of"
+   ],
+   "answer": 0,
+   "why": "하루걸러는 every other day다."
+  },
+  {
+   "q": "Would you use a shared umbrella service? 입장과 이유가 분명한 답은?",
+   "options": [
+    "Umbrellas are useful when it rains.",
+    "Maybe yes, maybe no, I do not know.",
+    "Yes. Shared service is a service.",
+    "Yes, I would, mainly because I often forget my umbrella."
+   ],
+   "answer": 3,
+   "why": "would를 받아 입장을 말하고 내 이유를 붙인다."
+  },
+  {
+   "q": "I stay up late ___ my work schedule.",
+   "options": [
+    "because",
+    "because of",
+    "so that",
+    "mainly since"
+   ],
+   "answer": 1,
+   "why": "뒤가 명사 덩어리라 because of다."
+  },
+  {
+   "q": "친구가 What should I do to sleep better?라고 물었다. 알맞은 것은?",
+   "options": [
+    "If I am you, I will stop phone.",
+    "If I were you, I will stopped the phone.",
+    "If I were you, I would stop using the phone at night.",
+    "If I was you, I would to stop."
+   ],
+   "answer": 2,
+   "why": "가정의 조언은 If I were you, I would와 원형이다."
+  },
+  {
+   "q": "How long have you lived in your town? 알맞은 첫 문장은?",
+   "options": [
+    "I have lived there for about five years.",
+    "I live there since five years.",
+    "I lived there from five years ago until now on.",
+    "I am living there during five years."
+   ],
+   "answer": 0,
+   "why": "지금까지 이어진 기간은 have p.p.와 for로 말한다."
+  },
+  {
+   "q": "답 시간이 5초쯤 남았다. 가장 알맞은 것은?",
+   "options": [
+    "Another reason is that the history of it is",
+    "First of all, I should explain",
+    "I have more three reasons.",
+    "That is why I like going there."
+   ],
+   "answer": 3,
+   "why": "짧은 닫는 문장이 끊김 없이 끝내 준다."
+  },
+  {
+   "q": "Have you ever volunteered? 해 본 적이 없다. 알맞은 답은?",
+   "options": [
+    "No, I don't.",
+    "No, I haven't, but I would like to try it.",
+    "No, I never do it yet.",
+    "I have not never volunteer."
+   ],
+   "answer": 1,
+   "why": "Have you ever는 have로 받는다."
+  },
+  {
+   "q": "How long does it take to get to your gym?의 첫 문장으로 알맞은 것은?",
+   "options": [
+    "It spends twenty minutes.",
+    "I take long twenty minutes.",
+    "It takes about twenty minutes.",
+    "Twenty minutes ago."
+   ],
+   "answer": 2,
+   "why": "걸리는 시간은 It takes about로 말한다."
+  },
+  {
+   "q": "Which matters most when you choose a cafe: price, location, or service? 가장 알맞은 답은?",
+   "options": [
+    "Among the three, I think location matters the most.",
+    "All three matter, so I cannot choose.",
+    "I think location is more matter than.",
+    "Cafes have price, location, and service."
+   ],
+   "answer": 0,
+   "why": "셋 중 하나를 고르고 the most로 말한다."
+  },
+  {
+   "q": "Do you often go to concerts? 거의 가지 않는다. 가장 알맞은 것은?",
+   "options": [
+    "No.",
+    "No, I go never often.",
+    "I am not going often to concert.",
+    "Not really. I rarely go because the tickets are expensive."
+   ],
+   "answer": 3,
+   "why": "아니라고 한 뒤 빈도와 이유를 붙인다."
+  }
+ ]
+}

@@ -1,0 +1,1280 @@
+{
+ "id": "vocab-idiom",
+ "title": "통째로 외우는 관용구",
+ "summary": "상황을 읽고 관용구의 틀을 떠올려 굳은 명사 하나를 그대로 채운다.",
+ "steps": [
+  {
+   "do": "상황의 감정부터 읽기",
+   "seconds": 4,
+   "how": "화해, 비밀, 바쁨, 돈, 실수처럼 앞뒤가 말하는 상황을 먼저 정한다."
+  },
+  {
+   "do": "빈칸 주변 덩어리 보기",
+   "seconds": 3,
+   "how": "동사, 전치사, 관사를 붙여 아는 관용구의 틀이 있는지 본다. 틀이 떠오르면 명사는 정해진다."
+  },
+  {
+   "do": "굳은 명사 하나 고르기",
+   "seconds": 3,
+   "how": "뜻이 통해 보이는 비슷한 말은 버린다. 관용구는 낱말을 바꿔 쓰지 않는다."
+  },
+  {
+   "do": "모르면 그림으로 짐작",
+   "seconds": 5,
+   "how": "처음 보는 말이면 글자 뜻의 장면을 그려 상황과 맞는 것을 고르고 넘어간다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "상황에서 그림 찾기",
+   "text": "A: I heard you and Minho {{g|hadn't spoken since the argument}}.\nB: True, but we {{y|had coffee and shook hands}} last week. We've finally buried the ____.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "hammer",
+    "hatchet",
+    "arrow",
+    "sword"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "상황 읽기",
+     "say": "다툰 뒤 말을 안 했는데 지난주에 악수했다. 화해다."
+    },
+    {
+     "do": "덩어리 떠올리기",
+     "say": "화해는 bury the hatchet이다."
+    },
+    {
+     "do": "보기 확인",
+     "say": "비슷한 도구나 무기가 섞여도 굳은 말은 hatchet 하나다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "굳은 말",
+     "why": "bury the hammer는 관용구가 아니다."
+    },
+    {
+     "at": 2,
+     "tag": "굳은 말",
+     "why": "arrow는 이 말에 쓰지 않는다."
+    },
+    {
+     "at": 3,
+     "tag": "굳은 말",
+     "why": "sword는 뜻이 통할 듯해도 이 덩어리에 안 쓴다."
+    }
+   ]
+  },
+  {
+   "title": "전치사로 틀 잡기",
+   "text": "The charity raised a few hundred dollars, which was welcome. Still, against repair costs of two million, it was only {{y|a drop in the ____}}: {{g|far too little to matter}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "pan",
+    "teacup",
+    "bucket",
+    "bag"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "단서 찾기",
+     "say": "수백 달러와 이백만 달러를 견준다."
+    },
+    {
+     "do": "뜻 정하기",
+     "say": "너무 적어 티도 안 난다. 새 발의 피다."
+    },
+    {
+     "do": "덩어리 확인",
+     "say": "a drop in the bucket이 굳은 모양이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "다른 말",
+     "why": "pan은 a flash in the pan, 반짝하고 마는 것에 쓴다."
+    },
+    {
+     "at": 1,
+     "tag": "다른 말",
+     "why": "teacup은 a storm in a teacup에 쓴다."
+    },
+    {
+     "at": 3,
+     "tag": "다른 말",
+     "why": "bag은 let the cat out of the bag에 쓴다."
+    }
+   ]
+  },
+  {
+   "title": "닮은 말 가르기",
+   "text": "I had {{g|no plan to tell anyone about the surprise}}, but at lunch I mentioned the cake and {{y|let the ____ out of the bag}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "dog",
+    "bird",
+    "horse",
+    "cat"
+   ],
+   "answer": 3,
+   "walk": [
+    {
+     "do": "상황 읽기",
+     "say": "비밀로 하려 했는데 케이크 이야기를 해 버렸다."
+    },
+    {
+     "do": "덩어리 떠올리기",
+     "say": "무심코 비밀을 흘리는 말은 out of the bag이 붙는다."
+    },
+    {
+     "do": "명사 채우기",
+     "say": "let the cat out of the bag이 굳은 모양이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "굳은 말",
+     "why": "dog는 이 덩어리에 쓰지 않는다."
+    },
+    {
+     "at": 1,
+     "tag": "다른 말",
+     "why": "bird는 kill two birds with one stone에 쓴다."
+    },
+    {
+     "at": 2,
+     "tag": "다른 말",
+     "why": "horse는 straight from the horse's mouth에 쓴다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "eye와 ear",
+   "bad": "He turned a blind ear to our requests.",
+   "good": "He turned a deaf ear to our requests.",
+   "why": "못 들은 척은 deaf ear, 못 본 척은 blind eye다."
+  },
+  {
+   "name": "drop의 그릇",
+   "bad": "It's a drop in the cup compared with what we owe.",
+   "good": "It's a drop in the bucket compared with what we owe.",
+   "why": "a drop in the bucket이 굳은 모양이다. in the ocean도 쓴다."
+  },
+  {
+   "name": "복수형이 굳은 말",
+   "bad": "We can barely make end meet.",
+   "good": "We can barely make ends meet.",
+   "why": "ends가 복수다. 낱말만 바꾸거나 단수로 만들 수 없다."
+  },
+  {
+   "name": "hand의 수",
+   "bad": "I've got my hand full this week.",
+   "good": "I've got my hands full this week.",
+   "why": "바쁘다는 뜻은 hands full이다. give me a hand는 단수다."
+  },
+  {
+   "name": "관사가 뜻을 가른다",
+   "bad": "She really hit a nail on a head.",
+   "good": "She really hit the nail on the head.",
+   "why": "관용구의 관사와 소유격은 바꾸지 않는다."
+  },
+  {
+   "name": "이미 지난 일",
+   "bad": "It's water over the table now.",
+   "good": "It's water under the bridge now.",
+   "why": "지난 일은 water under the bridge다. 낱말을 비슷한 것으로 바꾸지 않는다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "손에 빗댄 말: hand",
+   "lead": "빈칸은 주로 hand(s)다. 도움, 통제, 바쁨을 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "give me a hand",
+     "ko": "나를 좀 도와주다",
+     "ex": "Give me a hand moving the piano, will you?",
+     "exKo": "피아노 옮기는 것 좀 거들어 줄래?"
+    },
+    {
+     "en": "get out of hand",
+     "ko": "걷잡을 수 없게 되다",
+     "ex": "Step in before the argument gets out of hand.",
+     "exKo": "말다툼이 걷잡을 수 없어지기 전에 나서라."
+    },
+    {
+     "en": "have one's hands full",
+     "ko": "몹시 바쁘다",
+     "ex": "With newborn twins, they have their hands full.",
+     "exKo": "갓난 쌍둥이를 돌보느라 그들은 정신이 없다."
+    },
+    {
+     "en": "wash one's hands of",
+     "ko": "~에서 손을 떼다",
+     "ex": "He washed his hands of the project after the quarrel.",
+     "exKo": "다툰 뒤 그는 그 일에서 손을 뗐다."
+    },
+    {
+     "en": "know ~ like the back of one's hand",
+     "ko": "~을 손바닥 보듯 알다",
+     "ex": "Ask Juno; she knows the area like the back of her hand.",
+     "exKo": "주노에게 물어봐. 그 동네를 훤히 안다."
+    },
+    {
+     "en": "see ~ firsthand",
+     "ko": "~을 직접 겪어 보다",
+     "ex": "She saw firsthand how hard farm work is.",
+     "exKo": "그녀는 농사일이 얼마나 힘든지 직접 보았다."
+    }
+   ]
+  },
+  {
+   "title": "눈과 귀: eye, ear",
+   "lead": "못 본 척은 eye, 못 들은 척은 ear다",
+   "view": "words",
+   "items": [
+    {
+     "en": "turn a blind eye to",
+     "ko": "~을 못 본 척하다",
+     "ex": "The guard turned a blind eye to the late visitors.",
+     "exKo": "경비원은 늦게 온 방문객을 못 본 척했다."
+    },
+    {
+     "en": "turn a deaf ear to",
+     "ko": "~을 못 들은 척하다",
+     "ex": "The landlord turned a deaf ear to our complaints.",
+     "exKo": "집주인은 우리 불만을 못 들은 척했다."
+    },
+    {
+     "en": "catch one's eye",
+     "ko": "눈길을 끌다",
+     "ex": "A red bicycle in the window caught my eye.",
+     "exKo": "진열창의 빨간 자전거가 눈길을 끌었다."
+    },
+    {
+     "en": "be all ears",
+     "ko": "열심히 들을 준비가 되다",
+     "ex": "If you have a better idea, I'm all ears.",
+     "exKo": "더 좋은 생각이 있으면 얼마든지 들을게."
+    },
+    {
+     "en": "keep an ear to the ground",
+     "ko": "돌아가는 소식에 귀를 세우다",
+     "ex": "Keep an ear to the ground for any job openings.",
+     "exKo": "일자리가 나는지 늘 귀를 기울여."
+    },
+    {
+     "en": "in the public eye",
+     "ko": "세간의 주목을 받는",
+     "ex": "Life in the public eye leaves little privacy.",
+     "exKo": "주목받는 삶에는 사생활이 거의 없다."
+    }
+   ]
+  },
+  {
+   "title": "머리와 얼굴: head, face",
+   "lead": "이해, 표정, 체면을 말하는 묶음이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "over one's head",
+     "ko": "너무 어려워 이해가 안 되는",
+     "ex": "The talk on tax law went right over my head.",
+     "exKo": "세법 강연은 도무지 알아들을 수 없었다."
+    },
+    {
+     "en": "keep a straight face",
+     "ko": "웃음을 참고 정색하다",
+     "ex": "I couldn't keep a straight face during his excuse.",
+     "exKo": "그의 변명을 들으며 정색할 수가 없었다."
+    },
+    {
+     "en": "lose face",
+     "ko": "체면을 잃다",
+     "ex": "He refused to apologize for fear of losing face.",
+     "exKo": "그는 체면을 잃을까 봐 사과하지 않았다."
+    },
+    {
+     "en": "keep one's head",
+     "ko": "침착함을 유지하다",
+     "ex": "She kept her head when the alarm went off.",
+     "exKo": "경보가 울려도 그녀는 침착했다."
+    },
+    {
+     "en": "head and shoulders above",
+     "ko": "~보다 월등히 뛰어난",
+     "ex": "Her essay was head and shoulders above the rest.",
+     "exKo": "그녀의 글은 나머지보다 월등했다."
+    },
+    {
+     "en": "rack one's brains",
+     "ko": "머리를 쥐어짜다",
+     "ex": "I racked my brains but couldn't recall the name.",
+     "exKo": "머리를 쥐어짰지만 이름이 떠오르지 않았다."
+    }
+   ]
+  },
+  {
+   "title": "발과 다리: foot, feet, leg",
+   "lead": "말실수, 적응, 자립을 발과 다리로 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "put one's foot in one's mouth",
+     "ko": "말실수를 하다",
+     "ex": "I put my foot in my mouth by asking about her ex.",
+     "exKo": "옛 애인 이야기를 물어 말실수를 했다."
+    },
+    {
+     "en": "find one's feet",
+     "ko": "새 환경에 적응하다",
+     "ex": "Give the new intern a month to find his feet.",
+     "exKo": "새 인턴에게 적응할 한 달을 줘."
+    },
+    {
+     "en": "stand on one's own two feet",
+     "ko": "자립하다",
+     "ex": "Moving out taught her to stand on her own two feet.",
+     "exKo": "독립해 살며 그녀는 자립을 배웠다."
+    },
+    {
+     "en": "on one's last legs",
+     "ko": "수명이 다해 가는",
+     "ex": "This old fridge is on its last legs.",
+     "exKo": "이 낡은 냉장고는 수명이 다 되어 간다."
+    },
+    {
+     "en": "drag one's feet",
+     "ko": "일부러 꾸물거리다",
+     "ex": "The council is dragging its feet on the repairs.",
+     "exKo": "의회는 수리를 두고 늑장을 부린다."
+    },
+    {
+     "en": "get off on the wrong foot",
+     "ko": "첫 단추를 잘못 끼우다",
+     "ex": "We got off on the wrong foot, but now we're friends.",
+     "exKo": "처음엔 삐걱거렸지만 지금은 친구다."
+    }
+   ]
+  },
+  {
+   "title": "가슴, 어깨, 목: chest, neck",
+   "lead": "속마음과 태도를 몸으로 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "get ~ off one's chest",
+     "ko": "속에 담은 말을 털어놓다",
+     "ex": "I need to get something off my chest.",
+     "exKo": "속에 담아 둔 말을 해야겠어."
+    },
+    {
+     "en": "give ~ the cold shoulder",
+     "ko": "~을 쌀쌀맞게 대하다",
+     "ex": "Ever since our row, she's given me the cold shoulder.",
+     "exKo": "다툰 뒤로 그녀는 나를 쌀쌀맞게 대한다."
+    },
+    {
+     "en": "stick one's neck out",
+     "ko": "위험을 무릅쓰고 나서다",
+     "ex": "I stuck my neck out to recommend him.",
+     "exKo": "위험을 무릅쓰고 그를 추천했다."
+    },
+    {
+     "en": "hold one's tongue",
+     "ko": "말을 참다",
+     "ex": "I wanted to object, but I held my tongue.",
+     "exKo": "반대하고 싶었지만 말을 참았다."
+    },
+    {
+     "en": "have a chip on one's shoulder",
+     "ko": "피해의식에 쉽게 발끈하다",
+     "ex": "He has a chip on his shoulder about quitting school.",
+     "exKo": "그는 학교를 그만둔 일에 늘 예민하다."
+    },
+    {
+     "en": "a weight off one's shoulders",
+     "ko": "어깨의 짐을 던 일",
+     "ex": "Paying off the loan was a weight off my shoulders.",
+     "exKo": "대출을 다 갚으니 어깨가 가벼워졌다."
+    }
+   ]
+  },
+  {
+   "title": "불과 열: fire, fuel, heat",
+   "lead": "위험하거나 일이 커질 때 불을 쓴다",
+   "view": "words",
+   "items": [
+    {
+     "en": "add fuel to the fire",
+     "ko": "불난 데 부채질하다",
+     "ex": "His sarcastic reply only added fuel to the fire.",
+     "exKo": "그의 비꼬는 답은 불난 데 부채질했을 뿐이다."
+    },
+    {
+     "en": "play with fire",
+     "ko": "위험한 짓을 하다",
+     "ex": "Lending him money again is playing with fire.",
+     "exKo": "그에게 또 돈을 빌려주는 것은 위험한 짓이다."
+    },
+    {
+     "en": "in hot water",
+     "ko": "곤경에 처한",
+     "ex": "He's in hot water for missing the deadline.",
+     "exKo": "그는 마감을 놓쳐 곤경에 처했다."
+    },
+    {
+     "en": "spread like wildfire",
+     "ko": "삽시간에 퍼지다",
+     "ex": "The rumor spread like wildfire around school.",
+     "exKo": "그 소문은 학교에 삽시간에 퍼졌다."
+    },
+    {
+     "en": "a flash in the pan",
+     "ko": "반짝하고 마는 것",
+     "ex": "Her second hit proved she was no flash in the pan.",
+     "exKo": "두 번째 히트곡은 그녀가 반짝 가수가 아님을 보였다."
+    },
+    {
+     "en": "burn the midnight oil",
+     "ko": "밤늦도록 일하거나 공부하다",
+     "ex": "She's burning the midnight oil before finals.",
+     "exKo": "그녀는 기말을 앞두고 밤늦게까지 공부한다."
+    }
+   ]
+  },
+  {
+   "title": "물: water, tide, waves",
+   "lead": "물 속 낱말 하나를 비워 묻는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a drop in the bucket",
+     "ko": "새 발의 피",
+     "ex": "My payment is a drop in the bucket next to the debt.",
+     "exKo": "내 상환액은 빚에 비하면 새 발의 피다."
+    },
+    {
+     "en": "test the waters",
+     "ko": "반응을 먼저 떠보다",
+     "ex": "We sold a few at a fair to test the waters.",
+     "exKo": "반응을 보려고 장터에서 몇 개를 팔아 봤다."
+    },
+    {
+     "en": "water under the bridge",
+     "ko": "다 지난 일",
+     "ex": "Don't apologize; that's all water under the bridge.",
+     "exKo": "사과할 것 없어. 다 지난 일이야."
+    },
+    {
+     "en": "hold water",
+     "ko": "(주장이) 이치에 맞다",
+     "ex": "His alibi doesn't hold water.",
+     "exKo": "그의 알리바이는 앞뒤가 안 맞는다."
+    },
+    {
+     "en": "go with the flow",
+     "ko": "흐름에 맡기다",
+     "ex": "I had no plans, so I just went with the flow.",
+     "exKo": "계획이 없어 그냥 흐름에 맡겼다."
+    },
+    {
+     "en": "make waves",
+     "ko": "파문을 일으키다",
+     "ex": "New at the office, he didn't want to make waves.",
+     "exKo": "신입이라 그는 평지풍파를 일으키기 싫었다."
+    }
+   ]
+  },
+  {
+   "title": "날씨와 하늘",
+   "lead": "rain, storm, cloud, thunder를 비워 묻는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "save for a rainy day",
+     "ko": "만일에 대비해 모으다",
+     "ex": "She saves a little every month for a rainy day.",
+     "exKo": "그녀는 만일에 대비해 매달 조금씩 모은다."
+    },
+    {
+     "en": "a storm in a teacup",
+     "ko": "별것 아닌 일의 소동(미국식은 a tempest in a teapot)",
+     "ex": "The quarrel was just a storm in a teacup.",
+     "exKo": "그 다툼은 찻잔 속의 태풍이었다."
+    },
+    {
+     "en": "break the ice",
+     "ko": "어색한 분위기를 깨다",
+     "ex": "A quick game helped break the ice.",
+     "exKo": "간단한 놀이가 어색함을 깼다."
+    },
+    {
+     "en": "steal one's thunder",
+     "ko": "남의 주목을 가로채다",
+     "ex": "I didn't want to steal her thunder on her big day.",
+     "exKo": "그녀의 중요한 날에 주목을 가로채기 싫었다."
+    },
+    {
+     "en": "on cloud nine",
+     "ko": "날아갈 듯 기쁜",
+     "ex": "He was on cloud nine after the job offer.",
+     "exKo": "채용 통보를 받고 그는 날아갈 듯했다."
+    },
+    {
+     "en": "the calm before the storm",
+     "ko": "폭풍 전의 고요",
+     "ex": "The quiet morning was the calm before the storm.",
+     "exKo": "조용한 아침은 폭풍 전의 고요였다."
+    }
+   ]
+  },
+  {
+   "title": "시간: time, moon, clock",
+   "lead": "때와 빈도를 말하는 굳은 표현이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "in the nick of time",
+     "ko": "아슬아슬하게 때맞춰",
+     "ex": "The firefighters arrived in the nick of time.",
+     "exKo": "소방관이 아슬아슬하게 때맞춰 왔다."
+    },
+    {
+     "en": "once in a blue moon",
+     "ko": "아주 드물게",
+     "ex": "We eat out only once in a blue moon.",
+     "exKo": "우리는 외식을 아주 드물게 한다."
+    },
+    {
+     "en": "around the clock",
+     "ko": "밤낮없이",
+     "ex": "Crews worked around the clock to restore power.",
+     "exKo": "작업반은 전기를 복구하려고 밤낮없이 일했다."
+    },
+    {
+     "en": "at the eleventh hour",
+     "ko": "막판에",
+     "ex": "The deal was saved at the eleventh hour.",
+     "exKo": "거래는 막판에 살아났다."
+    },
+    {
+     "en": "make up for lost time",
+     "ko": "잃은 시간을 만회하다",
+     "ex": "Back from injury, she's making up for lost time.",
+     "exKo": "부상에서 돌아와 그녀는 잃은 시간을 만회 중이다."
+    },
+    {
+     "en": "behind the times",
+     "ko": "시대에 뒤떨어진",
+     "ex": "Our paper-only system is badly behind the times.",
+     "exKo": "종이만 쓰는 우리 방식은 시대에 한참 뒤졌다."
+    }
+   ]
+  },
+  {
+   "title": "돈: ends, bank, nose",
+   "lead": "money가 없어도 돈 이야기인 말들이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "make ends meet",
+     "ko": "수입에 맞춰 근근이 살다",
+     "ex": "He drives at night to make ends meet.",
+     "exKo": "그는 생계를 맞추려고 밤에 운전한다."
+    },
+    {
+     "en": "break the bank",
+     "ko": "큰돈이 들다",
+     "ex": "A weekend by the sea won't break the bank.",
+     "exKo": "바닷가 주말여행은 큰돈이 안 든다."
+    },
+    {
+     "en": "pay through the nose",
+     "ko": "바가지를 쓰다",
+     "ex": "We paid through the nose for a last-minute room.",
+     "exKo": "막판에 방을 잡느라 터무니없는 값을 냈다."
+    },
+    {
+     "en": "tighten one's belt",
+     "ko": "허리띠를 졸라매다",
+     "ex": "With rents rising, we've had to tighten our belts.",
+     "exKo": "월세가 올라 허리띠를 졸라매야 했다."
+    },
+    {
+     "en": "on the house",
+     "ko": "가게에서 무료로 주는",
+     "ex": "Dessert is on the house tonight.",
+     "exKo": "오늘 밤 후식은 가게에서 낸다."
+    },
+    {
+     "en": "live from hand to mouth",
+     "ko": "하루 벌어 하루 살다",
+     "ex": "As students, we lived from hand to mouth.",
+     "exKo": "학생 때 우리는 하루 벌어 하루 살았다."
+    }
+   ]
+  },
+  {
+   "title": "길: mile, road, track",
+   "lead": "진행과 방향을 길에 빗댄다",
+   "view": "words",
+   "items": [
+    {
+     "en": "go the extra mile",
+     "ko": "기대 이상으로 애쓰다",
+     "ex": "The hotel staff went the extra mile for us.",
+     "exKo": "호텔 직원은 우리에게 기대 이상으로 해 주었다."
+    },
+    {
+     "en": "hit the road",
+     "ko": "길을 떠나다",
+     "ex": "It's getting late; we'd better hit the road.",
+     "exKo": "늦어지니 이제 출발하는 게 좋겠다."
+    },
+    {
+     "en": "at a crossroads",
+     "ko": "갈림길에 선",
+     "ex": "After graduating, I found myself at a crossroads.",
+     "exKo": "졸업하고 나는 갈림길에 섰다."
+    },
+    {
+     "en": "pave the way for",
+     "ko": "~의 길을 닦다",
+     "ex": "The study paved the way for new treatments.",
+     "exKo": "그 연구는 새 치료법의 길을 열었다."
+    },
+    {
+     "en": "on the right track",
+     "ko": "제대로 가고 있는",
+     "ex": "Your answer isn't complete, but you're on the right track.",
+     "exKo": "답이 다는 아니지만 방향은 맞다."
+    },
+    {
+     "en": "reach a dead end",
+     "ko": "막다른 길에 이르다",
+     "ex": "The search for the missing file reached a dead end.",
+     "exKo": "사라진 파일 찾기는 벽에 부딪혔다."
+    }
+   ]
+  },
+  {
+   "title": "운과 가능성: luck, shot, odds",
+   "lead": "운, 승산, 내기에서 온 말이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "push one's luck",
+     "ko": "운을 믿고 지나치게 굴다",
+     "ex": "You got one discount; don't push your luck.",
+     "exKo": "한 번 깎았으면 됐어. 더 욕심내지 마."
+    },
+    {
+     "en": "a long shot",
+     "ko": "가능성이 낮은 시도",
+     "ex": "It's a long shot, but have you checked the car?",
+     "exKo": "가능성은 낮지만 차는 확인해 봤어?"
+    },
+    {
+     "en": "against all odds",
+     "ko": "온갖 불리함을 딛고",
+     "ex": "Against all odds, the tiny shop survived.",
+     "exKo": "온갖 불리함에도 그 작은 가게는 살아남았다."
+    },
+    {
+     "en": "hit the jackpot",
+     "ko": "대박을 터뜨리다",
+     "ex": "We hit the jackpot with this cheap, sunny flat.",
+     "exKo": "싸고 볕 드는 이 집을 구한 건 대박이다."
+    },
+    {
+     "en": "play one's cards right",
+     "ko": "처신을 잘하다",
+     "ex": "If you play your cards right, you might get promoted.",
+     "exKo": "처신을 잘하면 승진할 수도 있다."
+    },
+    {
+     "en": "the luck of the draw",
+     "ko": "순전히 운에 달린 것",
+     "ex": "Which examiner you get is the luck of the draw.",
+     "exKo": "어느 시험관을 만나는지는 순전히 운이다."
+    }
+   ]
+  },
+  {
+   "title": "비밀과 말: bag, wraps, lines",
+   "lead": "비밀을 지키거나 새는 말이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "let the cat out of the bag",
+     "ko": "무심코 비밀을 누설하다",
+     "ex": "My brother let the cat out of the bag about the party.",
+     "exKo": "동생이 파티 비밀을 흘려 버렸다."
+    },
+    {
+     "en": "keep ~ under wraps",
+     "ko": "~을 비밀에 부치다",
+     "ex": "The design is being kept under wraps until June.",
+     "exKo": "그 디자인은 6월까지 비밀에 부쳐진다."
+    },
+    {
+     "en": "read between the lines",
+     "ko": "속뜻을 읽다",
+     "ex": "Reading between the lines, I think she's unhappy.",
+     "exKo": "속뜻을 읽어 보면 그녀는 불만인 것 같다."
+    },
+    {
+     "en": "off the record",
+     "ko": "비공개를 전제로",
+     "ex": "Off the record, the manager admitted the mistake.",
+     "exKo": "비공개를 전제로 관리자는 실수를 인정했다."
+    },
+    {
+     "en": "by word of mouth",
+     "ko": "입소문으로",
+     "ex": "The cafe became popular by word of mouth.",
+     "exKo": "그 카페는 입소문으로 인기를 얻었다."
+    },
+    {
+     "en": "beat around the bush",
+     "ko": "말을 빙빙 돌리다",
+     "ex": "Stop beating around the bush and tell me the price.",
+     "exKo": "빙빙 돌리지 말고 값을 말해."
+    }
+   ]
+  },
+  {
+   "title": "판단: salt, nail, mark",
+   "lead": "맞다, 틀리다, 덜 믿다를 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "jump to conclusions",
+     "ko": "성급히 결론짓다",
+     "ex": "Let's hear both sides before jumping to conclusions.",
+     "exKo": "성급히 결론짓기 전에 양쪽 말을 듣자."
+    },
+    {
+     "en": "take ~ with a grain of salt",
+     "ko": "~을 걸러서 듣다",
+     "ex": "Take online reviews with a grain of salt.",
+     "exKo": "온라인 후기는 걸러서 들어라."
+    },
+    {
+     "en": "hit the nail on the head",
+     "ko": "정곡을 찌르다",
+     "ex": "You hit the nail on the head: we lack staff.",
+     "exKo": "정확히 짚었어. 인력이 모자라."
+    },
+    {
+     "en": "miss the mark",
+     "ko": "빗나가다",
+     "ex": "The ad aimed to be funny but missed the mark.",
+     "exKo": "그 광고는 웃기려 했으나 빗나갔다."
+    },
+    {
+     "en": "give ~ the benefit of the doubt",
+     "ko": "일단 좋게 믿어 주다",
+     "ex": "He's never late, so give him the benefit of the doubt.",
+     "exKo": "그는 늦은 적이 없으니 일단 믿어 주자."
+    },
+    {
+     "en": "in hindsight",
+     "ko": "지나고 보니",
+     "ex": "In hindsight, we should have booked earlier.",
+     "exKo": "지나고 보니 더 일찍 예약해야 했다."
+    }
+   ]
+  },
+  {
+   "title": "일과 책임: ball, weight, buck",
+   "lead": "누가 일을 하고 책임지는지 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "pull one's weight",
+     "ko": "제 몫을 하다",
+     "ex": "One member of the team isn't pulling his weight.",
+     "exKo": "팀원 하나가 제 몫을 안 한다."
+    },
+    {
+     "en": "drop the ball",
+     "ko": "실수로 일을 그르치다",
+     "ex": "I dropped the ball and forgot to send the invites.",
+     "exKo": "내가 실수해서 초대장을 안 보냈다."
+    },
+    {
+     "en": "pass the buck",
+     "ko": "책임을 떠넘기다",
+     "ex": "Own the error instead of passing the buck.",
+     "exKo": "책임을 떠넘기지 말고 실수를 인정해라."
+    },
+    {
+     "en": "get the ball rolling",
+     "ko": "일을 시작하다",
+     "ex": "To get the ball rolling, let's introduce ourselves.",
+     "exKo": "시작하는 뜻으로 각자 소개합시다."
+    },
+    {
+     "en": "call the shots",
+     "ko": "결정권을 쥐다",
+     "ex": "In our kitchen, my dad calls the shots.",
+     "exKo": "우리 집 부엌에서는 아빠가 결정권자다."
+    },
+    {
+     "en": "hold the fort",
+     "ko": "자리를 대신 지키다",
+     "ex": "Can you hold the fort while I'm at the bank?",
+     "exKo": "은행 간 동안 자리 좀 지켜 줄래?"
+    }
+   ]
+  },
+  {
+   "title": "곤란과 견딤: bind, boat, straw",
+   "lead": "어려운 처지와 참고 해내는 말이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "in a bind",
+     "ko": "난처한 처지인",
+     "ex": "I'm in a bind: my sitter just canceled.",
+     "exKo": "난처해졌어. 아이 돌보미가 방금 취소했어."
+    },
+    {
+     "en": "in the same boat",
+     "ko": "같은 처지인",
+     "ex": "None of us got paid, so we're all in the same boat.",
+     "exKo": "아무도 돈을 못 받았으니 다 같은 처지다."
+    },
+    {
+     "en": "the last straw",
+     "ko": "참다못해 터지게 한 일",
+     "ex": "The third cancellation was the last straw.",
+     "exKo": "세 번째 취소가 결정타였다."
+    },
+    {
+     "en": "bite the bullet",
+     "ko": "싫은 일을 눈 딱 감고 하다",
+     "ex": "I finally bit the bullet and saw a dentist.",
+     "exKo": "마침내 눈 딱 감고 치과에 갔다."
+    },
+    {
+     "en": "a blessing in disguise",
+     "ko": "전화위복",
+     "ex": "Losing that job was a blessing in disguise.",
+     "exKo": "그 일자리를 잃은 것은 전화위복이었다."
+    },
+    {
+     "en": "at the end of one's rope",
+     "ko": "더는 버틸 힘이 없는",
+     "ex": "After a sleepless week, I'm at the end of my rope.",
+     "exKo": "일주일 잠을 못 자 한계에 이르렀다."
+    }
+   ]
+  },
+  {
+   "title": "관계: hatchet, nerves, spot",
+   "lead": "친해지고 틀어지고 화해하는 말이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "hit it off",
+     "ko": "만나자마자 죽이 맞다",
+     "ex": "We hit it off the moment we met.",
+     "exKo": "우리는 만나자마자 죽이 맞았다."
+    },
+    {
+     "en": "bury the hatchet",
+     "ko": "화해하다",
+     "ex": "After years of silence, they buried the hatchet.",
+     "exKo": "여러 해 말을 않다가 그들은 화해했다."
+    },
+    {
+     "en": "on good terms with",
+     "ko": "~와 사이가 좋은",
+     "ex": "He's still on good terms with his old boss.",
+     "exKo": "그는 옛 상사와 여전히 사이가 좋다."
+    },
+    {
+     "en": "get on one's nerves",
+     "ko": "신경을 건드리다",
+     "ex": "His constant humming gets on my nerves.",
+     "exKo": "그의 끝없는 콧노래가 신경에 거슬린다."
+    },
+    {
+     "en": "have a soft spot for",
+     "ko": "~에게 마음이 약하다",
+     "ex": "I have a soft spot for stray cats.",
+     "exKo": "나는 길고양이에게 마음이 약하다."
+    },
+    {
+     "en": "clear the air",
+     "ko": "오해를 풀다",
+     "ex": "A frank talk helped clear the air.",
+     "exKo": "솔직한 대화로 오해가 풀렸다."
+    }
+   ]
+  },
+  {
+   "title": "음식: cake, tea, nutshell",
+   "lead": "음식 낱말이 빈칸이 된다",
+   "view": "words",
+   "items": [
+    {
+     "en": "the icing on the cake",
+     "ko": "금상첨화",
+     "ex": "The sunny weather was the icing on the cake.",
+     "exKo": "화창한 날씨까지 더해 금상첨화였다."
+    },
+    {
+     "en": "not one's cup of tea",
+     "ko": "취향이 아닌 것",
+     "ex": "Horror films aren't really my cup of tea.",
+     "exKo": "공포 영화는 내 취향이 아니다."
+    },
+    {
+     "en": "sell like hotcakes",
+     "ko": "날개 돋친 듯 팔리다",
+     "ex": "The new umbrellas are selling like hotcakes.",
+     "exKo": "새 우산이 날개 돋친 듯 팔린다."
+    },
+    {
+     "en": "in a nutshell",
+     "ko": "간단히 말해",
+     "ex": "In a nutshell, we can't afford it.",
+     "exKo": "한마디로 우리는 그럴 돈이 없다."
+    },
+    {
+     "en": "food for thought",
+     "ko": "생각할 거리",
+     "ex": "Her question gave us plenty of food for thought.",
+     "exKo": "그녀의 질문은 생각할 거리를 많이 주었다."
+    },
+    {
+     "en": "have one's cake and eat it",
+     "ko": "두 가지 이득을 다 챙기다",
+     "ex": "You can't have your cake and eat it: you can't quit and still get paid.",
+     "exKo": "둘 다 가질 수는 없어. 그만두면서 월급까지 받을 수는 없지."
+    }
+   ]
+  },
+  {
+   "title": "동물: bird, horse, goose",
+   "lead": "동물 이름 하나를 비워 묻는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "kill two birds with one stone",
+     "ko": "일석이조",
+     "ex": "I cycle to work and kill two birds with one stone.",
+     "exKo": "자전거 출근으로 일석이조를 얻는다."
+    },
+    {
+     "en": "the elephant in the room",
+     "ko": "다들 알지만 말 않는 문제",
+     "ex": "The budget cut was the elephant in the room.",
+     "exKo": "예산 삭감은 다들 알면서 말 않는 문제였다."
+    },
+    {
+     "en": "straight from the horse's mouth",
+     "ko": "당사자에게 직접 들은",
+     "ex": "It's true; I got it straight from the horse's mouth.",
+     "exKo": "사실이야. 당사자에게 직접 들었어."
+    },
+    {
+     "en": "a wild goose chase",
+     "ko": "헛수고",
+     "ex": "The wrong address sent us on a wild goose chase.",
+     "exKo": "틀린 주소 때문에 헛걸음만 했다."
+    },
+    {
+     "en": "hold one's horses",
+     "ko": "서두르지 않고 기다리다",
+     "ex": "Hold your horses; we haven't paid yet.",
+     "exKo": "잠깐, 아직 계산 안 했어."
+    },
+    {
+     "en": "the lion's share",
+     "ko": "가장 큰 몫",
+     "ex": "Rent takes the lion's share of my pay.",
+     "exKo": "월세가 급여의 가장 큰 몫을 가져간다."
+    }
+   ]
+  },
+  {
+   "title": "승부와 기준: bar, towel, court",
+   "lead": "경기에서 온 말이 많다",
+   "view": "words",
+   "items": [
+    {
+     "en": "raise the bar",
+     "ko": "기준을 높이다",
+     "ex": "Her performance raised the bar for everyone.",
+     "exKo": "그녀의 연주는 모두의 기준을 높였다."
+    },
+    {
+     "en": "up to scratch",
+     "ko": "기준에 맞는",
+     "ex": "The first draft wasn't up to scratch.",
+     "exKo": "초고는 기준에 못 미쳤다."
+    },
+    {
+     "en": "neck and neck",
+     "ko": "막상막하인",
+     "ex": "The two runners were neck and neck at the finish.",
+     "exKo": "두 주자는 결승선에서 막상막하였다."
+    },
+    {
+     "en": "throw in the towel",
+     "ko": "포기하다",
+     "ex": "After three failed tries, he threw in the towel.",
+     "exKo": "세 번 실패하고 그는 포기했다."
+    },
+    {
+     "en": "the ball is in one's court",
+     "ko": "이제 ~가 결정할 차례다",
+     "ex": "I've made my offer, so the ball is in your court.",
+     "exKo": "나는 제안했으니 이제 네가 정할 차례다."
+    },
+    {
+     "en": "a level playing field",
+     "ko": "공정한 경쟁 조건",
+     "ex": "Small shops just want a level playing field.",
+     "exKo": "작은 가게는 공정한 경쟁 조건을 원할 뿐이다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "A: Could you give me a ____ with this sofa?\nB: Sure, you take that end.",
+   "options": [
+    "arm",
+    "finger",
+    "hand",
+    "help"
+   ],
+   "answer": 2,
+   "why": "도와 달라는 말은 give me a hand다."
+  },
+  {
+   "q": "The manager turned a blind ____ to staff leaving early on Fridays.",
+   "options": [
+    "eye",
+    "ear",
+    "face",
+    "sight"
+   ],
+   "answer": 0,
+   "why": "못 본 척하다는 turn a blind eye다."
+  },
+  {
+   "q": "I tried to follow the physics lecture, but it was way over my ____.",
+   "options": [
+    "mind",
+    "brain",
+    "ears",
+    "head"
+   ],
+   "answer": 3,
+   "why": "이해하기 너무 어려우면 over one's head다."
+  },
+  {
+   "q": "A: I asked her if she was expecting, and she isn't.\nB: Oh no, you really put your ____ in your mouth.",
+   "options": [
+    "hand",
+    "foot",
+    "tongue",
+    "shoe"
+   ],
+   "answer": 1,
+   "why": "말실수는 put one's foot in one's mouth다."
+  },
+  {
+   "q": "Posting that angry reply just added ____ to the fire.",
+   "options": [
+    "smoke",
+    "fuel",
+    "coal",
+    "flame"
+   ],
+   "answer": 1,
+   "why": "불난 데 부채질은 add fuel to the fire다."
+  },
+  {
+   "q": "His explanation sounds clever, but it doesn't hold ____.",
+   "options": [
+    "ground",
+    "sand",
+    "air",
+    "water"
+   ],
+   "answer": 3,
+   "why": "주장이 이치에 안 맞으면 doesn't hold water다."
+  },
+  {
+   "q": "We told a few jokes to break the ____ at the start of the workshop.",
+   "options": [
+    "ice",
+    "wall",
+    "frost",
+    "glass"
+   ],
+   "answer": 0,
+   "why": "어색함을 깨는 말은 break the ice다."
+  },
+  {
+   "q": "My cousin lives far away, so we meet only once in a blue ____.",
+   "options": [
+    "sky",
+    "night",
+    "moon",
+    "star"
+   ],
+   "answer": 2,
+   "why": "아주 드물게는 once in a blue moon이다."
+  },
+  {
+   "q": "Working two jobs, she still struggles to make ____ meet.",
+   "options": [
+    "sides",
+    "edges",
+    "points",
+    "ends"
+   ],
+   "answer": 3,
+   "why": "근근이 살다는 make ends meet다."
+  },
+  {
+   "q": "The volunteers went the extra ____ and even drove guests home.",
+   "options": [
+    "meter",
+    "road",
+    "mile",
+    "block"
+   ],
+   "answer": 2,
+   "why": "기대 이상으로 애쓰다는 go the extra mile이다."
+  },
+  {
+   "q": "It's a long ____, but maybe the shop still has your umbrella.",
+   "options": [
+    "kick",
+    "shot",
+    "game",
+    "bet"
+   ],
+   "answer": 1,
+   "why": "가능성 낮은 시도는 a long shot이다."
+  },
+  {
+   "q": "The new phone is being kept under ____ until the launch.",
+   "options": [
+    "wraps",
+    "covers",
+    "sheets",
+    "locks"
+   ],
+   "answer": 0,
+   "why": "비밀에 부치다는 keep under wraps다."
+  },
+  {
+   "q": "He tends to exaggerate, so take his stories with a grain of ____.",
+   "options": [
+    "salt",
+    "sugar",
+    "rice",
+    "sand"
+   ],
+   "answer": 0,
+   "why": "걸러 듣다는 with a grain of salt다."
+  },
+  {
+   "q": "Stop blaming the others. You can't keep passing the ____.",
+   "options": [
+    "bag",
+    "buck",
+    "bill",
+    "coin"
+   ],
+   "answer": 1,
+   "why": "책임을 떠넘기다는 pass the buck이다."
+  },
+  {
+   "q": "Being late was bad enough, but forgetting the gift was the last ____.",
+   "options": [
+    "stick",
+    "string",
+    "straw",
+    "stroke"
+   ],
+   "answer": 2,
+   "why": "참다못해 터지게 한 일은 the last straw다."
+  },
+  {
+   "q": "The constant tapping of his pen is getting on my ____.",
+   "options": [
+    "senses",
+    "feelings",
+    "temper",
+    "nerves"
+   ],
+   "answer": 3,
+   "why": "신경에 거슬리다는 get on one's nerves다."
+  },
+  {
+   "q": "Opera isn't really my cup of ____, but I'll go if you want.",
+   "options": [
+    "coffee",
+    "juice",
+    "tea",
+    "soup"
+   ],
+   "answer": 2,
+   "why": "취향이 아니라는 말은 not my cup of tea다."
+  },
+  {
+   "q": "I drove across town for a part the store never had. It was a wild ____ chase.",
+   "options": [
+    "duck",
+    "horse",
+    "fox",
+    "goose"
+   ],
+   "answer": 3,
+   "why": "헛수고는 a wild goose chase다."
+  },
+  {
+   "q": "We've sent you our best price, so the ball is now in your ____.",
+   "options": [
+    "court",
+    "field",
+    "yard",
+    "goal"
+   ],
+   "answer": 0,
+   "why": "상대 차례라는 말은 the ball is in your court다."
+  },
+  {
+   "q": "You've had three extensions already; don't push your ____.",
+   "options": [
+    "chance",
+    "luck",
+    "fortune",
+    "odds"
+   ],
+   "answer": 1,
+   "why": "운을 믿고 지나치게 굴지 말라는 말은 don't push your luck이다."
+  }
+ ]
+}

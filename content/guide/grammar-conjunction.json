@@ -1,0 +1,1025 @@
+{
+ "id": "grammar-conjunction",
+ "title": "접속사",
+ "summary": "뒤 모양으로 접속사 자리를 가리고 두 절의 뜻 관계로 고른다.",
+ "steps": [
+  {
+   "do": "보기의 종류 보기",
+   "seconds": 3,
+   "how": "접속사, 전치사, 접속부사가 섞였는지 본다. 뜻보다 문법 자리를 먼저 가른다."
+  },
+  {
+   "do": "빈칸 뒤 모양 보기",
+   "seconds": 4,
+   "how": "주어 + 동사면 접속사다. 명사나 -ing면 전치사다. 주어 없이 -ing나 p.p.만 오면 접속사도 가능하다."
+  },
+  {
+   "do": "짝이 되는 말 찾기",
+   "seconds": 3,
+   "how": "either, neither, both, not only, so, such, no sooner가 있으면 짝이 정해진다."
+  },
+  {
+   "do": "두 절의 관계 정하기",
+   "seconds": 8,
+   "how": "예상과 반대면 양보, 어떤 일이 있어야 성립하면 조건, 하려는 바면 목적, 원인이면 이유다."
+  },
+  {
+   "do": "명사절이면 빈자리 보기",
+   "seconds": 5,
+   "how": "동사 뒤 절이면 that은 완전, what은 불완전, whether는 ~인지다. 전치사 뒤에는 in that, except that 말고는 that절을 쓰지 않는다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "대화형: 조건 고르기",
+   "text": "M: Can I {{y|borrow your camera}} for the school play?\nW: Sure, ____ {{g|you bring it back before Sunday}}.",
+   "question": "Choose the best answer for the blank.",
+   "options": [
+    "unless",
+    "as long as",
+    "in case of",
+    "so that"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "뒤 모양 보기",
+     "say": "you bring it back은 주어와 동사가 있다. 접속사 자리다."
+    },
+    {
+     "do": "관계 정하기",
+     "say": "Sure라고 허락하면서 붙이는 조건이다."
+    },
+    {
+     "do": "고르기",
+     "say": "~하기만 하면은 as long as다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "반대",
+     "why": "돌려주지 않으면 빌려주겠다는 뜻이 된다."
+    },
+    {
+     "at": 2,
+     "tag": "전치사",
+     "why": "in case of 뒤에는 명사가 온다."
+    },
+    {
+     "at": 3,
+     "tag": "관계 틀림",
+     "why": "so that은 목적이다. 허락의 조건을 나타내지 않는다."
+    }
+   ]
+  },
+  {
+   "title": "문장형: 전치사와 접속사",
+   "text": "____ {{y|the sudden drop in temperature}}, {{g|the outdoor market stayed crowded}} until closing time.",
+   "question": "Choose the best answer for the blank.",
+   "options": [
+    "Although",
+    "Even though",
+    "However",
+    "Despite"
+   ],
+   "answer": 3,
+   "walk": [
+    {
+     "do": "뒤 모양 보기",
+     "say": "the sudden drop in temperature는 동사가 없는 명사구다."
+    },
+    {
+     "do": "자리 정하기",
+     "say": "명사구를 이끄는 것은 전치사다."
+    },
+    {
+     "do": "뜻 확인",
+     "say": "기온이 떨어졌는데도 붐볐으므로 양보의 Despite가 맞다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "접속사",
+     "why": "Although 뒤에는 주어와 동사가 와야 한다."
+    },
+    {
+     "at": 1,
+     "tag": "접속사",
+     "why": "Even though도 절을 이끈다."
+    },
+    {
+     "at": 2,
+     "tag": "부사",
+     "why": "However는 명사구를 이끌지 못한다."
+    }
+   ]
+  },
+  {
+   "title": "오류 찾기: 문장 네 개",
+   "text": "(a) The community pool will close for repairs next month.\n(b) Members can use the pool across town {{y|during}} {{p|the work}}.\n(c) The fee stays the same, {{p|so}} no one needs to pay extra.\n(d) {{g|Although the walk is longer, but}} most swimmers do not mind.",
+   "question": "Choose the option with a grammatical error.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 3,
+   "walk": [
+    {
+     "do": "연결어 찾기",
+     "say": "for, during, so, Although, but을 차례로 본다."
+    },
+    {
+     "do": "(b), (c) 확인",
+     "say": "during 뒤는 명사, so 뒤는 절이다. 둘 다 맞다."
+    },
+    {
+     "do": "(d) 확인",
+     "say": "절이 두 개인데 Although와 but이 함께 있다. 접속사가 하나 남는다."
+    },
+    {
+     "do": "고치기",
+     "say": "but을 지운다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "정상",
+     "why": "for repairs는 전치사 + 명사다."
+    },
+    {
+     "at": 1,
+     "tag": "정상",
+     "why": "during + 명사 the work가 바르다."
+    },
+    {
+     "at": 2,
+     "tag": "정상",
+     "why": "so가 두 절을 바르게 잇는다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "despite 뒤에 절",
+   "bad": "Despite he was tired, he kept walking.",
+   "good": "Although he was tired, he kept walking.",
+   "why": "despite는 전치사다. 절이면 despite the fact that을 쓴다."
+  },
+  {
+   "name": "접속사를 두 개",
+   "bad": "Because it rained, so we stayed in.",
+   "good": "Because it rained, we stayed in.",
+   "why": "절 두 개는 접속사 하나로 잇는다."
+  },
+  {
+   "name": "접속부사로 잇기",
+   "bad": "The shop is small, however, it sells a lot.",
+   "good": "The shop is small; however, it sells a lot.",
+   "why": "however는 접속사가 아니다. 마침표나 세미콜론이 필요하다."
+  },
+  {
+   "name": "unless에 not",
+   "bad": "Unless you don't hurry, you'll miss it.",
+   "good": "Unless you hurry, you'll miss it.",
+   "why": "unless에 이미 ~않으면이 들어 있다."
+  },
+  {
+   "name": "전치사 뒤 if",
+   "bad": "We talked about if we should move.",
+   "good": "We talked about whether we should move.",
+   "why": "전치사 뒤의 ~인지는 whether만 쓴다."
+  },
+  {
+   "name": "by와 until 섞기",
+   "bad": "Please wait here by noon.",
+   "good": "Please wait here until noon.",
+   "why": "계속은 until, 마감은 by다."
+  },
+  {
+   "name": "despite of",
+   "bad": "despite of the noise",
+   "good": "despite the noise / in spite of the noise",
+   "why": "despite에는 of를 붙이지 않는다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "전치사냐 접속사냐: 이유",
+   "lead": "뒤에 명사면 왼쪽, 절이면 오른쪽",
+   "view": "pair",
+   "heads": [
+    "전치사 + 명사",
+    "접속사 + 절"
+   ],
+   "items": [
+    {
+     "en": "because of",
+     "ko": "~ 때문에",
+     "form": "because",
+     "ex": "We left because of the smoke.",
+     "exKo": "연기 때문에 나왔다."
+    },
+    {
+     "en": "due to",
+     "ko": "~로 인해",
+     "form": "since",
+     "ex": "The game was delayed due to fog.",
+     "exKo": "안개로 경기가 늦어졌다."
+    },
+    {
+     "en": "owing to",
+     "ko": "~ 탓에",
+     "form": "as",
+     "ex": "Owing to a leak, the floor is closed.",
+     "exKo": "누수 탓에 그 층은 닫혔다."
+    },
+    {
+     "en": "thanks to",
+     "ko": "~ 덕분에",
+     "form": "now that",
+     "ex": "Thanks to your map, we arrived early.",
+     "exKo": "네 지도 덕분에 일찍 왔다."
+    },
+    {
+     "en": "on account of",
+     "ko": "~ 때문에 (격식)",
+     "form": "in that",
+     "ex": "He retired on account of his health.",
+     "exKo": "그는 건강 때문에 은퇴했다."
+    }
+   ]
+  },
+  {
+   "title": "전치사냐 접속사냐: 그 밖",
+   "lead": "뜻이 비슷해도 뒤 모양이 다르다",
+   "view": "pair",
+   "heads": [
+    "전치사 + 명사",
+    "접속사 + 절"
+   ],
+   "items": [
+    {
+     "en": "despite / in spite of",
+     "ko": "~인데도",
+     "form": "although / even though",
+     "ex": "Despite the price, the show sold out.",
+     "exKo": "비싼데도 공연은 매진됐다."
+    },
+    {
+     "en": "during",
+     "ko": "~ 동안",
+     "form": "while",
+     "ex": "My phone rang during the lecture.",
+     "exKo": "강의 중에 전화가 울렸다."
+    },
+    {
+     "en": "without",
+     "ko": "~ 없이",
+     "form": "unless",
+     "ex": "You cannot enter without a badge.",
+     "exKo": "배지 없이는 못 들어간다."
+    },
+    {
+     "en": "in case of",
+     "ko": "~의 경우 (in case 절은 ~에 대비해)",
+     "form": "in case",
+     "ex": "In case of fire, use the stairs.",
+     "exKo": "불이 나면 계단을 써라."
+    },
+    {
+     "en": "except for",
+     "ko": "~만 빼고",
+     "form": "except that",
+     "ex": "The house is ready except for the door.",
+     "exKo": "문만 빼면 집은 준비됐다."
+    },
+    {
+     "en": "by",
+     "ko": "~까지는",
+     "form": "by the time",
+     "ex": "Send it by Friday.",
+     "exKo": "금요일까지 보내라."
+    }
+   ]
+  },
+  {
+   "title": "접속사 뒤에 분사만",
+   "lead": "주절과 주어가 같거나 it일 때 왼쪽에서 주어 + be를 빼면 오른쪽이다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "while I was waiting",
+     "ko": "기다리는 동안",
+     "form": "while waiting",
+     "ex": "While waiting, I read the menu.",
+     "exKo": "기다리며 메뉴를 읽었다."
+    },
+    {
+     "en": "although he was injured",
+     "ko": "다쳤지만",
+     "form": "although injured",
+     "ex": "Although injured, he finished the race.",
+     "exKo": "다쳤지만 경주를 마쳤다."
+    },
+    {
+     "en": "unless it is stated otherwise",
+     "ko": "달리 말이 없으면",
+     "form": "unless stated otherwise",
+     "ex": "Unless stated otherwise, prices include tax.",
+     "exKo": "별도 표시가 없으면 세금 포함이다."
+    },
+    {
+     "en": "when you are asked",
+     "ko": "요청받으면",
+     "form": "when asked",
+     "ex": "Show your pass when asked.",
+     "exKo": "요청받으면 출입증을 보여라."
+    },
+    {
+     "en": "if it is necessary",
+     "ko": "필요하면",
+     "form": "if necessary",
+     "ex": "I can stay late if necessary.",
+     "exKo": "필요하면 늦게까지 남겠다."
+    },
+    {
+     "en": "once it is opened",
+     "ko": "개봉하면",
+     "form": "once opened",
+     "ex": "Once opened, the jar should be kept cold.",
+     "exKo": "개봉 후에는 병을 차게 둬라."
+    }
+   ]
+  },
+  {
+   "title": "때를 잇는 접속사",
+   "lead": "미래 일이라도 뒤는 주로 현재형이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "by the time",
+     "ko": "~할 때쯤에는",
+     "ex": "By the time you wake up, I will have left.",
+     "exKo": "네가 깰 때쯤 나는 떠나 있을 거다."
+    },
+    {
+     "en": "until",
+     "ko": "~할 때까지 계속",
+     "ex": "Stir until the sugar melts.",
+     "exKo": "설탕이 녹을 때까지 저어라."
+    },
+    {
+     "en": "as soon as",
+     "ko": "~하자마자",
+     "ex": "Text me as soon as you land.",
+     "exKo": "착륙하자마자 문자해."
+    },
+    {
+     "en": "once",
+     "ko": "일단 ~하면",
+     "ex": "Once you learn it, it is easy.",
+     "exKo": "일단 배우면 쉽다."
+    },
+    {
+     "en": "since + 과거",
+     "ko": "~한 이래. 주절은 주로 현재완료",
+     "ex": "I have slept well since I moved.",
+     "exKo": "이사한 뒤로 잘 잔다."
+    },
+    {
+     "en": "not A until B",
+     "ko": "B가 되어서야 A",
+     "ex": "I did not notice until he spoke.",
+     "exKo": "그가 말하고서야 알아챘다."
+    }
+   ]
+  },
+  {
+   "title": "짝으로 오는 때 표현",
+   "lead": "앞말을 보면 뒷말이 정해진다",
+   "view": "words",
+   "items": [
+    {
+     "en": "no sooner A than B",
+     "ko": "A하자마자 B",
+     "ex": "No sooner had I sat down than it rang.",
+     "exKo": "앉자마자 벨이 울렸다."
+    },
+    {
+     "en": "hardly A when B",
+     "ko": "A하자마자 B. before도 쓴다",
+     "ex": "I had hardly left when it began to pour.",
+     "exKo": "나오자마자 비가 쏟아졌다."
+    },
+    {
+     "en": "scarcely A when B",
+     "ko": "hardly와 같다",
+     "ex": "We had scarcely started when he objected.",
+     "exKo": "시작하자마자 그가 반대했다."
+    },
+    {
+     "en": "It was not long before",
+     "ko": "얼마 안 가 ~했다",
+     "ex": "It was not long before she fell asleep.",
+     "exKo": "그는 얼마 안 가 잠들었다."
+    }
+   ]
+  },
+  {
+   "title": "양보",
+   "lead": "예상과 반대되는 결과가 온다",
+   "view": "words",
+   "items": [
+    {
+     "en": "although / though",
+     "ko": "~이지만",
+     "ex": "Though the flat is small, it is bright.",
+     "exKo": "집이 작지만 밝다."
+    },
+    {
+     "en": "even if",
+     "ko": "설령 ~해도. 사실이 아닐 수 있다",
+     "ex": "I will go even if it snows.",
+     "exKo": "눈이 와도 가겠다."
+    },
+    {
+     "en": "even though",
+     "ko": "~인데도. 사실이다",
+     "ex": "He went out even though it was snowing.",
+     "exKo": "눈이 오는데도 나갔다."
+    },
+    {
+     "en": "형용사 + as / though + 주어 + be",
+     "ko": "비록 ~이지만",
+     "ex": "Tired as she was, she kept sewing.",
+     "exKo": "피곤했지만 바느질을 계속했다."
+    },
+    {
+     "en": "whether A or B",
+     "ko": "A든 B든",
+     "ex": "Whether you agree or not, we start at two.",
+     "exKo": "동의하든 말든 두 시에 시작한다."
+    },
+    {
+     "en": "whereas / while",
+     "ko": "~인 반면",
+     "ex": "I like tea, whereas my wife likes coffee.",
+     "exKo": "나는 차를, 아내는 커피를 좋아한다."
+    }
+   ]
+  },
+  {
+   "title": "조건",
+   "lead": "조건 절의 미래 일은 주로 현재형이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "unless",
+     "ko": "~하지 않으면",
+     "ex": "We will walk unless it rains.",
+     "exKo": "비가 안 오면 걷겠다."
+    },
+    {
+     "en": "provided / providing (that)",
+     "ko": "~라는 조건으로",
+     "ex": "You may keep the dog provided it is quiet.",
+     "exKo": "조용하다면 개를 길러도 된다."
+    },
+    {
+     "en": "as long as",
+     "ko": "~하기만 하면",
+     "ex": "Stay as long as you help with dishes.",
+     "exKo": "설거지를 도우면 머물러도 된다."
+    },
+    {
+     "en": "in case",
+     "ko": "~할 경우에 대비해",
+     "ex": "Take a map in case your phone dies.",
+     "exKo": "전화가 꺼질 수 있으니 지도를 챙겨라."
+    },
+    {
+     "en": "assuming / supposing (that)",
+     "ko": "~라고 치면",
+     "ex": "Assuming the bus is on time, we will make it.",
+     "exKo": "버스가 제때 오면 맞출 수 있다."
+    },
+    {
+     "en": "on condition that",
+     "ko": "~라는 조건하에",
+     "ex": "He lent it on condition that I repair it.",
+     "exKo": "수리하는 조건으로 빌려줬다."
+    }
+   ]
+  },
+  {
+   "title": "목적",
+   "lead": "무엇을 하려고 또는 피하려고",
+   "view": "words",
+   "items": [
+    {
+     "en": "so that + can, will, may",
+     "ko": "~하도록",
+     "ex": "Speak up so that everyone can hear.",
+     "exKo": "모두 듣도록 크게 말해라."
+    },
+    {
+     "en": "in order that",
+     "ko": "~하기 위해 (격식)",
+     "ex": "We met early in order that all could attend.",
+     "exKo": "모두 오도록 일찍 만났다."
+    },
+    {
+     "en": "lest + (should) 원형",
+     "ko": "~하지 않도록 (격식). not을 안 쓴다",
+     "ex": "He whispered lest the baby wake.",
+     "exKo": "아기가 깰까 봐 속삭였다."
+    },
+    {
+     "en": "for fear (that)",
+     "ko": "~할까 두려워",
+     "ex": "She hid the cake for fear he would eat it.",
+     "exKo": "그가 먹을까 봐 케이크를 숨겼다."
+    },
+    {
+     "en": "so as to + 원형",
+     "ko": "~하려고. 뒤에 절이 아니다",
+     "ex": "I left early so as to avoid traffic.",
+     "exKo": "차가 밀리지 않게 일찍 나왔다."
+    }
+   ]
+  },
+  {
+   "title": "so와 such",
+   "lead": "뒤 덩어리에 명사가 있는지 본다",
+   "view": "words",
+   "items": [
+    {
+     "en": "so + 형용사, 부사 + that",
+     "ko": "너무 ~해서",
+     "ex": "The soup was so hot that I waited.",
+     "exKo": "수프가 너무 뜨거워 기다렸다."
+    },
+    {
+     "en": "such + (a) 형용사 + 명사 + that",
+     "ko": "너무 ~한 것이라서",
+     "ex": "It was such a good nap that I missed lunch.",
+     "exKo": "낮잠이 너무 달아 점심을 놓쳤다."
+    },
+    {
+     "en": "so + 형용사 + a + 명사",
+     "ko": "관사 위치가 다르다",
+     "ex": "It was so long a queue that we gave up.",
+     "exKo": "줄이 너무 길어 포기했다."
+    },
+    {
+     "en": "so many / few / much / little",
+     "ko": "수량 말 앞은 so",
+     "ex": "There were so many bees that we moved.",
+     "exKo": "벌이 너무 많아 자리를 옮겼다."
+    },
+    {
+     "en": ", so that",
+     "ko": "그래서 (결과)",
+     "ex": "The lights failed, so that we saw nothing.",
+     "exKo": "불이 나가 아무것도 안 보였다."
+    }
+   ]
+  },
+  {
+   "title": "상관접속사",
+   "lead": "짝을 맞추고 같은 모양을 잇는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "both A and B",
+     "ko": "둘 다. 복수 동사",
+     "ex": "Both the door and the window are open.",
+     "exKo": "문과 창이 모두 열려 있다."
+    },
+    {
+     "en": "either A or B",
+     "ko": "둘 중 하나. 동사는 B에",
+     "ex": "Either the boys or their father cooks.",
+     "exKo": "아이들이나 아버지가 요리한다."
+    },
+    {
+     "en": "neither A nor B",
+     "ko": "둘 다 아님. 동사는 주로 B에",
+     "ex": "Neither the host nor the guests were ready.",
+     "exKo": "주인도 손님도 준비가 안 됐다."
+    },
+    {
+     "en": "not only A but also B",
+     "ko": "A뿐 아니라 B. 동사는 B에",
+     "ex": "Not only the seats but also the stage is new.",
+     "exKo": "좌석뿐 아니라 무대도 새것이다."
+    },
+    {
+     "en": "not A but B",
+     "ko": "A가 아니라 B",
+     "ex": "The problem is not money but time.",
+     "exKo": "문제는 돈이 아니라 시간이다."
+    },
+    {
+     "en": "A as well as B",
+     "ko": "B뿐 아니라 A도. 동사는 A에",
+     "ex": "The chef, as well as the waiters, is kind.",
+     "exKo": "종업원뿐 아니라 주방장도 친절하다."
+    }
+   ]
+  },
+  {
+   "title": "명사절: that, whether, what",
+   "lead": "뒤 절의 빈자리와 뜻으로 고른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "that + 완전한 절",
+     "ko": "~라는 것",
+     "ex": "I heard that the clinic moved.",
+     "exKo": "병원이 이사했다고 들었다."
+    },
+    {
+     "en": "what + 불완전한 절",
+     "ko": "~하는 것, 무엇",
+     "ex": "I forgot what I ordered.",
+     "exKo": "뭘 주문했는지 잊었다."
+    },
+    {
+     "en": "whether + 절 (or not)",
+     "ko": "~인지",
+     "ex": "Whether he will come is unclear.",
+     "exKo": "그가 올지는 분명치 않다."
+    },
+    {
+     "en": "whether to + 원형",
+     "ko": "~할지",
+     "ex": "I cannot decide whether to repaint.",
+     "exKo": "다시 칠할지 못 정하겠다."
+    },
+    {
+     "en": "the fact / news / idea that",
+     "ko": "~라는 사실. 뒤는 완전",
+     "ex": "The news that he won spread fast.",
+     "exKo": "그가 이겼다는 소식이 빨리 퍼졌다."
+    },
+    {
+     "en": "how / why / when + 절",
+     "ko": "어떻게, 왜, 언제",
+     "ex": "No one explained why the alarm rang.",
+     "exKo": "경보가 왜 울렸는지 아무도 설명 안 했다."
+    }
+   ]
+  },
+  {
+   "title": "whether와 if",
+   "lead": "if가 못 들어가는 자리가 있다",
+   "view": "pair",
+   "heads": [
+    "whether만",
+    "if도 가능"
+   ],
+   "items": [
+    {
+     "en": "Whether ~ is ... (주어)",
+     "ko": "문장 맨 앞",
+     "form": "I wonder if it is true.",
+     "ex": "Whether it is true does not matter.",
+     "exKo": "사실인지는 중요하지 않다."
+    },
+    {
+     "en": "on whether ~",
+     "ko": "전치사 뒤",
+     "form": "Ask if you are free.",
+     "ex": "It depends on whether you are free.",
+     "exKo": "네가 시간이 되는지에 달렸다."
+    },
+    {
+     "en": "whether to + 원형",
+     "ko": "~할지",
+     "form": "I am unsure if I should.",
+     "ex": "I am unsure whether to accept.",
+     "exKo": "받아들일지 모르겠다."
+    },
+    {
+     "en": "whether or not",
+     "ko": "붙여 쓸 때",
+     "form": "if ~ or not",
+     "ex": "Tell me whether or not you are in.",
+     "exKo": "참여할지 말지 알려 줘."
+    }
+   ]
+  },
+  {
+   "title": "접속부사와 구별",
+   "lead": "절 두 개를 콤마만으로 잇지 못한다",
+   "view": "pair",
+   "heads": [
+    "접속부사",
+    "접속사"
+   ],
+   "items": [
+    {
+     "en": "; however,",
+     "ko": "그러나",
+     "form": ", but",
+     "ex": "I tried; however, the lid stuck.",
+     "exKo": "해 봤지만 뚜껑이 끼었다."
+    },
+    {
+     "en": "; therefore,",
+     "ko": "그러므로",
+     "form": ", so",
+     "ex": "It is late; therefore, we should stop.",
+     "exKo": "늦었으니 그만해야 한다."
+    },
+    {
+     "en": "; moreover,",
+     "ko": "게다가",
+     "form": ", and",
+     "ex": "It is cheap; moreover, it is light.",
+     "exKo": "싸고 게다가 가볍다."
+    },
+    {
+     "en": "; otherwise,",
+     "ko": "안 그러면",
+     "form": ", or",
+     "ex": "Hurry; otherwise, we will be late.",
+     "exKo": "서둘러. 안 그러면 늦는다."
+    },
+    {
+     "en": "; nevertheless,",
+     "ko": "그래도",
+     "form": ", yet",
+     "ex": "He was nervous; nevertheless, he spoke.",
+     "exKo": "떨렸지만 그래도 말했다."
+    }
+   ]
+  },
+  {
+   "title": "헷갈리는 접속사",
+   "lead": "모양이 비슷해도 뜻이 다르다",
+   "view": "words",
+   "items": [
+    {
+     "en": "now that",
+     "ko": "이제 ~하니까",
+     "ex": "Now that the kids have left, it is quiet.",
+     "exKo": "아이들이 가니 조용하다."
+    },
+    {
+     "en": "in that",
+     "ko": "~라는 점에서",
+     "ex": "He is lucky in that his office is close.",
+     "exKo": "직장이 가깝다는 점에서 운이 좋다."
+    },
+    {
+     "en": "as far as",
+     "ko": "~하는 한 (범위)",
+     "ex": "As far as I know, the door is locked.",
+     "exKo": "내가 아는 한 문은 잠겼다."
+    },
+    {
+     "en": "as if / as though",
+     "ko": "마치 ~처럼",
+     "ex": "She talks as if she owned the place.",
+     "exKo": "주인이라도 되는 듯 말한다."
+    },
+    {
+     "en": "nor + 동사 + 주어",
+     "ko": "~도 아니다. 앞이 부정",
+     "ex": "I did not call, nor did I write.",
+     "exKo": "전화도 편지도 안 했다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "A: Why is the hallway so dark?\nB: They're saving power ____ the heat wave.",
+   "options": [
+    "because",
+    "because of",
+    "now that",
+    "in that"
+   ],
+   "answer": 1,
+   "why": "뒤가 명사구 the heat wave라 전치사가 필요하다."
+  },
+  {
+   "q": "____ the recipe seemed simple, my first attempt was a disaster.",
+   "options": [
+    "Despite",
+    "Nevertheless",
+    "Although",
+    "Unless"
+   ],
+   "answer": 2,
+   "why": "뒤가 절이고 결과가 예상과 반대다."
+  },
+  {
+   "q": "Please water the plants ____ I'm away next week.",
+   "options": [
+    "while",
+    "during",
+    "upon",
+    "meanwhile"
+   ],
+   "answer": 0,
+   "why": "I am away라는 절을 이끄는 접속사가 필요하다."
+  },
+  {
+   "q": "Take an extra battery ____ the first one runs out on the hike.",
+   "options": [
+    "in case of",
+    "unless",
+    "so that",
+    "in case"
+   ],
+   "answer": 3,
+   "why": "뒤가 절이고 일어날 수 있는 일에 대비한다."
+  },
+  {
+   "q": "The landlord won't repaint the walls ____ the tenant pays half.",
+   "options": [
+    "if not for",
+    "unless",
+    "without",
+    "despite"
+   ],
+   "answer": 1,
+   "why": "세입자가 반을 내지 않으면 칠하지 않는다는 조건이다."
+  },
+  {
+   "q": "He labeled every box ____ the movers would know where to put it.",
+   "options": [
+    "in order to",
+    "lest",
+    "so that",
+    "because of"
+   ],
+   "answer": 2,
+   "why": "뒤에 would know가 있는 목적의 절이다."
+  },
+  {
+   "q": "A: Did you like the concert?\nB: It was ____ that we stayed for the encore.",
+   "options": [
+    "such a lovely evening",
+    "so lovely evening",
+    "such lovely a evening",
+    "so a lovely evening"
+   ],
+   "answer": 0,
+   "why": "such + a + 형용사 + 명사 순서다."
+  },
+  {
+   "q": "Neither the manager nor the clerks ____ the new system yet.",
+   "options": [
+    "understands",
+    "is understanding",
+    "has understood",
+    "understand"
+   ],
+   "answer": 3,
+   "why": "neither A nor B는 가까운 B인 the clerks에 맞춘다."
+  },
+  {
+   "q": "The two plans differ ____ one can be finished this year.",
+   "options": [
+    "in which",
+    "in that",
+    "that",
+    "because of"
+   ],
+   "answer": 1,
+   "why": "~라는 점에서는 in that이다."
+  },
+  {
+   "q": "We argued over ____ the fence should be replaced.",
+   "options": [
+    "if",
+    "that",
+    "whether",
+    "what"
+   ],
+   "answer": 2,
+   "why": "전치사 뒤의 ~인지는 whether다."
+  },
+  {
+   "q": "A: How was the cooking class?\nB: Great. ____ the teacher showed us was easy to copy.",
+   "options": [
+    "That",
+    "Which",
+    "Whether",
+    "What"
+   ],
+   "answer": 3,
+   "why": "showed의 직접목적어가 빈 명사절이 주어다."
+  },
+  {
+   "q": "____ you've finished your vegetables, you may have dessert.",
+   "options": [
+    "Now that",
+    "So that",
+    "Unless",
+    "Despite"
+   ],
+   "answer": 0,
+   "why": "이제 다 먹었으니라는 이유다."
+  },
+  {
+   "q": "The trail is steep; ____, children often manage it without help.",
+   "options": [
+    "although",
+    "nevertheless",
+    "despite",
+    "whereas"
+   ],
+   "answer": 1,
+   "why": "세미콜론 뒤, 콤마 앞은 접속부사 자리다."
+  },
+  {
+   "q": "Exhausted ____ he was, the baker stayed to clean the ovens.",
+   "options": [
+    "so",
+    "despite",
+    "as",
+    "however"
+   ],
+   "answer": 2,
+   "why": "형용사 + as + 주어 + be는 양보다."
+  },
+  {
+   "q": "You can use the study room ____ you keep your voice down.",
+   "options": [
+    "as well as",
+    "as far as",
+    "as soon as",
+    "as long as"
+   ],
+   "answer": 3,
+   "why": "~하기만 하면이라는 조건이다."
+  },
+  {
+   "q": "No sooner had I hung up ____ the phone rang again.",
+   "options": [
+    "than",
+    "when",
+    "that",
+    "then"
+   ],
+   "answer": 0,
+   "why": "no sooner의 짝은 than이다."
+  },
+  {
+   "q": "틀린 문장은? (a) The museum cafe reopened last week. (b) It now opens an hour earlier. (c) Despite the menu is shorter, people seem pleased. (d) The coffee is better than before.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "why": "despite 뒤에 절이 왔다. although를 써야 한다."
+  },
+  {
+   "q": "틀린 문장은? (a) A: Are we still meeting at six? (b) B: Unless you don't mind, let's make it seven. (c) A: That works for me. (d) B: Great, I'll book a table after I finish work.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 1,
+   "why": "괜찮다면이라는 뜻이므로 If you don't mind여야 한다."
+  },
+  {
+   "q": "틀린 문장은? (a) Our team tested two kinds of soil. (b) The first drained quickly, the second however held water. (c) We chose the second for the herbs. (d) They have grown well since we planted them.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 1,
+   "why": "however만으로는 두 절을 잇지 못한다. 세미콜론이 필요하다."
+  },
+  {
+   "q": "Stay on the line ____ an agent answers your call.",
+   "options": [
+    "by",
+    "until",
+    "by the time of",
+    "during"
+   ],
+   "answer": 1,
+   "why": "대답할 때까지 계속 기다리는 것이고 뒤가 절이다."
+  }
+ ]
+}

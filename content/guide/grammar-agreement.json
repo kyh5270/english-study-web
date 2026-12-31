@@ -1,0 +1,900 @@
+{
+ "id": "grammar-agreement",
+ "title": "수 일치",
+ "summary": "수식어를 걷어 내고 진짜 주어를 찾아 동사의 수를 맞춘다.",
+ "steps": [
+  {
+   "do": "동사에서 거꾸로 찾기",
+   "seconds": 3,
+   "how": "동사를 보면 누가 그 일을 하는지 묻는다. 바로 앞 명사가 주어라고 믿지 않는다."
+  },
+  {
+   "do": "수식어를 괄호로 묶기",
+   "seconds": 5,
+   "how": "전치사구, 관계사절, 분사구, 콤마 삽입구를 빼면 진짜 주어가 남는다."
+  },
+  {
+   "do": "주어 종류 판정",
+   "seconds": 5,
+   "how": "of 앞이 some, half면 뒤 명사를, the number면 number를 본다. or, nor는 뒤쪽을 본다."
+  },
+  {
+   "do": "도치와 관계절 확인",
+   "seconds": 4,
+   "how": "there, here, never 같은 부정 부사로 시작하면 도치를 의심한다. 주어가 동사나 조동사 뒤에 있다. who, that 뒤 동사는 선행사에 맞춘다."
+  },
+  {
+   "do": "시제와 함께 맞추기",
+   "seconds": 3,
+   "how": "보기에 시제가 섞였으면 수를 먼저 거른 뒤 때를 맞춘다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "대화형: 도치",
+   "text": "A: Is the craft table ready for the children?\nB: Almost. {{y|There}} _____ {{g|several pairs}} of scissors in the drawer that we can add.",
+   "question": "빈칸에 알맞은 것은?",
+   "options": [
+    "is",
+    "are",
+    "was",
+    "has"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "문장 시작 보기",
+     "say": "there로 시작하니 주어는 빈칸 뒤에 있다."
+    },
+    {
+     "do": "주어 찾기",
+     "say": "several pairs가 주어이고 복수다."
+    },
+    {
+     "do": "때 확인",
+     "say": "지금 서랍에 있는 것이므로 are다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "단수",
+     "why": "주어 several pairs는 복수다"
+    },
+    {
+     "at": 2,
+     "tag": "때",
+     "why": "지금 일이라 과거를 쓰지 않는다"
+    },
+    {
+     "at": 3,
+     "tag": "동사",
+     "why": "there has로는 \"있다\"를 말하지 않는다"
+    }
+   ]
+  },
+  {
+   "title": "문장형: 긴 주어",
+   "text": "The {{g|quality}} {{p|of the tomatoes sold at these roadside stands}} _____ usually excellent.",
+   "question": "빈칸에 알맞은 것은?",
+   "options": [
+    "is",
+    "are",
+    "have been",
+    "being"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "주어 후보",
+     "say": "quality, tomatoes, stands 가운데 고른다."
+    },
+    {
+     "do": "수식어 걷기",
+     "say": "of부터 stands까지는 quality를 꾸미는 말이다."
+    },
+    {
+     "do": "맞추기",
+     "say": "주어 quality는 단수이고 usually는 늘 그런 일이므로 is다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "가까운말",
+     "why": "복수 stands에 맞춘 함정이다"
+    },
+    {
+     "at": 2,
+     "tag": "복수",
+     "why": "have는 단수 주어에 쓰지 않는다"
+    },
+    {
+     "at": 3,
+     "tag": "동사 없음",
+     "why": "being은 문장의 동사가 될 수 없다"
+    }
+   ]
+  },
+  {
+   "title": "오류 찾기: 관계절",
+   "text": "(a) Our street has a small repair shop that opens late.\n(b) The owner is one of {{g|those people}} who {{y|enjoys}} solving puzzles.\n(c) Each of his tools has its own place on the wall.\n(d) Half of the radios on the shelf are waiting for parts.",
+   "question": "문법상 틀린 문장은?",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "관계절 확인",
+     "say": "(b)의 who 앞 선행사를 찾는다."
+    },
+    {
+     "do": "선행사 판정",
+     "say": "one of those people who에서 who는 people을 받는다."
+    },
+    {
+     "do": "판단",
+     "say": "복수이므로 enjoy여야 한다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "정상",
+     "why": "shop이 단수라 opens가 맞다"
+    },
+    {
+     "at": 2,
+     "tag": "정상",
+     "why": "each of + 복수명사는 단수 동사다"
+    },
+    {
+     "at": 3,
+     "tag": "정상",
+     "why": "half of 뒤가 복수명사라 are다"
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "가까운 명사에 맞춤",
+   "bad": "The list of items are on the desk.",
+   "good": "The list of items is on the desk.",
+   "why": "주어는 list다. of items는 꾸미는 말이다."
+  },
+  {
+   "name": "the number와 a number",
+   "bad": "The number of visitors have doubled.",
+   "good": "The number of visitors has doubled.",
+   "why": "the number of는 \"수\"라서 단수다. a number of는 \"여러\"라서 복수다."
+  },
+  {
+   "name": "as well as에 끌림",
+   "bad": "The manager, as well as the clerks, are busy.",
+   "good": "The manager, as well as the clerks, is busy.",
+   "why": "as well as 뒤는 덧붙인 말이다. 앞 주어에 맞춘다."
+  },
+  {
+   "name": "every 뒤 복수 착각",
+   "bad": "Every students have a locker.",
+   "good": "Every student has a locker.",
+   "why": "every와 each 뒤는 단수명사와 단수 동사다."
+  },
+  {
+   "name": "-s로 끝나는 단수",
+   "bad": "Economics are her favorite subject.",
+   "good": "Economics is her favorite subject.",
+   "why": "학문 이름은 -s가 붙어도 단수다."
+  },
+  {
+   "name": "금액을 복수로 봄",
+   "bad": "Fifty dollars are too much for that hat.",
+   "good": "Fifty dollars is too much for that hat.",
+   "why": "한 덩어리 금액, 시간, 거리는 단수다."
+  },
+  {
+   "name": "police를 단수로 봄",
+   "bad": "The police is looking into it.",
+   "good": "The police are looking into it.",
+   "why": "police는 복수 취급한다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "the number와 a number",
+   "lead": "관사 하나로 수가 바뀐다",
+   "view": "pair",
+   "heads": [
+    "단수 동사",
+    "복수 동사"
+   ],
+   "items": [
+    {
+     "en": "the number of cars",
+     "ko": "수 / 여러",
+     "form": "a number of cars",
+     "ex": "A number of cars are parked outside.",
+     "exKo": "밖에 차 여러 대가 주차돼 있다."
+    },
+    {
+     "en": "the range of goods",
+     "ko": "범위 / 여러",
+     "form": "a range of goods",
+     "ex": "The range of goods is wide.",
+     "exKo": "상품의 폭이 넓다."
+    },
+    {
+     "en": "the variety of food",
+     "ko": "다양성 / 여러",
+     "form": "a variety of foods",
+     "ex": "A variety of foods are served.",
+     "exKo": "여러 음식이 나온다."
+    }
+   ]
+  },
+  {
+   "title": "늘 단수로 받는 주어",
+   "lead": "하나씩 따지는 말과 절",
+   "view": "words",
+   "items": [
+    {
+     "en": "each / every + 단수명사",
+     "ko": "각각, 모든",
+     "ex": "Every room has a window.",
+     "exKo": "모든 방에 창문이 있다."
+    },
+    {
+     "en": "each of / one of + 복수명사",
+     "ko": "~ 각자 / ~ 중 하나",
+     "ex": "One of the lights is out.",
+     "exKo": "전등 하나가 나갔다."
+    },
+    {
+     "en": "everyone, somebody, nothing",
+     "ko": "-one, -body, -thing",
+     "ex": "Everyone knows the song.",
+     "exKo": "모두가 그 노래를 안다."
+    },
+    {
+     "en": "many a + 단수명사",
+     "ko": "많은(격식)",
+     "ex": "Many a traveler has stopped here.",
+     "exKo": "많은 여행자가 여기 들렀다."
+    },
+    {
+     "en": "more than one + 단수명사",
+     "ko": "둘 이상(모양은 단수)",
+     "ex": "More than one person has asked.",
+     "exKo": "여러 사람이 물었다."
+    },
+    {
+     "en": "-ing / to / that 절 주어",
+     "ko": "절 하나는 단수",
+     "ex": "Growing herbs takes patience.",
+     "exKo": "허브를 키우는 데는 인내가 든다."
+    }
+   ]
+  },
+  {
+   "title": "뒤 명사를 따르는 부분 표현",
+   "lead": "of 뒤가 단수면 단수, 복수면 복수",
+   "view": "words",
+   "items": [
+    {
+     "en": "some / most / all of",
+     "ko": "일부, 대부분, 전부",
+     "ex": "Most of the milk has gone bad.",
+     "exKo": "우유 대부분이 상했다."
+    },
+    {
+     "en": "half / part / the rest of",
+     "ko": "절반, 일부, 나머지",
+     "ex": "The rest of the seats are free.",
+     "exKo": "나머지 좌석은 비었다."
+    },
+    {
+     "en": "분수 of (two thirds of)",
+     "ko": "~분의 몇",
+     "ex": "Two thirds of the cake is gone.",
+     "exKo": "케이크의 3분의 2가 없어졌다."
+    },
+    {
+     "en": "percent of",
+     "ko": "퍼센트",
+     "ex": "Ten percent of the staff work nights.",
+     "exKo": "직원 열 명 중 한 명은 밤에 일한다."
+    },
+    {
+     "en": "a lot of / plenty of",
+     "ko": "많은",
+     "ex": "Plenty of chairs are available.",
+     "exKo": "의자가 넉넉하다."
+    },
+    {
+     "en": "none of + 복수명사",
+     "ko": "하나도(단수도 복수도 씀)",
+     "ex": "None of the shops are open.",
+     "exKo": "문 연 가게가 없다."
+    }
+   ]
+  },
+  {
+   "title": "or, nor 주어",
+   "lead": "동사에 가까운 쪽에 맞춘다",
+   "view": "words",
+   "items": [
+    {
+     "en": "either A or B",
+     "ko": "B에 일치",
+     "ex": "Either you or Tom has to go.",
+     "exKo": "너나 톰 중 하나는 가야 한다."
+    },
+    {
+     "en": "neither A nor B",
+     "ko": "B에 일치",
+     "ex": "Neither the cup nor the plates are clean.",
+     "exKo": "컵도 접시도 깨끗하지 않다."
+    },
+    {
+     "en": "not only A but also B",
+     "ko": "B에 일치",
+     "ex": "Not only I but also she is tired.",
+     "exKo": "나뿐 아니라 그녀도 피곤하다."
+    },
+    {
+     "en": "not A but B",
+     "ko": "B에 일치",
+     "ex": "Not the price but the colors are the issue.",
+     "exKo": "가격이 아니라 색이 문제다."
+    },
+    {
+     "en": "either / neither of + 복수명사",
+     "ko": "격식은 단수, 구어는 복수도",
+     "ex": "Neither of the answers is right.",
+     "exKo": "두 답 다 틀렸다."
+    }
+   ]
+  },
+  {
+   "title": "A에 맞출까, 둘 다일까",
+   "lead": "덧붙인 말은 수에 넣지 않는다",
+   "view": "pair",
+   "heads": [
+    "A에 일치",
+    "복수"
+   ],
+   "items": [
+    {
+     "en": "A as well as B",
+     "ko": "~도 / 둘 다",
+     "form": "both A and B",
+     "ex": "Both the lid and the box are red.",
+     "exKo": "뚜껑과 상자 모두 빨갛다."
+    },
+    {
+     "en": "A along with B",
+     "ko": "함께 / 와",
+     "form": "A and B",
+     "ex": "The chef, along with his aides, is here.",
+     "exKo": "주방장이 조수들과 함께 와 있다."
+    },
+    {
+     "en": "A in addition to B",
+     "ko": "덧붙임 / 나열",
+     "form": "A, B, and C",
+     "ex": "The sink, the stove, and the fridge are new.",
+     "exKo": "개수대, 화구, 냉장고가 새것이다."
+    }
+   ]
+  },
+  {
+   "title": "and인데 단수",
+   "lead": "한 사람, 한 벌이면 단수다",
+   "view": "words",
+   "items": [
+    {
+     "en": "bread and butter",
+     "ko": "버터 바른 빵",
+     "ex": "Bread and butter is enough for me.",
+     "exKo": "버터 바른 빵이면 충분하다."
+    },
+    {
+     "en": "curry and rice",
+     "ko": "카레라이스",
+     "ex": "Curry and rice is on the menu.",
+     "exKo": "카레라이스가 메뉴에 있다."
+    },
+    {
+     "en": "a poet and teacher",
+     "ko": "시인이자 교사(한 사람)",
+     "ex": "The poet and teacher is retiring.",
+     "exKo": "시인이자 교사인 그가 은퇴한다."
+    },
+    {
+     "en": "trial and error",
+     "ko": "시행착오",
+     "ex": "Trial and error is part of cooking.",
+     "exKo": "시행착오는 요리의 일부다."
+    }
+   ]
+  },
+  {
+   "title": "관계사절의 동사",
+   "lead": "선행사에 맞춘다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "one of the + 복수 + who",
+     "ko": "복수 선행사",
+     "form": "who are / have",
+     "ex": "She is one of the nurses who work nights.",
+     "exKo": "그녀는 밤 근무 간호사 중 하나다."
+    },
+    {
+     "en": "the only one of + 복수 + who",
+     "ko": "the only one",
+     "form": "who is / has",
+     "ex": "He is the only one of us who drives.",
+     "exKo": "우리 중 운전하는 사람은 그뿐이다."
+    },
+    {
+     "en": "the man who",
+     "ko": "단수",
+     "form": "who lives",
+     "ex": "The man who lives upstairs sings.",
+     "exKo": "위층에 사는 남자는 노래한다."
+    },
+    {
+     "en": "the shoes that",
+     "ko": "복수",
+     "form": "that are",
+     "ex": "The shoes that are on sale fit well.",
+     "exKo": "할인하는 신발은 잘 맞는다."
+    },
+    {
+     "en": "앞 절 전체, which",
+     "ko": "절은 단수",
+     "form": "which is / was",
+     "ex": "He came early, which was a surprise.",
+     "exKo": "그가 일찍 와서 놀라웠다."
+    }
+   ]
+  },
+  {
+   "title": "주어가 뒤에 있는 문장",
+   "lead": "동사 뒤의 명사에 맞춘다",
+   "view": "words",
+   "items": [
+    {
+     "en": "There is / are",
+     "ko": "있다",
+     "ex": "There are two routes to the lake.",
+     "exKo": "호수로 가는 길은 둘이다."
+    },
+    {
+     "en": "Here comes / come",
+     "ko": "여기 온다",
+     "ex": "Here come the buses.",
+     "exKo": "버스들이 온다."
+    },
+    {
+     "en": "장소구 + 동사 + 주어",
+     "ko": "장소를 앞세움",
+     "ex": "Behind the barn stand two old pear trees.",
+     "exKo": "헛간 뒤에 오래된 배나무 두 그루가 있다."
+    },
+    {
+     "en": "Only then do / does",
+     "ko": "그제야",
+     "ex": "Only then does the light turn on.",
+     "exKo": "그제야 불이 켜진다."
+    },
+    {
+     "en": "nor / neither + 동사 + 주어",
+     "ko": "~도 아니다",
+     "ex": "I don't ski, nor do my friends.",
+     "exKo": "나도 친구들도 스키를 안 탄다."
+    },
+    {
+     "en": "Among ... are + 복수",
+     "ko": "~ 중에 있다",
+     "ex": "Among the prizes are two bikes.",
+     "exKo": "상품 중에는 자전거 두 대가 있다."
+    }
+   ]
+  },
+  {
+   "title": "금액, 시간, 거리, 이름",
+   "lead": "한 덩어리면 단수다",
+   "view": "words",
+   "items": [
+    {
+     "en": "금액",
+     "ko": "한 액수",
+     "ex": "Ten thousand won is enough.",
+     "exKo": "만 원이면 충분하다."
+    },
+    {
+     "en": "시간",
+     "ko": "한 기간",
+     "ex": "Three hours is a long wait.",
+     "exKo": "세 시간은 긴 기다림이다."
+    },
+    {
+     "en": "거리, 무게",
+     "ko": "한 길이, 한 양",
+     "ex": "Five kilometers is not far.",
+     "exKo": "5킬로미터는 멀지 않다."
+    },
+    {
+     "en": "작품, 책 제목",
+     "ko": "복수 모양이어도 하나",
+     "ex": "\"Silent Rivers\" is a short novel.",
+     "exKo": "Silent Rivers는 짧은 소설이다."
+    },
+    {
+     "en": "the United States, the Netherlands",
+     "ko": "나라 이름",
+     "ex": "The Netherlands is very flat.",
+     "exKo": "네덜란드는 매우 평평하다."
+    }
+   ]
+  },
+  {
+   "title": "-s로 끝나는 단수",
+   "lead": "학문, 병, 놀이 이름",
+   "view": "words",
+   "items": [
+    {
+     "en": "mathematics, physics, economics",
+     "ko": "학문",
+     "ex": "Physics is taught on Fridays.",
+     "exKo": "물리는 금요일에 가르친다."
+    },
+    {
+     "en": "news",
+     "ko": "소식",
+     "ex": "The news is encouraging.",
+     "exKo": "소식이 희망적이다."
+    },
+    {
+     "en": "measles",
+     "ko": "홍역",
+     "ex": "Measles spreads very easily.",
+     "exKo": "홍역은 매우 쉽게 퍼진다."
+    },
+    {
+     "en": "billiards, darts",
+     "ko": "놀이",
+     "ex": "Darts is popular at the club.",
+     "exKo": "다트는 그 동호회에서 인기다."
+    },
+    {
+     "en": "statistics, politics의 예외",
+     "ko": "수치, 견해를 뜻하면 복수",
+     "ex": "These statistics are out of date.",
+     "exKo": "이 통계 수치는 오래됐다."
+    }
+   ]
+  },
+  {
+   "title": "단수 모양과 복수 취급",
+   "lead": "셀 수 있는지와 모양을 따로 본다",
+   "view": "pair",
+   "heads": [
+    "단수 동사",
+    "복수 동사"
+   ],
+   "items": [
+    {
+     "en": "furniture",
+     "ko": "가구 / 경찰",
+     "form": "police",
+     "ex": "The furniture is new.",
+     "exKo": "가구가 새것이다."
+    },
+    {
+     "en": "equipment",
+     "ko": "장비 / 사람들",
+     "form": "people",
+     "ex": "Some people are waiting.",
+     "exKo": "몇 사람이 기다리고 있다."
+    },
+    {
+     "en": "information",
+     "ko": "정보 / 소 떼",
+     "form": "cattle",
+     "ex": "The cattle are in the field.",
+     "exKo": "소들이 들판에 있다."
+    },
+    {
+     "en": "a pair of glasses",
+     "ko": "한 벌 / 안경",
+     "form": "glasses",
+     "ex": "My glasses are dirty.",
+     "exKo": "내 안경이 더럽다."
+    },
+    {
+     "en": "the rich man",
+     "ko": "부자 / 부자들",
+     "form": "the rich",
+     "ex": "The rich are not always happy.",
+     "exKo": "부자가 늘 행복한 것은 아니다."
+    }
+   ]
+  },
+  {
+   "title": "집합명사와 같은 모양 명사",
+   "lead": "보는 관점에 따라 달라진다",
+   "view": "words",
+   "items": [
+    {
+     "en": "team, family, committee",
+     "ko": "한 덩어리로 보면 주로 단수",
+     "ex": "The committee meets on Monday.",
+     "exKo": "위원회는 월요일에 모인다."
+    },
+    {
+     "en": "영국식 team + 복수",
+     "ko": "구성원 각자를 말할 때",
+     "ex": "My family are all early risers.",
+     "exKo": "우리 가족은 모두 일찍 일어난다."
+    },
+    {
+     "en": "series, species",
+     "ko": "단복수 같은 모양",
+     "ex": "This species is rare.",
+     "exKo": "이 종은 희귀하다."
+    },
+    {
+     "en": "means",
+     "ko": "수단(단복수 같음)",
+     "ex": "Every means has been tried.",
+     "exKo": "모든 수단을 써 봤다."
+    },
+    {
+     "en": "staff",
+     "ko": "직원(복수도 흔함)",
+     "ex": "The staff are very helpful.",
+     "exKo": "직원들이 아주 친절하다."
+    }
+   ]
+  },
+  {
+   "title": "what 절과 it 강조",
+   "lead": "절 주어의 수를 판단한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "What + 절 + is",
+     "ko": "주로 단수",
+     "ex": "What he needs is rest.",
+     "exKo": "그에게 필요한 것은 휴식이다."
+    },
+    {
+     "en": "What ... are + 복수",
+     "ko": "보어가 뚜렷한 복수일 때",
+     "ex": "What we sell are used books.",
+     "exKo": "우리가 파는 것은 헌책이다."
+    },
+    {
+     "en": "It is + 복수 + that are",
+     "ko": "it은 늘 is / was",
+     "ex": "It is the stairs that are slippery.",
+     "exKo": "미끄러운 것은 계단이다."
+    },
+    {
+     "en": "Whether ... is",
+     "ko": "whether 절은 단수",
+     "ex": "Whether he comes is unclear.",
+     "exKo": "그가 올지는 분명하지 않다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "The keys to the storage room _____ on the hook by the door.",
+   "options": [
+    "is",
+    "has been",
+    "are",
+    "was"
+   ],
+   "answer": 2,
+   "why": "주어는 keys라 복수다."
+  },
+  {
+   "q": "A: Why is the lobby so crowded?\nB: A number of guests _____ for the same shuttle.",
+   "options": [
+    "are waiting",
+    "is waiting",
+    "waits",
+    "has waited"
+   ],
+   "answer": 0,
+   "why": "a number of + 복수명사는 복수 동사다."
+  },
+  {
+   "q": "The number of households with a pet _____ in recent years.",
+   "options": [
+    "have grown",
+    "grow",
+    "are growing",
+    "has grown"
+   ],
+   "answer": 3,
+   "why": "the number of는 단수다."
+  },
+  {
+   "q": "Neither the coach nor the players _____ about the schedule change.",
+   "options": [
+    "was told",
+    "were told",
+    "has been told",
+    "telling"
+   ],
+   "answer": 1,
+   "why": "nor 뒤 players에 맞춘다."
+  },
+  {
+   "q": "The head nurse, together with two interns, _____ the night ward.",
+   "options": [
+    "cover",
+    "covers",
+    "are covering",
+    "have covered"
+   ],
+   "answer": 1,
+   "why": "together with 뒤는 주어의 수에 넣지 않는다."
+  },
+  {
+   "q": "On most days, about a third of the bread _____ still unsold at closing time.",
+   "options": [
+    "are",
+    "were",
+    "have been",
+    "is"
+   ],
+   "answer": 3,
+   "why": "bread는 셀 수 없어 단수다."
+  },
+  {
+   "q": "Three quarters of the volunteers _____ college students.",
+   "options": [
+    "are",
+    "is",
+    "has been",
+    "being"
+   ],
+   "answer": 0,
+   "why": "volunteers가 복수라 복수 동사다."
+  },
+  {
+   "q": "He is the only one of the drivers who _____ the mountain road.",
+   "options": [
+    "know",
+    "are knowing",
+    "knows",
+    "have known"
+   ],
+   "answer": 2,
+   "why": "the only one이 선행사라 단수다."
+  },
+  {
+   "q": "This is one of the few cafés that _____ open past midnight.",
+   "options": [
+    "stays",
+    "is staying",
+    "has stayed",
+    "stay"
+   ],
+   "answer": 3,
+   "why": "that은 복수 cafés를 받는다."
+  },
+  {
+   "q": "On the top shelf _____ two jars of homemade jam.",
+   "options": [
+    "sit",
+    "sits",
+    "is sitting",
+    "has sat"
+   ],
+   "answer": 0,
+   "why": "도치된 주어 two jars가 복수다."
+  },
+  {
+   "q": "A: I've never tried rock climbing.\nB: Neither _____ my brothers.",
+   "options": [
+    "has",
+    "having",
+    "have",
+    "are"
+   ],
+   "answer": 2,
+   "why": "have tried를 받고 주어 my brothers가 복수다."
+  },
+  {
+   "q": "Twenty minutes _____ not enough to cook this dish.",
+   "options": [
+    "are",
+    "is",
+    "have been",
+    "were being"
+   ],
+   "answer": 1,
+   "why": "한 덩어리 시간은 단수다."
+  },
+  {
+   "q": "Keeping receipts for large purchases _____ a good habit.",
+   "options": [
+    "is",
+    "are",
+    "have been",
+    "being"
+   ],
+   "answer": 0,
+   "why": "-ing 주어는 단수다."
+  },
+  {
+   "q": "Every seat in the front rows _____ already been taken.",
+   "options": [
+    "have",
+    "are",
+    "has",
+    "is"
+   ],
+   "answer": 2,
+   "why": "every + 단수명사이고 been p.p. 앞은 has다."
+  },
+  {
+   "q": "Mathematics _____ easier for me once I started drawing graphs.",
+   "options": [
+    "become",
+    "became",
+    "have become",
+    "are becoming"
+   ],
+   "answer": 1,
+   "why": "학문 이름은 단수이고 지난 일이다."
+  },
+  {
+   "q": "문법상 틀린 문장은?\n(a) The community garden has thirty plots.\n(b) Each of them are rented for one year.\n(c) The people who use them share their tools.\n(d) There is also a shed for seeds.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 1,
+   "why": "each of + 복수명사는 단수 동사 is다."
+  },
+  {
+   "q": "문법상 틀린 문장은?\n(a) A: The information you sent was very useful.\n(b) B: I'm glad. Was the price list clear?\n(c) A: Yes, but some of the photos was too dark.\n(d) B: I'll send brighter ones tonight.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "why": "some of + 복수명사는 were를 쓴다."
+  },
+  {
+   "q": "문법상 틀린 문장은?\n(a) Sleeping well helps people remember things.\n(b) Researchers have studied this for years.\n(c) The results of one small test was surprising.\n(d) A short nap improved the scores.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "why": "주어 results가 복수라 were다."
+  }
+ ]
+}

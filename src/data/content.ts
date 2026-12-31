@@ -1,5 +1,6 @@
 import type { Accent } from '../domain/voice'
 import type { Exam } from '../domain/exams'
+import type { Lesson } from '../domain/guide'
 import type { Track } from '../domain/progress'
 import { readPauses, type WordEdits } from '../domain/words'
 import type { SpeakingUnit, TalkScene, TepsUnit, WordEntry, WritingTask } from '../domain/content'
@@ -17,6 +18,7 @@ const once = <T,>(load: () => Promise<{ default: unknown }[]>) => {
 export const loadSpeaking = once<SpeakingUnit>(() => Promise.all([
   import('../../content/speaking/read.json'), import('../../content/speaking/picture.json'), import('../../content/speaking/respond.json'),
   import('../../content/speaking/info.json'), import('../../content/speaking/bank.json'), import('../../content/speaking/opinion.json'),
+  import('../../content/speaking/picture-town.json'), import('../../content/speaking/picture-life.json'), import('../../content/speaking/mock-5-8.json'),
 ]))
 export const loadTalk = once<TalkScene>(() => Promise.all([
   import('../../content/talk/daily.json'), import('../../content/talk/travel.json'), import('../../content/talk/work.json'), import('../../content/talk/bank.json'),
@@ -54,12 +56,23 @@ export const loadVoiceNames = async (): Promise<Record<Accent, ReadonlySet<strin
 let pauses: Promise<Map<string, number[]>> | null = null
 export const loadPauses = () => (pauses ??= import('../../content/words/pauses.json').then((f) => readPauses(f.default)))
 export const loadTeps: Record<TepsSectionId, () => Promise<TepsUnit[]>> = {
-  listening: once<TepsUnit>(() => Promise.all([import('../../content/teps/listening-1.json'), import('../../content/teps/listening-2.json'), import('../../content/teps/bank-listening.json')])),
+  listening: once<TepsUnit>(() => Promise.all([import('../../content/teps/listening-1.json'), import('../../content/teps/listening-2.json'), import('../../content/teps/bank-listening.json'), import('../../content/teps/listening-3.json'), import('../../content/teps/listening-4.json')])),
   language: once<TepsUnit>(() => Promise.all([
-    import('../../content/teps/vocab-1.json'), import('../../content/teps/vocab-2.json'), import('../../content/teps/grammar-1.json'), import('../../content/teps/grammar-2.json'), import('../../content/teps/bank-language.json'),
+    import('../../content/teps/vocab-1.json'), import('../../content/teps/vocab-2.json'), import('../../content/teps/grammar-1.json'), import('../../content/teps/grammar-2.json'), import('../../content/teps/bank-language.json'), import('../../content/teps/vocab-3.json'), import('../../content/teps/vocab-4.json'), import('../../content/teps/grammar-3.json'), import('../../content/teps/grammar-4.json'),
   ])),
-  reading: once<TepsUnit>(() => Promise.all([import('../../content/teps/reading-1.json'), import('../../content/teps/reading-2.json'), import('../../content/teps/bank-reading.json')])),
+  reading: once<TepsUnit>(() => Promise.all([import('../../content/teps/reading-1.json'), import('../../content/teps/reading-2.json'), import('../../content/teps/bank-reading.json'), import('../../content/teps/reading-3.json'), import('../../content/teps/reading-4.json')])),
 }
 
 let tepsAll: Promise<Record<TepsSectionId, TepsUnit[]>> | null = null
 export const loadTepsAll = () => (tepsAll ??= Promise.all([loadTeps.listening(), loadTeps.language(), loadTeps.reading()]).then(([listening, language, reading]) => ({ listening, language, reading })))
+
+const lessonFiles = import.meta.glob<{ default: unknown }>('../../content/guide/*.json')
+const lessons = new Map<string, Promise<Lesson | null>>()
+export function loadLesson(id: string): Promise<Lesson | null> {
+  const file = lessonFiles[`../../content/guide/${id}.json`]
+  const kept = lessons.get(id)
+  if (kept) return kept
+  const next = file ? file().then((f) => f.default as Lesson).catch(forget(() => { lessons.delete(id) })) : Promise.resolve(null)
+  lessons.set(id, next)
+  return next
+}

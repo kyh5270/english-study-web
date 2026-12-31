@@ -1,0 +1,689 @@
+{
+ "id": "teps-r2",
+ "title": "흐름",
+ "summary": "첫 문장이 약속한 초점을 잡고, 그 초점에서 벗어난 한 문장을 고른다.",
+ "steps": [
+  {
+   "do": "첫 문장에서 초점 잡기",
+   "seconds": 10,
+   "how": "무엇의 어떤 점인지 두세 낱말로 정한다. 예: 정원, 아이가 배우는 것. 소재만 잡으면 안 된다."
+  },
+  {
+   "do": "(a)부터 차례로 대조하기",
+   "seconds": 25,
+   "how": "각 문장이 초점을 설명, 예시, 결과로 받치면 O, 낱말만 겹치면 세모를 친다."
+  },
+  {
+   "do": "연결어와 가리킴 확인",
+   "seconds": 15,
+   "how": "this, these, also, however가 앞의 무엇을 받는지 찾는다. 받을 것이 없으면 의심한다."
+  },
+  {
+   "do": "빼고 다시 읽기",
+   "seconds": 10,
+   "how": "고른 문장을 빼고 앞뒤가 이어지는지 본다. 이어지면 답으로 정하고 다음 문항으로 간다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "소재만 같은 문장",
+   "text": "{{y|A school garden can teach children things that are hard to learn from a page.}}\n(a) {{p|By tending seedlings, pupils see for themselves how light and water affect growth.}}\n(b) {{g|Many garden centers offer discounts on tools at the end of the summer.}}\n(c) {{p|Waiting weeks for a bean to appear also shows them that some results take patience.}}\n(d) {{p|And when harvest comes, children who avoid vegetables may be willing to taste what they grew.}}",
+   "question": "Which sentence does not belong?",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "초점 잡기",
+     "say": "school garden이 아니라 그것이 아이에게 가르치는 것이 초점이다."
+    },
+    {
+     "do": "(a), (b) 대조",
+     "say": "(a)는 배우는 내용이다. (b)의 garden과 tools는 정원 낱말이지만 아이의 배움이 없다."
+    },
+    {
+     "do": "(c), (d) 대조",
+     "say": "기다림에서 배우는 인내, 수확 뒤의 맛보기다. also는 (a)에 하나를 더한다."
+    },
+    {
+     "do": "빼고 읽기",
+     "say": "(a) 다음에 (c)의 also shows them이 자연스럽게 이어진다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "흐름 맞음",
+     "why": "식물을 돌보며 빛과 물의 영향을 직접 배운다."
+    },
+    {
+     "at": 2,
+     "tag": "흐름 맞음",
+     "why": "also로 (a)에 하나를 더한다. 인내심을 배운다."
+    },
+    {
+     "at": 3,
+     "tag": "흐름 맞음",
+     "why": "수확을 통해 채소를 맛보게 되는 배움이다."
+    }
+   ]
+  },
+  {
+   "title": "such가 받는 것",
+   "text": "{{y|Before weather forecasts were widely available, farmers relied on signs around them.}}\n(a) {{p|Some watched how low the swallows flew before rain.}}\n(b) {{p|Others noted the color of the sky at dawn and dusk.}}\n(c) {{g|Modern tractors can be guided across a field by satellite signals.}}\n(d) {{p|Such observations were far from perfect, but they helped people decide when to cut hay.}}",
+   "question": "Which sentence does not belong?",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "초점 잡기",
+     "say": "예보가 없던 때 농부가 쓴 신호다. 때와 방법이 모두 초점이다."
+    },
+    {
+     "do": "나열 확인",
+     "say": "Some, Others로 신호 두 개를 나열한다."
+    },
+    {
+     "do": "시대 확인",
+     "say": "(c)는 Modern과 satellite다. 옛 신호가 아니라 오늘날 기술이다."
+    },
+    {
+     "do": "Such 확인",
+     "say": "(d)의 Such observations는 (a), (b)의 관찰을 받는다. (c)를 빼면 이어진다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "흐름 맞음",
+     "why": "첫째 신호인 제비의 낮은 비행이다."
+    },
+    {
+     "at": 1,
+     "tag": "흐름 맞음",
+     "why": "Others로 둘째 신호를 더한다."
+    },
+    {
+     "at": 3,
+     "tag": "흐름 맞음",
+     "why": "Such observations로 앞의 관찰을 정리한다."
+    }
+   ]
+  },
+  {
+   "title": "낱말만 겹치는 문장",
+   "text": "{{y|Making a shopping list can save you more than mental effort.}}\n(a) {{p|People who shop from a list tend to wander past fewer tempting displays.}}\n(b) {{p|This means they often come home with fewer things they never meant to buy.}}\n(c) {{g|Handwriting styles differ so much that some lists can be read only by their authors.}}\n(d) {{p|A list also cuts the number of return trips for a forgotten item.}}",
+   "question": "Which sentence does not belong?",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "초점 잡기",
+     "say": "save you more than mental effort다. 목록이 기억하는 수고 말고 무엇을 아껴 주는가."
+    },
+    {
+     "do": "(a), (b) 대조",
+     "say": "충동 구매를 덜 한다. (b)의 This means가 (a)를 받는다."
+    },
+    {
+     "do": "(c) 대조",
+     "say": "list라는 낱말은 같지만 아껴 주는 것이 없다. 글씨체 이야기다."
+    },
+    {
+     "do": "(d) 확인",
+     "say": "also가 돈에 이어 다시 가는 수고를 더한다. (c)를 빼면 맞는다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "흐름 맞음",
+     "why": "유혹하는 진열대를 덜 지난다. 아끼는 쪽이다."
+    },
+    {
+     "at": 1,
+     "tag": "흐름 맞음",
+     "why": "This가 (a)를 받아 안 살 물건이 줄어든다고 잇는다."
+    },
+    {
+     "at": 3,
+     "tag": "흐름 맞음",
+     "why": "also로 아끼는 것 하나를 더한다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "낱말이 겹치면 맞다고 보기",
+   "bad": "garden이 있으니 흐름에 맞다고 판단한다.",
+   "good": "첫 문장이 말한 점, 예를 들어 배움을 받치는지 본다.",
+   "why": "어긋난 문장은 소재를 공유하기 쉽다."
+  },
+  {
+   "name": "낯선 낱말이 있다고 고르기",
+   "bad": "satellite처럼 낯선 내용이면 무조건 답으로 고른다.",
+   "good": "초점을 설명하면 낯선 예도 맞는 문장이다.",
+   "why": "예시는 새 낱말을 가져올 수 있다."
+  },
+  {
+   "name": "연결어만 믿기",
+   "bad": "also가 있으니 이어진다고 본다.",
+   "good": "also 앞에 같은 종류의 말이 실제로 있는지 확인한다.",
+   "why": "어긋난 문장에도 연결어가 붙을 수 있다."
+  },
+  {
+   "name": "this를 바로 앞 낱말로만 보기",
+   "bad": "This를 앞 문장의 마지막 명사 하나로 읽는다.",
+   "good": "this는 앞 문장 전체의 내용을 받을 수 있다.",
+   "why": "받는 것을 놓치면 맞는 문장을 지운다."
+  },
+  {
+   "name": "반대 내용을 어긋남으로 보기",
+   "bad": "However로 반대 말이 나오면 답으로 고른다.",
+   "good": "반대 말이 초점을 다루고 뒤가 받으면 맞는 문장이다.",
+   "why": "한계나 반론도 글의 일부다."
+  },
+  {
+   "name": "한 문제에 오래 머물기",
+   "bad": "두 문장 사이에서 2분을 쓴다.",
+   "good": "빼고 읽어 더 매끄러운 쪽을 정하고 60초에 넘어간다.",
+   "why": "어휘, 문법, 독해가 65분을 함께 쓰므로 여기서 늦으면 뒤 문항이 밀린다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "앞을 가리키는 말",
+   "lead": "가리키는 것이 앞에 없으면 의심한다.",
+   "view": "words",
+   "items": [
+    {
+     "en": "this",
+     "ko": "앞의 것, 앞 내용",
+     "ex": "Bees are losing flowers. This worries growers.",
+     "exKo": "벌이 꽃을 잃고 있다. 이것이 재배자를 걱정하게 한다."
+    },
+    {
+     "en": "these",
+     "ko": "앞의 여러 것",
+     "ex": "The cups are made of clay. These keep tea warm.",
+     "exKo": "잔은 점토로 만든다. 이것들은 차를 따뜻하게 지킨다."
+    },
+    {
+     "en": "such",
+     "ko": "그런, 앞과 같은",
+     "ex": "Such tools were costly at first.",
+     "exKo": "그런 도구는 처음에 비쌌다."
+    },
+    {
+     "en": "the former",
+     "ko": "둘 중 앞의 것",
+     "ex": "We offer tea and juice; the former is free.",
+     "exKo": "차와 주스가 있고 앞의 것은 무료다."
+    },
+    {
+     "en": "the latter",
+     "ko": "둘 중 뒤의 것",
+     "ex": "You can walk or cycle. The latter is faster.",
+     "exKo": "걷거나 자전거를 탄다. 뒤의 것이 빠르다."
+    },
+    {
+     "en": "they",
+     "ko": "앞의 복수 명사",
+     "ex": "The lanterns are light, so they float.",
+     "exKo": "등은 가벼워서 떠오른다."
+    }
+   ]
+  },
+  {
+   "title": "하나를 더하는 말",
+   "lead": "앞에 같은 종류가 하나 있어야 한다.",
+   "view": "words",
+   "items": [
+    {
+     "en": "also",
+     "ko": "또한",
+     "ex": "The paint also blocks moisture.",
+     "exKo": "그 페인트는 습기도 막는다."
+    },
+    {
+     "en": "another",
+     "ko": "또 하나의",
+     "ex": "Another benefit is lower noise.",
+     "exKo": "또 하나의 이점은 소음이 적다는 것이다."
+    },
+    {
+     "en": "as well",
+     "ko": "~도 역시",
+     "ex": "The museum lends costumes as well.",
+     "exKo": "박물관은 의상도 빌려준다."
+    },
+    {
+     "en": "similarly",
+     "ko": "마찬가지로",
+     "ex": "Similarly, owls rely on silent wings.",
+     "exKo": "마찬가지로 부엉이는 소리 없는 날개에 기댄다."
+    },
+    {
+     "en": "likewise",
+     "ko": "똑같이",
+     "ex": "The north gate was likewise repaired.",
+     "exKo": "북문도 똑같이 수리됐다."
+    },
+    {
+     "en": "in addition",
+     "ko": "게다가",
+     "ex": "In addition, the seats can fold.",
+     "exKo": "게다가 좌석은 접을 수 있다."
+    }
+   ]
+  },
+  {
+   "title": "방향을 트는 말",
+   "lead": "앞에 반대되는 내용이 있어야 한다.",
+   "view": "road",
+   "items": [
+    {
+     "en": "however",
+     "ko": "하지만",
+     "shape": "turn",
+     "ex": "Cork is light. However, it is strong.",
+     "exKo": "코르크는 가볍다. 하지만 튼튼하다."
+    },
+    {
+     "en": "yet",
+     "ko": "그런데도",
+     "shape": "turn",
+     "ex": "The test is short, yet many fail it.",
+     "exKo": "시험은 짧은데도 많이 떨어진다."
+    },
+    {
+     "en": "instead",
+     "ko": "대신",
+     "shape": "turn",
+     "ex": "Instead, the team used recycled wood.",
+     "exKo": "대신 그 팀은 재활용 목재를 썼다."
+    },
+    {
+     "en": "in contrast",
+     "ko": "대조적으로",
+     "shape": "turn",
+     "ex": "In contrast, desert nights can be cold.",
+     "exKo": "대조적으로 사막의 밤은 추울 수 있다."
+    },
+    {
+     "en": "even so",
+     "ko": "그렇다 해도",
+     "shape": "turn",
+     "ex": "Even so, some risk remains.",
+     "exKo": "그렇다 해도 위험은 남는다."
+    }
+   ]
+  },
+  {
+   "title": "결과를 잇는 말",
+   "lead": "바로 앞에 원인이 있어야 한다.",
+   "view": "road",
+   "items": [
+    {
+     "en": "as a result",
+     "ko": "그 결과",
+     "shape": "result",
+     "ex": "As a result, the soil holds more water.",
+     "exKo": "그 결과 흙이 물을 더 머금는다."
+    },
+    {
+     "en": "for this reason",
+     "ko": "이 때문에",
+     "shape": "result",
+     "ex": "For this reason, bakers chill the dough.",
+     "exKo": "이 때문에 제빵사는 반죽을 차게 한다."
+    },
+    {
+     "en": "therefore",
+     "ko": "따라서",
+     "shape": "result",
+     "ex": "The roof is flat and therefore needs drains.",
+     "exKo": "지붕이 평평해서 배수구가 필요하다."
+    },
+    {
+     "en": "that way",
+     "ko": "그런 식으로",
+     "shape": "result",
+     "ex": "That way, nothing is wasted.",
+     "exKo": "그렇게 하면 버리는 것이 없다."
+    },
+    {
+     "en": "so",
+     "ko": "그래서",
+     "shape": "result",
+     "ex": "The ink dries fast, so pages stay clean.",
+     "exKo": "잉크가 빨리 말라 종이가 깨끗하다."
+    }
+   ]
+  },
+  {
+   "title": "예시와 바꿔 말하기",
+   "lead": "바로 앞의 일반적인 말을 받는다.",
+   "view": "road",
+   "items": [
+    {
+     "en": "for example",
+     "ko": "예를 들어",
+     "shape": "same",
+     "ex": "For example, some frogs can freeze and recover.",
+     "exKo": "예를 들어 어떤 개구리는 얼었다가 회복한다."
+    },
+    {
+     "en": "for instance",
+     "ko": "이를테면",
+     "shape": "same",
+     "ex": "A lemon, for instance, keeps for weeks.",
+     "exKo": "이를테면 레몬은 몇 주를 간다."
+    },
+    {
+     "en": "in other words",
+     "ko": "다시 말해",
+     "shape": "same",
+     "ex": "In other words, the price is fixed.",
+     "exKo": "다시 말해 값은 고정이다."
+    },
+    {
+     "en": "that is",
+     "ko": "즉",
+     "shape": "same",
+     "ex": "It is nocturnal, that is, active at night.",
+     "exKo": "그것은 야행성, 즉 밤에 움직인다."
+    },
+    {
+     "en": "in particular",
+     "ko": "특히",
+     "shape": "same",
+     "ex": "Older trees, in particular, shelter birds.",
+     "exKo": "특히 오래된 나무가 새를 품는다."
+    }
+   ]
+  },
+  {
+   "title": "첫 문장의 약속",
+   "lead": "노란 말 뒤에 올 내용을 먼저 예상한다.",
+   "view": "says",
+   "items": [
+    {
+     "en": "Parks do {{y|more than}} look pretty.",
+     "ko": "모습 말고 다른 역할이 이어진다"
+    },
+    {
+     "en": "There are {{y|several ways}} to keep bread fresh.",
+     "ko": "방법을 하나씩 나열한다"
+    },
+    {
+     "en": "Cameras have {{y|changed how}} we travel.",
+     "ko": "무엇이 어떻게 달라졌는지"
+    },
+    {
+     "en": "Recycling is {{y|not as simple as}} it looks.",
+     "ko": "어려운 점이 이어진다"
+    },
+    {
+     "en": "A good map {{y|begins long before}} drawing.",
+     "ko": "그리기 전의 과정이 이어진다"
+    },
+    {
+     "en": "Clay is popular {{y|for good reason}}.",
+     "ko": "좋은 이유들이 이어진다"
+    }
+   ]
+  },
+  {
+   "title": "어긋남을 의심할 신호",
+   "lead": "신호일 뿐이다. 초점을 받치면 정답이 아니다.",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|Today}}, it also appears on many T-shirts.",
+     "ko": "갑자기 오늘의 유행 얘기"
+    },
+    {
+     "en": "{{y|The word}} itself comes from Latin.",
+     "ko": "내용 대신 낱말의 유래"
+    },
+    {
+     "en": "{{y|Prices}} vary widely from shop to shop.",
+     "ko": "효과 글에 끼어든 값 얘기"
+    },
+    {
+     "en": "{{y|My own}} favorite color is blue.",
+     "ko": "설명 글에 끼어든 개인 취향"
+    },
+    {
+     "en": "{{y|Its history}} goes back many centuries.",
+     "ko": "원리 글에 끼어든 역사"
+    }
+   ]
+  },
+  {
+   "title": "순서가 있는 글",
+   "lead": "과정 글은 순서가 끊기는 문장을 찾는다.",
+   "view": "chain",
+   "items": [
+    {
+     "en": "First",
+     "ko": "처음",
+     "ex": "First, the wool is washed.",
+     "exKo": "먼저 양모를 씻는다."
+    },
+    {
+     "en": "Next",
+     "ko": "다음",
+     "ex": "Next, it is combed.",
+     "exKo": "다음에 빗질한다."
+    },
+    {
+     "en": "Only then",
+     "ko": "그 뒤에야",
+     "ex": "Only then can it be spun.",
+     "exKo": "그 뒤에야 실을 뽑을 수 있다."
+    },
+    {
+     "en": "Finally",
+     "ko": "마지막",
+     "ex": "Finally, the yarn is dyed.",
+     "exKo": "마지막으로 실을 물들인다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "Libraries are quiet by design. (a) Thick carpets soften footsteps. (b) Shelves block sound between desks. (c) Library cards are free for children. (d) Signs ask visitors to lower their voices.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "why": "조용하게 만드는 장치가 초점이다. 카드 요금은 관계없다."
+  },
+  {
+   "q": "Camels suit dry places. (a) Camels appear on some old coins. (b) Their humps store fat for lean times. (c) They can drink a lot at once. (d) Long lashes keep out blowing sand.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 0,
+   "why": "마른 땅에 맞는 몸이 초점이다. 동전 그림은 벗어난다."
+  },
+  {
+   "q": "Baking bread takes patience. (a) The dough must first be kneaded. (b) It then needs time to rise. (c) Some bakeries have striped awnings. (d) Finally, it bakes until the crust browns.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "why": "빵 만드는 과정 사이에 가게 차양이 끼었다."
+  },
+  {
+   "q": "Cycling to work has benefits. (a) It builds light exercise into the day. (b) It can also cut travel costs. (c) In addition, parking is less of a worry. (d) Bicycle wheels come in several sizes.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 3,
+   "why": "이점이 초점이다. 바퀴 크기는 이점이 아니다."
+  },
+  {
+   "q": "Night markets draw crowds. (a) Food stalls fill the air with smells. (b) Daytime banks usually close early. (c) Musicians give people a reason to linger. (d) Low prices tempt shoppers to browse.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 1,
+   "why": "사람을 끄는 이유가 초점이다. 은행 마감은 관계없다."
+  },
+  {
+   "q": "Sea otters keep kelp forests healthy. (a) They eat sea urchins that graze on kelp. (b) With fewer urchins, the kelp can grow. (c) This gives many fish a place to live. (d) Otters are popular subjects for toys.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 3,
+   "why": "This까지 생태 연쇄가 이어지고 장난감은 벗어난다."
+  },
+  {
+   "q": "Paper maps still help hikers. (a) They work when a phone loses power. (b) Map makers once used large copper plates. (c) They also show a wide area at once. (d) A folded sheet is light to carry.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 1,
+   "why": "지금 등산객에게 쓸모 있는 점이 초점이다. 옛 제작법은 벗어난다."
+  },
+  {
+   "q": "Chewing slowly can help digestion. (a) Smaller pieces are easier to break down. (b) It also gives saliva time to mix in. (c) Many restaurants play soft music. (d) You may also notice sooner that you are full.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "why": "천천히 씹는 효과가 초점이다. 식당 음악은 관계없다."
+  },
+  {
+   "q": "Clay pots can cool water. (a) Pottery classes are often held on weekends. (b) Tiny holes let water seep through. (c) The water then evaporates from the surface. (d) As a result, the contents lose heat.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 0,
+   "why": "식히는 원리가 초점이고 (b)에서 (d)가 원인과 결과로 이어진다."
+  },
+  {
+   "q": "Good labels make a museum easier to enjoy. (a) They explain things in plain words. (b) They also give a little background. (c) However, they do not try to say everything. (d) The gift shop sells scarves.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 3,
+   "why": "However가 있는 문장도 라벨 이야기다. 스카프는 벗어난다."
+  },
+  {
+   "q": "Planting hedges helps farms. (a) Hedges slow the wind across fields. (b) Their roots also hold soil in place. (c) Birds nesting there may eat pests. (d) Hedge mazes amuse many tourists.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 3,
+   "why": "농장에 주는 도움이 초점이다. 미로 관광은 벗어난다."
+  },
+  {
+   "q": "Old letters reveal daily life. (a) They mention prices and illnesses. (b) Some describe what families ate. (c) Stamp collecting can be an expensive hobby. (d) Even their spelling shows how people spoke.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "why": "편지가 알려 주는 생활이 초점이다. 우표 수집 비용은 벗어난다."
+  },
+  {
+   "q": "첫 문장이 \"Parks do more than look pretty.\"이다. 흐름에 가장 어긋나는 것은?",
+   "options": [
+    "Their trees lower summer heat.",
+    "They give children room to play.",
+    "Parks are often painted by artists.",
+    "Soil there soaks up heavy rain."
+   ],
+   "answer": 2,
+   "why": "모습 말고 하는 역할이 와야 한다. 그림의 소재는 겉모습 얘기다."
+  },
+  {
+   "q": "\"These fibers trap air.\"가 나왔다. 앞에 꼭 있어야 하는 것은?",
+   "options": [
+    "가격에 관한 말",
+    "여러 섬유에 관한 말",
+    "시간에 관한 말",
+    "반대 의견"
+   ],
+   "answer": 1,
+   "why": "These fibers는 앞에 나온 섬유를 가리킨다."
+  },
+  {
+   "q": "\"The latter is cheaper.\" 앞에 필요한 것은?",
+   "options": [
+    "세 가지 이상의 긴 순서",
+    "결론 한 문장",
+    "숫자만 있는 문장",
+    "두 가지를 차례로 든 말"
+   ],
+   "answer": 3,
+   "why": "the latter는 둘 중 뒤의 것을 가리킨다."
+  },
+  {
+   "q": "한 문장을 골랐다. 마지막으로 할 일은?",
+   "options": [
+    "모르는 낱말을 다시 번역한다",
+    "그 문장을 빼고 앞뒤를 읽어 본다",
+    "글 전체를 처음부터 외운다",
+    "다른 보기의 글자 수를 센다"
+   ],
+   "answer": 1,
+   "why": "빼도 앞뒤가 이어지면 어긋난 문장일 가능성이 크다."
+  }
+ ]
+}

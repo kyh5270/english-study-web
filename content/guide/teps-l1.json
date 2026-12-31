@@ -1,0 +1,1365 @@
+{
+ "id": "teps-l1",
+ "title": "한 문장 듣고 응답",
+ "summary": "첫 덩어리로 말의 틀을 잡고 보기를 때, 사람, 사실로 거른다.",
+ "steps": [
+  {
+   "do": "첫 덩어리에서 말의 틀을 잡는다",
+   "seconds": null,
+   "how": "Would you, Why don't we, I can't believe 같은 첫 덩어리로 부탁, 제안, 놀람인지 정한다."
+  },
+  {
+   "do": "때, 사람, 사실을 붙잡는다",
+   "seconds": null,
+   "how": "문장이 끝나면 \"내가, 아직, 못 끝냄\"처럼 우리말 세 마디로 줄여 보기를 듣는 동안 붙든다."
+  },
+  {
+   "do": "보기마다 O, X, 세모를 매긴다",
+   "seconds": null,
+   "how": "때가 어긋남, 사람이 뒤바뀜, 앞말과 모순되면 바로 X다. 낱말만 겹치는 보기는 의심한다."
+  },
+  {
+   "do": "돌려 말한 답을 살려 둔다",
+   "seconds": null,
+   "how": "Yes, No가 없어도 이유, \"모르겠다\", 되묻기가 답이 된다. 소식 뒤의 \"그럼 누가 하지?\" 같은 점검과 걱정도 살린다."
+  },
+  {
+   "do": "하나를 고르고 바로 넘어간다",
+   "seconds": null,
+   "how": "음성은 다시 나오지 않는다. 놓쳤으면 남은 것 중 하나를 찍고 다음 문장의 첫 덩어리를 기다린다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "부탁: 승낙이 돌려 나온다",
+   "text": "W: {{y|Is there any chance you could}} {{g|cover my Saturday shift}}? My cousin's {{p|getting married}}.",
+   "question": "알맞은 응답은?",
+   "options": [
+    "Congratulations! I had no idea you were engaged.",
+    "I don't have anything on, so go enjoy yourself.",
+    "Thanks for covering for me last Saturday.",
+    "No, I couldn't make it to the ceremony."
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "첫 덩어리",
+     "say": "Is there any chance you could로 시작하니 부탁이다. 수락, 거절, 조건 묻기가 올 수 있다."
+    },
+    {
+     "do": "세 마디",
+     "say": "상대가 내게 부탁한다, 토요일 근무, 사촌 결혼이 이유다."
+    },
+    {
+     "do": "거르기",
+     "say": "결혼 축하는 사람이 틀리고, 지난 토요일 감사와 못 갔다는 말은 때가 틀린다."
+    },
+    {
+     "do": "확정",
+     "say": "\"일정이 없으니 다녀오라\"는 Yes 없이 승낙한 것이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "사람",
+     "why": "결혼하는 사람은 말한 이가 아니라 사촌이다"
+    },
+    {
+     "at": 2,
+     "tag": "사람, 때",
+     "why": "대신 근무해 달라는 쪽은 상대이고 지난 일도 아니다"
+    },
+    {
+     "at": 3,
+     "tag": "때",
+     "why": "결혼식은 앞으로의 일인데 지나간 일처럼 답한다"
+    }
+   ]
+  },
+  {
+   "title": "후회: 안 한 일을 알아듣는다",
+   "text": "M: {{y|I really should have}} {{g|booked the train tickets}} earlier. {{p|Now there's nothing left}} but first class.",
+   "question": "알맞은 응답은?",
+   "options": [
+    "Good thing you booked them so early.",
+    "Then you must have enjoyed riding in first class.",
+    "Would the bus be any cheaper?",
+    "Sure, I'll train you first thing tomorrow."
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "첫 덩어리",
+     "say": "I really should have는 하지 않은 일을 후회하는 말이다."
+    },
+    {
+     "do": "세 마디",
+     "say": "일찍 예매 안 함, 지금 일등석만 남음, 아직 타기 전이다."
+    },
+    {
+     "do": "거르기",
+     "say": "일찍 했다는 말은 반대, 일등석을 탔다는 말은 때가 틀리다. train 훈련은 소리만 같다."
+    },
+    {
+     "do": "확정",
+     "say": "일등석이 부담이라는 뜻이니 버스가 더 쌀지 묻는 대안이 맞다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "반대",
+     "why": "should have는 일찍 예매하지 않았다는 뜻이다"
+    },
+    {
+     "at": 1,
+     "tag": "때",
+     "why": "아직 타지 않았다. 남은 자리를 말한 것이다"
+    },
+    {
+     "at": 3,
+     "tag": "소리",
+     "why": "train을 다른 뜻으로 되풀이했다"
+    }
+   ]
+  },
+  {
+   "title": "불평: 같은 낱말에 속지 않는다",
+   "text": "W: {{y|This is the third time}} the {{g|vending machine}} has {{p|swallowed my coins}}.",
+   "question": "알맞은 응답은?",
+   "options": [
+    "There's a number on the side. Ask them for a refund.",
+    "I didn't know you collected old coins.",
+    "Three times? You should try swallowing more slowly.",
+    "Great, so you finally got your drink."
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "첫 덩어리",
+     "say": "This is the third time은 되풀이되는 일에 대한 짜증일 때가 많다."
+    },
+    {
+     "do": "세 마디",
+     "say": "자판기가, 또, 내 돈만 먹었다."
+    },
+    {
+     "do": "거르기",
+     "say": "동전 수집은 없는 말, 천천히 삼키라는 말은 주체가 틀렸고, 음료를 받았다는 말은 반대다."
+    },
+    {
+     "do": "확정",
+     "say": "불평에는 공감이나 해결책이 온다. 환불을 요청하라는 말이 해결책이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "글에 없음",
+     "why": "동전을 모은다는 말은 없고 coins만 겹친다"
+    },
+    {
+     "at": 2,
+     "tag": "비틀기",
+     "why": "삼킨 것은 사람이 아니라 기계다"
+    },
+    {
+     "at": 3,
+     "tag": "반대",
+     "why": "돈만 먹고 음료는 나오지 않은 상황이다"
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "mind에 Yes로 승낙하기",
+   "bad": "Would you mind waiting? Yes, of course I will.",
+   "good": "Would you mind waiting? Not at all.",
+   "why": "mind는 \"꺼리다\"라서 승낙은 부정으로 한다. Sure도 승낙으로 흔히 쓴다."
+  },
+  {
+   "name": "같은 소리 따라가기",
+   "bad": "\"I missed the last ferry.\"에 \"I miss my old friends, too.\"",
+   "good": "\"I missed the last ferry.\"에 \"Is there a bridge you can drive over?\"",
+   "why": "귀에 남은 낱말이 되풀이되는 보기는 뜻이 다른 경우가 많다."
+  },
+  {
+   "name": "should have를 한 일로 듣기",
+   "bad": "\"I should have called her.\"에 \"What did she say on the phone?\"",
+   "good": "\"I should have called her.\"에 \"It's not too late to do it now.\"",
+   "why": "후회를 말하는 should have p.p.는 하지 않은 일이다."
+  },
+  {
+   "name": "의문사를 놓치고 Yes 고르기",
+   "bad": "\"How soon can you send it?\"에 \"Yes, I can send it.\"",
+   "good": "\"How soon can you send it?\"에 \"You'll have it by noon.\"",
+   "why": "정보를 묻는 의문사 질문에는 Yes, No만으로 답이 안 된다. Why don't we ~? 같은 제안은 다르다."
+  },
+  {
+   "name": "간접 질문을 예, 아니요로 끝내기",
+   "bad": "\"Do you know where the lockers are?\"에 \"Yes, I know.\"",
+   "good": "\"Do you know where the lockers are?\"에 \"Just past the front desk.\"",
+   "why": "실제로 묻는 것은 뒤의 where다."
+  },
+  {
+   "name": "부정 질문에 한국어식으로 답하기",
+   "bad": "\"Didn't you eat?\" 안 먹었는데 \"Yes, I didn't.\"",
+   "good": "\"Didn't you eat?\" 안 먹었으면 \"No, I didn't.\"",
+   "why": "영어는 질문 모양과 상관없이 한 일이면 Yes, 안 했으면 No다."
+  },
+  {
+   "name": "답이 아닌 말을 버리기",
+   "bad": "\"Who's leading the tour?\"에 \"모른다\"는 보기를 바로 지운다",
+   "good": "\"They haven't told us yet.\"도 답이 된다",
+   "why": "누구인지 말하지 않아도 모른다는 답은 자연스럽다."
+  },
+  {
+   "name": "새 사람, 새 사실이면 지우기",
+   "bad": "\"I'm going abroad.\"에 \"Who'll look after your cat?\"을 고양이 말이 없었다고 지운다",
+   "good": "떠나면 생길 일을 걱정하거나 점검하는 되묻기라 답이 된다",
+   "why": "소식에서 자연스럽게 생기는 물음은 새 낱말이 있어도 맞는 응답이다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "부탁하는 말",
+   "lead": "들리면 수락, 거절, 조건 묻기를 기다린다",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|Would you mind}} closing the window?",
+     "ko": "창문 좀 닫아 줄래",
+     "ex": "Not at all. It is chilly.",
+     "exKo": "그럼. 쌀쌀하네."
+    },
+    {
+     "en": "{{y|I was wondering if you could}} proofread this.",
+     "ko": "이것 좀 검토해 줄래",
+     "ex": "Sure, send it over.",
+     "exKo": "그래, 보내 줘."
+    },
+    {
+     "en": "{{y|Is there any chance you could}} give me a lift?",
+     "ko": "혹시 태워 줄 수 있어",
+     "ex": "What time are you leaving?",
+     "exKo": "몇 시에 나가?"
+    },
+    {
+     "en": "{{y|Could I trouble you for}} a glass of water?",
+     "ko": "물 한 잔 부탁해",
+     "ex": "No trouble at all.",
+     "exKo": "전혀 번거롭지 않아."
+    },
+    {
+     "en": "{{y|You couldn't}} lend me your charger, {{y|could you}}?",
+     "ko": "충전기 좀 빌려줄래",
+     "ex": "Here you go.",
+     "exKo": "여기 있어."
+    }
+   ]
+  },
+  {
+   "title": "제안하는 말",
+   "lead": "묻는 모양이어도 정보가 아니라 뜻을 묻는다",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|Why don't we}} take a break?",
+     "ko": "좀 쉬자",
+     "ex": "Good idea. I'm worn out.",
+     "exKo": "좋아. 녹초가 됐어."
+    },
+    {
+     "en": "{{y|How about}} trying the noodle place?",
+     "ko": "국숫집 가 보자",
+     "ex": "Fine by me.",
+     "exKo": "난 좋아."
+    },
+    {
+     "en": "{{y|Why don't you}} ask at the front desk?",
+     "ko": "안내데스크에 물어봐",
+     "ex": "I hadn't thought of that.",
+     "exKo": "그 생각은 못 했어."
+    },
+    {
+     "en": "{{y|You might want to}} leave a bit early.",
+     "ko": "좀 일찍 나서는 게 좋아",
+     "ex": "Is traffic that bad?",
+     "exKo": "길이 그렇게 막혀?"
+    },
+    {
+     "en": "{{y|If I were you, I'd}} keep the receipt.",
+     "ko": "영수증은 챙겨 둬",
+     "ex": "I will, just in case.",
+     "exKo": "혹시 모르니 그럴게."
+    },
+    {
+     "en": "{{y|What do you say we}} walk after lunch?",
+     "ko": "점심 뒤에 걸을래",
+     "ex": "Sure, why not?",
+     "exKo": "그래, 좋지."
+    }
+   ]
+  },
+  {
+   "title": "초대하는 말",
+   "lead": "갈 수 있는지를 답한다",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|Do you feel like}} joining us for dinner?",
+     "ko": "저녁 같이 먹을래",
+     "ex": "I'd love to.",
+     "exKo": "좋지."
+    },
+    {
+     "en": "{{y|Are you up for}} a hike on Sunday?",
+     "ko": "일요일에 등산 어때",
+     "ex": "Count me in.",
+     "exKo": "나도 낄게."
+    },
+    {
+     "en": "{{y|We're having}} a few people over. {{y|Can you make it}}?",
+     "ko": "우리 집에 올 수 있어",
+     "ex": "I wouldn't miss it.",
+     "exKo": "꼭 갈게."
+    },
+    {
+     "en": "{{y|You're welcome to}} come along.",
+     "ko": "원하면 같이 가자",
+     "ex": "That's kind of you.",
+     "exKo": "고마워."
+    }
+   ]
+  },
+  {
+   "title": "아쉬움에는 좋은 면 찾기",
+   "lead": "후회나 실망에 \"그래도 이건 건졌다\"고 받는 답이다",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|At least}} you got your money back.",
+     "ko": "그래도 돈은 돌려받았잖아",
+     "ex": "I missed the show. At least you got your money back.",
+     "exKo": "공연을 놓쳤어. 그래도 환불은 받았잖아."
+    },
+    {
+     "en": "{{y|Well, at least}} you tried.",
+     "ko": "그래도 해 보긴 했잖아",
+     "ex": "My cake fell flat. Well, at least you tried.",
+     "exKo": "케이크가 주저앉았어. 그래도 해 봤잖아."
+    },
+    {
+     "en": "{{y|On the bright side,}} you have the evening free.",
+     "ko": "좋게 보면 저녁이 비었어",
+     "ex": "The class was cancelled. On the bright side, you have the evening free.",
+     "exKo": "수업이 취소됐어. 대신 저녁이 비었네."
+    },
+    {
+     "en": "{{y|It could have been worse.}}",
+     "ko": "그만하길 다행이야",
+     "ex": "I scratched the car. It could have been worse.",
+     "exKo": "차를 긁었어. 그만하길 다행이야."
+    },
+    {
+     "en": "{{y|Better}} late {{y|than never.}}",
+     "ko": "늦게라도 해서 다행이야",
+     "ex": "I finally called her. Better late than never.",
+     "exKo": "드디어 전화했어. 늦게라도 잘했어."
+    }
+   ]
+  },
+  {
+   "title": "수락하는 말",
+   "lead": "Yes가 없어도 승낙인 말",
+   "view": "words",
+   "items": [
+    {
+     "en": "Not at all.",
+     "ko": "(mind 질문에) 그럼, 괜찮아",
+     "ex": "Not at all. Go ahead.",
+     "exKo": "괜찮아. 그렇게 해."
+    },
+    {
+     "en": "Be my guest.",
+     "ko": "얼마든지 해",
+     "ex": "Need the stapler? Be my guest.",
+     "exKo": "스테이플러? 얼마든지 써."
+    },
+    {
+     "en": "I don't see why not.",
+     "ko": "안 될 것 없지",
+     "ex": "I don't see why not. Bring him along.",
+     "exKo": "안 될 것 없지. 데려와."
+    },
+    {
+     "en": "I'd be happy to.",
+     "ko": "기꺼이 할게",
+     "ex": "I'd be happy to. Where is it?",
+     "exKo": "기꺼이. 어디 있어?"
+    },
+    {
+     "en": "I wouldn't miss it.",
+     "ko": "(초대에) 꼭 갈게",
+     "ex": "Can you make it Friday? I wouldn't miss it.",
+     "exKo": "금요일에 올 수 있어? 꼭 갈게."
+    },
+    {
+     "en": "Sounds like a plan.",
+     "ko": "그러자",
+     "ex": "Meet at six? Sounds like a plan.",
+     "exKo": "여섯 시에 보자고? 그러자."
+    }
+   ]
+  },
+  {
+   "title": "거절하는 말",
+   "lead": "No 대신 사정을 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "I wish I could, but",
+     "ko": "그러고 싶지만",
+     "ex": "I wish I could, but I have a class.",
+     "exKo": "그러고 싶지만 수업이 있어."
+    },
+    {
+     "en": "I'll have to pass.",
+     "ko": "이번엔 빠질게",
+     "ex": "Thanks, but I'll have to pass.",
+     "exKo": "고맙지만 빠질게."
+    },
+    {
+     "en": "Maybe some other time.",
+     "ko": "다음에 하자",
+     "ex": "Not tonight. Maybe some other time.",
+     "exKo": "오늘은 말고 다음에."
+    },
+    {
+     "en": "I've got my hands full.",
+     "ko": "일이 꽉 찼어",
+     "ex": "Sorry, I've got my hands full today.",
+     "exKo": "미안, 오늘 꼼짝 못 해."
+    },
+    {
+     "en": "I'd rather not.",
+     "ko": "안 하는 게 좋겠어",
+     "ex": "I'd rather not drive in this snow.",
+     "exKo": "이 눈에는 운전 안 할래."
+    },
+    {
+     "en": "I'm afraid I'm booked.",
+     "ko": "선약이 있어",
+     "ex": "I'm afraid I'm booked all Friday.",
+     "exKo": "금요일은 종일 선약이야."
+    }
+   ]
+  },
+  {
+   "title": "mind 질문의 답",
+   "lead": "허락인지 거절인지 뒤의 말까지 듣는다",
+   "view": "pair",
+   "heads": [
+    "허락",
+    "거절"
+   ],
+   "items": [
+    {
+     "en": "Not at all.",
+     "form": "Actually, I do.",
+     "ko": "의자를 치워도 돼?",
+     "ex": "Not at all. Take it.",
+     "exKo": "그럼. 가져가."
+    },
+    {
+     "en": "No, go ahead.",
+     "form": "Well, I'd rather you didn't.",
+     "ko": "창을 열어도 돼?",
+     "ex": "I'd rather you didn't. I have a cold.",
+     "exKo": "안 열었으면 해. 감기야."
+    },
+    {
+     "en": "Of course not.",
+     "form": "Sorry, I'm still using it.",
+     "ko": "신문 봐도 돼?",
+     "ex": "Of course not. Help yourself.",
+     "exKo": "물론이지. 봐."
+    }
+   ]
+  },
+  {
+   "title": "칭찬과 받는 말",
+   "lead": "고마움, 겸손, 출처를 말하면 맞다",
+   "view": "words",
+   "items": [
+    {
+     "en": "You did a great job on ~.",
+     "ko": "~ 정말 잘했어",
+     "ex": "You did a great job on the poster.",
+     "exKo": "포스터 정말 잘 만들었어."
+    },
+    {
+     "en": "I'm glad you liked it.",
+     "ko": "마음에 들었다니 기뻐",
+     "ex": "Thanks. I'm glad you liked it.",
+     "exKo": "고마워. 좋았다니 기뻐."
+    },
+    {
+     "en": "Oh, it was nothing.",
+     "ko": "별거 아니었어",
+     "ex": "Oh, it was nothing, really.",
+     "exKo": "에이, 별거 아니야."
+    },
+    {
+     "en": "I had a lot of help.",
+     "ko": "도움을 많이 받았어",
+     "ex": "Thanks, but I had a lot of help.",
+     "exKo": "고마워. 도움이 컸어."
+    },
+    {
+     "en": "That suits you.",
+     "ko": "너한테 잘 어울려",
+     "ex": "That haircut really suits you.",
+     "exKo": "그 머리 정말 잘 어울려."
+    }
+   ]
+  },
+  {
+   "title": "불평하는 말",
+   "lead": "공감, 이유 묻기, 해결책이 온다",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|I've had it with}} this slow computer.",
+     "ko": "느린 컴퓨터 지긋지긋해",
+     "ex": "Maybe it needs a restart.",
+     "exKo": "껐다 켜야 할지도."
+    },
+    {
+     "en": "{{y|I can't stand}} the noise upstairs.",
+     "ko": "윗집 소음 못 참겠어",
+     "ex": "Have you talked to them?",
+     "exKo": "말해 봤어?"
+    },
+    {
+     "en": "{{y|What a pain}} it is to park here.",
+     "ko": "여기 주차 정말 힘들어",
+     "ex": "Tell me about it.",
+     "exKo": "내 말이."
+    },
+    {
+     "en": "{{y|You'd think}} they'd answer the phone.",
+     "ko": "전화 좀 받지 참",
+     "ex": "I gave up and emailed them.",
+     "exKo": "난 포기하고 메일 보냈어."
+    },
+    {
+     "en": "{{y|So much for}} a relaxing weekend.",
+     "ko": "편한 주말은 다 갔네",
+     "ex": "What came up?",
+     "exKo": "무슨 일 생겼어?"
+    }
+   ]
+  },
+  {
+   "title": "사과와 받는 말",
+   "lead": "괜찮다, 또는 조심해 달라는 답",
+   "view": "words",
+   "items": [
+    {
+     "en": "I'm sorry to have kept you waiting.",
+     "ko": "기다리게 해서 미안해",
+     "ex": "I'm sorry to have kept you waiting.",
+     "exKo": "기다리게 해서 미안해."
+    },
+    {
+     "en": "No harm done.",
+     "ko": "탈 없으니 괜찮아",
+     "ex": "It only spilled a little. No harm done.",
+     "exKo": "조금 흘렸을 뿐이야. 괜찮아."
+    },
+    {
+     "en": "Don't worry about it.",
+     "ko": "신경 쓰지 마",
+     "ex": "Don't worry about it. I just got here.",
+     "exKo": "괜찮아. 나도 방금 왔어."
+    },
+    {
+     "en": "It couldn't be helped.",
+     "ko": "어쩔 수 없었잖아",
+     "ex": "The roads were icy. It couldn't be helped.",
+     "exKo": "길이 얼었잖아. 어쩔 수 없지."
+    },
+    {
+     "en": "My bad.",
+     "ko": "내 잘못이야",
+     "ex": "My bad. I grabbed your bag.",
+     "exKo": "내 실수. 네 가방을 들었네."
+    }
+   ]
+  },
+  {
+   "title": "걱정과 달래는 말",
+   "lead": "걱정에는 안심, 조언, 확인이 온다",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|I'm worried}} I left the stove on.",
+     "ko": "불을 켜 둔 것 같아",
+     "ex": "I can go back and check.",
+     "exKo": "내가 가서 볼게."
+    },
+    {
+     "en": "{{y|What if}} they don't like my design?",
+     "ko": "안 좋아하면 어쩌지",
+     "ex": "You'll never know unless you show them.",
+     "exKo": "보여 줘야 알지."
+    },
+    {
+     "en": "{{y|I'm not sure I can}} pull this off.",
+     "ko": "해낼 수 있을지 몰라",
+     "ex": "You've handled harder things.",
+     "exKo": "더한 것도 해냈잖아."
+    },
+    {
+     "en": "{{y|It's not like him to}} be this late.",
+     "ko": "이렇게 늦을 사람이 아냐",
+     "ex": "Let me try his number.",
+     "exKo": "전화해 볼게."
+    }
+   ]
+  },
+  {
+   "title": "소식에 대한 반응",
+   "lead": "좋은 소식인지 나쁜 소식인지 먼저 가른다",
+   "view": "pair",
+   "heads": [
+    "좋은 소식",
+    "나쁜 소식"
+   ],
+   "items": [
+    {
+     "en": "That's wonderful!",
+     "form": "What a shame.",
+     "ko": "소식을 들은 첫 반응",
+     "ex": "You got in? That's wonderful!",
+     "exKo": "붙었어? 잘됐다!"
+    },
+    {
+     "en": "Good for you!",
+     "form": "I'm sorry to hear that.",
+     "ko": "당사자에게 하는 말",
+     "ex": "You finished it? Good for you!",
+     "exKo": "끝냈어? 장하다!"
+    },
+    {
+     "en": "You must be thrilled.",
+     "form": "That must be hard.",
+     "ko": "기분을 짐작하는 말",
+     "ex": "A new baby? You must be thrilled.",
+     "exKo": "아기? 정말 좋겠다."
+    },
+    {
+     "en": "You deserve it.",
+     "form": "Better luck next time.",
+     "ko": "결과를 두고 하는 말",
+     "ex": "You deserve it after all that work.",
+     "exKo": "그렇게 애썼으니 받을 만해."
+    }
+   ]
+  },
+  {
+   "title": "소식에는 축하나 점검 되묻기",
+   "lead": "새 사람, 새 사실이 나와도 그 소식에서 생기는 물음이면 답이다",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|Who's going to}} cover your shifts?",
+     "ko": "빈자리를 누가 메우나 걱정",
+     "ex": "I'm taking a month off. Who's going to cover your shifts?",
+     "exKo": "한 달 쉬어. 네 근무는 누가 해?"
+    },
+    {
+     "en": "{{y|Does}} your landlord {{y|know}} yet?",
+     "ko": "알릴 사람에게 알렸나 점검",
+     "ex": "I got a puppy. Does your landlord know yet?",
+     "exKo": "강아지를 데려왔어. 집주인도 알아?"
+    },
+    {
+     "en": "{{y|Won't}} that make your commute longer?",
+     "ko": "불편해지지 않나 걱정",
+     "ex": "We're moving out of town. Won't that make your commute longer?",
+     "exKo": "교외로 이사해. 통근이 길어지지 않아?"
+    },
+    {
+     "en": "{{y|What will}} your sister do without you?",
+     "ko": "남는 사람이 곤란할까 걱정",
+     "ex": "I'm leaving the family shop. What will your sister do without you?",
+     "exKo": "가게를 그만둬. 언니는 어떡해?"
+    },
+    {
+     "en": "{{y|You got in?}} That's wonderful!",
+     "ko": "좋은 소식에는 축하",
+     "ex": "I passed the audition. You got in? That's wonderful!",
+     "exKo": "오디션 붙었어. 합격이야? 잘됐다!"
+    },
+    {
+     "en": "Oh no. {{y|Are you all right?}}",
+     "ko": "나쁜 소식에는 안부",
+     "ex": "I fell off my bike. Oh no. Are you all right?",
+     "exKo": "자전거에서 넘어졌어. 저런, 괜찮아?"
+    }
+   ]
+  },
+  {
+   "title": "후회하는 말",
+   "lead": "실제로 일어난 일은 반대다",
+   "view": "says",
+   "items": [
+    {
+     "en": "I {{y|should have}} brought a jacket.",
+     "ko": "안 가져왔다",
+     "ex": "You can borrow mine.",
+     "exKo": "내 것 빌려 줄게."
+    },
+    {
+     "en": "I {{y|shouldn't have}} had that coffee.",
+     "ko": "마셔 버렸다",
+     "ex": "Can't sleep?",
+     "exKo": "잠이 안 와?"
+    },
+    {
+     "en": "I {{y|wish I had}} taken more photos.",
+     "ko": "많이 안 찍었다",
+     "ex": "I'll send you mine.",
+     "exKo": "내 것 보내 줄게."
+    },
+    {
+     "en": "{{y|If only I had}} listened to you.",
+     "ko": "네 말을 안 들었다",
+     "ex": "Well, now you know.",
+     "exKo": "이제 알았으면 됐어."
+    },
+    {
+     "en": "I {{y|regret not}} learning to swim.",
+     "ko": "수영을 안 배웠다",
+     "ex": "It's never too late.",
+     "exKo": "아직 안 늦었어."
+    }
+   ]
+  },
+  {
+   "title": "놀라는 말",
+   "lead": "확인, 이유, 맞장구가 온다",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|Don't tell me}} you sold your piano.",
+     "ko": "설마 피아노 판 거야",
+     "ex": "I needed the space.",
+     "exKo": "자리가 필요했어."
+    },
+    {
+     "en": "{{y|How come}} the lights are off?",
+     "ko": "왜 불이 꺼져 있지",
+     "ex": "There is a power cut.",
+     "exKo": "정전이야."
+    },
+    {
+     "en": "{{y|You're kidding}}! Snow in April?",
+     "ko": "4월에 눈이라니",
+     "ex": "See for yourself.",
+     "exKo": "직접 봐."
+    },
+    {
+     "en": "{{y|Who would have thought}} he could cook?",
+     "ko": "그가 요리를 하다니",
+     "ex": "He took lessons last year.",
+     "exKo": "작년에 배웠대."
+    },
+    {
+     "en": "{{y|No wonder}} you're tired.",
+     "ko": "어쩐지 피곤하더라",
+     "ex": "I was up until three.",
+     "exKo": "세 시까지 깨 있었어."
+    }
+   ]
+  },
+  {
+   "title": "간접 질문",
+   "lead": "실제로 묻는 말은 뒤에 있다",
+   "view": "says",
+   "items": [
+    {
+     "en": "Do you know {{y|when}} the pool opens?",
+     "ko": "언제 여는지 묻는다",
+     "ex": "At seven on weekdays.",
+     "exKo": "평일은 일곱 시."
+    },
+    {
+     "en": "Can you tell me {{y|where}} I sign in?",
+     "ko": "어디서 접수하는지",
+     "ex": "At the desk by the lift.",
+     "exKo": "승강기 옆 책상에서."
+    },
+    {
+     "en": "Any idea {{y|why}} the road is closed?",
+     "ko": "왜 막혔는지",
+     "ex": "They are laying new pipes.",
+     "exKo": "새 배관을 깔고 있어."
+    },
+    {
+     "en": "Have you heard {{y|who}} got the job?",
+     "ko": "누가 뽑혔는지",
+     "ex": "Not a word yet.",
+     "exKo": "아직 아무 말 없어."
+    },
+    {
+     "en": "Do you happen to know {{y|if}} it is free?",
+     "ko": "무료인지 묻는다",
+     "ex": "Only for members.",
+     "exKo": "회원만 무료야."
+    }
+   ]
+  },
+  {
+   "title": "의문사별 답의 모양",
+   "lead": "첫 낱말이 답의 종류를 정한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "How long ~?",
+     "ko": "걸리는 시간, 기간. 답은 \"동안\"",
+     "ex": "About twenty minutes.",
+     "exKo": "20분쯤."
+    },
+    {
+     "en": "How soon ~?",
+     "ko": "얼마 뒤. 답은 in, by",
+     "ex": "In a day or two.",
+     "exKo": "하루 이틀 뒤에."
+    },
+    {
+     "en": "How often ~?",
+     "ko": "횟수",
+     "ex": "Every other week.",
+     "exKo": "격주로."
+    },
+    {
+     "en": "How come ~?",
+     "ko": "이유. 뒤는 주어 + 동사 순서",
+     "ex": "The bus broke down.",
+     "exKo": "버스가 고장 났어."
+    },
+    {
+     "en": "What is ~ like?",
+     "ko": "어떤지 묘사",
+     "ex": "Small but sunny.",
+     "exKo": "작지만 볕이 들어."
+    },
+    {
+     "en": "How did ~ go?",
+     "ko": "결과가 어땠는지",
+     "ex": "Better than I expected.",
+     "exKo": "생각보다 잘됐어."
+    }
+   ]
+  },
+  {
+   "title": "정보를 모를 때 하는 답",
+   "lead": "누구, 언제에 직접 답하지 않아도 맞다",
+   "view": "words",
+   "items": [
+    {
+     "en": "Your guess is as good as mine.",
+     "ko": "나도 몰라",
+     "ex": "When's it due? Your guess is as good as mine.",
+     "exKo": "마감? 나도 몰라."
+    },
+    {
+     "en": "It's still up in the air.",
+     "ko": "아직 안 정해졌어",
+     "ex": "The venue? It's still up in the air.",
+     "exKo": "장소? 아직 미정이야."
+    },
+    {
+     "en": "I'll have to check.",
+     "ko": "확인해 봐야 해",
+     "ex": "I'll have to check my calendar.",
+     "exKo": "일정을 봐야 해."
+    },
+    {
+     "en": "That's news to me.",
+     "ko": "처음 듣는데",
+     "ex": "A new manager? That's news to me.",
+     "exKo": "새 관리자? 처음 들어."
+    },
+    {
+     "en": "Ask Jina. She would know.",
+     "ko": "아는 사람에게 물어봐",
+     "ex": "Ask Jina. She would know.",
+     "exKo": "지나에게 물어봐. 알 거야."
+    }
+   ]
+  },
+  {
+   "title": "안 한 일이 한 일처럼 들림",
+   "lead": "뒤집어서 사실을 잡는다",
+   "view": "says",
+   "items": [
+    {
+     "en": "I {{y|was going to}} call, but my phone died.",
+     "ko": "전화 못 했다",
+     "ex": "I figured something was wrong.",
+     "exKo": "무슨 일 있나 했어."
+    },
+    {
+     "en": "I {{y|almost}} bought that lamp.",
+     "ko": "사지 않았다",
+     "ex": "What stopped you?",
+     "exKo": "왜 안 샀어?"
+    },
+    {
+     "en": "I {{y|meant to}} water the plants.",
+     "ko": "물을 안 줬다",
+     "ex": "I can do it now.",
+     "exKo": "지금 내가 줄게."
+    },
+    {
+     "en": "I {{y|would have}} come {{y|if I had}} known.",
+     "ko": "안 갔고 몰랐다",
+     "ex": "I'll tell you next time.",
+     "exKo": "다음엔 알려 줄게."
+    },
+    {
+     "en": "I {{y|could have}} won that game.",
+     "ko": "이기지 못했다",
+     "ex": "You came so close.",
+     "exKo": "아깝게 졌네."
+    },
+    {
+     "en": "I {{y|was supposed to}} leave at five.",
+     "ko": "다섯 시에 못 나갔다",
+     "ex": "What kept you?",
+     "exKo": "왜 늦어졌어?"
+    }
+   ]
+  },
+  {
+   "title": "부정 질문과 덧붙인 질문",
+   "lead": "사실이면 Yes, 아니면 No",
+   "view": "swap",
+   "items": [
+    {
+     "en": "Haven't you eaten?",
+     "form": "No, not yet.",
+     "ko": "안 먹었을 때",
+     "ex": "No, not yet. I'm starving.",
+     "exKo": "아직. 배고파 죽겠어."
+    },
+    {
+     "en": "Haven't you eaten?",
+     "form": "Yes, I had a sandwich.",
+     "ko": "먹었을 때",
+     "ex": "Yes, I had a sandwich at noon.",
+     "exKo": "먹었어. 낮에 샌드위치."
+    },
+    {
+     "en": "You don't drive, do you?",
+     "form": "No, I never learned.",
+     "ko": "운전 안 할 때",
+     "ex": "No, I never learned how.",
+     "exKo": "안 해. 배운 적 없어."
+    },
+    {
+     "en": "You don't drive, do you?",
+     "form": "Yes, I do, actually.",
+     "ko": "운전할 때",
+     "ex": "Yes, I do. I just do not own a car.",
+     "exKo": "해. 차가 없을 뿐이야."
+    }
+   ]
+  },
+  {
+   "title": "뜻이 둘인 낱말",
+   "lead": "보기에서 다른 뜻으로 되풀이되면 의심한다",
+   "view": "pair",
+   "heads": [
+    "한 가지 뜻",
+    "다른 뜻"
+   ],
+   "items": [
+    {
+     "en": "book a room",
+     "form": "read a book",
+     "ko": "예약하다 / 책",
+     "ex": "Did you book a room for us?",
+     "exKo": "우리 방 예약했어?"
+    },
+    {
+     "en": "run a shop",
+     "form": "run a mile",
+     "ko": "운영하다 / 달리다",
+     "ex": "My aunt runs a flower shop.",
+     "exKo": "이모는 꽃집을 해."
+    },
+    {
+     "en": "miss the bus",
+     "form": "miss home",
+     "ko": "놓치다 / 그립다",
+     "ex": "Hurry, or you will miss the bus.",
+     "exKo": "서둘러, 버스 놓쳐."
+    },
+    {
+     "en": "a flat tire",
+     "form": "a flat rate",
+     "ko": "바람 빠진 / 정액",
+     "ex": "We got a flat tire near the bridge.",
+     "exKo": "다리 근처에서 타이어가 터졌어."
+    },
+    {
+     "en": "work late",
+     "form": "the fan works",
+     "ko": "일하다 / 작동하다",
+     "ex": "The fan works fine now.",
+     "exKo": "선풍기가 이제 잘 돌아."
+    }
+   ]
+  },
+  {
+   "title": "글자와 반대로 읽는 말",
+   "lead": "글자 그대로 들으면 놓친다. 비꼼, 핀잔, 에둘러 한 말의 뜻을 잡는다",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|Nice of you to}} show up.",
+     "ko": "늦었다고 비꼰다",
+     "ex": "Nice of you to show up. We're almost done.",
+     "exKo": "와 주셔서 고맙네. 거의 끝났어."
+    },
+    {
+     "en": "{{y|Don't let me}} stop you from helping.",
+     "ko": "좀 도우라는 핀잔",
+     "ex": "Don't let me stop you from helping with these boxes.",
+     "exKo": "상자 옮기는 걸 돕겠다면 안 말릴게."
+    },
+    {
+     "en": "{{y|I suppose}} the dishes will wash themselves.",
+     "ko": "설거지하라는 말",
+     "ex": "I suppose the dishes will wash themselves, then.",
+     "exKo": "설거지는 저절로 되겠네."
+    },
+    {
+     "en": "He {{y|pretended not to be}} hurt.",
+     "ko": "사실은 상처받았다",
+     "ex": "He pretended not to be hurt by the joke.",
+     "exKo": "그는 그 농담에 상처받지 않은 척했다."
+    },
+    {
+     "en": "{{y|We can probably do without}} the drum solo.",
+     "ko": "드럼 독주는 빼자",
+     "ex": "We can probably do without the drum solo tonight.",
+     "exKo": "오늘 드럼 독주는 없어도 되겠어."
+    }
+   ]
+  },
+  {
+   "title": "질문처럼 들리는 핀잔",
+   "lead": "대답을 바라는 질문이 아니라 좀 하라는 말이다",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|How hard is it to}} close a door?",
+     "ko": "문 좀 닫아라",
+     "ex": "How hard is it to close a door?",
+     "exKo": "문 닫는 게 그렇게 어려워?"
+    },
+    {
+     "en": "{{y|Is it too much to ask}} for a quiet evening?",
+     "ko": "저녁에는 좀 조용히 해라",
+     "ex": "Is it too much to ask for a quiet evening?",
+     "exKo": "조용한 저녁을 바라는 게 그렇게 큰 욕심이야?"
+    },
+    {
+     "en": "{{y|Would you mind not}} humming?",
+     "ko": "흥얼거리지 마라",
+     "ex": "Would you mind not humming while I'm on the phone?",
+     "exKo": "내가 통화할 때는 흥얼거리지 않으면 안 될까?"
+    },
+    {
+     "en": "{{y|How many times do I have to}} say it?",
+     "ko": "벌써 여러 번 말했다",
+     "ex": "How many times do I have to say it? Shoes off, please.",
+     "exKo": "몇 번을 말해야 해? 신발 좀 벗어."
+    },
+    {
+     "en": "{{y|What were you thinking,}} leaving it unlocked?",
+     "ko": "왜 그런 짓을 했느냐",
+     "ex": "What were you thinking, leaving the car unlocked?",
+     "exKo": "차 문을 안 잠그다니 무슨 생각이었어?"
+    }
+   ]
+  },
+  {
+   "title": "예, 아니요 없이 답하기",
+   "lead": "하든 안 하든 결과가 같다고 말하면 그것이 답이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "whether I like it or not",
+     "ko": "좋든 싫든",
+     "ex": "I'm moving to the night shift, whether I like it or not.",
+     "exKo": "좋든 싫든 야간 근무로 옮기게 됐어."
+    },
+    {
+     "en": "either way",
+     "ko": "어느 쪽이든",
+     "ex": "Either way, we'll need a bigger table.",
+     "exKo": "어느 쪽이든 더 큰 식탁이 필요할 거야."
+    },
+    {
+     "en": "it makes no difference",
+     "ko": "차이가 없다",
+     "ex": "It makes no difference. The store closes in ten minutes.",
+     "exKo": "그래 봐야 똑같아. 가게는 10분 뒤에 닫아."
+    },
+    {
+     "en": "it's out of my hands",
+     "ko": "내가 어쩔 수 있는 일이 아니다",
+     "ex": "It's out of my hands now. The form has been sent.",
+     "exKo": "이제 내 손을 떠났어. 서류는 이미 보냈어."
+    },
+    {
+     "en": "it's a bit late for that",
+     "ko": "그러기엔 좀 늦었다",
+     "ex": "It's a bit late for that. I've already paid.",
+     "exKo": "그러기엔 좀 늦었어. 벌써 돈을 냈거든."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "\"Would you mind watching my bag for a minute?\" 알맞은 응답은?",
+   "options": [
+    "Yes, I'd be glad to.",
+    "I watched it last night.",
+    "Not at all. Take your time.",
+    "It's a very nice bag, isn't it?"
+   ],
+   "answer": 2,
+   "why": "mind의 승낙은 Not at all이고, Yes는 꺼린다는 뜻이 되어 뒷말과 어긋난다."
+  },
+  {
+   "q": "\"I was going to repaint the fence this weekend, but it poured.\" 알맞은 응답은?",
+   "options": [
+    "Well, there is always next week.",
+    "It looks great in that color.",
+    "Did the paint dry quickly enough?",
+    "You must be exhausted after all that work."
+   ],
+   "answer": 0,
+   "why": "was going to, but은 칠하지 못했다는 뜻이다."
+  },
+  {
+   "q": "\"How soon can the tailor have my suit ready?\" 알맞은 응답은?",
+   "options": [
+    "For about three years now.",
+    "Yes, he is very good with suits.",
+    "Twice a month, usually.",
+    "By Thursday, if you drop it off today."
+   ],
+   "answer": 3,
+   "why": "How soon은 얼마 뒤인지를 묻는다."
+  },
+  {
+   "q": "\"I shouldn't have ordered the large pizza.\" 알맞은 응답은?",
+   "options": [
+    "Why didn't you order one, then?",
+    "We can take the rest home.",
+    "Right, the small one you got was plenty.",
+    "Sure, I'll order it for you now."
+   ],
+   "answer": 1,
+   "why": "큰 것을 이미 주문했고 많다는 뜻이다."
+  },
+  {
+   "q": "\"You did a wonderful job organizing the book fair.\" 알맞은 응답은?",
+   "options": [
+    "No, I haven't read that one yet.",
+    "Thanks, but the volunteers did most of it.",
+    "I hope you do well, too.",
+    "The fare was higher than I expected."
+   ],
+   "answer": 1,
+   "why": "칭찬에는 감사와 겸손이 온다. fare 보기는 fair와 소리가 같은 함정이다."
+  },
+  {
+   "q": "\"Do you know where I can return this library book?\" 알맞은 응답은?",
+   "options": [
+    "Yes, I know it very well.",
+    "I returned from my trip on Monday.",
+    "It is due in two weeks.",
+    "There is a drop box by the main entrance."
+   ],
+   "answer": 3,
+   "why": "간접 질문의 핵심은 where다."
+  },
+  {
+   "q": "\"Don't tell me you've locked yourself out again.\" 알맞은 응답은?",
+   "options": [
+    "I'm afraid so. Do you still have my spare?",
+    "All right, I won't tell you anything.",
+    "Good, I finally got the lock fixed.",
+    "No, I never go out in the evening."
+   ],
+   "answer": 0,
+   "why": "Don't tell me는 \"설마\"라는 놀람이라 사실 확인이 온다."
+  },
+  {
+   "q": "\"I waited in line for an hour, and the tickets sold out just before my turn.\" 알맞은 응답은?",
+   "options": [
+    "Great, enjoy the show tonight.",
+    "I'll line them up by size.",
+    "At least you won't be out late on a work night.",
+    "Why did you sell your tickets?"
+   ],
+   "answer": 2,
+   "why": "표를 못 샀으니 그래도 좋은 면을 찾아 주는 말이 맞다."
+  },
+  {
+   "q": "\"I can't stand how cold this office is.\" 알맞은 응답은?",
+   "options": [
+    "Then you should sit down for a while.",
+    "I know, the warmth is lovely.",
+    "Yes, he caught a cold last week.",
+    "Why not ask to have the heating turned up?"
+   ],
+   "answer": 3,
+   "why": "stand는 여기서 \"참다\"이고 불평에는 해결책이 온다."
+  },
+  {
+   "q": "\"I'm sorry I spilled juice on your notes.\" 알맞은 응답은?",
+   "options": [
+    "I'd love some juice, thanks.",
+    "It's my fault for spilling yours.",
+    "No harm done. They're only drafts.",
+    "You should be sorry to hear that."
+   ],
+   "answer": 2,
+   "why": "사과에는 괜찮다는 답이 오고, 쏟은 사람은 상대다."
+  },
+  {
+   "q": "\"Haven't you finished your tax forms yet?\" 알맞은 응답은?",
+   "options": [
+    "Yes, I haven't started them.",
+    "No, I keep putting it off.",
+    "No, I sent them off weeks ago.",
+    "The taxi was right on time."
+   ],
+   "answer": 1,
+   "why": "안 끝냈으면 No이고 뒷말도 안 끝낸 사정이어야 한다."
+  },
+  {
+   "q": "\"I almost signed up for the pottery class.\" 알맞은 응답은?",
+   "options": [
+    "What made you change your mind?",
+    "How are you enjoying it so far?",
+    "Can I see the bowl you made there?",
+    "Good, I'll see you there on Monday."
+   ],
+   "answer": 0,
+   "why": "almost는 신청하지 않았다는 뜻이다."
+  },
+  {
+   "q": "\"Who's going to speak at the graduation ceremony?\" 알맞은 응답은?",
+   "options": [
+    "They haven't announced it yet.",
+    "It starts at ten sharp.",
+    "Yes, I'll be going with my parents.",
+    "In the main hall, I think."
+   ],
+   "answer": 0,
+   "why": "모른다는 답도 Who 질문의 답이 된다."
+  },
+  {
+   "q": "\"I'm worried my speech is going to run too long.\" 알맞은 응답은?",
+   "options": [
+    "Good thing it turned out so short.",
+    "Try timing it once from start to finish.",
+    "I often run in the long park trail.",
+    "How did the audience like it?"
+   ],
+   "answer": 1,
+   "why": "연설은 아직 하지 않았으므로 미리 확인하라는 조언이 맞다."
+  },
+  {
+   "q": "\"We're having some neighbors over Friday. Can you make it?\" 알맞은 응답은?",
+   "options": [
+    "No, I can't make soup very well.",
+    "Yes, they moved over last month.",
+    "I wouldn't miss it. What can I bring?",
+    "I made it just in time, thanks."
+   ],
+   "answer": 2,
+   "why": "Can you make it은 올 수 있느냐는 뜻이다."
+  },
+  {
+   "q": "\"How come you're walking to work these days?\" 알맞은 응답은?",
+   "options": [
+    "About half an hour each way.",
+    "I usually come around nine.",
+    "By the path along the canal.",
+    "The doctor told me to get more exercise."
+   ],
+   "answer": 3,
+   "why": "How come은 이유를 묻는다."
+  },
+  {
+   "q": "\"If I'd known you were in town, I would have called.\" 알맞은 응답은?",
+   "options": [
+    "Thanks for calling me yesterday.",
+    "I should have let you know.",
+    "What time will you get to town?",
+    "So you knew all along."
+   ],
+   "answer": 1,
+   "why": "실제로는 몰랐고 전화하지 않았으므로 알리지 않은 쪽의 말이 맞다."
+  },
+  {
+   "q": "\"Do you mind if I turn on the radio?\" 알맞은 응답은?",
+   "options": [
+    "Yes, please do. It bothers me a lot.",
+    "No, I don't have a mind for music.",
+    "I'd rather you didn't. The baby's asleep.",
+    "I turned it in last Friday."
+   ],
+   "answer": 2,
+   "why": "mind 질문의 거절은 I'd rather you didn't이고, 이유가 뒤를 받친다."
+  },
+  {
+   "q": "\"I've decided to run the whole charity sale by myself this year.\" 알맞은 응답은?",
+   "options": [
+    "Are you sure you can manage without any help?",
+    "Yes, I ran to the sale yesterday.",
+    "It was nice of them to do it for you.",
+    "No, the sale price is already low."
+   ],
+   "answer": 0,
+   "why": "혼자 맡겠다는 소식에 해낼 수 있는지 점검하는 되묻기다."
+  },
+  {
+   "q": "\"Oh, please, don't get up. I love carrying six chairs by myself.\" 말한 이의 뜻은?",
+   "options": [
+    "혼자 옮기는 것이 즐겁다",
+    "일어나서 도와 달라",
+    "의자가 여섯 개 더 필요하다",
+    "계속 앉아서 쉬어도 좋다"
+   ],
+   "answer": 1,
+   "why": "혼자 드는 것이 좋을 리 없으니 도와 달라는 핀잔이다."
+  }
+ ]
+}

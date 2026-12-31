@@ -1,0 +1,1030 @@
+{
+ "id": "grammar-voice",
+ "title": "태",
+ "summary": "주어가 하는지 당하는지 따지고, 빈칸 뒤 목적어로 확인한다.",
+ "steps": [
+  {
+   "do": "주어와 동사의 관계",
+   "seconds": 5,
+   "how": "주어가 그 일을 하는지 당하는지 먼저 정한다. 당하면 be + p.p.다."
+  },
+  {
+   "do": "빈칸 뒤 목적어 확인",
+   "seconds": 4,
+   "how": "타동사인데 뒤에 목적어가 없으면 수동을 의심한다. give, call 같은 동사는 수동 뒤에도 명사가 남는다."
+  },
+  {
+   "do": "자동사인지 확인",
+   "seconds": 3,
+   "how": "happen, occur, appear, remain처럼 목적어가 없는 동사는 be p.p.로 쓰지 않는다."
+  },
+  {
+   "do": "시제를 맞춘다",
+   "seconds": 5,
+   "how": "now면 is being p.p., since면 has been p.p., 과거보다 앞이면 had been p.p.다."
+  },
+  {
+   "do": "보기의 모양 검사",
+   "seconds": 3,
+   "how": "be나 been이 빠진 보기, 자동사의 수동을 지운다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "대화형: 진행 수동",
+   "text": "A: Can we use the meeting room on the third floor?\nB: {{y|Not right now}}. {{g|A new screen}} _____ there, so {{g|give it an hour}}.",
+   "question": "빈칸에 알맞은 것은?",
+   "options": [
+    "is installing",
+    "is being installed",
+    "has installed",
+    "installs"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "주어 보기",
+     "say": "screen은 설치를 당하는 물건이다."
+    },
+    {
+     "do": "때 확인",
+     "say": "Not right now와 give it an hour로 보아 지금 하는 중이다."
+    },
+    {
+     "do": "모양 고르기",
+     "say": "진행과 수동을 합친 is being installed다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "능동",
+     "why": "화면이 무언가를 설치한다는 뜻이고 목적어도 없다"
+    },
+    {
+     "at": 2,
+     "tag": "능동",
+     "why": "has installed는 능동이라 목적어가 필요하다"
+    },
+    {
+     "at": 3,
+     "tag": "능동",
+     "why": "능동 현재라 주어와 뜻이 맞지 않는다"
+    }
+   ]
+  },
+  {
+   "title": "문장형: 4형식 수동",
+   "text": "Each new volunteer {{y|_____ a map}} of the park {{g|by the coordinator}} {{g|on the first morning}}.",
+   "question": "빈칸에 알맞은 것은?",
+   "options": [
+    "gives",
+    "is giving",
+    "is given",
+    "has given"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "뒤 확인",
+     "say": "빈칸 뒤에 a map이 있어 능동처럼 보인다."
+    },
+    {
+     "do": "관계 따지기",
+     "say": "새 자원봉사자는 지도를 받는 사람이다."
+    },
+    {
+     "do": "4형식 떠올리기",
+     "say": "give A B에서 A가 주어가 되면 B는 뒤에 남는다. is given이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "능동",
+     "why": "자원봉사자가 지도를 주는 것이 된다"
+    },
+    {
+     "at": 1,
+     "tag": "능동",
+     "why": "진행형이어도 능동이라 방향이 반대다"
+    },
+    {
+     "at": 3,
+     "tag": "능동",
+     "why": "현재완료 능동이라 방향이 반대다"
+    }
+   ]
+  },
+  {
+   "title": "오류 찾기: 자동사",
+   "text": "(a) The town library {{g|was closed}} for two weeks in May.\n(b) Workers replaced all of the old shelves.\n(c) A few changes {{y|were also occurred}} in the reading room.\n(d) Visitors can now sit beside the windows.",
+   "question": "문법상 틀린 문장은?",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "be p.p.부터 확인",
+     "say": "(a)의 was closed는 도서관이 닫힌 것이라 맞다."
+    },
+    {
+     "do": "동사 종류 확인",
+     "say": "(c)의 occur는 자동사다."
+    },
+    {
+     "do": "판단",
+     "say": "수동으로 쓸 수 없다. A few changes also occurred가 맞다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "정상",
+     "why": "문이 닫힌 상태를 수동으로 썼다"
+    },
+    {
+     "at": 1,
+     "tag": "정상",
+     "why": "일꾼이 선반을 바꿨으니 능동이 맞다"
+    },
+    {
+     "at": 3,
+     "tag": "정상",
+     "why": "can 뒤에 원형 sit이 왔다"
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "자동사의 수동",
+   "bad": "The accident was happened at night.",
+   "good": "The accident happened at night.",
+   "why": "happen은 목적어가 없어 수동이 없다."
+  },
+  {
+   "name": "be를 빠뜨림",
+   "bad": "The report must submit by Friday.",
+   "good": "The report must be submitted by Friday.",
+   "why": "보고서는 제출되는 대상이다. 조동사 뒤 수동은 be p.p.다."
+  },
+  {
+   "name": "소유와 상태 동사",
+   "bad": "He is resembled by his son.",
+   "good": "His son resembles him.",
+   "why": "resemble, have, lack, fit(맞다)은 이런 뜻에서 수동으로 쓰지 않는다."
+  },
+  {
+   "name": "전치사가 사라짐",
+   "bad": "The baby was looked by her aunt.",
+   "good": "The baby was looked after by her aunt.",
+   "why": "구동사는 수동에서도 전치사나 부사를 남긴다."
+  },
+  {
+   "name": "사역의 to",
+   "bad": "We were made wait in line.",
+   "good": "We were made to wait in line.",
+   "why": "make가 수동이 되면 to + 원형이 된다."
+  },
+  {
+   "name": "have + 물건 + 원형",
+   "bad": "I had my watch fix.",
+   "good": "I had my watch fixed.",
+   "why": "시계는 수리를 당하므로 p.p.다."
+  },
+  {
+   "name": "감정 동사",
+   "bad": "I am interesting in pottery.",
+   "good": "I am interested in pottery.",
+   "why": "관심이 생기는 쪽은 be interested in이다."
+  },
+  {
+   "name": "lay와 lain 섞기",
+   "bad": "The dog has laid by the door for hours.",
+   "good": "The dog has lain by the door for hours.",
+   "why": "눕다는 lie, lay, lain이다. laid는 \"놓다\"인 lay의 과거와 p.p.다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "시제별 수동태 모양",
+   "lead": "be의 모양이 때를 나타낸다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "They clean it.",
+     "ko": "현재",
+     "form": "It is cleaned.",
+     "ex": "The office is cleaned every night.",
+     "exKo": "사무실은 매일 밤 청소된다."
+    },
+    {
+     "en": "They are cleaning it.",
+     "ko": "진행",
+     "form": "It is being cleaned.",
+     "ex": "Your room is being cleaned now.",
+     "exKo": "네 방은 지금 청소 중이다."
+    },
+    {
+     "en": "They have cleaned it.",
+     "ko": "현재완료",
+     "form": "It has been cleaned.",
+     "ex": "The tank has been cleaned twice.",
+     "exKo": "수조는 두 번 청소됐다."
+    },
+    {
+     "en": "They had cleaned it.",
+     "ko": "과거완료",
+     "form": "It had been cleaned.",
+     "ex": "The floor had been cleaned before noon.",
+     "exKo": "바닥은 정오 전에 청소돼 있었다."
+    },
+    {
+     "en": "They were cleaning it.",
+     "ko": "과거진행",
+     "form": "It was being cleaned.",
+     "ex": "My car was being washed then.",
+     "exKo": "그때 내 차는 세차 중이었다."
+    },
+    {
+     "en": "They will clean it.",
+     "ko": "미래",
+     "form": "It will be cleaned.",
+     "ex": "The filter will be cleaned tomorrow.",
+     "exKo": "필터는 내일 청소된다."
+    }
+   ]
+  },
+  {
+   "title": "to, -ing, 조동사의 수동",
+   "lead": "be나 been 자리를 확인한다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "must send",
+     "ko": "조동사",
+     "form": "must be sent",
+     "ex": "The form must be sent today.",
+     "exKo": "양식은 오늘 보내야 한다."
+    },
+    {
+     "en": "should have sent",
+     "ko": "지난 일",
+     "form": "should have been sent",
+     "ex": "It should have been sent earlier.",
+     "exKo": "더 일찍 보냈어야 했다."
+    },
+    {
+     "en": "want to choose",
+     "ko": "to 수동",
+     "form": "want to be chosen",
+     "ex": "She hopes to be chosen.",
+     "exKo": "그녀는 뽑히기를 바란다."
+    },
+    {
+     "en": "enjoy inviting",
+     "ko": "-ing 수동",
+     "form": "enjoy being invited",
+     "ex": "I enjoy being invited.",
+     "exKo": "초대받는 것이 즐겁다."
+    },
+    {
+     "en": "seem to have stolen",
+     "ko": "앞선 수동",
+     "form": "seem to have been stolen",
+     "ex": "The bike seems to have been stolen.",
+     "exKo": "자전거는 도난당한 듯하다."
+    }
+   ]
+  },
+  {
+   "title": "수동이 없는 자동사 1",
+   "lead": "일어남, 나타남, 사라짐",
+   "view": "words",
+   "items": [
+    {
+     "en": "happen / occur / take place",
+     "ko": "일어나다, 열리다",
+     "ex": "The fair takes place in June.",
+     "exKo": "박람회는 6월에 열린다."
+    },
+    {
+     "en": "appear / emerge",
+     "ko": "나타나다",
+     "ex": "A rainbow appeared over the hill.",
+     "exKo": "언덕 위에 무지개가 나타났다."
+    },
+    {
+     "en": "disappear / vanish",
+     "ko": "사라지다",
+     "ex": "My keys have disappeared.",
+     "exKo": "열쇠가 사라졌다."
+    },
+    {
+     "en": "arise",
+     "ko": "(문제가) 생기다",
+     "ex": "A new problem has arisen.",
+     "exKo": "새 문제가 생겼다."
+    },
+    {
+     "en": "arrive",
+     "ko": "도착하다",
+     "ex": "The parcel arrived damaged.",
+     "exKo": "소포가 파손되어 도착했다."
+    }
+   ]
+  },
+  {
+   "title": "수동이 없는 자동사 2",
+   "lead": "상태, 구성, 소속도 수동이 없다",
+   "view": "words",
+   "items": [
+    {
+     "en": "remain / stay",
+     "ko": "그대로이다",
+     "ex": "The question remains unsolved.",
+     "exKo": "문제는 풀리지 않은 채다."
+    },
+    {
+     "en": "exist",
+     "ko": "존재하다",
+     "ex": "Such a rule no longer exists.",
+     "exKo": "그런 규칙은 이제 없다."
+    },
+    {
+     "en": "consist of",
+     "ko": "~으로 이루어지다",
+     "ex": "The set consists of six cups.",
+     "exKo": "세트는 컵 여섯 개다."
+    },
+    {
+     "en": "result from / result in",
+     "ko": "~에서 생기다 / 낳다",
+     "ex": "The delay resulted from fog.",
+     "exKo": "지연은 안개 때문에 생겼다."
+    },
+    {
+     "en": "belong to",
+     "ko": "~에 속하다",
+     "ex": "This seat belongs to her.",
+     "exKo": "이 자리는 그녀 것이다."
+    }
+   ]
+  },
+  {
+   "title": "자동사와 타동사 짝",
+   "lead": "왼쪽은 수동 불가, 오른쪽은 가능",
+   "view": "pair",
+   "heads": [
+    "자동사",
+    "타동사"
+   ],
+   "items": [
+    {
+     "en": "rise",
+     "ko": "오르다 / 올리다",
+     "form": "raise",
+     "ex": "The rent was raised in April.",
+     "exKo": "집세가 4월에 인상됐다."
+    },
+    {
+     "en": "lie",
+     "ko": "놓여 있다 / 놓다",
+     "form": "lay",
+     "ex": "The cable was laid under the road.",
+     "exKo": "케이블은 도로 밑에 깔렸다."
+    },
+    {
+     "en": "fall",
+     "ko": "넘어지다 / 베다",
+     "form": "fell",
+     "ex": "Two trees were felled.",
+     "exKo": "나무 두 그루가 베였다."
+    },
+    {
+     "en": "arise",
+     "ko": "생기다 / 일으키다",
+     "form": "arouse",
+     "ex": "His silence aroused doubts.",
+     "exKo": "그의 침묵이 의심을 불렀다."
+    }
+   ]
+  },
+  {
+   "title": "have + 물건 + p.p.",
+   "lead": "맡겨서 하거나 당한 일이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "have my hair cut",
+     "ko": "머리를 자르다",
+     "ex": "I had my hair cut yesterday.",
+     "exKo": "어제 머리를 잘랐다."
+    },
+    {
+     "en": "have the car checked",
+     "ko": "차를 점검받다",
+     "ex": "You should have the car checked.",
+     "exKo": "차를 점검받는 게 좋다."
+    },
+    {
+     "en": "get the screen replaced",
+     "ko": "화면을 교체하다",
+     "ex": "I got the screen replaced.",
+     "exKo": "화면을 교체했다."
+    },
+    {
+     "en": "have my wallet stolen",
+     "ko": "지갑을 도난당하다",
+     "ex": "I had my wallet stolen on the bus.",
+     "exKo": "버스에서 지갑을 도난당했다."
+    },
+    {
+     "en": "get + p.p.",
+     "ko": "~하게 되다",
+     "ex": "He got promoted last month.",
+     "exKo": "그는 지난달 승진했다."
+    }
+   ]
+  },
+  {
+   "title": "have 뒤 사람과 물건",
+   "lead": "목적어가 하는지 당하는지 본다",
+   "view": "pair",
+   "heads": [
+    "사람 + 원형(get은 to)",
+    "물건 + p.p."
+   ],
+   "items": [
+    {
+     "en": "have him print it",
+     "ko": "인쇄",
+     "form": "have it printed",
+     "ex": "I had the flyers printed downtown.",
+     "exKo": "시내에서 전단을 인쇄했다."
+    },
+    {
+     "en": "have her deliver it",
+     "ko": "배달",
+     "form": "have it delivered",
+     "ex": "We had the sofa delivered.",
+     "exKo": "소파를 배달받았다."
+    },
+    {
+     "en": "get him to sign",
+     "ko": "서명",
+     "form": "get it signed",
+     "ex": "Please get this form signed.",
+     "exKo": "이 양식에 서명을 받아 주길 바란다."
+    }
+   ]
+  },
+  {
+   "title": "4형식 수동",
+   "lead": "사람이나 물건이 주어가 된다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "They offered me a job.",
+     "ko": "제안받다",
+     "form": "I was offered a job.",
+     "ex": "He was offered a room for free.",
+     "exKo": "그는 방을 무료로 제안받았다."
+    },
+    {
+     "en": "They sent her a bill.",
+     "ko": "받다",
+     "form": "She was sent a bill.",
+     "ex": "I was sent the wrong size.",
+     "exKo": "나는 잘못된 치수를 받았다."
+    },
+    {
+     "en": "They told us the rules.",
+     "ko": "듣다",
+     "form": "We were told the rules.",
+     "ex": "We were told to wait here.",
+     "exKo": "여기서 기다리라는 말을 들었다."
+    },
+    {
+     "en": "They showed him a map.",
+     "ko": "물건 주어",
+     "form": "A map was shown to him.",
+     "ex": "The photos were shown to us.",
+     "exKo": "사진이 우리에게 공개됐다."
+    },
+    {
+     "en": "He bought me a pen.",
+     "ko": "buy는 for",
+     "form": "A pen was bought for me.",
+     "ex": "A cake was made for the guests.",
+     "exKo": "손님을 위해 케이크를 만들었다."
+    }
+   ]
+  },
+  {
+   "title": "5형식 수동",
+   "lead": "보어는 뒤에 그대로 남는다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "They call him Ace.",
+     "ko": "부르다",
+     "form": "He is called Ace.",
+     "ex": "The dog is called Bori.",
+     "exKo": "그 개는 보리라고 불린다."
+    },
+    {
+     "en": "They elected her chair.",
+     "ko": "선출",
+     "form": "She was elected chair.",
+     "ex": "He was appointed manager.",
+     "exKo": "그는 관리자로 임명됐다."
+    },
+    {
+     "en": "People consider it safe.",
+     "ko": "여기다",
+     "form": "It is considered safe.",
+     "ex": "The area is considered quiet.",
+     "exKo": "그 지역은 조용하다고 여겨진다."
+    },
+    {
+     "en": "They found him sleeping.",
+     "ko": "발견",
+     "form": "He was found sleeping.",
+     "ex": "The child was found hiding.",
+     "exKo": "아이는 숨어 있다가 발견됐다."
+    },
+    {
+     "en": "They keep the room cool.",
+     "ko": "유지",
+     "form": "The room is kept cool.",
+     "ex": "The doors are kept locked.",
+     "exKo": "문은 잠긴 채로 둔다."
+    }
+   ]
+  },
+  {
+   "title": "be p.p. to 원형 1",
+   "lead": "허락, 의무, 예정",
+   "view": "words",
+   "items": [
+    {
+     "en": "be allowed / permitted to",
+     "ko": "~해도 된다",
+     "ex": "Guests are allowed to use the gym.",
+     "exKo": "손님은 체육관을 써도 된다."
+    },
+    {
+     "en": "be required / obliged to",
+     "ko": "~해야 한다",
+     "ex": "Riders are required to wear helmets.",
+     "exKo": "탑승자는 헬멧을 써야 한다."
+    },
+    {
+     "en": "be supposed to",
+     "ko": "~하기로 되어 있다",
+     "ex": "I'm supposed to meet him at two.",
+     "exKo": "두 시에 그를 만나기로 했다."
+    },
+    {
+     "en": "be scheduled to",
+     "ko": "~할 예정이다",
+     "ex": "The show is scheduled to start soon.",
+     "exKo": "공연은 곧 시작할 예정이다."
+    }
+   ]
+  },
+  {
+   "title": "be p.p. to 원형 2",
+   "lead": "권유, 예상, 소문",
+   "view": "words",
+   "items": [
+    {
+     "en": "be advised / encouraged to",
+     "ko": "권고받다",
+     "ex": "Hikers are advised to carry water.",
+     "exKo": "등산객은 물을 챙기는 것이 좋다."
+    },
+    {
+     "en": "be asked / told to",
+     "ko": "요청받다",
+     "ex": "We were asked to remove our shoes.",
+     "exKo": "신발을 벗어 달라는 말을 들었다."
+    },
+    {
+     "en": "be expected to",
+     "ko": "~할 것으로 보인다",
+     "ex": "Snow is expected to fall tonight.",
+     "exKo": "오늘 밤 눈이 올 것으로 보인다."
+    },
+    {
+     "en": "be said / thought to",
+     "ko": "~라고들 한다",
+     "ex": "The well is said to be very old.",
+     "exKo": "그 우물은 아주 오래됐다고 한다."
+    },
+    {
+     "en": "be forced to",
+     "ko": "어쩔 수 없이 ~하다",
+     "ex": "He was forced to sell his boat.",
+     "exKo": "그는 배를 팔 수밖에 없었다."
+    }
+   ]
+  },
+  {
+   "title": "by가 아닌 전치사",
+   "lead": "수동형 뒤 전치사를 덩어리로 외운다",
+   "view": "words",
+   "items": [
+    {
+     "en": "be interested in / involved in",
+     "ko": "관심 있다 / 관여하다",
+     "ex": "She is involved in the project.",
+     "exKo": "그녀는 그 사업에 참여한다."
+    },
+    {
+     "en": "be covered with / filled with",
+     "ko": "덮이다 / 가득 차다",
+     "ex": "The desk is covered with dust.",
+     "exKo": "책상이 먼지로 덮였다."
+    },
+    {
+     "en": "be known for / as / to",
+     "ko": "~로 유명 / ~로서 / ~에게",
+     "ex": "The town is known for its pears.",
+     "exKo": "그 마을은 배로 유명하다."
+    },
+    {
+     "en": "be satisfied with / pleased with",
+     "ko": "만족하다",
+     "ex": "I'm satisfied with the result.",
+     "exKo": "결과에 만족한다."
+    },
+    {
+     "en": "be worried about / concerned about",
+     "ko": "걱정하다",
+     "ex": "They are worried about the cost.",
+     "exKo": "그들은 비용을 걱정한다."
+    },
+    {
+     "en": "be made of / from",
+     "ko": "재료(그대로 / 변함)",
+     "ex": "Paper is made from wood.",
+     "exKo": "종이는 나무로 만든다."
+    }
+   ]
+  },
+  {
+   "title": "구동사의 수동",
+   "lead": "전치사와 부사를 빼지 않는다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "take care of",
+     "ko": "돌보다",
+     "form": "be taken care of",
+     "ex": "The cat will be taken care of.",
+     "exKo": "고양이는 돌봄을 받을 것이다."
+    },
+    {
+     "en": "deal with",
+     "ko": "처리",
+     "form": "be dealt with",
+     "ex": "The complaint was dealt with quickly.",
+     "exKo": "불만은 빨리 처리됐다."
+    },
+    {
+     "en": "put off",
+     "ko": "연기",
+     "form": "be put off",
+     "ex": "The game was put off until Monday.",
+     "exKo": "경기는 월요일로 연기됐다."
+    },
+    {
+     "en": "laugh at",
+     "ko": "비웃음",
+     "form": "be laughed at",
+     "ex": "Nobody likes being laughed at.",
+     "exKo": "비웃음당하기를 좋아하는 사람은 없다."
+    },
+    {
+     "en": "turn down",
+     "ko": "거절",
+     "form": "be turned down",
+     "ex": "My request was turned down.",
+     "exKo": "내 요청은 거절됐다."
+    }
+   ]
+  },
+  {
+   "title": "모양은 능동, 뜻은 수동",
+   "lead": "be p.p. 없이도 수동의 뜻을 낸다",
+   "view": "words",
+   "items": [
+    {
+     "en": "need / want + -ing",
+     "ko": "~될 필요가 있다",
+     "ex": "The fence needs painting.",
+     "exKo": "울타리는 칠해야 한다."
+    },
+    {
+     "en": "be worth + -ing",
+     "ko": "~될 가치가 있다",
+     "ex": "The article is worth reading.",
+     "exKo": "그 기사는 읽을 만하다."
+    },
+    {
+     "en": "sell / wash + 부사",
+     "ko": "잘 팔리다 / 빨리다",
+     "ex": "This shirt washes easily.",
+     "exKo": "이 셔츠는 빨기 쉽다."
+    },
+    {
+     "en": "read / say",
+     "ko": "~라고 쓰여 있다",
+     "ex": "The sign says \"No entry.\"",
+     "exKo": "표지판에 출입 금지라고 쓰여 있다."
+    },
+    {
+     "en": "be to blame",
+     "ko": "책임이 있다",
+     "ex": "Who is to blame for this?",
+     "exKo": "이것은 누구 책임인가?"
+    }
+   ]
+  },
+  {
+   "title": "세 모양: 자동사와 타동사",
+   "lead": "과거, p.p.까지 외운다. lain은 lie(눕다)의 p.p.다",
+   "view": "pair",
+   "heads": [
+    "자동사",
+    "타동사"
+   ],
+   "items": [
+    {
+     "en": "lie, lay, lain",
+     "ko": "눕다 / 놓다",
+     "form": "lay, laid, laid",
+     "ex": "The cat has lain in the sun all morning.",
+     "exKo": "고양이가 아침 내내 볕에 누워 있다."
+    },
+    {
+     "en": "rise, rose, risen",
+     "ko": "오르다 / 올리다",
+     "form": "raise, raised, raised",
+     "ex": "Fares have risen twice this year.",
+     "exKo": "올해 요금이 두 번 올랐다."
+    },
+    {
+     "en": "sit, sat, sat",
+     "ko": "앉다 / 놓다, 맞추다",
+     "form": "set, set, set",
+     "ex": "He set the box on the floor.",
+     "exKo": "그는 상자를 바닥에 놓았다."
+    },
+    {
+     "en": "fall, fell, fallen",
+     "ko": "떨어지다, 쓰러지다 / 베어 넘기다",
+     "form": "fell, felled, felled",
+     "ex": "A branch has fallen onto the path.",
+     "exKo": "가지가 길에 떨어졌다."
+    },
+    {
+     "en": "arise, arose, arisen",
+     "ko": "생기다 / (감정, 관심을) 불러일으키다",
+     "form": "arouse, aroused, aroused",
+     "ex": "A question has arisen about the cost.",
+     "exKo": "비용에 관한 의문이 생겼다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "A: Why can't I log in?\nB: The system _____ at the moment. Try again later.",
+   "options": [
+    "is updating it",
+    "has updated",
+    "is being updated",
+    "updates"
+   ],
+   "answer": 2,
+   "why": "시스템은 지금 업데이트를 당하는 중이다."
+  },
+  {
+   "q": "A strange noise _____ from the attic around midnight.",
+   "options": [
+    "came",
+    "was come",
+    "was been come",
+    "has been come"
+   ],
+   "answer": 0,
+   "why": "come은 자동사라 수동이 없다."
+  },
+  {
+   "q": "All the tickets _____ before we reached the box office.",
+   "options": [
+    "had sold out them",
+    "have sold",
+    "were sold them",
+    "had been sold"
+   ],
+   "answer": 3,
+   "why": "도착보다 앞서 팔렸으므로 had been p.p.다."
+  },
+  {
+   "q": "A: Your bangs look shorter.\nB: Yes, I had them _____ this morning.",
+   "options": [
+    "trim",
+    "trimmed",
+    "to trim",
+    "trimming"
+   ],
+   "answer": 1,
+   "why": "앞머리는 잘리는 쪽이라 p.p.다."
+  },
+  {
+   "q": "Passengers _____ to keep their bags with them at all times.",
+   "options": [
+    "advise",
+    "are advised",
+    "are advising",
+    "have advised"
+   ],
+   "answer": 1,
+   "why": "승객은 권고를 받는 쪽이다."
+  },
+  {
+   "q": "The committee _____ of five local farmers.",
+   "options": [
+    "is consisted",
+    "is consisting",
+    "has been consisted",
+    "consists"
+   ],
+   "answer": 3,
+   "why": "consist of는 수동으로 쓰지 않는다."
+  },
+  {
+   "q": "The broken window should _____ before winter began.",
+   "options": [
+    "have been replaced",
+    "have replaced",
+    "be replacing",
+    "replace"
+   ],
+   "answer": 0,
+   "why": "창문은 교체 대상이고 지난 일이라 should have been p.p.다."
+  },
+  {
+   "q": "A: Did Ken get the position?\nB: Better than that. He _____ team leader.",
+   "options": [
+    "was making",
+    "making",
+    "was made",
+    "has been making"
+   ],
+   "answer": 2,
+   "why": "팀장으로 임명된 것이라 수동이다."
+  },
+  {
+   "q": "Mina _____ a scholarship by her college last spring.",
+   "options": [
+    "awarded",
+    "was awarding",
+    "has been awarding",
+    "was awarded"
+   ],
+   "answer": 3,
+   "why": "미나는 장학금을 받은 쪽이고 a scholarship은 남는다."
+  },
+  {
+   "q": "I don't like _____ like a child.",
+   "options": [
+    "being treated",
+    "treating",
+    "to treat",
+    "having treated"
+   ],
+   "answer": 0,
+   "why": "내가 대우를 당하므로 being p.p.다."
+  },
+  {
+   "q": "The matter will be _____ at the next meeting.",
+   "options": [
+    "dealt",
+    "dealing with",
+    "dealt with",
+    "deal with"
+   ],
+   "answer": 2,
+   "why": "구동사 deal with의 수동은 with를 남긴다."
+  },
+  {
+   "q": "A: Where's the old oak that stood here?\nB: It _____ by lightning in August.",
+   "options": [
+    "struck",
+    "was struck",
+    "has striking",
+    "was striking"
+   ],
+   "answer": 1,
+   "why": "나무는 벼락을 맞은 쪽이다."
+  },
+  {
+   "q": "The number of members _____ steadily over the past year.",
+   "options": [
+    "has risen",
+    "has been risen",
+    "has been rised",
+    "was rise"
+   ],
+   "answer": 0,
+   "why": "rise는 자동사라 능동으로 쓴다."
+  },
+  {
+   "q": "The festival _____ every autumn since the bridge opened.",
+   "options": [
+    "has held",
+    "is being held",
+    "has been held",
+    "was holding"
+   ],
+   "answer": 2,
+   "why": "축제는 열리는 대상이고 since가 있어 현재완료다."
+  },
+  {
+   "q": "The witness was seen _____ the building at nine.",
+   "options": [
+    "enter",
+    "to enter",
+    "entered",
+    "be entering"
+   ],
+   "answer": 1,
+   "why": "지각동사가 수동이면 원형을 그대로 쓸 수 없다."
+  },
+  {
+   "q": "문법상 틀린 문장은?\n(a) My aunt runs a small bakery.\n(b) Her rye bread is loved by the neighbors.\n(c) Last week a new oven was delivered.\n(d) The old one had been used it for ten years.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 3,
+   "why": "수동 뒤에 목적어 it이 남을 수 없다."
+  },
+  {
+   "q": "문법상 틀린 문장은?\n(a) A: The parking rules were changed last month.\n(b) B: Really? I haven't been told anything.\n(c) A: A notice was appeared on the board.\n(d) B: I must have walked right past it.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "why": "appear는 자동사라 A notice appeared다."
+  },
+  {
+   "q": "문법상 틀린 문장은?\n(a) Honeybees play a key role in farming.\n(b) Many crops depend on them.\n(c) Their numbers must watch carefully.\n(d) Farmers can help by planting flowers.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "why": "수는 관찰 대상이라 must be watched다."
+  },
+  {
+   "q": "The old letters had _____ in the drawer for years.",
+   "options": [
+    "laid",
+    "lain",
+    "lay",
+    "been lain"
+   ],
+   "answer": 1,
+   "why": "뒤에 목적어가 없으니 자동사 lie의 p.p. lain이다."
+  },
+  {
+   "q": "She carefully _____ the baby on the bed and turned off the light.",
+   "options": [
+    "lay",
+    "lied",
+    "laid",
+    "lain"
+   ],
+   "answer": 2,
+   "why": "목적어 the baby가 있고 과거라 laid다."
+  }
+ ]
+}

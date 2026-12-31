@@ -1,0 +1,1350 @@
+{
+ "id": "vocab-judge",
+ "title": "평가와 관계의 말",
+ "summary": "단서의 방향을 잡고 목적어와 뒤 전치사에 맞는 말을 고른다.",
+ "steps": [
+  {
+   "do": "단서의 방향 잡기",
+   "seconds": 4,
+   "how": "but, so, 쌍반점 뒤 설명에서 있음과 없음, 많음과 적음 중 어느 쪽인지 정한다."
+  },
+  {
+   "do": "목적어나 뒤 전치사 보기",
+   "seconds": 3,
+   "how": "빈칸 뒤의 명사와 to, from, with, for가 어떤 말을 부르는지 본다."
+  },
+  {
+   "do": "짝의 반대편 지우기",
+   "seconds": 3,
+   "how": "단서와 반대 뜻인 보기를 먼저 지운다. 함정은 흔히 정반대 말이다."
+  },
+  {
+   "do": "남은 말을 넣어 읽기",
+   "seconds": 4,
+   "how": "뜻만 비슷하고 전치사나 목적어가 안 맞는 말을 버린다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "단서로 반대말 가르기",
+   "text": "{{g|Don't worry}} about which font I used. It is completely {{y|____}} to whether the figures are right, {{p|which is all that matters}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "pertinent",
+    "germane",
+    "irrelevant",
+    "integral"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "단서 읽기",
+     "say": "중요한 것은 수치뿐이라고 한다. 글꼴은 상관없다는 쪽이다."
+    },
+    {
+     "do": "뒤 전치사",
+     "say": "to가 온다. 네 보기 모두 to와 쓸 수 있으니 뜻으로 가른다."
+    },
+    {
+     "do": "방향 맞추기",
+     "say": "상관없음을 뜻하는 것은 irrelevant뿐이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "반대",
+     "why": "pertinent는 요점과 관련 있다는 말이다."
+    },
+    {
+     "at": 1,
+     "tag": "반대",
+     "why": "germane to도 관련 있다는 말이다."
+    },
+    {
+     "at": 3,
+     "tag": "반대",
+     "why": "integral to는 빼면 안 되는 핵심이라는 말이다."
+    }
+   ]
+  },
+  {
+   "title": "목적어가 동사를 정한다",
+   "text": "Uncle Ray {{g|had not mentioned money in years}}, and nobody knew how to {{y|____ the subject}} {{g|without upsetting him}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "broach",
+    "garble",
+    "mince",
+    "slur"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "목적어 보기",
+     "say": "the subject다. 화제를 목적어로 받는 동사를 찾는다."
+    },
+    {
+     "do": "상황",
+     "say": "오래 안 꺼낸 돈 얘기를 조심스럽게 시작해야 한다."
+    },
+    {
+     "do": "덩어리",
+     "say": "꺼내기 힘든 화제를 꺼내는 말은 broach the subject다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "뜻",
+     "why": "garble은 말을 뒤죽박죽 전하는 것이다."
+    },
+    {
+     "at": 2,
+     "tag": "목적어",
+     "why": "mince는 not mince words로 굳어 있다."
+    },
+    {
+     "at": 3,
+     "tag": "목적어",
+     "why": "slur는 words를 뭉개어 발음하는 것이다."
+    }
+   ]
+  },
+  {
+   "title": "뒤 전치사로 가르기",
+   "text": "The sales figures you sent {{g|do not}} {{y|____ with}} the bank records; {{g|the two totals differ}} by nearly a thousand dollars.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "arise",
+    "culminate",
+    "contribute",
+    "tally"
+   ],
+   "answer": 3,
+   "walk": [
+    {
+     "do": "단서 읽기",
+     "say": "두 합계가 다르다고 한다. 맞지 않는다는 말이 필요하다."
+    },
+    {
+     "do": "뒤 전치사",
+     "say": "with가 있다. with를 받는 동사여야 한다."
+    },
+    {
+     "do": "덩어리",
+     "say": "수치가 서로 맞는다는 말은 tally with다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "전치사",
+     "why": "arise는 from과 쓰고 생겨난다는 뜻이다."
+    },
+    {
+     "at": 1,
+     "tag": "전치사",
+     "why": "culminate는 주로 in(때로 with)과 쓰고 마침내 ~로 끝난다는 뜻이라 여기에 맞지 않는다."
+    },
+    {
+     "at": 2,
+     "tag": "전치사",
+     "why": "contribute는 to와 쓰고 원인이 된다는 뜻이다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "immune 뒤",
+   "bad": "Nobody is immune with stress.",
+   "good": "Nobody is immune to stress.",
+   "why": "병이나 영향에는 주로 to를 쓴다. 처벌이나 의무의 면제는 immune from이다."
+  },
+  {
+   "name": "oblivious와 indifferent",
+   "bad": "He was oblivious to the offer and turned it down.",
+   "good": "He was indifferent to the offer and turned it down.",
+   "why": "oblivious는 있는 줄도 모르는 것, indifferent는 알고도 관심 없는 것이다."
+  },
+  {
+   "name": "mince의 부정",
+   "bad": "She minced words and called the plan absurd.",
+   "good": "She didn't mince words and called the plan absurd.",
+   "why": "솔직하게 말한다는 뜻은 부정문 not mince words다."
+  },
+  {
+   "name": "disregard의 전치사",
+   "bad": "a disregard to safety",
+   "good": "a disregard for safety",
+   "why": "명사 disregard 뒤에는 for나 of가 온다. to가 아니다."
+  },
+  {
+   "name": "equivocal의 방향",
+   "bad": "an equivocal yes (확실한 찬성으로 읽기)",
+   "good": "an unequivocal yes (확실한 찬성)",
+   "why": "equivocal은 이도 저도 아닌 흐린 말이다. un이 붙어야 분명해진다."
+  },
+  {
+   "name": "dispensable의 방향",
+   "bad": "He is so skilled that he is dispensable.",
+   "good": "He is so skilled that he is indispensable.",
+   "why": "dispensable은 없어도 된다는 말이다. 반대는 in을 붙인다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "관련이 있다와 없다",
+   "lead": "be 뒤에서 왼쪽은 상관있음, 오른쪽은 딴 얘기다",
+   "view": "pair",
+   "items": [
+    {
+     "en": "relevant to",
+     "form": "irrelevant to",
+     "ko": "관련성",
+     "ex": "His age is irrelevant to the question of who was at fault.",
+     "exKo": "누구 잘못인지에 그의 나이는 무관하다."
+    },
+    {
+     "en": "pertinent",
+     "form": "beside the point",
+     "ko": "요점과의 관계",
+     "ex": "The price is beside the point; the issue is safety.",
+     "exKo": "값은 요점이 아니다. 문제는 안전이다."
+    },
+    {
+     "en": "germane to",
+     "form": "extraneous to",
+     "ko": "논의 관련",
+     "ex": "Please cut any detail extraneous to the main argument.",
+     "exKo": "주된 논점과 무관한 세부는 빼 달라."
+    },
+    {
+     "en": "applicable to",
+     "form": "inapplicable to",
+     "ko": "적용 여부",
+     "ex": "The new rate is applicable to members who join after May.",
+     "exKo": "새 요금은 5월 뒤 가입자에게 적용된다."
+    },
+    {
+     "en": "have a bearing on",
+     "form": "have nothing to do with",
+     "ko": "영향 여부",
+     "ex": "Sleep has a direct bearing on how well we recall facts.",
+     "exKo": "잠은 사실을 얼마나 잘 기억하는지에 직접 영향을 준다."
+    },
+    {
+     "en": "on topic",
+     "form": "off topic",
+     "ko": "주제",
+     "ex": "We drifted off topic and never discussed the budget.",
+     "exKo": "이야기가 샛길로 새서 예산은 다루지 못했다."
+    }
+   ],
+   "heads": [
+    "상관있다",
+    "상관없다"
+   ]
+  },
+  {
+   "title": "흔하다와 드물다",
+   "lead": "왼쪽은 어디나 있고 오른쪽은 좀처럼 없다",
+   "view": "pair",
+   "items": [
+    {
+     "en": "ubiquitous",
+     "form": "unheard-of",
+     "ko": "퍼진 정도",
+     "ex": "Phones are so ubiquitous that no one notices them anymore.",
+     "exKo": "전화기는 너무 흔해 이제 아무도 눈여겨보지 않는다."
+    },
+    {
+     "en": "prevalent",
+     "form": "uncommon",
+     "ko": "퍼진 정도",
+     "ex": "The disease is prevalent in the region, affecting one in three.",
+     "exKo": "그 병은 그 지역에 흔해 셋 중 하나가 걸린다."
+    },
+    {
+     "en": "widespread",
+     "form": "isolated",
+     "ko": "범위",
+     "ex": "This was an isolated incident, not a sign of a larger problem.",
+     "exKo": "이는 큰 문제의 징후가 아닌 단발 사건이었다."
+    },
+    {
+     "en": "rife",
+     "form": "sporadic",
+     "ko": "잦은 정도",
+     "ex": "Rain has been sporadic, falling only once every few days.",
+     "exKo": "비는 드문드문해 며칠에 한 번 내렸다."
+    },
+    {
+     "en": "a dime a dozen",
+     "form": "few and far between",
+     "ko": "수량",
+     "ex": "Good plumbers are few and far between; we waited a month.",
+     "exKo": "좋은 배관공은 드물다. 우리는 한 달을 기다렸다."
+    },
+    {
+     "en": "run-of-the-mill",
+     "form": "one of a kind",
+     "ko": "특별함",
+     "ex": "It was no run-of-the-mill hotel: each room had its own garden.",
+     "exKo": "흔한 호텔이 아니었다. 방마다 정원이 있었다."
+    }
+   ],
+   "heads": [
+    "흔하다",
+    "드물다"
+   ]
+  },
+  {
+   "title": "꼭 필요하다와 없어도 된다",
+   "lead": "왼쪽은 빼면 무너지고 오른쪽은 빼도 된다",
+   "view": "pair",
+   "items": [
+    {
+     "en": "indispensable",
+     "form": "dispensable",
+     "ko": "대체 가능성",
+     "ex": "She knows every client, which makes her indispensable.",
+     "exKo": "그녀는 고객을 다 알아 없어서는 안 된다."
+    },
+    {
+     "en": "essential",
+     "form": "superfluous",
+     "ko": "필요성",
+     "ex": "The picture says it all, so any caption is superfluous.",
+     "exKo": "사진이 다 말해 주니 설명은 군더더기다."
+    },
+    {
+     "en": "integral",
+     "form": "peripheral",
+     "ko": "중심과 주변",
+     "ex": "Music is integral to the festival; without it, nothing is left.",
+     "exKo": "음악은 축제의 핵심이라 빼면 남는 것이 없다."
+    },
+    {
+     "en": "vital",
+     "form": "redundant",
+     "ko": "쓸모",
+     "ex": "The new software made two of the manual checks redundant.",
+     "exKo": "새 프로그램 때문에 수작업 점검 두 가지가 필요 없어졌다."
+    },
+    {
+     "en": "imperative",
+     "form": "optional",
+     "ko": "의무",
+     "ex": "It is imperative that the wound be cleaned at once.",
+     "exKo": "상처는 즉시 반드시 소독해야 한다."
+    },
+    {
+     "en": "requisite",
+     "form": "surplus to requirements",
+     "ko": "수요",
+     "ex": "He lacks the requisite experience to run a kitchen.",
+     "exKo": "그는 주방을 맡는 데 필요한 경험이 없다."
+    }
+   ],
+   "heads": [
+    "꼭 필요",
+    "없어도 됨"
+   ]
+  },
+  {
+   "title": "태도가 분명하다와 흐리다",
+   "lead": "왼쪽은 못 박아 말하고 오른쪽은 빠져나갈 틈을 둔다",
+   "view": "pair",
+   "items": [
+    {
+     "en": "unequivocal",
+     "form": "equivocal",
+     "ko": "입장",
+     "ex": "Her answer was an unequivocal no, leaving no room for debate.",
+     "exKo": "그녀의 답은 논쟁의 여지 없는 거절이었다."
+    },
+    {
+     "en": "emphatic",
+     "form": "lukewarm",
+     "ko": "열의",
+     "ex": "The proposal got a lukewarm response: polite nods, no offers.",
+     "exKo": "제안은 미지근한 반응을 얻었다. 끄덕임뿐이었다."
+    },
+    {
+     "en": "explicit",
+     "form": "implicit",
+     "ko": "드러남",
+     "ex": "He never said so, but there was an implicit threat in his tone.",
+     "exKo": "말은 안 했지만 그의 어조에는 은근한 위협이 있었다."
+    },
+    {
+     "en": "resolute",
+     "form": "wavering",
+     "ko": "결심",
+     "ex": "A wavering customer changed her order three times.",
+     "exKo": "마음이 흔들린 손님은 주문을 세 번 바꿨다."
+    },
+    {
+     "en": "categorical",
+     "form": "noncommittal",
+     "ko": "확답",
+     "ex": "He gave a noncommittal shrug and said he'd think about it.",
+     "exKo": "그는 확답 없이 어깨를 으쓱하고 생각해 보겠다고 했다."
+    },
+    {
+     "en": "decisive",
+     "form": "ambivalent",
+     "ko": "마음",
+     "ex": "I'm ambivalent about moving: I want the job but love this town.",
+     "exKo": "이사는 마음이 반반이다. 일은 원하지만 여기가 좋다."
+    }
+   ],
+   "heads": [
+    "분명",
+    "흐림"
+   ]
+  },
+  {
+   "title": "틀림없다와 허술하다",
+   "lead": "왼쪽은 빈틈이 없고 오른쪽은 구멍이 있다",
+   "view": "pair",
+   "items": [
+    {
+     "en": "infallible",
+     "form": "fallible",
+     "ko": "실수 가능",
+     "ex": "Even experts are fallible, so we check each other's work.",
+     "exKo": "전문가도 실수하므로 우리는 서로 점검한다."
+    },
+    {
+     "en": "foolproof",
+     "form": "error-prone",
+     "ko": "방법",
+     "ex": "Copying figures by hand is slow and error-prone.",
+     "exKo": "숫자를 손으로 옮기면 느리고 틀리기 쉽다."
+    },
+    {
+     "en": "airtight",
+     "form": "full of holes",
+     "ko": "논리, 증거",
+     "ex": "Her story was full of holes; even the dates didn't match.",
+     "exKo": "그녀의 이야기는 허점투성이였고 날짜도 안 맞았다."
+    },
+    {
+     "en": "watertight",
+     "form": "shaky",
+     "ko": "계약, 근거",
+     "ex": "The evidence is shaky, resting on one blurry photo.",
+     "exKo": "증거는 흐린 사진 한 장뿐이라 빈약하다."
+    },
+    {
+     "en": "irrefutable",
+     "form": "debatable",
+     "ko": "반박 가능",
+     "ex": "Whether the change helped is debatable; the data are mixed.",
+     "exKo": "그 변화가 도움이 됐는지는 논란이 있다. 자료가 엇갈린다."
+    },
+    {
+     "en": "impeccable",
+     "form": "faulty",
+     "ko": "흠",
+     "ex": "His manners were impeccable; no one could find fault.",
+     "exKo": "그의 예절은 흠잡을 데가 없었다."
+    }
+   ],
+   "heads": [
+    "빈틈없음",
+    "허술함"
+   ]
+  },
+  {
+   "title": "말이 많다와 짧다",
+   "lead": "왼쪽은 길게, 오른쪽은 짧게 말한다",
+   "view": "pair",
+   "items": [
+    {
+     "en": "garrulous",
+     "form": "laconic",
+     "ko": "사람의 말수",
+     "ex": "My laconic uncle answered every question with one word.",
+     "exKo": "말수 적은 삼촌은 모든 질문에 한 마디로 답했다."
+    },
+    {
+     "en": "wordy",
+     "form": "concise",
+     "ko": "글",
+     "ex": "The draft is too wordy; say the same thing in half the space.",
+     "exKo": "초고가 장황하다. 절반 분량으로 말해라."
+    },
+    {
+     "en": "rambling",
+     "form": "succinct",
+     "ko": "말의 흐름",
+     "ex": "After a rambling speech, few could say what his point was.",
+     "exKo": "두서없는 연설 뒤 요점을 말할 수 있는 이가 거의 없었다."
+    },
+    {
+     "en": "voluble",
+     "form": "curt",
+     "ko": "말투",
+     "ex": "His curt reply, a bare \"No,\" struck everyone as rude.",
+     "exKo": "\"아니요\" 한마디뿐인 퉁명스러운 대답이 모두에게 무례하게 들렸다."
+    },
+    {
+     "en": "chatty",
+     "form": "tight-lipped",
+     "ko": "입 열기",
+     "ex": "Officials remain tight-lipped and refuse to confirm anything.",
+     "exKo": "관계자들은 입을 다물고 아무것도 확인해 주지 않는다."
+    },
+    {
+     "en": "long-drawn-out",
+     "form": "pithy",
+     "ko": "길이와 맛",
+     "ex": "She summed it up in one pithy line that people still quote.",
+     "exKo": "그녀는 지금도 인용되는 짧고 힘 있는 한 줄로 요약했다."
+    }
+   ],
+   "heads": [
+    "길다",
+    "짧다"
+   ]
+  },
+  {
+   "title": "오래가다와 잠깐이다",
+   "lead": "왼쪽은 남고 오른쪽은 지나간다",
+   "view": "pair",
+   "items": [
+    {
+     "en": "lasting",
+     "form": "passing",
+     "ko": "영향, 관심",
+     "ex": "It was only a passing interest; he quit after two lessons.",
+     "exKo": "잠깐의 관심이었다. 그는 두 번 배우고 그만뒀다."
+    },
+    {
+     "en": "indelible",
+     "form": "forgettable",
+     "ko": "기억",
+     "ex": "The trip left an indelible impression that decades haven't dulled.",
+     "exKo": "그 여행은 수십 년에도 바래지 않는 인상을 남겼다."
+    },
+    {
+     "en": "timeless",
+     "form": "dated",
+     "ko": "유행",
+     "ex": "The decor looks dated, as if nothing has changed since 1985.",
+     "exKo": "실내 장식은 1985년 그대로인 듯 낡아 보인다."
+    },
+    {
+     "en": "permanent",
+     "form": "makeshift",
+     "ko": "임시 여부",
+     "ex": "We slept in a makeshift shelter of branches and plastic.",
+     "exKo": "우리는 가지와 비닐로 만든 임시 거처에서 잤다."
+    },
+    {
+     "en": "long-term",
+     "form": "stopgap",
+     "ko": "대책",
+     "ex": "The loan is a stopgap until the grant money arrives.",
+     "exKo": "그 대출은 보조금이 올 때까지의 임시방편이다."
+    },
+    {
+     "en": "perpetual",
+     "form": "intermittent",
+     "ko": "지속",
+     "ex": "Intermittent rain meant we kept opening and closing umbrellas.",
+     "exKo": "비가 오락가락해 우산을 계속 폈다 접었다 했다."
+    }
+   ],
+   "heads": [
+    "오래감",
+    "잠깐"
+   ]
+  },
+  {
+   "title": "감정을 목적어로",
+   "lead": "불처럼 일으키고, 적시고, 뿜어내고, 품는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "arouse curiosity",
+     "ko": "호기심을 일으키다",
+     "ex": "The locked box aroused the children's curiosity.",
+     "exKo": "잠긴 상자가 아이들의 호기심을 일으켰다."
+    },
+    {
+     "en": "kindle hope",
+     "ko": "희망을 지피다",
+     "ex": "The early results kindled hope among the patients.",
+     "exKo": "초기 결과는 환자들에게 희망을 지폈다."
+    },
+    {
+     "en": "dampen enthusiasm",
+     "ko": "열의를 꺾다",
+     "ex": "Not even the rain could dampen the crowd's enthusiasm.",
+     "exKo": "비조차 군중의 열기를 꺾지 못했다."
+    },
+    {
+     "en": "vent one's frustration",
+     "ko": "답답함을 쏟아내다",
+     "ex": "Drivers honked to vent their frustration at the jam.",
+     "exKo": "운전자들은 정체에 짜증을 경적으로 쏟아냈다."
+    },
+    {
+     "en": "harbor resentment",
+     "ko": "원망을 품다",
+     "ex": "He still harbors resentment over being passed over.",
+     "exKo": "그는 승진에서 밀린 일로 아직 원망을 품고 있다."
+    },
+    {
+     "en": "bottle up one's feelings",
+     "ko": "감정을 꾹 눌러 담다",
+     "ex": "Talk to someone instead of bottling up your feelings.",
+     "exKo": "감정을 눌러 담지 말고 누군가에게 말해라."
+    }
+   ]
+  },
+  {
+   "title": "제도와 조직을 목적어로",
+   "lead": "없애고, 뜯어고치고, 간소하게 하고, 세운다",
+   "view": "words",
+   "items": [
+    {
+     "en": "abolish a fee",
+     "ko": "요금을 폐지하다",
+     "ex": "The museum abolished its entrance fee to draw families.",
+     "exKo": "박물관은 가족 관객을 끌려고 입장료를 없앴다."
+    },
+    {
+     "en": "overhaul the system",
+     "ko": "제도를 전면 개편하다",
+     "ex": "Patching it won't do; we must overhaul the whole system.",
+     "exKo": "땜질로는 안 된다. 제도 전체를 뜯어고쳐야 한다."
+    },
+    {
+     "en": "streamline the process",
+     "ko": "절차를 간소화하다",
+     "ex": "Online forms have streamlined the application process.",
+     "exKo": "온라인 서식으로 신청 절차가 간소해졌다."
+    },
+    {
+     "en": "institute a policy",
+     "ko": "방침을 도입하다",
+     "ex": "The school instituted a policy banning phones in class.",
+     "exKo": "학교는 수업 중 전화를 금하는 방침을 세웠다."
+    },
+    {
+     "en": "dismantle a monopoly",
+     "ko": "독점을 해체하다",
+     "ex": "The new rules aim to dismantle the utility's monopoly.",
+     "exKo": "새 규칙은 그 공익 기업의 독점을 깨려 한다."
+    },
+    {
+     "en": "suspend a service",
+     "ko": "서비스를 잠시 중단하다",
+     "ex": "The city suspended ferry service until the fog lifted.",
+     "exKo": "시는 안개가 걷힐 때까지 배편을 중단했다."
+    }
+   ]
+  },
+  {
+   "title": "자원과 돈을 목적어로",
+   "lead": "길어 올리고, 바닥내고, 채우고, 나눠 준다",
+   "view": "words",
+   "items": [
+    {
+     "en": "tap a new source",
+     "ko": "새 공급원을 끌어 쓰다",
+     "ex": "The town tapped a new source of water in the hills.",
+     "exKo": "마을은 산에서 새 수원을 끌어 썼다."
+    },
+    {
+     "en": "exhaust the supply",
+     "ko": "공급을 바닥내다",
+     "ex": "Within a week, the campers had exhausted their food supply.",
+     "exKo": "일주일 만에 야영객들은 식량을 다 써 버렸다."
+    },
+    {
+     "en": "replenish stocks",
+     "ko": "재고를 다시 채우다",
+     "ex": "Trucks arrived overnight to replenish the store's stocks.",
+     "exKo": "밤새 트럭이 와서 재고를 다시 채웠다."
+    },
+    {
+     "en": "ration water",
+     "ko": "물을 배급하다",
+     "ex": "During the drought, the village had to ration water.",
+     "exKo": "가뭄 동안 마을은 물을 배급해야 했다."
+    },
+    {
+     "en": "divert funds",
+     "ko": "자금을 다른 데로 돌리다",
+     "ex": "Money was diverted from road repairs to flood relief.",
+     "exKo": "도로 보수비가 수해 복구로 돌려졌다."
+    },
+    {
+     "en": "earmark money for",
+     "ko": "~용으로 돈을 따로 떼어 두다",
+     "ex": "They earmarked part of the gift for new instruments.",
+     "exKo": "기부금 일부를 새 악기 몫으로 떼어 두었다."
+    }
+   ]
+  },
+  {
+   "title": "말을 목적어로",
+   "lead": "꺼내고, 돌려 싸고, 웅얼대고, 가리지 않는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "broach the subject",
+     "ko": "(꺼내기 힘든) 화제를 꺼내다",
+     "ex": "I don't know how to broach the subject of his drinking.",
+     "exKo": "그의 음주 얘기를 어떻게 꺼낼지 모르겠다."
+    },
+    {
+     "en": "not mince words",
+     "ko": "말을 가리지 않고 솔직히 하다",
+     "ex": "The critic did not mince words: the play was a mess.",
+     "exKo": "평론가는 대놓고 그 연극이 엉망이라 했다."
+    },
+    {
+     "en": "voice opposition",
+     "ko": "반대를 표명하다",
+     "ex": "Several residents voiced opposition to the new tower.",
+     "exKo": "주민 여럿이 새 고층 건물에 반대를 표했다."
+    },
+    {
+     "en": "couch a refusal in",
+     "ko": "거절을 ~한 말로 에둘러 하다",
+     "ex": "She couched her refusal in such polite terms that he smiled.",
+     "exKo": "그녀가 아주 정중히 거절해 그는 웃었다."
+    },
+    {
+     "en": "slur one's words",
+     "ko": "발음이 뭉개지다",
+     "ex": "Exhausted and half asleep, he began to slur his words.",
+     "exKo": "지치고 졸려서 그의 발음이 뭉개지기 시작했다."
+    },
+    {
+     "en": "garble a message",
+     "ko": "말을 뒤죽박죽 전하다",
+     "ex": "The assistant garbled the message, so we went to the wrong hall.",
+     "exKo": "조수가 말을 잘못 전해 우리는 엉뚱한 홀로 갔다."
+    }
+   ]
+  },
+  {
+   "title": "기억을 목적어로",
+   "lead": "툭 건드리고, 새로 하고, 새기고, 간직한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "jog someone's memory",
+     "ko": "기억을 되살려 주다",
+     "ex": "This photo might jog your memory about that summer.",
+     "exKo": "이 사진이 그 여름 기억을 되살려 줄지도 모른다."
+    },
+    {
+     "en": "refresh one's memory",
+     "ko": "기억을 새로 하다",
+     "ex": "Let me check my notes to refresh my memory.",
+     "exKo": "기억을 되살리게 메모를 볼게."
+    },
+    {
+     "en": "commit ~ to memory",
+     "ko": "~을 외워 두다",
+     "ex": "Commit the code to memory and then shred the paper.",
+     "exKo": "암호를 외운 뒤 종이를 파쇄해라."
+    },
+    {
+     "en": "bring back memories",
+     "ko": "추억을 불러오다",
+     "ex": "The smell of baking bread brings back memories of home.",
+     "exKo": "빵 굽는 냄새는 고향 생각을 불러온다."
+    },
+    {
+     "en": "cherish a memory",
+     "ko": "추억을 소중히 간직하다",
+     "ex": "I will always cherish the memory of that evening.",
+     "exKo": "그 저녁의 추억을 늘 소중히 간직할 것이다."
+    },
+    {
+     "en": "blot out a memory",
+     "ko": "기억을 지워 버리다",
+     "ex": "He worked nonstop, trying to blot out the memory.",
+     "exKo": "그는 그 기억을 지우려고 쉬지 않고 일했다."
+    }
+   ]
+  },
+  {
+   "title": "장벽, 필요, 태도",
+   "lead": "명사마다 뒤 전치사가 정해져 있다. 통째로 외운다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a barrier to",
+     "ko": "~을 막는 장벽",
+     "ex": "High rents are a barrier to opening a small shop.",
+     "exKo": "비싼 임대료는 작은 가게를 여는 데 장벽이다."
+    },
+    {
+     "en": "a prerequisite for",
+     "ko": "~의 선결 조건",
+     "ex": "Trust is a prerequisite for any lasting partnership.",
+     "exKo": "신뢰는 오래가는 협력의 선결 조건이다."
+    },
+    {
+     "en": "no call for",
+     "ko": "~할 필요, 이유가 없다",
+     "ex": "There's no call for rudeness; I only asked a question.",
+     "exKo": "무례할 것까지는 없다. 나는 물었을 뿐이다."
+    },
+    {
+     "en": "an approach to",
+     "ko": "~에 대한 접근법",
+     "ex": "She takes a fresh approach to teaching grammar.",
+     "exKo": "그녀는 문법을 새로운 방식으로 가르친다."
+    },
+    {
+     "en": "a stance on",
+     "ko": "~에 대한 입장",
+     "ex": "The club has softened its stance on late payments.",
+     "exKo": "동호회는 연체에 대한 입장을 누그러뜨렸다."
+    },
+    {
+     "en": "a disregard for",
+     "ko": "~을 무시하는 태도",
+     "ex": "Parking on the ramp shows a disregard for others.",
+     "exKo": "경사로 주차는 남을 무시하는 태도다."
+    }
+   ]
+  },
+  {
+   "title": "몫과 재량",
+   "lead": "at one's는 마음대로, 나머지는 내 몫을 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "at one's discretion",
+     "ko": "~의 재량으로",
+     "ex": "Refunds are given at the manager's discretion.",
+     "exKo": "환불은 관리자의 재량에 따른다."
+    },
+    {
+     "en": "at one's disposal",
+     "ko": "마음대로 쓸 수 있게",
+     "ex": "With a car at our disposal, we could explore the coast.",
+     "exKo": "차를 마음껏 쓸 수 있어 해안을 둘러봤다."
+    },
+    {
+     "en": "have a say in",
+     "ko": "~에 발언권이 있다",
+     "ex": "Tenants should have a say in how the fees are spent.",
+     "exKo": "세입자는 관리비 사용에 발언권이 있어야 한다."
+    },
+    {
+     "en": "a claim to",
+     "ko": "~에 대한 권리, 내세울 자격",
+     "ex": "Both brothers have a claim to the house.",
+     "exKo": "두 형제 모두 그 집에 대한 권리가 있다."
+    },
+    {
+     "en": "give someone free rein",
+     "ko": "~에게 전권을 주다",
+     "ex": "The owner gave the chef free rein over the menu.",
+     "exKo": "주인은 요리사에게 메뉴를 전적으로 맡겼다."
+    },
+    {
+     "en": "one's fair share of",
+     "ko": "자기 몫의, 꽤 많은",
+     "ex": "I've had my fair share of bad luck this year.",
+     "exKo": "올해는 나도 불운을 겪을 만큼 겪었다."
+    }
+   ]
+  },
+  {
+   "title": "원인과 결과의 덩어리",
+   "lead": "뒤 전치사가 방향을 정한다. to, from, in을 가른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "be attributable to",
+     "ko": "~이 원인이다",
+     "ex": "The rise in sales is largely attributable to the new design.",
+     "exKo": "판매 증가는 대체로 새 디자인 덕이다."
+    },
+    {
+     "en": "arise from",
+     "ko": "~에서 생기다",
+     "ex": "Most disputes arise from poorly worded contracts.",
+     "exKo": "분쟁 대부분은 문구가 허술한 계약에서 생긴다."
+    },
+    {
+     "en": "be rooted in",
+     "ko": "~에 뿌리를 두다",
+     "ex": "Her fear of dogs is rooted in a childhood incident.",
+     "exKo": "개에 대한 그녀의 공포는 어릴 적 일에 뿌리가 있다."
+    },
+    {
+     "en": "be brought on by",
+     "ko": "~때문에 (병, 증상이) 생기다",
+     "ex": "His headaches are brought on by lack of sleep.",
+     "exKo": "그의 두통은 수면 부족에서 온다."
+    },
+    {
+     "en": "contribute to",
+     "ko": "~의 한 원인이 되다",
+     "ex": "Poor lighting may have contributed to the accident.",
+     "exKo": "어두운 조명이 사고의 한 원인이었을 수 있다."
+    },
+    {
+     "en": "culminate in",
+     "ko": "마침내 ~로 끝나다",
+     "ex": "Months of rehearsal culminated in a sold-out show.",
+     "exKo": "몇 달의 연습은 매진 공연으로 결실을 맺었다."
+    }
+   ]
+  },
+  {
+   "title": "일치와 발맞춤",
+   "lead": "with가 주로 따라온다. 어긋남은 at variance다",
+   "view": "words",
+   "items": [
+    {
+     "en": "in keeping with",
+     "ko": "~에 어울리게, 맞게",
+     "ex": "In keeping with tradition, the oldest guest spoke first.",
+     "exKo": "전통에 따라 가장 연장자가 먼저 말했다."
+    },
+    {
+     "en": "in step with",
+     "ko": "~에 발맞춰",
+     "ex": "Wages have not risen in step with prices.",
+     "exKo": "임금은 물가에 발맞춰 오르지 않았다."
+    },
+    {
+     "en": "keep pace with",
+     "ko": "~을 따라가다",
+     "ex": "Supply cannot keep pace with the growing demand.",
+     "exKo": "공급이 늘어나는 수요를 따라가지 못한다."
+    },
+    {
+     "en": "tally with",
+     "ko": "~와 (숫자, 설명이) 맞다",
+     "ex": "The receipts don't tally with the figures in the report.",
+     "exKo": "영수증이 보고서의 수치와 맞지 않는다."
+    },
+    {
+     "en": "be at variance with",
+     "ko": "~와 어긋나다",
+     "ex": "His account is at variance with what the camera shows.",
+     "exKo": "그의 설명은 카메라에 찍힌 것과 어긋난다."
+    },
+    {
+     "en": "concur with",
+     "ko": "~에 동의하다",
+     "ex": "I concur with the doctor's view that rest is best.",
+     "exKo": "휴식이 최선이라는 의사의 견해에 동의한다."
+    }
+   ]
+  },
+  {
+   "title": "무관, 무감, 저항력",
+   "lead": "to와 of가 갈린다. 뒤를 보고 고른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "be immune to",
+     "ko": "~에 면역이 있다, 영향받지 않다",
+     "ex": "No industry is immune to a sharp fall in demand.",
+     "exKo": "수요 급감에 끄떡없는 업종은 없다."
+    },
+    {
+     "en": "be resistant to",
+     "ko": "~에 잘 견디다, 저항하다",
+     "ex": "This variety of wheat is resistant to drought.",
+     "exKo": "이 밀 품종은 가뭄에 강하다."
+    },
+    {
+     "en": "be indifferent to",
+     "ko": "~에 무관심하다",
+     "ex": "He seemed indifferent to whether we stayed or left.",
+     "exKo": "그는 우리가 있든 가든 관심이 없어 보였다."
+    },
+    {
+     "en": "be oblivious to",
+     "ko": "~을 전혀 알아차리지 못하다",
+     "ex": "Wearing headphones, she was oblivious to the alarm.",
+     "exKo": "헤드폰을 낀 그녀는 경보를 전혀 몰랐다."
+    },
+    {
+     "en": "regardless of",
+     "ko": "~에 상관없이",
+     "ex": "Everyone pays the same, regardless of age.",
+     "exKo": "나이에 상관없이 모두 같은 금액을 낸다."
+    },
+    {
+     "en": "independent of",
+     "ko": "~와 별개로, 얽매이지 않고",
+     "ex": "The lab is independent of the firm that funds it.",
+     "exKo": "그 연구소는 자금을 대는 회사에 얽매이지 않는다."
+    }
+   ]
+  },
+  {
+   "title": "힘을 합치는 구동사",
+   "lead": "up, together, forces가 뭉침을 나타낸다",
+   "view": "words",
+   "items": [
+    {
+     "en": "team up with",
+     "ko": "~와 한 팀이 되다",
+     "ex": "The bakery teamed up with a cafe to sell breakfast.",
+     "exKo": "빵집은 아침을 팔려고 카페와 손잡았다."
+    },
+    {
+     "en": "join forces with",
+     "ko": "~와 힘을 합치다",
+     "ex": "Two charities joined forces to run the food drive.",
+     "exKo": "두 자선 단체가 식품 모으기에 힘을 합쳤다."
+    },
+    {
+     "en": "band together",
+     "ko": "(맞서려고) 뭉치다",
+     "ex": "Shop owners banded together to oppose the rent increase.",
+     "exKo": "상인들은 임대료 인상에 맞서 뭉쳤다."
+    },
+    {
+     "en": "pull together",
+     "ko": "합심해 버티다",
+     "ex": "If we all pull together, we can finish by Friday.",
+     "exKo": "다 같이 힘을 모으면 금요일까지 끝낸다."
+    },
+    {
+     "en": "rally around",
+     "ko": "(힘든 사람을) 둘러싸고 돕다",
+     "ex": "When Dan lost his job, his friends rallied around.",
+     "exKo": "댄이 실직하자 친구들이 모여 도왔다."
+    },
+    {
+     "en": "pair up with",
+     "ko": "~와 짝을 짓다",
+     "ex": "New hires pair up with veterans for the first month.",
+     "exKo": "신입은 첫 달에 선배와 짝을 이룬다."
+    }
+   ]
+  },
+  {
+   "title": "걸러 내고 줄이는 구동사",
+   "lead": "out은 골라 빼기, down과 back은 덜어 내기다",
+   "view": "words",
+   "items": [
+    {
+     "en": "screen out",
+     "ko": "(자격 미달을) 걸러 내다",
+     "ex": "A short test screens out unsuitable applicants.",
+     "exKo": "짧은 시험이 부적합한 지원자를 걸러 낸다."
+    },
+    {
+     "en": "filter out",
+     "ko": "(원치 않는 것을) 걸러 없애다",
+     "ex": "The headphones filter out most of the engine noise.",
+     "exKo": "그 헤드폰은 엔진 소음을 거의 걸러 낸다."
+    },
+    {
+     "en": "winnow down",
+     "ko": "(후보를) 추려 줄이다",
+     "ex": "Judges winnowed down 300 entries to just ten.",
+     "exKo": "심사위원은 출품작 300편을 10편으로 추렸다."
+    },
+    {
+     "en": "pare down",
+     "ko": "(꼭 필요한 것만) 남기고 줄이다",
+     "ex": "We pared down the guest list to close family.",
+     "exKo": "하객 명단을 가까운 가족만 남기고 줄였다."
+    },
+    {
+     "en": "trim back",
+     "ko": "(비용, 규모를) 조금 줄이다",
+     "ex": "The club trimmed back its spending on uniforms.",
+     "exKo": "동호회는 유니폼 지출을 줄였다."
+    },
+    {
+     "en": "slim down",
+     "ko": "(조직을) 감축하다",
+     "ex": "The firm plans to slim down its head office.",
+     "exKo": "회사는 본사를 감축할 계획이다."
+    }
+   ]
+  },
+  {
+   "title": "the + 명사로 굳은 말",
+   "lead": "관사까지 한 덩어리다. 명사만 바꾼 보기를 버린다",
+   "view": "words",
+   "items": [
+    {
+     "en": "the status quo",
+     "ko": "현재 상태, 현상 유지",
+     "ex": "Those who benefit tend to defend the status quo.",
+     "exKo": "득을 보는 이들은 현상 유지를 옹호하기 마련이다."
+    },
+    {
+     "en": "the bottom line",
+     "ko": "결론, 가장 중요한 점",
+     "ex": "The bottom line is that we can't afford it.",
+     "exKo": "결론은 우리 형편에 안 된다는 것이다."
+    },
+    {
+     "en": "the upper hand",
+     "ko": "우위",
+     "ex": "After a slow start, our team gained the upper hand.",
+     "exKo": "초반은 더뎠지만 우리 팀이 우위를 잡았다."
+    },
+    {
+     "en": "the fine print",
+     "ko": "(계약서의) 작은 글씨 조항",
+     "ex": "Read the fine print before you sign the lease.",
+     "exKo": "임대 계약에 서명하기 전에 잔글씨를 읽어라."
+    },
+    {
+     "en": "the bigger picture",
+     "ko": "전체 흐름, 큰 그림",
+     "ex": "Don't fuss over one bad day; look at the bigger picture.",
+     "exKo": "하루 나빴다고 안달 말고 큰 흐름을 봐라."
+    },
+    {
+     "en": "the tail end of",
+     "ko": "~의 끝자락",
+     "ex": "We caught only the tail end of the lecture.",
+     "exKo": "우리는 강의 끝자락만 들었다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "Her age has no ____ on whether she can do the job.",
+   "options": [
+    "relation",
+    "bearing",
+    "relevance",
+    "concern"
+   ],
+   "answer": 1,
+   "why": "on과 함께 영향을 뜻하는 덩어리는 have a bearing on이다."
+  },
+  {
+   "q": "The rudeness was ____: all the other staff we met were very polite.",
+   "options": [
+    "prevalent",
+    "ubiquitous",
+    "rife",
+    "isolated"
+   ],
+   "answer": 3,
+   "why": "나머지는 친절하니 단발 사례라는 말이 맞는다."
+  },
+  {
+   "q": "With the new scanner, typing in each code by hand became ____.",
+   "options": [
+    "redundant",
+    "integral",
+    "imperative",
+    "requisite"
+   ],
+   "answer": 0,
+   "why": "스캐너가 있으면 손 입력은 필요 없어진다."
+  },
+  {
+   "q": "The owner gave only a ____ answer, neither agreeing nor refusing.",
+   "options": [
+    "categorical",
+    "emphatic",
+    "noncommittal",
+    "resolute"
+   ],
+   "answer": 2,
+   "why": "찬성도 거절도 아니니 확답을 피한 대답이다."
+  },
+  {
+   "q": "His alibi was ____: three cameras and two witnesses placed him elsewhere.",
+   "options": [
+    "shaky",
+    "airtight",
+    "debatable",
+    "fallible"
+   ],
+   "answer": 1,
+   "why": "증거가 여럿이니 빈틈없는 알리바이다."
+  },
+  {
+   "q": "She is famously ____ and rarely says more than a word or two.",
+   "options": [
+    "laconic",
+    "garrulous",
+    "voluble",
+    "chatty"
+   ],
+   "answer": 0,
+   "why": "한두 마디만 하는 사람은 laconic이다."
+  },
+  {
+   "q": "The tarp was only a ____ measure until the roofer could come.",
+   "options": [
+    "lasting",
+    "permanent",
+    "timeless",
+    "stopgap"
+   ],
+   "answer": 3,
+   "why": "지붕 수리 전까지의 임시 대책이다."
+  },
+  {
+   "q": "Nothing could ____ her enthusiasm, not even three rejections.",
+   "options": [
+    "moisten",
+    "soak",
+    "dampen",
+    "drench"
+   ],
+   "answer": 2,
+   "why": "열의를 꺾는 동사는 dampen이다."
+  },
+  {
+   "q": "The airline plans to ____ its boarding process to cut waiting times.",
+   "options": [
+    "streamline",
+    "abolish",
+    "exhaust",
+    "replenish"
+   ],
+   "answer": 0,
+   "why": "대기 시간을 줄이려면 절차를 간소화한다."
+  },
+  {
+   "q": "Most blankets have been given out, so the clinic is asking for gifts to ____ its stocks.",
+   "options": [
+    "ration",
+    "replenish",
+    "exhaust",
+    "divert"
+   ],
+   "answer": 1,
+   "why": "나눠 주고 모자라니 기부를 받아 재고를 채운다."
+  },
+  {
+   "q": "Seeing the old schoolyard ____ back memories I thought I had lost.",
+   "options": [
+    "took",
+    "held",
+    "brought",
+    "kept"
+   ],
+   "answer": 2,
+   "why": "추억을 불러온다는 말은 bring back memories다."
+  },
+  {
+   "q": "A valid passport is a ____ for boarding an international flight.",
+   "options": [
+    "barrier",
+    "deterrent",
+    "stance",
+    "prerequisite"
+   ],
+   "answer": 3,
+   "why": "for와 함께 선결 조건을 뜻한다."
+  },
+  {
+   "q": "Which color to paint the hall is left to your ____.",
+   "options": [
+    "discretion",
+    "disposal",
+    "claim",
+    "share"
+   ],
+   "answer": 0,
+   "why": "알아서 정하라는 말은 left to your discretion이다."
+  },
+  {
+   "q": "The back pain was ____ on by lifting heavy boxes.",
+   "options": [
+    "come",
+    "risen",
+    "brought",
+    "arisen"
+   ],
+   "answer": 2,
+   "why": "증상이 생긴 원인은 be brought on by로 말한다."
+  },
+  {
+   "q": "In ____ with company practice, new staff wear a green badge.",
+   "options": [
+    "holding",
+    "keeping",
+    "staying",
+    "following"
+   ],
+   "answer": 1,
+   "why": "관례에 맞게라는 말은 in keeping with다."
+  },
+  {
+   "q": "Absorbed in his game, the boy was ____ to the smoke coming from the oven.",
+   "options": [
+    "resistant",
+    "immune",
+    "independent",
+    "oblivious"
+   ],
+   "answer": 3,
+   "why": "게임에 빠져 연기를 알아차리지 못했다."
+  },
+  {
+   "q": "The whole village ____ around the family after the fire.",
+   "options": [
+    "merged",
+    "teamed",
+    "rallied",
+    "paired"
+   ],
+   "answer": 2,
+   "why": "힘든 가족을 모여 돕는 말은 rally around다."
+  },
+  {
+   "q": "The committee managed to ____ down fifty applications to five.",
+   "options": [
+    "screen",
+    "winnow",
+    "team",
+    "band"
+   ],
+   "answer": 1,
+   "why": "수를 추려 줄이는 말은 winnow down이다."
+  },
+  {
+   "q": "Our rivals had the ____ hand until their best player was injured.",
+   "options": [
+    "higher",
+    "top",
+    "over",
+    "upper"
+   ],
+   "answer": 3,
+   "why": "우위를 뜻하는 말은 the upper hand다."
+  },
+  {
+   "q": "The ticket looked cheap, but the fine ____ listed several extra fees.",
+   "options": [
+    "print",
+    "letter",
+    "writing",
+    "script"
+   ],
+   "answer": 0,
+   "why": "잔글씨 조항은 the fine print다."
+  }
+ ]
+}

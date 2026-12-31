@@ -1,0 +1,790 @@
+[
+  {
+    "id": "read-m5-1",
+    "part": "read",
+    "mock": 5,
+    "title": "맞춤 액자 공방 광고",
+    "text": "Do you have a favorite drawing, an old family letter, or a team jersey hidden in a drawer? At Maple Lane Frames, we turn your memories into decorations you can enjoy every day. Choose from wood, metal, or recycled materials. Bring your item this week, and we will design a sample for free.",
+    "focus": [
+      "첫 문장은 Yes/No 의문문이므로 끝 억양을 올린다.",
+      "'wood, metal, or recycled materials'는 앞 두 항목에서 올리고 마지막에서 내린다.",
+      "drawer(서랍)는 두 음절로 늘이지 말고 한 덩어리로 발음하며 끝의 r을 살린다.",
+      "recycled는 둘째 음절 cy에 강세를 둔다."
+    ],
+    "expressions": [
+      {
+        "en": "turn A into B",
+        "ko": "A를 B로 바꾸다"
+      },
+      {
+        "en": "for free",
+        "ko": "무료로"
+      }
+    ]
+  },
+  {
+    "id": "read-m5-2",
+    "part": "read",
+    "mock": 5,
+    "title": "야구장 우천 지연 방송",
+    "text": "Ladies and gentlemen, because of the heavy rain, tonight's game will start later than planned. Our staff are now covering the field, drying the seats, and checking the lights. Please wait under the roof or visit the food stands on the second level. We will announce the new starting time at seven fifteen.",
+    "focus": [
+      "'covering the field, drying the seats, and checking the lights'는 항목마다 끊어 읽는다.",
+      "seven fifteen의 fifteen은 끝 음절에 강세를 둔다.",
+      "field와 food의 f는 윗니를 아랫입술에 대고 발음한다.",
+      "announce는 둘째 음절에 강세를 둔다."
+    ],
+    "expressions": [
+      {
+        "en": "later than planned",
+        "ko": "예정보다 늦게"
+      },
+      {
+        "en": "food stands",
+        "ko": "먹거리 판매대"
+      }
+    ]
+  },
+  {
+    "id": "respond-m5",
+    "part": "respond",
+    "mock": 5,
+    "title": "도시락",
+    "intro": "Imagine that a company that makes food containers is doing a telephone interview. You have agreed to answer some questions about packed lunches.",
+    "questions": [
+      {
+        "question": "Do you ever take a packed lunch to work or school?",
+        "sample": "Not very often. I leave home early, so I don't have time to cook in the morning. Instead, I usually eat at the cafeteria near my office because it's cheap and quick."
+      },
+      {
+        "question": "When was the last time you ate a boxed or packed lunch, and where were you?",
+        "sample": "The last time was about two weeks ago. I was at a park near my house with two friends. We bought boxed lunches at a convenience store and ate them on a bench."
+      },
+      {
+        "question": "Which would be the most important to you when buying a lunch box: its size, its price, or how well it keeps food warm? Why?",
+        "sample": "For me, how well it keeps food warm would be the most important. I really don't enjoy cold rice or soup, especially in winter. Also, not every office has a microwave, and even when there is one, people often have to wait in line. With a warm lunch box, I could sit down and eat right away. I would gladly pay a little more for that, even if the box were a bit heavy."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "take a packed lunch",
+        "ko": "도시락을 싸 가다"
+      },
+      {
+        "en": "wait in line",
+        "ko": "줄을 서서 기다리다"
+      },
+      {
+        "en": "I would gladly pay a little more.",
+        "ko": "기꺼이 돈을 조금 더 내겠다."
+      }
+    ]
+  },
+  {
+    "id": "info-m5",
+    "part": "info",
+    "mock": 5,
+    "title": "목공 축제 행사 일정",
+    "intro": "Hello, I'm thinking about going to the woodworking festival this weekend. I have a few questions about the program.",
+    "table": {
+      "heading": "Cedar Valley Woodworking Festival",
+      "details": [
+        "Saturday, October 9",
+        "Cedar Valley Community Park",
+        "Admission: free (workshops: $15 each)"
+      ],
+      "columns": [
+        "Time",
+        "Event",
+        "Location"
+      ],
+      "rows": [
+        [
+          "10:00 - 10:30",
+          "Opening Ceremony",
+          "Main Stage"
+        ],
+        [
+          "10:30 - 12:00",
+          "Workshop: Making a Cutting Board (ages 6 and up)",
+          "Tent A"
+        ],
+        [
+          "12:00 - 1:00",
+          "Demonstration: Carving Spoons",
+          "Main Stage"
+        ],
+        [
+          "1:00 - 2:30",
+          "Workshop: Building a Birdhouse (ages 8 and up)",
+          "Tent B"
+        ],
+        [
+          "2:30 - 3:30",
+          "Furniture Design Contest",
+          "Main Stage"
+        ],
+        [
+          "3:30 - 4:30",
+          "Workshop: Painting Wooden Toys (ages 5 and up)",
+          "Tent A"
+        ]
+      ],
+      "notes": [
+        "Sign up for workshops at the information desk."
+      ]
+    },
+    "questions": [
+      {
+        "question": "What date is the festival, and what time does the opening ceremony begin?",
+        "sample": "The festival is on Saturday, October ninth, at Cedar Valley Community Park. The opening ceremony begins at ten o'clock in the morning on the main stage, and it lasts for thirty minutes."
+      },
+      {
+        "question": "I understand that all the activities, including the workshops, are free. Is that correct?",
+        "sample": "No, I'm afraid that's not quite right. Admission to the festival is free, but you have to pay fifteen dollars for each workshop. You can sign up at the information desk."
+      },
+      {
+        "question": "My seven-year-old daughter wants to join a workshop. Which ones can she take part in?",
+        "sample": "She can take part in two workshops. The first one is Making a Cutting Board, from ten thirty to noon in Tent A, for ages six and up. The second is Painting Wooden Toys, from three thirty to four thirty, also in Tent A, for ages five and up. Unfortunately, she can't join the birdhouse workshop yet, because it's only for children who are eight or older."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "sign up for",
+        "ko": "~을 신청하다"
+      },
+      {
+        "en": "I'm afraid that's not quite right.",
+        "ko": "죄송하지만 꼭 그렇지는 않습니다."
+      },
+      {
+        "en": "eight or older",
+        "ko": "8세 이상"
+      }
+    ]
+  },
+  {
+    "id": "opinion-m5",
+    "part": "opinion",
+    "mock": 5,
+    "title": "회의 시간 30분 제한",
+    "question": "Do you agree or disagree with the following statement? Company meetings should never be longer than thirty minutes. Use reasons and examples to support your opinion.",
+    "outline": [
+      "주장: 모든 회의를 30분으로 제한하는 데 반대한다",
+      "이유: 복잡한 문제는 논의가 더 필요하다, 시간에 쫓기면 후속 회의가 늘어난다",
+      "예: 행사 장소를 정하는 회의가 30분에 끊겨 두 번 더 모였다",
+      "마무리: 시간 제한보다 안건 준비가 중요하다"
+    ],
+    "sample": "I disagree that company meetings should never be longer than thirty minutes. Short meetings are great for simple updates, but a strict limit can cause problems. First of all, some issues are complicated and need more discussion. People have to share different ideas, ask questions, and compare choices before they make a good decision. Second, if a meeting stops too early, the team may need to meet again. For example, my team once tried to choose a location for a company event. We had to stop after half an hour, just when we were comparing the costs. As a result, we held two more meetings, and everyone had to review the same information again. It would have been much faster to talk for one hour the first time. So I think a clear agenda is more important than a fixed time limit.",
+    "expressions": [
+      {
+        "en": "a strict limit",
+        "ko": "엄격한 제한"
+      },
+      {
+        "en": "It would have been much faster to ...",
+        "ko": "~했더라면 훨씬 빨랐을 것이다."
+      },
+      {
+        "en": "a clear agenda",
+        "ko": "분명한 안건"
+      }
+    ]
+  },
+  {
+    "id": "read-m6-1",
+    "part": "read",
+    "mock": 6,
+    "title": "폐교 청년 작업실 소식",
+    "text": "In local news, the old Pine Hill Elementary School will soon have a new purpose. The city plans to turn its classrooms into studios for young artists, designers, and craftspeople. Residents will also get a small gallery, a shared garden, and a café. Construction begins in April, and applications for studio space open this summer.",
+    "focus": [
+      "'artists, designers, and craftspeople'와 'gallery, ... garden, and a café'는 마지막 항목에서만 억양을 내린다.",
+      "purpose는 [퍼-퍼스]처럼 첫 음절에 강세를 두고 p를 터뜨려 발음한다.",
+      "residents의 첫 s는 [z] 소리이고, 끝의 ts는 [츠]처럼 붙여 낸다.",
+      "café는 둘째 음절에 강세를 둔다."
+    ],
+    "expressions": [
+      {
+        "en": "a new purpose",
+        "ko": "새로운 용도"
+      },
+      {
+        "en": "applications open",
+        "ko": "신청 접수가 시작되다"
+      }
+    ]
+  },
+  {
+    "id": "read-m6-2",
+    "part": "read",
+    "mock": 6,
+    "title": "구청 민원 전화 자동 응답",
+    "text": "Thank you for calling the Westbrook District Office. Our lines are open Monday through Friday, from nine to six. For questions about parking permits, press one. For trash collection, press two. For building repairs or other concerns, please stay on the line. You can also send us a message through our website at any time.",
+    "focus": [
+      "'For ..., press one' 문장은 용건 뒤에서 잠깐 쉬고 번호를 또렷하게 읽는다.",
+      "Monday through Friday의 through는 th 뒤에 바로 r을 잇는다.",
+      "permits는 명사이므로 첫 음절에 강세를 둔다.",
+      "stay on the line은 연음해서 한 덩어리로 읽는다."
+    ],
+    "expressions": [
+      {
+        "en": "parking permit",
+        "ko": "주차 허가증"
+      },
+      {
+        "en": "stay on the line",
+        "ko": "전화를 끊지 않고 기다리다"
+      }
+    ]
+  },
+  {
+    "id": "respond-m6",
+    "part": "respond",
+    "mock": 6,
+    "title": "자동판매기",
+    "intro": "Imagine that a vending machine company is doing research in your city. You have agreed to answer some questions about vending machines.",
+    "questions": [
+      {
+        "question": "How often do you buy something from a vending machine, and what do you usually get?",
+        "sample": "I use a vending machine about twice a week. I usually get a can of coffee or a bottle of water, mostly in the afternoon when I start to feel sleepy at work."
+      },
+      {
+        "question": "Where is the vending machine that you use most often, and is it convenient?",
+        "sample": "The one I use most often is on the third floor of my office building. It's very convenient because it takes cards, and it's only a few steps from my desk."
+      },
+      {
+        "question": "Would you buy a hot meal from a vending machine? Why or why not?",
+        "sample": "No, I don't think I would. First, I'd be worried about freshness, because I couldn't tell when the food was made. Second, a meal is a chance for me to take a real break. I like sitting in a restaurant and talking with my coworkers. If I were working very late and everything else were closed, I might try it once, but I wouldn't make it a habit."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "a few steps from",
+        "ko": "~에서 몇 걸음 거리인"
+      },
+      {
+        "en": "take a real break",
+        "ko": "제대로 쉬다"
+      },
+      {
+        "en": "make it a habit",
+        "ko": "습관으로 삼다"
+      }
+    ]
+  },
+  {
+    "id": "info-m6",
+    "part": "info",
+    "mock": 6,
+    "title": "호텔 신규 직원 면접 일정",
+    "intro": "Hi, this is the hotel manager. I'm interviewing applicants tomorrow, but I left the schedule at the office. Can you help me with some information?",
+    "table": {
+      "heading": "Amber Cove Hotel: Job Interviews",
+      "details": [
+        "Thursday, March 18",
+        "Meeting Room B, second floor"
+      ],
+      "columns": [
+        "Time",
+        "Applicant",
+        "Position",
+        "Experience"
+      ],
+      "rows": [
+        [
+          "9:00",
+          "Kevin Brown",
+          "Front Desk Clerk",
+          "2 years"
+        ],
+        [
+          "9:40",
+          "Sophia Lee",
+          "Event Planner",
+          "5 years"
+        ],
+        [
+          "10:20",
+          "Daniel Cruz",
+          "Front Desk Clerk",
+          "None"
+        ],
+        [
+          "11:00",
+          "Emma Wilson",
+          "Chef Assistant",
+          "3 years"
+        ],
+        [
+          "1:30",
+          "Ryan Park (online)",
+          "Event Planner",
+          "1 year"
+        ],
+        [
+          "2:10",
+          "Olivia Grant",
+          "Front Desk Clerk",
+          "4 years"
+        ]
+      ],
+      "notes": [
+        "Each interview lasts thirty minutes."
+      ]
+    },
+    "questions": [
+      {
+        "question": "Where will the interviews take place, and what time does the first one start?",
+        "sample": "The interviews will take place in Meeting Room B on the second floor. The first one starts at nine o'clock, and the applicant is Kevin Brown, for the front desk position."
+      },
+      {
+        "question": "I remember that one of the interviews will be held online. Is that right?",
+        "sample": "Yes, that's right. Ryan Park's interview will be online. He is applying for the event planner position, he has one year of experience, and his interview starts at one thirty."
+      },
+      {
+        "question": "Could you give me the details of all the applicants for the front desk clerk position?",
+        "sample": "Sure. There are three applicants for that position. First, Kevin Brown has two years of experience, and his interview is at nine. Next, Daniel Cruz, who has no experience, is scheduled for ten twenty. Finally, Olivia Grant will be interviewed at ten after two. She has the most experience of the three, with four years. Just so you know, each interview is supposed to last thirty minutes."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "take place",
+        "ko": "열리다"
+      },
+      {
+        "en": "apply for",
+        "ko": "~에 지원하다"
+      },
+      {
+        "en": "be scheduled for",
+        "ko": "~에 예정되어 있다"
+      }
+    ]
+  },
+  {
+    "id": "opinion-m6",
+    "part": "opinion",
+    "mock": 6,
+    "title": "새 공원에 가장 필요한 것",
+    "question": "Which of the following is the most important when a city builds a new park: plenty of trees, exercise equipment, or a playground for children? Give reasons and examples to support your choice.",
+    "outline": [
+      "주장: 나무가 가장 중요하다",
+      "이유: 모든 연령이 이용한다, 여름 더위를 줄여 준다",
+      "예: 집 근처 공원의 놀이터는 한낮에 비어 있고 나무 아래에는 사람이 모인다",
+      "마무리: 다른 시설도 그늘이 있어야 제 역할을 한다"
+    ],
+    "sample": "I believe that planting plenty of trees is the most important when a city builds a new park. The first reason is that everyone can enjoy them. A playground is mainly for children, and exercise equipment is used by certain people, but children, workers, and older residents can all relax in the shade. The second reason is that trees make the city cooler. Our summers are getting hotter, so people need a comfortable place outdoors. For example, there is a small park near my apartment. It has a new playground, but it has very few trees around it. In August, the slide gets so hot that no child wants to use it at noon. Meanwhile, the benches under the two big trees are always full. That's why I think trees should come first. Other facilities are useful only when people can stay there comfortably.",
+    "expressions": [
+      {
+        "en": "in the shade",
+        "ko": "그늘에서"
+      },
+      {
+        "en": "so ... that ...",
+        "ko": "너무 ~해서 ~하다"
+      },
+      {
+        "en": "come first",
+        "ko": "가장 우선이다"
+      }
+    ]
+  },
+  {
+    "id": "read-m7-1",
+    "part": "read",
+    "mock": 7,
+    "title": "합창단 새 지휘자 소개",
+    "text": "Good evening, and welcome to the Lakewood Community Choir's spring meeting. Tonight, I'm delighted to introduce our new conductor, Ms. Helen Carter. She has taught music, composed songs, and led student choirs for over fifteen years. She hopes to make our rehearsals relaxed, focused, and fun. Please give her a warm welcome.",
+    "focus": [
+      "'taught music, composed songs, and led student choirs'는 동사구마다 끊어 읽는다.",
+      "fifteen은 fifty와 헷갈리지 않게 teen의 t를 또렷하게 내고 끝의 n까지 소리 낸다.",
+      "choir는 [콰이어]로 발음한다.",
+      "delighted와 introduce처럼 감정과 용건을 담은 낱말을 또렷하게 읽는다."
+    ],
+    "expressions": [
+      {
+        "en": "I'm delighted to introduce ...",
+        "ko": "~을 소개하게 되어 기쁩니다."
+      },
+      {
+        "en": "give someone a warm welcome",
+        "ko": "~을 따뜻하게 맞이하다"
+      }
+    ]
+  },
+  {
+    "id": "read-m7-2",
+    "part": "read",
+    "mock": 7,
+    "title": "중고 악기 교환 행사 안내",
+    "text": "Is there a guitar, a violin, or a keyboard gathering dust in your closet? Join our instrument swap this Sunday at Greenfield Library. Volunteers will check each item, suggest a fair value, and help you find a new owner. Admission is free, but please register online by Thursday so that we can prepare enough tables.",
+    "focus": [
+      "첫 문장은 끝 억양을 올리고, 'a guitar, a violin, or a keyboard'는 항목마다 끊는다.",
+      "guitar는 둘째 음절, violin은 마지막 음절 lin에 강세를 둔다.",
+      "Thursday의 th는 혀끝을 이 사이에 둔다.",
+      "volunteers는 끝 음절 teers에 강세를 둔다."
+    ],
+    "expressions": [
+      {
+        "en": "gather dust",
+        "ko": "(안 쓰여) 먼지만 쌓이다"
+      },
+      {
+        "en": "a fair value",
+        "ko": "적정한 값"
+      }
+    ]
+  },
+  {
+    "id": "respond-m7",
+    "part": "respond",
+    "mock": 7,
+    "title": "과일 먹기",
+    "intro": "Imagine that a supermarket is doing a telephone survey in your area. You have agreed to answer some questions about eating fruit.",
+    "questions": [
+      {
+        "question": "How often do you eat fruit, and what time of day do you usually eat it?",
+        "sample": "I eat fruit almost every day. I usually have some in the evening, after dinner. I often cut up an apple or some pears and share them with my family while we talk."
+      },
+      {
+        "question": "Where do you usually buy fruit: at a supermarket, at a traditional market, or online? Why?",
+        "sample": "I usually buy it at a supermarket. There's one right next to my subway station, so I can stop by on the way home. I can also check the fruit myself before paying."
+      },
+      {
+        "question": "A friend from another country is visiting. Which fruit from your area would you recommend, and why?",
+        "sample": "I would definitely recommend Korean pears. They are much bigger than the pears in many other countries, and they are very juicy and crisp. They taste especially good in the fall, when they are in season. In addition, one pear is large enough for several people, so my friend and I could peel it and share it after a spicy meal. I think it would be a refreshing and memorable experience."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "cut up",
+        "ko": "잘게 자르다"
+      },
+      {
+        "en": "on the way home",
+        "ko": "집에 가는 길에"
+      },
+      {
+        "en": "in season",
+        "ko": "제철인"
+      }
+    ]
+  },
+  {
+    "id": "info-m7",
+    "part": "info",
+    "mock": 7,
+    "title": "주민센터 춤 교실 시간표",
+    "intro": "Hello, I'm interested in taking a dance class at the community center. Could you tell me a few things about the schedule?",
+    "table": {
+      "heading": "Riverside Community Center: Winter Dance Classes",
+      "details": [
+        "January 8 - March 2",
+        "Studio 3, fourth floor",
+        "Fee: $80 per class (8 weeks)"
+      ],
+      "columns": [
+        "Day",
+        "Time",
+        "Class",
+        "Level"
+      ],
+      "rows": [
+        [
+          "Monday",
+          "10:00 - 11:00",
+          "Line Dance",
+          "Beginner"
+        ],
+        [
+          "Monday",
+          "7:00 - 8:00",
+          "Hip-Hop",
+          "Beginner"
+        ],
+        [
+          "Wednesday",
+          "2:00 - 3:00",
+          "Ballet Basics",
+          "Beginner"
+        ],
+        [
+          "Wednesday",
+          "7:30 - 8:30",
+          "Salsa",
+          "Intermediate"
+        ],
+        [
+          "Thursday",
+          "6:30 - 7:30",
+          "Jazz Dance",
+          "Intermediate"
+        ],
+        [
+          "Saturday",
+          "11:00 - 12:30",
+          "Swing Dance",
+          "Beginner"
+        ]
+      ],
+      "notes": [
+        "Wear comfortable indoor shoes."
+      ]
+    },
+    "questions": [
+      {
+        "question": "When does the winter program start, and where are the classes held?",
+        "sample": "The winter program starts on January eighth and runs until March second. All the classes are held in Studio 3, which is on the fourth floor of the community center."
+      },
+      {
+        "question": "I heard that the fee is eighty dollars for all the classes you want. Is that correct?",
+        "sample": "No, I'm sorry, that isn't correct. The fee is eighty dollars for each class, not for all of them. Each class runs for eight weeks, so two classes would cost one hundred sixty dollars."
+      },
+      {
+        "question": "I've never danced before, and I work until six on weekdays. Which classes could I take?",
+        "sample": "There are two beginner classes that would fit your schedule. The first one is Hip-Hop on Mondays from seven to eight in the evening. The second is Swing Dance on Saturdays from eleven to twelve thirty. The other beginner classes, Line Dance and Ballet Basics, are held during your working hours, so they wouldn't work for you. Just remember to bring comfortable indoor shoes to class."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "run until",
+        "ko": "~까지 진행되다"
+      },
+      {
+        "en": "fit your schedule",
+        "ko": "일정에 맞다"
+      },
+      {
+        "en": "during working hours",
+        "ko": "근무 시간 중에"
+      }
+    ]
+  },
+  {
+    "id": "opinion-m7",
+    "part": "opinion",
+    "mock": 7,
+    "title": "야간 근무의 장단점",
+    "question": "What are the advantages and disadvantages of working at night? Use reasons and examples to support your answer.",
+    "outline": [
+      "주장: 장점이 있지만 오래 하기에는 단점이 크다",
+      "장점: 수당이 붙고 낮 시간에 볼일을 본다",
+      "단점: 수면이 깨지고 가족, 친구와 시간이 어긋난다",
+      "예: 편의점 야간 근무를 한 친구가 돈은 모았지만 늘 피곤했다"
+    ],
+    "sample": "Working at night has both advantages and disadvantages. On the positive side, night workers often receive extra pay. They are also free during the day, so they can visit a bank or a clinic without taking time off. On the negative side, it can be very hard on their health. It is difficult to sleep well when it is bright and noisy outside. Night work can also affect relationships, because family and friends are usually free in the evening. For instance, one of my friends worked the night shift at a convenience store for a year. He saved quite a lot of money, but he always looked tired and missed most of our gatherings. In the end, he moved to a daytime job. Overall, I think night work can be a good choice for a short period, but the disadvantages grow if someone does it for many years.",
+    "expressions": [
+      {
+        "en": "on the positive side",
+        "ko": "좋은 점은"
+      },
+      {
+        "en": "be hard on",
+        "ko": "~에 무리를 주다"
+      },
+      {
+        "en": "work the night shift",
+        "ko": "야간 근무를 하다"
+      }
+    ]
+  },
+  {
+    "id": "read-m8-1",
+    "part": "read",
+    "mock": 8,
+    "title": "개인 보관 창고 광고",
+    "text": "Is your small apartment filled with winter coats, camping gear, and boxes of books? Snug Space offers clean, safe, and affordable storage rooms near Central Station. You can visit at any hour using your phone as a key. Sign up for three months today, and we will deliver your first ten boxes at no extra charge.",
+    "focus": [
+      "첫 문장은 Yes/No 의문문이므로 끝 억양을 올린다.",
+      "'clean, safe, and affordable'은 형용사마다 힘을 주되, 뒤의 storage rooms까지 이어 읽고 문장 끝에서 내린다.",
+      "affordable은 둘째 음절 for에 강세를 둔다.",
+      "boxes of books의 b와 v(of)를 구별해 발음한다."
+    ],
+    "expressions": [
+      {
+        "en": "camping gear",
+        "ko": "캠핑 장비"
+      },
+      {
+        "en": "at no extra charge",
+        "ko": "추가 요금 없이"
+      }
+    ]
+  },
+  {
+    "id": "read-m8-2",
+    "part": "read",
+    "mock": 8,
+    "title": "철새 관찰 센터 개관 뉴스",
+    "text": "Finally this morning, a new bird-watching center has opened beside the Silver River. Visitors can use powerful telescopes, view live cameras, and learn how to identify common species. Mayor Julia Reyes says the center will protect wildlife and attract tourists. It is open daily except Mondays, and guided walks are offered every weekend.",
+    "focus": [
+      "'use ..., view ..., and learn ...'는 동사마다 끊어 읽는다.",
+      "species는 [스피-시즈]로 첫 음절에 강세를 둔다.",
+      "wildlife의 w는 입술을 둥글게 해서 시작한다.",
+      "except는 둘째 음절에 강세를 둔다."
+    ],
+    "expressions": [
+      {
+        "en": "identify common species",
+        "ko": "흔한 종을 구별하다"
+      },
+      {
+        "en": "guided walk",
+        "ko": "해설사와 함께하는 산책"
+      }
+    ]
+  },
+  {
+    "id": "respond-m8",
+    "part": "respond",
+    "mock": 8,
+    "title": "그림 그리기",
+    "intro": "Imagine that an art supply company is doing a telephone interview. You have agreed to answer some questions about drawing and painting.",
+    "questions": [
+      {
+        "question": "When was the last time you drew or painted something, and what was it?",
+        "sample": "The last time was about a month ago. I drew a picture of a cat with my little nephew. It didn't look very good, but he liked it and put it on his wall."
+      },
+      {
+        "question": "Do you have any drawing or painting supplies at home?",
+        "sample": "Not many. There are a few pencils and some old crayons in my desk, but I don't own any paints or brushes. I just haven't had much use for them."
+      },
+      {
+        "question": "If a friend wanted to start painting as a hobby, what would you recommend? Why?",
+        "sample": "I would recommend taking a one-day class before buying anything. Painting supplies can be expensive, and there are so many kinds of paint and paper that a beginner could easily feel confused. In a class, my friend could try different tools and get advice from a teacher. If it turned out to be fun, my friend could then buy a small basic set. That way, very little money would be wasted."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "have much use for",
+        "ko": "~을 쓸 일이 많다"
+      },
+      {
+        "en": "a one-day class",
+        "ko": "하루짜리 수업"
+      },
+      {
+        "en": "That way, ...",
+        "ko": "그렇게 하면 ~."
+      }
+    ]
+  },
+  {
+    "id": "info-m8",
+    "part": "info",
+    "mock": 8,
+    "title": "공장 방문 출장 일정",
+    "intro": "Hi, this is Mr. Han. I'm leaving for my business trip next week, but I can't open the itinerary on my phone. Could you check a few things for me?",
+    "table": {
+      "heading": "Business Trip Itinerary: Mr. Han",
+      "details": [
+        "Tuesday, June 3 - Wednesday, June 4",
+        "Destination: Oakdale",
+        "Hotel: Garden Suites (breakfast included)"
+      ],
+      "columns": [
+        "Date",
+        "Time",
+        "Activity",
+        "Place"
+      ],
+      "rows": [
+        [
+          "June 3",
+          "8:00 A.M.",
+          "Train to Oakdale",
+          "Central Station"
+        ],
+        [
+          "June 3",
+          "11:00 A.M.",
+          "Factory tour",
+          "Oakdale Plant"
+        ],
+        [
+          "June 3",
+          "2:00 P.M.",
+          "Meeting with the plant manager",
+          "Oakdale Plant"
+        ],
+        [
+          "June 3",
+          "6:00 P.M.",
+          "Dinner with suppliers",
+          "Blue Lake Restaurant"
+        ],
+        [
+          "June 4",
+          "9:30 A.M.",
+          "Meeting with the design team",
+          "Oakdale Plant"
+        ],
+        [
+          "June 4",
+          "1:00 P.M.",
+          "Train back",
+          "Oakdale Station"
+        ]
+      ],
+      "notes": [
+        "Bring the product samples to the design meeting."
+      ]
+    },
+    "questions": [
+      {
+        "question": "What time does my train leave on Tuesday, and which station does it leave from?",
+        "sample": "Your train leaves at eight in the morning on Tuesday, June third, from Central Station. You will have some time after you arrive, because the factory tour starts at eleven."
+      },
+      {
+        "question": "I believe breakfast is included at the hotel. Is that right?",
+        "sample": "Yes, that's right. You will be staying at Garden Suites, and the good news is that breakfast is included there. So you can have a meal before your design team meeting on Wednesday morning."
+      },
+      {
+        "question": "Can you tell me everything I'm supposed to do at the Oakdale Plant?",
+        "sample": "Of course. You have three activities at the plant. On June third, there is a factory tour at eleven in the morning, followed by a meeting with the plant manager at two in the afternoon. Then, on June fourth, you have a meeting with the design team at nine thirty. Please don't forget to bring the product samples to that design team meeting, because you will need them there."
+      }
+    ],
+    "expressions": [
+      {
+        "en": "product samples",
+        "ko": "제품 견본"
+      },
+      {
+        "en": "be supposed to",
+        "ko": "~하기로 되어 있다"
+      },
+      {
+        "en": "followed by",
+        "ko": "이어서 ~"
+      }
+    ]
+  },
+  {
+    "id": "opinion-m8",
+    "part": "opinion",
+    "mock": 8,
+    "title": "음식물 쓰레기를 줄이는 방법",
+    "question": "What are some effective ways for a city to reduce food waste? Give specific reasons and examples to support your answer.",
+    "outline": [
+      "주장: 버린 만큼 요금을 내게 하고 생활 요령을 알려야 한다",
+      "이유: 돈이 걸리면 습관이 바뀐다, 방법을 몰라 버리는 경우가 많다",
+      "예: 무게에 따라 요금을 내자 장보기 전에 냉장고를 확인하게 됐다",
+      "마무리: 두 방법을 함께 써야 효과가 크다"
+    ],
+    "sample": "I think there are two effective ways for a city to reduce food waste. The first is to charge households according to how much food they throw away. When people have to pay for their waste, they pay more attention to it. In my apartment building, each family now pays by weight. Since this system started, I have been checking my refrigerator before going shopping, and I buy only what I need. The second way is to teach people practical skills. Many people throw food away simply because they don't know how to store it properly. The city could offer short videos or free classes on keeping vegetables fresh and cooking with leftovers. For example, I recently learned that bread stays good much longer in the freezer. If a city combines a fair fee with useful information, people will have both a reason and the means to waste less.",
+    "expressions": [
+      {
+        "en": "according to",
+        "ko": "~에 따라"
+      },
+      {
+        "en": "cook with leftovers",
+        "ko": "남은 음식으로 요리하다"
+      },
+      {
+        "en": "have the means to",
+        "ko": "~할 수단이 있다"
+      }
+    ]
+  }
+]

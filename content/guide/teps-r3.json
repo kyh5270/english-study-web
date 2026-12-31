@@ -1,0 +1,1183 @@
+{
+ "id": "teps-r3",
+ "title": "짧은 지문",
+ "summary": "질문을 먼저 읽어 주제, 세부, 추론을 가르고 그에 맞는 방법으로 읽는다.",
+ "steps": [
+  {
+   "do": "질문 먼저 읽고 종류 가르기",
+   "seconds": 5,
+   "how": "main idea, purpose면 주제. correct면 세부. inferred면 추론이다. 종류에 따라 읽는 방법을 바꾼다."
+  },
+  {
+   "do": "지문 읽기",
+   "seconds": 35,
+   "how": "주제는 첫 두 문장, but 뒤, 끝 문장을 본다. 세부와 추론은 누가, 언제, 조건, 범위(일부인지 전부인지)를 표시한다."
+  },
+  {
+   "do": "보기 지우기",
+   "seconds": 20,
+   "how": "주제는 좁음, 넓음, 반대를 지운다. 세부는 보기마다 지문의 해당 문장을 찾아 대조한다. 추론은 근거 없는 것을 지운다."
+  },
+  {
+   "do": "확인하고 넘어가기",
+   "seconds": 5,
+   "how": "고른 보기의 근거 문장을 손가락으로 짚는다. only, all, first 같은 말이 지문에도 있는지 본다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "주제: 등대의 불빛",
+   "text": "To a passenger on a night boat, one lighthouse may seem much like another. To a sailor, however, {{g|each light says its own name}}. One flashes twice and then stays dark, another shows a single long beam, and a third turns red over dangerous water. These patterns are listed in charts, so a crew that counts the seconds between flashes can tell which point of land lies ahead. {{y|Long before satellites, this simple code let ships find their position in the dark}}, and {{p|many sailors still check it}} when their instruments disagree.",
+   "question": "What is the passage mainly about?",
+   "options": [
+    "Why red light is used over dangerous water",
+    "How lighthouse patterns help sailors identify places",
+    "Why satellites have made lighthouses useless",
+    "How passengers can learn to steer a boat at night"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "질문",
+     "say": "mainly about이니 글 전체를 덮는 보기를 찾는다."
+    },
+    {
+     "do": "첫 부분",
+     "say": "however 뒤가 방향이다. 등대마다 빛의 신호가 달라 구별된다."
+    },
+    {
+     "do": "끝 문장",
+     "say": "이 신호로 배가 어둠 속에서 위치를 알았고 지금도 확인한다."
+    },
+    {
+     "do": "지우기",
+     "say": "붉은빛은 예 하나다. 쓸모없다는 말은 마지막 문장과 반대다. 배 모는 법은 없다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "너무 좁음",
+     "why": "붉은빛은 여러 신호 가운데 한 예로만 나왔다."
+    },
+    {
+     "at": 2,
+     "tag": "반대",
+     "why": "지금도 확인하는 선원이 많다고 했다."
+    },
+    {
+     "at": 3,
+     "tag": "글에 없음",
+     "why": "승객이 배를 모는 방법은 나오지 않는다."
+    }
+   ]
+  },
+  {
+   "title": "세부: 여객선 공지",
+   "text": "Island Ferry riders, please note our {{y|winter schedule}}, which begins on November 3. {{g|The 6:10 a.m. boat will run on weekdays only.}} All other sailings will keep their present times. Bicycles may still be taken aboard, but {{p|space is limited to ten per trip and cannot be reserved}}. Monthly passes bought before November remain valid until they expire, after which the new fare applies. In heavy fog the captain may delay departure; {{p|text alerts are sent to riders who have signed up at the ticket window}}.",
+   "question": "Which of the following is correct according to the announcement?",
+   "options": [
+    "Riders can reserve a place for a bicycle online.",
+    "Passes bought in October stop working on November 3.",
+    "The 6:10 boat will not run on Saturdays in winter.",
+    "Every rider will receive a text message when it is foggy."
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "질문",
+     "say": "correct이니 보기 넷을 문장과 하나씩 맞춘다."
+    },
+    {
+     "do": "시간",
+     "say": "6:10 배는 평일에만 다닌다. 그러면 토요일에는 이른 배가 없다."
+    },
+    {
+     "do": "조건",
+     "say": "자전거는 예약할 수 없다. 정기권은 만료될 때까지 쓴다."
+    },
+    {
+     "do": "문자",
+     "say": "문자는 창구에서 신청한 사람에게만 간다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "반대",
+     "why": "자전거 자리는 예약할 수 없다고 했다."
+    },
+    {
+     "at": 1,
+     "tag": "때",
+     "why": "11월 전에 산 정기권은 만료일까지 유효하다."
+    },
+    {
+     "at": 3,
+     "tag": "너무 넓음",
+     "why": "신청한 승객에게만 문자를 보낸다."
+    }
+   ]
+  },
+  {
+   "title": "추론: 합창단 알림",
+   "text": "Hello singers, thank you for a lively first month. {{y|From next week we will meet in the music room on the second floor}} rather than in the hall. {{g|The hall's high ceiling made it hard for the back row to hear the altos}}, and several of you said you were singing by guesswork. The new room is smaller, so please leave coats and bags in the cupboard by the door. {{p|Our concert in June will still be held in the hall}}, and we will move back there for the final three rehearsals to get used to its sound.",
+   "question": "What can be inferred from the message?",
+   "options": [
+    "The choir will sing in the hall in June without practicing there first.",
+    "Sound carries differently in the two rooms.",
+    "The altos asked to move to the back row.",
+    "The concert has been moved to the music room."
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "질문",
+     "say": "inferred이니 글에 그대로 없어도 꼭 나오는 결론을 찾는다."
+    },
+    {
+     "do": "이유",
+     "say": "홀은 천장이 높아 뒷줄이 알토를 듣기 어려웠다. 그래서 작은 방으로 옮긴다."
+    },
+    {
+     "do": "끝",
+     "say": "공연은 홀에서 하고 마지막 세 번은 홀에서 연습해 그곳 소리에 익숙해진다."
+    },
+    {
+     "do": "판단",
+     "say": "익숙해져야 한다는 것은 두 방의 소리가 다르다는 뜻이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "반대",
+     "why": "마지막 연습 세 번을 홀에서 한다."
+    },
+    {
+     "at": 2,
+     "tag": "비틀기",
+     "why": "뒷줄이 알토를 듣기 어려웠다는 말을 바꿔 놓았다."
+    },
+    {
+     "at": 3,
+     "tag": "반대",
+     "why": "공연 장소는 그대로 홀이다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "일부만 맞는 주제",
+   "bad": "첫 예 하나만 담은 보기를 주제로 고른다.",
+   "good": "모든 문장이 그 보기 아래에 들어가는지 확인한다.",
+   "why": "예나 세부는 사실이어도 주제가 아니다."
+  },
+  {
+   "name": "단어만 같은 보기",
+   "bad": "지문의 bicycles, reserve가 보이면 맞다고 고른다.",
+   "good": "동사와 조건까지 같은지 본다. may, cannot, only를 본다.",
+   "why": "같은 단어로 반대의 말을 만들 수 있다."
+  },
+  {
+   "name": "추론을 상상으로",
+   "bad": "방을 옮긴다니 인원이 줄었을 것이라고 고른다.",
+   "good": "지문 문장 한두 개에서 바로 나오는 것만 고른다.",
+   "why": "그럴듯함은 근거가 아니다."
+  },
+  {
+   "name": "없는 비교 넣기",
+   "bad": "새 방이 좋다는 말만 보고 the best room in the building이 나온 보기를 고른다.",
+   "good": "지문이 비교한 두 대상만 비교한다.",
+   "why": "the most, better than은 비교한 적이 있어야 맞다."
+  },
+  {
+   "name": "때를 섞기",
+   "bad": "used to로 말한 옛일을 지금도 그렇다고 고른다.",
+   "good": "과거, 지금, 앞으로를 문장마다 표시한다.",
+   "why": "세부 오답은 때만 바꿔 만드는 일이 많다."
+  },
+  {
+   "name": "except를 흘려 읽기",
+   "bad": "Open daily except Mondays를 매일 연다고 읽는다.",
+   "good": "월요일에는 닫는다.",
+   "why": "except, unless 뒤가 정답과 오답을 가른다."
+  },
+  {
+   "name": "일부 재개를 전부로 읽기",
+   "bad": "\"The east wing reopens Friday.\"를 보고 the whole building will reopen을 고른다",
+   "good": "동쪽 부분만 다시 연다고 한 보기를 고른다",
+   "why": "일부만 여는 공지에서 all, the whole, fully는 지문보다 넓다."
+  },
+  {
+   "name": "조건을 지금 일로 읽기",
+   "bad": "\"If it is urgent, call us.\"를 보고 지금 급한 상황이라고 고른다",
+   "good": "급할 때 쓸 연락 방법을 알려 주는 말로만 읽는다",
+   "why": "조건문은 그 조건이 될 때의 대비를 말할 뿐, 지금 그 일이 있는지 없는지는 말하지 않는다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "질문의 모양",
+   "lead": "질문에서 읽는 법이 정해진다",
+   "view": "words",
+   "items": [
+    {
+     "en": "What is the passage mainly about?",
+     "ko": "주제: 글 전체",
+     "ex": "What is the passage mainly about? Night trains.",
+     "exKo": "이 글은 주로 무엇에 관한가? 야간열차다."
+    },
+    {
+     "en": "What is the best title?",
+     "ko": "주제를 짧은 제목으로",
+     "ex": "The best title is \"A Second Home\".",
+     "exKo": "가장 알맞은 제목은 \"두 번째 집\"이다."
+    },
+    {
+     "en": "What is the main purpose?",
+     "ko": "왜 썼는가",
+     "ex": "The main purpose is to ask for help.",
+     "exKo": "주된 목적은 도움을 청하는 것이다."
+    },
+    {
+     "en": "Which is correct according to...?",
+     "ko": "세부: 하나씩 대조",
+     "ex": "Which is correct according to the notice?",
+     "exKo": "공지에 따르면 맞는 것은?"
+    },
+    {
+     "en": "What can be inferred?",
+     "ko": "추론: 꼭 나오는 결론",
+     "ex": "What can be inferred about the writer?",
+     "exKo": "글쓴이에 대해 무엇을 알 수 있는가?"
+    }
+   ]
+  },
+  {
+   "title": "목적 보기의 동사",
+   "lead": "to 뒤의 동사가 글의 행동과 맞아야 한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "to announce a change",
+     "ko": "변경을 알리려고",
+     "ex": "He wrote to announce a change in hours.",
+     "exKo": "그는 시간 변경을 알리려고 썼다."
+    },
+    {
+     "en": "to apologize for",
+     "ko": "~을 사과하려고",
+     "ex": "She wrote to apologize for the delay.",
+     "exKo": "그녀는 지연을 사과하려고 썼다."
+    },
+    {
+     "en": "to request",
+     "ko": "요청하려고",
+     "ex": "The note is to request a refund.",
+     "exKo": "이 글은 환불을 요청하려는 것이다."
+    },
+    {
+     "en": "to complain about",
+     "ko": "불만을 말하려고",
+     "ex": "He calls to complain about the noise.",
+     "exKo": "그는 소음에 항의하려고 전화한다."
+    },
+    {
+     "en": "to encourage readers to",
+     "ko": "독자에게 권하려고",
+     "ex": "The ad aims to encourage readers to join.",
+     "exKo": "광고는 가입을 권하려는 것이다."
+    },
+    {
+     "en": "to question",
+     "ko": "의문을 제기하려고",
+     "ex": "The writer aims to question a common belief.",
+     "exKo": "필자는 통념에 의문을 던지려 한다."
+    }
+   ]
+  },
+  {
+   "title": "필자의 생각이 나오는 곳",
+   "lead": "주제 문항은 이 말 뒤를 본다",
+   "view": "says",
+   "items": [
+    {
+     "en": "Most people picture deserts as hot, {{y|but}} many are cold.",
+     "ko": "but 뒤가 주제다"
+    },
+    {
+     "en": "{{y|In fact}}, the opposite is often true.",
+     "ko": "통념을 바로잡는다"
+    },
+    {
+     "en": "{{y|This is why}} small shops matter.",
+     "ko": "앞 내용의 결론이다"
+    },
+    {
+     "en": "{{y|The real question is}} who will pay.",
+     "ko": "진짜 논점을 꺼낸다"
+    },
+    {
+     "en": "We {{y|should}} stop treating sleep as a luxury.",
+     "ko": "필자의 주장이다"
+    }
+   ]
+  },
+  {
+   "title": "주제 보기 오답",
+   "lead": "넓이와 방향을 먼저 본다",
+   "view": "pair",
+   "heads": [
+    "오답 쪽",
+    "답 쪽"
+   ],
+   "items": [
+    {
+     "en": "one example only",
+     "form": "whole passage",
+     "ko": "좁음 / 딱 맞음",
+     "ex": "The whole passage is about how trees cool streets.",
+     "exKo": "글 전체는 나무가 거리를 식히는 방식에 관한 것이다."
+    },
+    {
+     "en": "all of science",
+     "form": "this one finding",
+     "ko": "넓음 / 딱 맞음",
+     "ex": "This one finding concerns how bees see color.",
+     "exKo": "이 발견 하나는 벌이 색을 보는 방식에 관한 것이다."
+    },
+    {
+     "en": "the old belief",
+     "form": "the correction",
+     "ko": "통념 / 주제",
+     "ex": "The correction is that bats are not blind.",
+     "exKo": "바로잡는 말은 박쥐가 눈멀지 않았다는 것이다."
+    },
+    {
+     "en": "a problem",
+     "form": "a solution",
+     "ko": "문제만 / 해결까지",
+     "ex": "The text offers a solution to long lines.",
+     "exKo": "글은 긴 줄의 해결책을 내놓는다."
+    }
+   ]
+  },
+  {
+   "title": "보기에서 조심할 센 말",
+   "lead": "지문도 그렇게까지 말했는지 확인한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "only",
+     "ko": "오직 (다른 것은 다 아님)",
+     "ex": "Only members may book the court.",
+     "exKo": "회원만 코트를 예약할 수 있다."
+    },
+    {
+     "en": "all / every",
+     "ko": "모두 (예외 하나면 틀림)",
+     "ex": "Every seat has a lamp.",
+     "exKo": "모든 자리에 등이 있다."
+    },
+    {
+     "en": "always / never",
+     "ko": "항상 / 절대 않음",
+     "ex": "The door is never locked.",
+     "exKo": "문은 절대 잠기지 않는다."
+    },
+    {
+     "en": "the first",
+     "ko": "최초 (앞선 것이 없어야 함)",
+     "ex": "It was the first library in town.",
+     "exKo": "그것은 마을 최초의 도서관이었다."
+    },
+    {
+     "en": "the most",
+     "ko": "가장 (비교 대상이 필요)",
+     "ex": "It is the most popular course.",
+     "exKo": "가장 인기 있는 강좌다."
+    },
+    {
+     "en": "no longer",
+     "ko": "이제는 아님 (전에는 그랬음)",
+     "ex": "We no longer accept cash.",
+     "exKo": "이제 현금은 받지 않는다."
+    }
+   ]
+  },
+  {
+   "title": "조심스러운 말은 살아남기 쉽다",
+   "lead": "글이 약하게 말했으면 보기도 약하게 말해야 맞다",
+   "view": "words",
+   "items": [
+    {
+     "en": "may / might",
+     "ko": "그럴 수도 있다",
+     "ex": "Noise may affect sleep.",
+     "exKo": "소음은 잠에 영향을 줄 수 있다."
+    },
+    {
+     "en": "tend to",
+     "ko": "~하는 경향이 있다",
+     "ex": "Tall plants tend to need support.",
+     "exKo": "키 큰 식물은 지지대가 필요한 경향이 있다."
+    },
+    {
+     "en": "some / many",
+     "ko": "일부 / 많은 (전부는 아님)",
+     "ex": "Some owls hunt by day.",
+     "exKo": "어떤 올빼미는 낮에 사냥한다."
+    },
+    {
+     "en": "can",
+     "ko": "할 수 있다, 그런 경우가 있다",
+     "ex": "Salt can harm young roots.",
+     "exKo": "소금은 어린 뿌리를 해칠 수 있다."
+    },
+    {
+     "en": "partly",
+     "ko": "부분적으로",
+     "ex": "The fall is partly due to rain.",
+     "exKo": "감소는 비 탓도 있다."
+    }
+   ]
+  },
+  {
+   "title": "일정의 바꿔 말하기",
+   "lead": "왼쪽은 지문, 오른쪽은 보기",
+   "view": "swap",
+   "items": [
+    {
+     "en": "closed on Mondays",
+     "form": "open six days a week",
+     "ko": "주 6일",
+     "ex": "The gallery is open six days a week.",
+     "exKo": "전시관은 주 6일 연다."
+    },
+    {
+     "en": "postponed",
+     "form": "moved to a later date",
+     "ko": "미뤄짐",
+     "ex": "The match was moved to a later date.",
+     "exKo": "경기는 뒤로 미뤄졌다."
+    },
+    {
+     "en": "every other week",
+     "form": "twice a month or so",
+     "ko": "격주",
+     "ex": "The club meets twice a month or so.",
+     "exKo": "모임은 한 달에 두 번쯤 만난다."
+    },
+    {
+     "en": "until further notice",
+     "form": "for an unknown period",
+     "ko": "기한 미정",
+     "ex": "The path is shut for an unknown period.",
+     "exKo": "길은 언제까지일지 모르게 닫혔다."
+    },
+    {
+     "en": "by Friday",
+     "form": "no later than Friday",
+     "ko": "마감",
+     "ex": "Reply no later than Friday.",
+     "exKo": "늦어도 금요일까지 답해라."
+    },
+    {
+     "en": "ahead of schedule",
+     "form": "earlier than planned",
+     "ko": "예정보다 빨리",
+     "ex": "The work ended earlier than planned.",
+     "exKo": "작업이 계획보다 일찍 끝났다."
+    }
+   ]
+  },
+  {
+   "title": "돈과 조건의 바꿔 말하기",
+   "lead": "왼쪽은 지문, 오른쪽은 보기",
+   "view": "swap",
+   "items": [
+    {
+     "en": "free of charge",
+     "form": "at no cost",
+     "ko": "무료",
+     "ex": "Tea is served at no cost.",
+     "exKo": "차는 무료로 준다."
+    },
+    {
+     "en": "half price",
+     "form": "a 50-dollar item for 25",
+     "ko": "반값",
+     "ex": "I got a 50-dollar item for 25.",
+     "exKo": "50달러짜리를 25달러에 샀다."
+    },
+    {
+     "en": "sign up in advance",
+     "form": "register beforehand",
+     "ko": "미리 신청",
+     "ex": "Guests must register beforehand.",
+     "exKo": "손님은 미리 등록해야 한다."
+    },
+    {
+     "en": "not required",
+     "form": "optional",
+     "ko": "선택 사항",
+     "ex": "Bringing a laptop is optional.",
+     "exKo": "노트북 지참은 선택이다."
+    },
+    {
+     "en": "while supplies last",
+     "form": "only until they run out",
+     "ko": "재고 한정",
+     "ex": "Free gifts are given only until they run out.",
+     "exKo": "사은품은 동날 때까지만 준다."
+    }
+   ]
+  },
+  {
+   "title": "설명문의 바꿔 말하기",
+   "lead": "왼쪽은 지문, 오른쪽은 보기",
+   "view": "swap",
+   "items": [
+    {
+     "en": "give off heat",
+     "form": "release warmth",
+     "ko": "열을 낸다",
+     "ex": "Compost piles release warmth.",
+     "exKo": "퇴비 더미는 열을 낸다."
+    },
+    {
+     "en": "depend on",
+     "form": "rely on",
+     "ko": "~에 의존",
+     "ex": "Bats rely on sound to hunt.",
+     "exKo": "박쥐는 사냥할 때 소리에 의존한다."
+    },
+    {
+     "en": "die out",
+     "form": "disappear",
+     "ko": "사라지다",
+     "ex": "Some old crafts may disappear.",
+     "exKo": "어떤 옛 기술은 사라질 수 있다."
+    },
+    {
+     "en": "widely believed",
+     "form": "commonly assumed",
+     "ko": "흔한 생각",
+     "ex": "It is commonly assumed that fish sleep little.",
+     "exKo": "물고기는 잠을 거의 안 잔다고 흔히 여긴다."
+    },
+    {
+     "en": "prevent",
+     "form": "keep ... from happening",
+     "ko": "막다",
+     "ex": "Good drains keep floods from happening.",
+     "exKo": "좋은 배수로는 침수를 막는다."
+    }
+   ]
+  },
+  {
+   "title": "세부를 가르는 조건말",
+   "lead": "이 말 뒤를 보기와 맞춘다",
+   "view": "says",
+   "items": [
+    {
+     "en": "Entry is free {{y|except}} on weekends.",
+     "ko": "주말에는 돈을 낸다"
+    },
+    {
+     "en": "Refunds are given {{y|only if}} you keep the receipt.",
+     "ko": "영수증이 없으면 환불 없다"
+    },
+    {
+     "en": "The pool stays open {{y|unless}} there is lightning.",
+     "ko": "번개가 치면 닫는다"
+    },
+    {
+     "en": "You may stay {{y|as long as}} you keep quiet.",
+     "ko": "조용하면 머물러도 된다"
+    },
+    {
+     "en": "Dogs are allowed, {{y|provided that}} they are leashed.",
+     "ko": "줄을 매면 개도 된다"
+    },
+    {
+     "en": "{{y|Regardless of}} age, all riders need a helmet.",
+     "ko": "나이와 상관없이 써야 한다"
+    }
+   ]
+  },
+  {
+   "title": "헷갈리는 때와 양",
+   "lead": "숫자 앞의 말이 답을 가른다",
+   "view": "pair",
+   "heads": [
+    "왼쪽",
+    "오른쪽"
+   ],
+   "items": [
+    {
+     "en": "by 5 p.m.",
+     "form": "until 5 p.m.",
+     "ko": "완료 / 계속",
+     "ex": "Send the form by 5 p.m.",
+     "exKo": "5시까지 양식을 보내라."
+    },
+    {
+     "en": "at least 10",
+     "form": "at most 10",
+     "ko": "최소 / 최대",
+     "ex": "Bring at least 10 copies.",
+     "exKo": "적어도 10부를 가져와라."
+    },
+    {
+     "en": "up to 30 dollars",
+     "form": "30 dollars or more",
+     "ko": "최대 / 이상",
+     "ex": "Members save up to 30 dollars a year.",
+     "exKo": "회원은 1년에 최대 30달러를 아낀다."
+    },
+    {
+     "en": "since 2019",
+     "form": "in 2019",
+     "ko": "부터 계속/한 때",
+     "ex": "She has run the shop since 2019.",
+     "exKo": "그녀는 2019년부터 가게를 해 왔다."
+    },
+    {
+     "en": "a few",
+     "form": "few",
+     "ko": "있음/거의 없음",
+     "ex": "A few seats are left.",
+     "exKo": "자리가 몇 개 남았다."
+    }
+   ]
+  },
+  {
+   "title": "추론의 단서",
+   "lead": "말 하나에 숨은 사실을 읽는다",
+   "view": "says",
+   "items": [
+    {
+     "en": "We {{y|used to}} open on Sundays.",
+     "ko": "지금은 일요일에 안 연다"
+    },
+    {
+     "en": "The elevator is working {{y|again}}.",
+     "ko": "한동안 고장이었다"
+    },
+    {
+     "en": "She {{y|finally}} passed the driving test.",
+     "ko": "전에 어려움이 있었다"
+    },
+    {
+     "en": "{{y|Even}} the chef was surprised.",
+     "ko": "놀랄 만한 일이었다"
+    },
+    {
+     "en": "{{y|If you have not already}} paid, please do so.",
+     "ko": "낸 사람도 있을 수 있다"
+    },
+    {
+     "en": "{{y|This year}}, the fair will be held indoors.",
+     "ko": "전에는 실내가 아니었을 수 있다"
+    }
+   ]
+  },
+  {
+   "title": "세부 확인 순서",
+   "lead": "보기 하나마다 이 순서로 묻는다",
+   "view": "chain",
+   "items": [
+    {
+     "en": "Who?",
+     "ko": "누가",
+     "ex": "Who can book? Only members.",
+     "exKo": "누가 예약하나? 회원만이다."
+    },
+    {
+     "en": "When?",
+     "ko": "언제",
+     "ex": "When does it start? Next Monday.",
+     "exKo": "언제 시작하나? 다음 월요일이다."
+    },
+    {
+     "en": "On what condition?",
+     "ko": "조건",
+     "ex": "On what condition? A receipt is needed.",
+     "exKo": "어떤 조건인가? 영수증이 필요하다."
+    },
+    {
+     "en": "How much?",
+     "ko": "정도",
+     "ex": "How much? Up to five books.",
+     "exKo": "얼마나? 최대 다섯 권이다."
+    }
+   ]
+  },
+  {
+   "title": "늘고 줄고 그대로인 말",
+   "lead": "방향을 먼저 표시한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "soar",
+     "ko": "치솟다",
+     "ex": "Demand for fans soared in July.",
+     "exKo": "7월에 선풍기 수요가 치솟았다."
+    },
+    {
+     "en": "dwindle",
+     "ko": "점점 줄다",
+     "ex": "The number of visitors has dwindled.",
+     "exKo": "방문객 수가 점점 줄었다."
+    },
+    {
+     "en": "taper off",
+     "ko": "서서히 줄어들다",
+     "ex": "Orders taper off after the holidays.",
+     "exKo": "주문은 연휴 뒤에 서서히 준다."
+    },
+    {
+     "en": "hold steady",
+     "ko": "그대로 유지되다",
+     "ex": "Prices held steady this spring.",
+     "exKo": "올봄 가격은 그대로였다."
+    },
+    {
+     "en": "pick up",
+     "ko": "다시 늘다, 나아지다",
+     "ex": "Sales picked up in May.",
+     "exKo": "5월에 매출이 살아났다."
+    },
+    {
+     "en": "level off",
+     "ko": "오르거나 내리던 것이 멈춰 비슷하게 유지되다",
+     "ex": "The growth has leveled off.",
+     "exKo": "성장세가 멈춰 평평해졌다."
+    }
+   ]
+  },
+  {
+   "title": "상향과 하향 수정",
+   "lead": "왼쪽은 지문, 오른쪽은 보기",
+   "view": "swap",
+   "items": [
+    {
+     "en": "revised upward",
+     "ko": "상향 수정",
+     "form": "higher than first thought",
+     "ex": "The total was higher than first thought.",
+     "exKo": "합계는 처음 생각보다 높았다."
+    },
+    {
+     "en": "revised downward",
+     "ko": "하향 수정",
+     "form": "lower than first thought",
+     "ex": "The cost was lower than first thought.",
+     "exKo": "비용은 처음 생각보다 낮았다."
+    },
+    {
+     "en": "scale back",
+     "ko": "규모 축소",
+     "form": "reduce",
+     "ex": "The town will reduce the project.",
+     "exKo": "시는 사업을 줄인다."
+    },
+    {
+     "en": "raise the forecast",
+     "ko": "전망 올림",
+     "form": "expect more",
+     "ex": "The farm now expects more fruit.",
+     "exKo": "농장은 이제 과일이 더 날 것으로 본다."
+    },
+    {
+     "en": "fall short of",
+     "ko": "기대 미달",
+     "form": "be less than hoped",
+     "ex": "The turnout was less than hoped.",
+     "exKo": "참석자는 바란 것보다 적었다."
+    }
+   ]
+  },
+  {
+   "title": "이득과 비용",
+   "lead": "무엇을 얻고 무엇을 치르는지 나눈다",
+   "view": "words",
+   "items": [
+    {
+     "en": "pay off",
+     "ko": "결국 이득이 되다",
+     "ex": "The early effort paid off.",
+     "exKo": "초반의 노력이 결실을 냈다."
+    },
+    {
+     "en": "trade-off",
+     "ko": "얻는 대신 잃는 것",
+     "ex": "Speed involves a trade-off.",
+     "exKo": "속도에는 대가가 따른다."
+    },
+    {
+     "en": "at the expense of",
+     "ko": "~을 희생하여",
+     "ex": "He saved time at the expense of sleep.",
+     "exKo": "그는 잠을 희생해 시간을 아꼈다."
+    },
+    {
+     "en": "upkeep cost",
+     "ko": "유지비",
+     "ex": "The upkeep cost of a pool is high.",
+     "exKo": "수영장 유지비는 높다."
+    },
+    {
+     "en": "break even",
+     "ko": "본전이 되다",
+     "ex": "The stall broke even in a month.",
+     "exKo": "가판대는 한 달 만에 본전이 됐다."
+    },
+    {
+     "en": "outweigh",
+     "ko": "~보다 더 크다",
+     "ex": "The gains outweigh the costs.",
+     "exKo": "이득이 비용보다 크다."
+    }
+   ]
+  },
+  {
+   "title": "고치고 되살리는 말",
+   "lead": "낡거나 사라진 것을 어떻게 했는지 본다",
+   "view": "words",
+   "items": [
+    {
+     "en": "restore",
+     "ko": "원래대로 되살리다",
+     "ex": "Volunteers restored the old clock.",
+     "exKo": "자원봉사자들이 옛 시계를 되살렸다."
+    },
+    {
+     "en": "revive",
+     "ko": "다시 살려 내다",
+     "ex": "The fair revived a lost custom.",
+     "exKo": "축제가 사라진 풍습을 되살렸다."
+    },
+    {
+     "en": "patch up",
+     "ko": "임시로 때우다",
+     "ex": "We patched up the leaky roof.",
+     "exKo": "새는 지붕을 때웠다."
+    },
+    {
+     "en": "overhaul",
+     "ko": "전면 손질하다",
+     "ex": "The city will overhaul its bus routes.",
+     "exKo": "시는 버스 노선을 전면 개편한다."
+    },
+    {
+     "en": "salvage",
+     "ko": "건져 내어 살리다",
+     "ex": "They salvaged wood from the barn.",
+     "exKo": "헛간에서 목재를 건져 냈다."
+    },
+    {
+     "en": "bring back",
+     "ko": "다시 도입하다",
+     "ex": "The cafe brought back its soup.",
+     "exKo": "카페가 국 메뉴를 다시 냈다."
+    }
+   ]
+  },
+  {
+   "title": "소리와 빛을 가르는 말",
+   "lead": "눈으로 보는지 귀로 듣는지 바꾼 보기를 조심한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "flash",
+     "ko": "(빛) 번쩍이다",
+     "ex": "A red lamp flashes when the door is open.",
+     "exKo": "문이 열리면 빨간 등이 번쩍인다."
+    },
+    {
+     "en": "flicker",
+     "ko": "(빛) 깜박거리다",
+     "ex": "The hall light keeps flickering.",
+     "exKo": "복도 등이 계속 깜박인다."
+    },
+    {
+     "en": "glow",
+     "ko": "(빛) 은은히 빛나다",
+     "ex": "The sign glows after dark.",
+     "exKo": "표지판은 어두워지면 빛난다."
+    },
+    {
+     "en": "beep",
+     "ko": "(소리) 삑 하고 울리다",
+     "ex": "The oven beeps when it is ready.",
+     "exKo": "오븐은 다 되면 삑 울린다."
+    },
+    {
+     "en": "hum",
+     "ko": "(소리) 낮게 윙윙거리다",
+     "ex": "The fridge hums all night.",
+     "exKo": "냉장고가 밤새 윙윙거린다."
+    },
+    {
+     "en": "chime",
+     "ko": "(소리) 종처럼 울리다",
+     "ex": "A bell chimes at each floor.",
+     "exKo": "층마다 종소리가 난다."
+    }
+   ]
+  },
+  {
+   "title": "조건을 뒤집어 읽기",
+   "lead": "\"이러면 저리 하라\"에서 지금 상태를 읽는다",
+   "view": "says",
+   "items": [
+    {
+     "en": "{{y|If it is urgent,}} call the night line.",
+     "ko": "급할 때 쓸 연락 길이 따로 있다"
+    },
+    {
+     "en": "{{y|If the problem continues,}} we will send a technician.",
+     "ko": "아직 기사를 보낸 것은 아니다"
+    },
+    {
+     "en": "{{y|Should the rain return,}} the match will move indoors.",
+     "ko": "지금은 밖에서 할 계획이다"
+    },
+    {
+     "en": "{{y|Only the ground floor}} reopens Monday.",
+     "ko": "다른 층은 아직 닫혀 있다"
+    },
+    {
+     "en": "Walk-ins are welcome {{y|when space allows.}}",
+     "ko": "자리가 늘 있지는 않다"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "\"Ants leave a scent trail to food. If the food runs out, they stop adding scent, and the trail fades.\" Main idea?",
+   "options": [
+    "Ants dislike strong smells.",
+    "Food runs out quickly in summer.",
+    "Ant trails update as food supplies change.",
+    "Ants find food by sight."
+   ],
+   "answer": 2,
+   "why": "냄새길이 먹이에 따라 생기고 사라진다는 것이 전체 내용이다."
+  },
+  {
+   "q": "\"Many think cold weather causes colds. Viruses cause them, though people crowding indoors in winter helps them spread.\" Best title?",
+   "options": [
+    "What Winter Really Does to Colds",
+    "How to Heat a Home Cheaply",
+    "Why Viruses Die in Winter",
+    "The History of Indoor Life"
+   ],
+   "answer": 0,
+   "why": "추위의 역할을 바로잡는 글이다."
+  },
+  {
+   "q": "\"The studio is closed Mondays. Lessons run other days from noon, and the first one is free.\" Correct?",
+   "options": [
+    "Lessons are offered every day.",
+    "All lessons are free.",
+    "The studio opens at nine.",
+    "The studio operates six days a week."
+   ],
+   "answer": 3,
+   "why": "월요일만 쉬므로 주 6일 운영한다."
+  },
+  {
+   "q": "\"Members may borrow up to five tools for a week. Power tools require a short safety class first.\" Correct?",
+   "options": [
+    "Members must borrow five tools.",
+    "A class is needed before borrowing power tools.",
+    "All tools require a safety class.",
+    "Tools may be kept for a month."
+   ],
+   "answer": 1,
+   "why": "전동 공구만 수업이 먼저 필요하다."
+  },
+  {
+   "q": "\"We are happy to say the rooftop café is open again.\" What can be inferred?",
+   "options": [
+    "The café was closed for a time.",
+    "The café has moved to a new street.",
+    "The café is open for the first time.",
+    "The café will close soon."
+   ],
+   "answer": 0,
+   "why": "again은 전에 닫았던 때가 있다는 뜻이다."
+  },
+  {
+   "q": "\"Thank you to those who have sent back the survey. Everyone else, please do so by Friday.\" Inferred?",
+   "options": [
+    "Nobody has answered yet.",
+    "The survey is optional.",
+    "Some people have already replied.",
+    "Friday is a holiday."
+   ],
+   "answer": 2,
+   "why": "답한 사람에게 고맙다고 했으니 이미 답한 사람이 있다."
+  },
+  {
+   "q": "\"I'm writing about the chair I ordered. It arrived with a cracked leg. Could you send a new leg?\" Purpose?",
+   "options": [
+    "To praise a fast delivery",
+    "To cancel an account",
+    "To advertise furniture",
+    "To request a replacement part"
+   ],
+   "answer": 3,
+   "why": "새 다리를 보내 달라는 요청이다."
+  },
+  {
+   "q": "\"Some frogs can survive partial freezing in winter.\" Which choice matches?",
+   "options": [
+    "All frogs freeze solid every winter.",
+    "Certain frogs can live through being partly frozen.",
+    "Frogs never live in cold places.",
+    "Frogs prefer freezing to warmth."
+   ],
+   "answer": 1,
+   "why": "some과 partial을 그대로 지킨 보기다."
+  },
+  {
+   "q": "\"Tickets are refunded only if you cancel two days ahead.\" You cancel the night before. What happens?",
+   "options": [
+    "You get all your money back.",
+    "You get half your money back.",
+    "You receive no refund.",
+    "You may choose a free ticket."
+   ],
+   "answer": 2,
+   "why": "이틀 전 취소라는 조건을 못 지켰다."
+  },
+  {
+   "q": "\"Our baker used to start at 6. Since the new oven arrived, she starts at 7 and finishes the same work.\" Inferred?",
+   "options": [
+    "The new oven saves some of her time.",
+    "She now bakes far less bread.",
+    "The new oven is smaller.",
+    "She plans to retire."
+   ],
+   "answer": 0,
+   "why": "한 시간 늦게 시작해도 같은 일을 끝낸다."
+  },
+  {
+   "q": "A main-idea question. The passage explains three uses of bamboo. Which is likely wrong as too narrow?",
+   "options": [
+    "The many uses of bamboo",
+    "Bamboo as a material for flutes",
+    "Why bamboo is so useful",
+    "How people make use of bamboo"
+   ],
+   "answer": 1,
+   "why": "피리는 쓰임 하나일 뿐이다."
+  },
+  {
+   "q": "\"Street trees shade sidewalks and may lower summer temperatures nearby.\" Which is too strong?",
+   "options": [
+    "Trees can provide shade.",
+    "Trees may cool the area.",
+    "Trees are found along streets.",
+    "Trees always make cities cool."
+   ],
+   "answer": 3,
+   "why": "may를 always로 바꾸어 지나치게 세다."
+  },
+  {
+   "q": "\"Unlike last year's race, this one begins in the park.\" What can be inferred?",
+   "options": [
+    "Last year's race did not start in the park.",
+    "There was no race last year.",
+    "This race is longer than last year's.",
+    "The park is new this year."
+   ],
+   "answer": 0,
+   "why": "unlike는 작년과 다르다는 뜻이다."
+  },
+  {
+   "q": "\"Drivers praise the new lot, but walkers say it has cut off their shortcut to school.\" Main idea?",
+   "options": [
+    "Drivers dislike the lot.",
+    "Schools need larger lots.",
+    "The new lot has drawn mixed reactions.",
+    "Walking is healthier than driving."
+   ],
+   "answer": 2,
+   "why": "좋다는 쪽과 불편하다는 쪽이 함께 나온다."
+  },
+  {
+   "q": "\"Register by June 1 for the early rate. After that, the fee rises by ten dollars.\" Correct?",
+   "options": [
+    "Registration ends on June 1.",
+    "People signing up after June 1 pay more.",
+    "The early rate is ten dollars.",
+    "The fee falls after June 1."
+   ],
+   "answer": 1,
+   "why": "6월 1일 뒤에는 10달러가 오른다. 등록 마감은 아니다."
+  },
+  {
+   "q": "\"We will reply within a week. If your matter is urgent, please phone us.\" What can be inferred?",
+   "options": [
+    "Every message is treated as urgent.",
+    "Written messages are not handled as urgent ones.",
+    "Replies are sent by phone only.",
+    "The office is closed for a week."
+   ],
+   "answer": 1,
+   "why": "급하면 전화하라고 했으니 글로 보낸 건은 급하게 다루지 않는다."
+  },
+  {
+   "q": "\"From Saturday the pool reopens. The sauna and the diving board stay closed until June.\" Correct?",
+   "options": [
+    "All facilities return on Saturday.",
+    "The pool stays shut until June.",
+    "Swimmers can use the diving board on Saturday.",
+    "Only part of the facility reopens on Saturday."
+   ],
+   "answer": 3,
+   "why": "수영장만 열고 사우나와 다이빙대는 닫혀 있다."
+  },
+  {
+   "q": "\"Officials first expected 500 visitors. They now put the figure nearer 350.\" Which matches?",
+   "options": [
+    "The estimate was revised downward.",
+    "The estimate was revised upward.",
+    "Exactly 500 people came.",
+    "Visitor numbers have held steady."
+   ],
+   "answer": 0,
+   "why": "500에서 350 가까이로 낮췄으니 하향 수정이다."
+  },
+  {
+   "q": "\"Bike sales soared last spring. This year they have leveled off.\" Correct?",
+   "options": [
+    "Bike sales are now falling sharply.",
+    "Sales were flat last spring.",
+    "Sales are no longer climbing this year.",
+    "Sales have soared again this year."
+   ],
+   "answer": 2,
+   "why": "leveled off는 오름이 멈췄다는 말이지 급감이 아니다."
+  },
+  {
+   "q": "\"A green light glows while the tank fills, and a beep sounds when it is full.\" Correct?",
+   "options": [
+    "A light flashes when the tank is full.",
+    "The user is told by sound that filling is done.",
+    "The tank beeps the whole time it fills.",
+    "A green light means the tank is empty."
+   ],
+   "answer": 1,
+   "why": "다 찬 것은 삑 소리로 알리고 초록 불은 채우는 동안 켜진다."
+  }
+ ]
+}

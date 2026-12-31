@@ -1,0 +1,1189 @@
+{
+ "id": "vocab-noun",
+ "title": "글에 나오는 명사와 닮은 낱말",
+ "summary": "빈칸 앞뒤의 동사와 전치사를 붙여 명사를 덩어리로 고른다.",
+ "steps": [
+  {
+   "do": "앞뒤의 짝을 본다",
+   "seconds": 8,
+   "how": "앞의 동사와 뒤의 on, to, for, of를 먼저 표시한다."
+  },
+  {
+   "do": "뜻의 방향을 정한다",
+   "seconds": 7,
+   "how": "막는 것인지 밀어 주는 것인지, 원인인지 결과인지 정한다."
+  },
+  {
+   "do": "닮은 철자를 가른다",
+   "seconds": 10,
+   "how": "보기가 닮았으면 첫 글자만 보지 말고 끝까지 읽고 덩어리에 넣어 본다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "장애와 동력",
+   "text": "{{y|The town wanted more visitors}}, but the {{g|lack of parking}} proved a serious ______ {{g|to}} {{p|attracting them}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "impediment",
+    "catalyst",
+    "impetus",
+    "linchpin"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "뒤의 전치사를 본다",
+     "say": "to -ing가 온다. 무엇에 대한 것인지 잇는 자리다."
+    },
+    {
+     "do": "방향을 정한다",
+     "say": "but과 lack of parking이 있으니 막는 쪽이다."
+    },
+    {
+     "do": "덩어리를 고른다",
+     "say": "an impediment to가 ~의 장애다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "반대",
+     "why": "catalyst는 일을 일으키는 촉매다."
+    },
+    {
+     "at": 2,
+     "tag": "반대",
+     "why": "impetus는 밀어 주는 추진력이다."
+    },
+    {
+     "at": 3,
+     "tag": "뜻 다름",
+     "why": "linchpin은 전체를 지탱하는 핵심이다."
+    }
+   ]
+  },
+  {
+   "title": "여파의 덩어리",
+   "text": "{{y|Several guests fell ill after the banquet}}. {{g|In the}} ______ {{g|of}} the incident, the hotel {{g|replaced its supplier}} {{p|and retrained its staff}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "wake",
+    "way",
+    "edge",
+    "course"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "앞뒤의 작은 말을 본다",
+     "say": "In the ______ of 모양의 덩어리다."
+    },
+    {
+     "do": "시간 순서를 본다",
+     "say": "사건이 먼저이고 조치가 뒤다."
+    },
+    {
+     "do": "덩어리를 고른다",
+     "say": "in the wake of가 여파로라는 뜻이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "뜻 다름",
+     "why": "in the way of는 방해가 된다는 뜻이다."
+    },
+    {
+     "at": 2,
+     "tag": "없는 말",
+     "why": "in the edge of는 쓰지 않는다."
+    },
+    {
+     "at": 3,
+     "tag": "때",
+     "why": "in the course of는 ~하는 도중이라 순서가 어긋난다."
+    }
+   ]
+  },
+  {
+   "title": "닮은 낱말",
+   "text": "{{y|The fire alarm was ringing}}, so the manager told us that {{g|getting everyone out}} must take ______ {{g|over}} {{p|saving the files}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "precedence",
+    "precedent",
+    "predecessor",
+    "predicament"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "뒤의 over를 본다",
+     "say": "take ______ over 모양이다."
+    },
+    {
+     "do": "뜻을 정한다",
+     "say": "사람을 내보내는 일이 먼저라는 말이다."
+    },
+    {
+     "do": "철자를 가른다",
+     "say": "우선은 precedence, 선례는 precedent다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "닮은꼴",
+     "why": "precedent는 선례라서 take와 over 사이에 맞지 않는다."
+    },
+    {
+     "at": 2,
+     "tag": "사람",
+     "why": "predecessor는 전임자다."
+    },
+    {
+     "at": 3,
+     "tag": "닮은꼴",
+     "why": "predicament는 곤란한 처지다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "precedent와 precedence",
+   "bad": "Safety takes precedent over cost.",
+   "good": "Safety takes precedence over cost.",
+   "why": "우선한다는 덩어리는 take precedence over다. precedent는 선례다."
+  },
+  {
+   "name": "premise와 premises",
+   "bad": "No pets are allowed on the premise.",
+   "good": "No pets are allowed on the premises.",
+   "why": "구내라는 뜻은 복수 premises다. premise는 전제다."
+  },
+  {
+   "name": "conscience와 consciousness",
+   "bad": "He lost conscience after the fall.",
+   "good": "He lost consciousness after the fall.",
+   "why": "의식은 consciousness, 양심은 conscience다."
+  },
+  {
+   "name": "side effect와 aftermath",
+   "bad": "The side effects of the earthquake were severe.",
+   "good": "The aftermath of the earthquake was severe.",
+   "why": "큰 재난 뒤의 시기와 상황은 aftermath다. side effect는 약이나 조치에 딸린 효과다."
+  },
+  {
+   "name": "notwithstanding의 뒤",
+   "bad": "Notwithstanding he was tired, he went.",
+   "good": "Although he was tired, he went.",
+   "why": "notwithstanding은 주로 명사구를 받는다. 주어와 동사는 although로 잇는다."
+  },
+  {
+   "name": "with a view to",
+   "bad": "with a view to open a shop",
+   "good": "with a view to opening a shop",
+   "why": "여기의 to는 전치사라 -ing가 온다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "선례와 잣대",
+   "lead": "앞으로를 정하는 기준이 되는 것들이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "set a precedent",
+     "ko": "선례를 만들다",
+     "ex": "If we allow one late entry, we will set a precedent.",
+     "exKo": "늦은 접수를 한 번 받아 주면 선례가 된다."
+    },
+    {
+     "en": "set a benchmark for",
+     "ko": "~의 기준점을 세우다",
+     "ex": "The school set a benchmark for safety in the district.",
+     "exKo": "그 학교는 지역의 안전 기준점을 세웠다."
+    },
+    {
+     "en": "a yardstick for success",
+     "ko": "성공을 재는 잣대",
+     "ex": "Income is not the only yardstick for success.",
+     "exKo": "소득이 성공의 유일한 잣대는 아니다."
+    },
+    {
+     "en": "grounds for complaint",
+     "ko": "불평할 만한 근거",
+     "ex": "A two-hour delay gives you grounds for complaint.",
+     "exKo": "두 시간 지연이면 항의할 근거가 된다."
+    },
+    {
+     "en": "the rationale behind",
+     "ko": "~의 근거가 되는 논리",
+     "ex": "Nobody explained the rationale behind the new dress code.",
+     "exKo": "새 복장 규정의 이유를 아무도 설명하지 않았다."
+    },
+    {
+     "en": "a pretext for leaving",
+     "ko": "자리를 뜨려는 구실",
+     "ex": "He used a phone call as a pretext for leaving early.",
+     "exKo": "그는 전화를 일찍 자리를 뜨는 구실로 삼았다."
+    }
+   ]
+  },
+  {
+   "title": "장애물",
+   "lead": "앞을 막는 것들이며 뒤의 전치사가 다르다",
+   "view": "words",
+   "items": [
+    {
+     "en": "an obstacle to progress",
+     "ko": "발전의 걸림돌",
+     "ex": "A lack of trust is the main obstacle to progress.",
+     "exKo": "신뢰 부족이 발전의 가장 큰 걸림돌이다."
+    },
+    {
+     "en": "a hurdle to clear",
+     "ko": "넘어야 할 관문",
+     "ex": "The written test is the first hurdle to clear.",
+     "exKo": "필기시험이 넘어야 할 첫 관문이다."
+    },
+    {
+     "en": "an impediment to trade",
+     "ko": "교역의 장애",
+     "ex": "Poor roads remain an impediment to trade.",
+     "exKo": "나쁜 도로는 여전히 교역의 장애다."
+    },
+    {
+     "en": "a deterrent to theft",
+     "ko": "도둑질을 단념시키는 것",
+     "ex": "A bright porch light is a simple deterrent to theft.",
+     "exKo": "밝은 현관등은 간단한 도둑 예방책이다."
+    },
+    {
+     "en": "a stumbling block",
+     "ko": "일이 걸려 넘어지는 지점",
+     "ex": "The price has become the stumbling block in the talks.",
+     "exKo": "가격이 협상의 걸림돌이 됐다."
+    },
+    {
+     "en": "a bottleneck in",
+     "ko": "~에서 일이 몰려 막히는 곳",
+     "ex": "A single printer created a bottleneck in the office.",
+     "exKo": "프린터가 한 대뿐이라 사무실에서 일이 막혔다."
+    }
+   ]
+  },
+  {
+   "title": "부작용과 여파",
+   "lead": "어떤 일 뒤에 딸려 오는 것이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "side effects of",
+     "ko": "~의 부작용",
+     "ex": "Drowsiness is one of the side effects of this medicine.",
+     "exKo": "졸음은 이 약의 부작용 중 하나다."
+    },
+    {
+     "en": "a by-product of",
+     "ko": "~에서 딸려 나온 산물",
+     "ex": "The extra heat is a by-product of the process.",
+     "exKo": "남는 열은 그 공정의 부산물이다."
+    },
+    {
+     "en": "the repercussions of",
+     "ko": "~의 파장",
+     "ex": "We are still feeling the repercussions of the strike.",
+     "exKo": "우리는 아직도 파업의 파장을 느끼고 있다."
+    },
+    {
+     "en": "the ramifications of",
+     "ko": "~이 여러 갈래로 낳는 결과",
+     "ex": "Did anyone consider the ramifications of moving the office?",
+     "exKo": "사무실 이전이 낳을 결과를 따져 본 사람이 있는가?"
+    },
+    {
+     "en": "in the aftermath of",
+     "ko": "(큰일) 직후의 시기에",
+     "ex": "In the aftermath of the flood, volunteers cleared the mud.",
+     "exKo": "홍수 직후에 자원봉사자들이 진흙을 치웠다."
+    },
+    {
+     "en": "in the wake of",
+     "ko": "~의 뒤를 이어, 그 여파로",
+     "ex": "Checks were tightened in the wake of the accident.",
+     "exKo": "사고의 여파로 점검이 강화됐다."
+    }
+   ]
+  },
+  {
+   "title": "징후와 특징",
+   "lead": "무언가를 알려 주는 표시다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a harbinger of spring",
+     "ko": "봄을 알리는 전조",
+     "ex": "For many, the first blossom is a harbinger of spring.",
+     "exKo": "많은 이에게 첫 꽃은 봄의 전령이다."
+    },
+    {
+     "en": "a symptom of",
+     "ko": "(문제가) 겉으로 드러난 증상",
+     "ex": "Constant lateness may be a symptom of low morale.",
+     "exKo": "잦은 지각은 낮은 사기의 증상일 수 있다."
+    },
+    {
+     "en": "an omen of things to come",
+     "ko": "앞날의 조짐",
+     "ex": "He took the broken cup as an omen of things to come.",
+     "exKo": "그는 깨진 컵을 앞날의 조짐으로 여겼다."
+    },
+    {
+     "en": "a hallmark of",
+     "ko": "~다움을 보여 주는 특징",
+     "ex": "Clear labels are a hallmark of good design.",
+     "exKo": "알아보기 쉬운 표시는 좋은 설계의 특징이다."
+    },
+    {
+     "en": "show no sign of slowing",
+     "ko": "느려질 기미가 없다",
+     "ex": "Online sales show no sign of slowing.",
+     "exKo": "온라인 판매는 둔화할 기미가 없다."
+    },
+    {
+     "en": "a telltale sign of",
+     "ko": "~을 들통나게 하는 표시",
+     "ex": "A damp smell is a telltale sign of a hidden leak.",
+     "exKo": "축축한 냄새는 숨은 누수를 알려 주는 표시다."
+    }
+   ]
+  },
+  {
+   "title": "합의와 교착",
+   "lead": "의견이 모이거나 막힌 상태를 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a broad consensus on",
+     "ko": "~에 대한 폭넓은 합의",
+     "ex": "There is a broad consensus on the need for more parks.",
+     "exKo": "공원이 더 필요하다는 데는 폭넓은 합의가 있다."
+    },
+    {
+     "en": "reach a compromise",
+     "ko": "타협에 이르다",
+     "ex": "The neighbors reached a compromise over the fence.",
+     "exKo": "이웃들은 울타리를 두고 타협에 이르렀다."
+    },
+    {
+     "en": "make a concession",
+     "ko": "양보하다",
+     "ex": "Management made a concession on weekend shifts.",
+     "exKo": "경영진은 주말 근무에서 양보했다."
+    },
+    {
+     "en": "call a truce",
+     "ko": "휴전하다, 싸움을 잠시 멈추기로 하다",
+     "ex": "The sisters called a truce and shared the room.",
+     "exKo": "자매는 휴전하고 방을 함께 썼다."
+    },
+    {
+     "en": "strike a deal",
+     "ko": "거래를 성사시키다",
+     "ex": "The two firms struck a deal after weeks of talks.",
+     "exKo": "두 회사는 몇 주 협상 끝에 거래를 성사시켰다."
+    },
+    {
+     "en": "reach a stalemate",
+     "ko": "교착 상태에 빠지다",
+     "ex": "Neither side would move, and talks reached a stalemate.",
+     "exKo": "양쪽이 꿈쩍도 안 해 협상은 교착에 빠졌다."
+    }
+   ]
+  },
+  {
+   "title": "갈등과 반발",
+   "lead": "불만이 터지거나 사이가 벌어진다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a backlash against",
+     "ko": "~에 대한 거센 반발",
+     "ex": "The price rise sparked a backlash against the brand.",
+     "exKo": "가격 인상은 그 상표에 대한 거센 반발을 불렀다."
+    },
+    {
+     "en": "a public outcry over",
+     "ko": "~을 둘러싼 대중의 항의",
+     "ex": "A public outcry over the closure saved the pool.",
+     "exKo": "폐쇄를 둘러싼 항의 덕에 수영장이 살아남았다."
+    },
+    {
+     "en": "a rift between",
+     "ko": "~ 사이의 균열",
+     "ex": "The dispute caused a rift between the two brothers.",
+     "exKo": "그 다툼은 두 형제 사이에 균열을 냈다."
+    },
+    {
+     "en": "friction between",
+     "ko": "~ 사이의 마찰",
+     "ex": "Shared chores can cause friction between roommates.",
+     "exKo": "함께하는 집안일은 룸메이트 사이에 마찰을 부를 수 있다."
+    },
+    {
+     "en": "a bone of contention",
+     "ko": "다툼의 불씨가 되는 문제",
+     "ex": "The parking space has long been a bone of contention.",
+     "exKo": "그 주차 자리는 오랫동안 다툼거리였다."
+    },
+    {
+     "en": "air a grievance",
+     "ko": "불만을 터놓다",
+     "ex": "The meeting let staff air their grievances.",
+     "exKo": "그 회의는 직원이 불만을 터놓게 해 주었다."
+    }
+   ]
+  },
+  {
+   "title": "계기와 동력",
+   "lead": "일을 시작하게 하거나 밀어 주는 것이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a catalyst for change",
+     "ko": "변화의 촉매",
+     "ex": "The fire proved a catalyst for change in the building.",
+     "exKo": "그 화재는 건물 변화의 촉매가 됐다."
+    },
+    {
+     "en": "an impetus for reform",
+     "ko": "개혁의 추진력",
+     "ex": "Parents' complaints provided the impetus for reform.",
+     "exKo": "학부모의 불만이 개혁의 추진력이 됐다."
+    },
+    {
+     "en": "gain momentum",
+     "ko": "탄력이 붙다",
+     "ex": "The recycling drive is gaining momentum.",
+     "exKo": "재활용 운동에 탄력이 붙고 있다."
+    },
+    {
+     "en": "a spur to action",
+     "ko": "행동을 부추기는 자극",
+     "ex": "Falling grades were a spur to action.",
+     "exKo": "떨어지는 성적은 행동에 나서게 한 자극이었다."
+    },
+    {
+     "en": "the driving force behind",
+     "ko": "~을 이끄는 원동력",
+     "ex": "A retired nurse was the driving force behind the clinic.",
+     "exKo": "은퇴한 간호사가 그 진료소의 원동력이었다."
+    },
+    {
+     "en": "give rise to",
+     "ko": "~을 낳다, 일으키다",
+     "ex": "Vague wording can give rise to disputes.",
+     "exKo": "모호한 표현은 분쟁을 낳을 수 있다."
+    }
+   ]
+  },
+  {
+   "title": "핵심과 몫",
+   "lead": "가장 중요한 부분이나 누가 짊어지는지를 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "the crux of the matter",
+     "ko": "문제의 핵심",
+     "ex": "The crux of the matter is who pays for the repairs.",
+     "exKo": "문제의 핵심은 누가 수리비를 내느냐다."
+    },
+    {
+     "en": "get the gist of",
+     "ko": "~의 요지를 알아듣다",
+     "ex": "My French is weak, but I got the gist of the notice.",
+     "exKo": "프랑스어는 약하지만 공고의 요지는 알아들었다."
+    },
+    {
+     "en": "the upshot of",
+     "ko": "~의 최종 결과",
+     "ex": "The upshot of the meeting was that nothing would change.",
+     "exKo": "회의의 결론은 아무것도 안 바뀐다는 것이었다."
+    },
+    {
+     "en": "the linchpin of",
+     "ko": "~을 지탱하는 핵심 인물이나 요소",
+     "ex": "The head cook is the linchpin of the restaurant.",
+     "exKo": "주방장은 그 식당을 지탱하는 핵심이다."
+    },
+    {
+     "en": "bear the brunt of",
+     "ko": "~의 타격을 가장 크게 받다",
+     "ex": "Coastal farms bore the brunt of the storm.",
+     "exKo": "해안 농장이 폭풍의 타격을 가장 크게 받았다."
+    },
+    {
+     "en": "the onus is on",
+     "ko": "책임은 ~에게 있다",
+     "ex": "The onus is on the seller to prove the item is genuine.",
+     "exKo": "물건이 진품임을 증명할 책임은 판매자에게 있다."
+    }
+   ]
+  },
+  {
+   "title": "결함과 허점",
+   "lead": "어디가 어떻게 모자란지 가른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a loophole in the law",
+     "ko": "법의 빠져나갈 구멍",
+     "ex": "A loophole in the law let firms avoid the fee.",
+     "exKo": "법의 허점 덕에 회사들은 수수료를 피했다."
+    },
+    {
+     "en": "a flaw in the plan",
+     "ko": "계획의 결함",
+     "ex": "There is one serious flaw in the plan.",
+     "exKo": "그 계획에는 심각한 결함이 하나 있다."
+    },
+    {
+     "en": "a software glitch",
+     "ko": "소프트웨어의 사소한 오작동",
+     "ex": "A software glitch charged some customers twice.",
+     "exKo": "소프트웨어 오류로 일부 고객에게 두 번 청구됐다."
+    },
+    {
+     "en": "the main drawback of",
+     "ko": "~의 가장 큰 단점",
+     "ex": "The main drawback of the flat is the noise.",
+     "exKo": "그 집의 가장 큰 단점은 소음이다."
+    },
+    {
+     "en": "the pitfalls of",
+     "ko": "~에서 빠지기 쉬운 함정",
+     "ex": "The guide warns of the pitfalls of renting online.",
+     "exKo": "그 안내서는 온라인 임대의 함정을 경고한다."
+    },
+    {
+     "en": "a shortfall in",
+     "ko": "~의 부족액, 부족분",
+     "ex": "A shortfall in funding delayed the repairs.",
+     "exKo": "자금 부족분 때문에 수리가 늦어졌다."
+    }
+   ]
+  },
+  {
+   "title": "크기와 분량",
+   "lead": "많다, 일부다, 잇따른다를 말하는 덩어리다",
+   "view": "words",
+   "items": [
+    {
+     "en": "the scope of the study",
+     "ko": "연구의 범위",
+     "ex": "That question lies beyond the scope of the study.",
+     "exKo": "그 질문은 연구 범위를 벗어난다."
+    },
+    {
+     "en": "the magnitude of the task",
+     "ko": "일의 엄청난 크기",
+     "ex": "Only then did we grasp the magnitude of the task.",
+     "exKo": "그제야 우리는 그 일이 얼마나 큰지 알았다."
+    },
+    {
+     "en": "a fraction of the cost",
+     "ko": "비용의 아주 일부",
+     "ex": "A used one works well at a fraction of the cost.",
+     "exKo": "중고품은 훨씬 적은 값으로도 잘 돌아간다."
+    },
+    {
+     "en": "the bulk of the work",
+     "ko": "일의 대부분",
+     "ex": "Two interns did the bulk of the work.",
+     "exKo": "인턴 두 명이 일의 대부분을 했다."
+    },
+    {
+     "en": "a host of problems",
+     "ko": "수많은 문제",
+     "ex": "Moving an old system brings a host of problems.",
+     "exKo": "낡은 체계를 옮기면 문제가 수두룩하다."
+    },
+    {
+     "en": "a spate of break-ins",
+     "ko": "잇따른 침입 사건",
+     "ex": "A spate of break-ins has worried shop owners.",
+     "exKo": "잇따른 침입에 가게 주인들이 불안해한다."
+    }
+   ]
+  },
+  {
+   "title": "평판과 시선",
+   "lead": "남들이 어떻게 보는지를 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "the stigma attached to",
+     "ko": "~에 붙는 낙인",
+     "ex": "The stigma attached to asking for help is fading.",
+     "exKo": "도움을 청하는 데 붙던 낙인은 옅어지고 있다."
+    },
+    {
+     "en": "a reputation for honesty",
+     "ko": "정직하다는 평판",
+     "ex": "The mechanic has a reputation for honesty.",
+     "exKo": "그 정비사는 정직하다는 평판이 있다."
+    },
+    {
+     "en": "lend credence to",
+     "ko": "~에 신빙성을 더하다",
+     "ex": "A second witness lent credence to her story.",
+     "exKo": "두 번째 목격자가 그녀의 이야기에 신빙성을 더했다."
+    },
+    {
+     "en": "come under scrutiny",
+     "ko": "엄밀한 조사를 받다",
+     "ex": "The charity's spending has come under scrutiny.",
+     "exKo": "그 자선 단체의 지출이 검증대에 올랐다."
+    },
+    {
+     "en": "win critical acclaim",
+     "ko": "비평가의 찬사를 받다",
+     "ex": "Her first novel won critical acclaim.",
+     "exKo": "그녀의 첫 소설은 비평가의 찬사를 받았다."
+    },
+    {
+     "en": "get kudos for",
+     "ko": "~로 칭찬을 받다",
+     "ex": "The team got kudos for fixing the site overnight.",
+     "exKo": "그 팀은 밤새 사이트를 고쳐 칭찬받았다."
+    }
+   ]
+  },
+  {
+   "title": "꺼림과 끌림",
+   "lead": "마음이 기우는 방향과 전치사를 묶는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "have misgivings about",
+     "ko": "~에 불안한 의문이 들다",
+     "ex": "I had misgivings about lending him the car.",
+     "exKo": "그에게 차를 빌려주는 것이 영 꺼림칙했다."
+    },
+    {
+     "en": "express reservations about",
+     "ko": "~에 선뜻 찬성하지 않음을 밝히다",
+     "ex": "Two members expressed reservations about the budget.",
+     "exKo": "위원 두 명이 예산안에 유보적인 뜻을 밝혔다."
+    },
+    {
+     "en": "have no qualms about",
+     "ko": "~을 거리낌 없이 하다",
+     "ex": "He has no qualms about eating the last slice.",
+     "exKo": "그는 마지막 조각을 거리낌 없이 먹는다."
+    },
+    {
+     "en": "an aversion to risk",
+     "ko": "위험을 몹시 싫어함",
+     "ex": "Her aversion to risk kept her savings in the bank.",
+     "exKo": "위험을 싫어해서 그녀는 돈을 은행에만 두었다."
+    },
+    {
+     "en": "a penchant for",
+     "ko": "~을 즐기는 버릇",
+     "ex": "He has a penchant for bright neckties.",
+     "exKo": "그는 화려한 넥타이를 즐겨 매는 취향이 있다."
+    },
+    {
+     "en": "an affinity for",
+     "ko": "~에 타고난 친근함이나 소질",
+     "ex": "She has a natural affinity for animals.",
+     "exKo": "그녀는 동물과 타고나게 잘 맞는다."
+    }
+   ]
+  },
+  {
+   "title": "학술 글의 뼈대",
+   "lead": "연구를 말하는 지문의 명사다",
+   "view": "words",
+   "items": [
+    {
+     "en": "test a hypothesis",
+     "ko": "가설을 검증하다",
+     "ex": "The class designed an experiment to test a hypothesis.",
+     "exKo": "학급은 가설을 검증할 실험을 설계했다."
+    },
+    {
+     "en": "a correlation between",
+     "ko": "~ 사이의 상관관계",
+     "ex": "The study found a correlation between sleep and memory.",
+     "exKo": "그 연구는 수면과 기억의 상관관계를 발견했다."
+    },
+    {
+     "en": "resolve a paradox",
+     "ko": "역설을 풀다",
+     "ex": "A closer look at the data may resolve the paradox.",
+     "exKo": "자료를 더 자세히 보면 그 역설이 풀릴지 모른다."
+    },
+    {
+     "en": "a statistical anomaly",
+     "ko": "통계상의 이상치",
+     "ex": "The jump in May turned out to be a statistical anomaly.",
+     "exKo": "5월의 급등은 통계상의 이상치로 드러났다."
+    },
+    {
+     "en": "a paradigm shift",
+     "ko": "생각의 틀이 바뀌는 일",
+     "ex": "Online lessons brought a paradigm shift in teaching.",
+     "exKo": "온라인 수업은 가르치는 방식의 틀을 바꿨다."
+    },
+    {
+     "en": "on the premise that",
+     "ko": "~라는 전제에서",
+     "ex": "The course rests on the premise that anyone can draw.",
+     "exKo": "그 강좌는 누구나 그릴 수 있다는 전제에 서 있다."
+    }
+   ]
+  },
+  {
+   "title": "닮은 낱말: pre-",
+   "lead": "pre로 시작해 눈이 속기 쉬운 것들이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "without precedent",
+     "ko": "전례가 없는",
+     "ex": "Rain this heavy is without precedent here.",
+     "exKo": "이렇게 큰비는 이곳에 전례가 없다."
+    },
+    {
+     "en": "take precedence over",
+     "ko": "~보다 우선하다",
+     "ex": "Safety must take precedence over speed.",
+     "exKo": "안전이 속도보다 우선해야 한다."
+    },
+    {
+     "en": "my predecessor in the job",
+     "ko": "그 자리의 전임자",
+     "ex": "My predecessor in the job left very clear notes.",
+     "exKo": "전임자는 아주 알기 쉬운 메모를 남겼다."
+    },
+    {
+     "en": "in a predicament",
+     "ko": "곤란한 처지에",
+     "ex": "Losing my passport left me in a real predicament.",
+     "exKo": "여권을 잃어버려 정말 난처해졌다."
+    },
+    {
+     "en": "on the premises",
+     "ko": "구내에서, 건물 안에서",
+     "ex": "Smoking is not allowed anywhere on the premises.",
+     "exKo": "구내 어디서도 흡연은 안 된다."
+    },
+    {
+     "en": "a predilection for",
+     "ko": "~을 특히 좋아하는 성향",
+     "ex": "He has a predilection for old detective films.",
+     "exKo": "그는 옛 탐정 영화를 특히 좋아한다."
+    }
+   ]
+  },
+  {
+   "title": "닮은 낱말: con-",
+   "lead": "con으로 시작해 닮아 보이는 낱말들을 갈라 둔다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a clear conscience",
+     "ko": "떳떳한 양심",
+     "ex": "I paid every bill, so I have a clear conscience.",
+     "exKo": "청구서를 다 냈으니 양심에 거리낄 것이 없다."
+    },
+    {
+     "en": "lose consciousness",
+     "ko": "의식을 잃다",
+     "ex": "The climber lost consciousness for a few seconds.",
+     "exKo": "등산객은 몇 초 동안 의식을 잃었다."
+    },
+    {
+     "en": "by common consent",
+     "ko": "모두가 인정하듯",
+     "ex": "By common consent, hers was the best cake.",
+     "exKo": "모두가 인정하듯 그녀의 케이크가 최고였다."
+    },
+    {
+     "en": "of little consequence",
+     "ko": "별로 중요하지 않은",
+     "ex": "The color of the box is of little consequence.",
+     "exKo": "상자 색은 별로 중요하지 않다."
+    },
+    {
+     "en": "decide by consensus",
+     "ko": "합의로 정하다",
+     "ex": "Our club decides by consensus rather than by vote.",
+     "exKo": "우리 동아리는 표결이 아니라 합의로 정한다."
+    },
+    {
+     "en": "in contention for",
+     "ko": "~을 다툴 만한 위치에",
+     "ex": "Three runners are still in contention for the title.",
+     "exKo": "세 선수가 아직 우승을 다투고 있다."
+    }
+   ]
+  },
+  {
+   "title": "닮은 낱말: 끝과 가운데",
+   "lead": "compl-, -spect처럼 뿌리가 겹치는 것들이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "in compliance with",
+     "ko": "~을 준수하여",
+     "ex": "The kitchen was rebuilt in compliance with safety codes.",
+     "exKo": "주방은 안전 규정에 맞게 다시 지었다."
+    },
+    {
+     "en": "a sense of complacency",
+     "ko": "안주하는 마음",
+     "ex": "Early success bred a sense of complacency.",
+     "exKo": "이른 성공은 안주하는 마음을 낳았다."
+    },
+    {
+     "en": "lodge a complaint",
+     "ko": "불만을 정식으로 제기하다",
+     "ex": "Guests may lodge a complaint at the front desk.",
+     "exKo": "손님은 안내 데스크에 불만을 접수할 수 있다."
+    },
+    {
+     "en": "put it in perspective",
+     "ko": "전체 속에서 제대로 보게 하다",
+     "ex": "Visiting the ward put my small worries in perspective.",
+     "exKo": "병동에 다녀오니 내 작은 걱정이 별것 아니게 보였다."
+    },
+    {
+     "en": "job prospects",
+     "ko": "취업 전망",
+     "ex": "A second language can improve your job prospects.",
+     "exKo": "제2외국어는 취업 전망을 밝게 해 준다."
+    },
+    {
+     "en": "in retrospect",
+     "ko": "지나고 보니",
+     "ex": "In retrospect, we should have booked earlier.",
+     "exKo": "지나고 보니 더 일찍 예약했어야 했다."
+    }
+   ]
+  },
+  {
+   "title": "글말 연결어: 양보와 관계",
+   "lead": "격식 있는 글에서 although나 by which를 대신한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "albeit slowly",
+     "ko": "느리기는 해도",
+     "ex": "Sales are recovering, albeit slowly.",
+     "exKo": "느리기는 해도 판매가 회복되고 있다."
+    },
+    {
+     "en": "notwithstanding the cost",
+     "ko": "비용에도 불구하고",
+     "ex": "Notwithstanding the cost, the board approved the plan.",
+     "exKo": "비용에도 불구하고 이사회는 계획을 승인했다."
+    },
+    {
+     "en": "a system whereby",
+     "ko": "그것에 의해 ~하는 제도",
+     "ex": "We use a system whereby members book seats online.",
+     "exKo": "회원이 온라인으로 좌석을 예약하는 제도를 쓴다."
+    },
+    {
+     "en": "thereby reducing",
+     "ko": "그렇게 함으로써 줄이며",
+     "ex": "Many now share rides, thereby reducing traffic.",
+     "exKo": "이제 많은 이가 차를 함께 타서 교통량을 줄인다."
+    },
+    {
+     "en": "insofar as it affects",
+     "ko": "영향을 미치는 한에서는",
+     "ex": "The change matters only insofar as it affects pay.",
+     "exKo": "그 변화는 급여에 영향을 주는 한에서만 중요하다."
+    },
+    {
+     "en": "lest we forget",
+     "ko": "잊지 않도록",
+     "ex": "A plaque was put up lest we forget the volunteers.",
+     "exKo": "자원봉사자들을 잊지 않도록 명판을 세웠다."
+    }
+   ]
+  },
+  {
+   "title": "글말 전치사 덩어리",
+   "lead": "세 낱말이 모여 전치사 하나처럼 쓰인다",
+   "view": "words",
+   "items": [
+    {
+     "en": "in lieu of",
+     "ko": "~ 대신에",
+     "ex": "Staff may take time off in lieu of extra pay.",
+     "exKo": "직원은 추가 수당 대신 휴가를 쓸 수 있다."
+    },
+    {
+     "en": "by virtue of",
+     "ko": "~ 덕분에, ~이라는 자격으로",
+     "ex": "She joined the panel by virtue of her long experience.",
+     "exKo": "그녀는 오랜 경력 덕에 심사단에 들어갔다."
+    },
+    {
+     "en": "on account of",
+     "ko": "~ 때문에",
+     "ex": "The match was put off on account of fog.",
+     "exKo": "안개 때문에 경기가 연기됐다."
+    },
+    {
+     "en": "for want of",
+     "ko": "~이 없어서",
+     "ex": "The project died for want of funding.",
+     "exKo": "그 사업은 자금이 없어서 무산됐다."
+    },
+    {
+     "en": "with a view to",
+     "ko": "~할 목적으로 (뒤에 -ing)",
+     "ex": "They bought the barn with a view to opening a cafe.",
+     "exKo": "그들은 카페를 열 생각으로 헛간을 샀다."
+    },
+    {
+     "en": "irrespective of",
+     "ko": "~와 상관없이",
+     "ex": "The fee is the same irrespective of age.",
+     "exKo": "나이와 상관없이 요금은 같다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "If the manager lets one worker leave early, it may set a ______ for others.",
+   "options": [
+    "precedence",
+    "precedent",
+    "predecessor",
+    "predicament"
+   ],
+   "answer": 1,
+   "why": "set a precedent가 선례를 만든다는 덩어리다."
+  },
+  {
+   "q": "The high entry fee acts as a ______ to casual visitors, who simply stay away.",
+   "options": [
+    "catalyst",
+    "incentive",
+    "spur",
+    "deterrent"
+   ],
+   "answer": 3,
+   "why": "안 오게 만드는 것은 a deterrent to다."
+  },
+  {
+   "q": "The new road was meant to ease traffic; extra noise was an unwelcome ______ of it.",
+   "options": [
+    "precedent",
+    "pretext",
+    "yardstick",
+    "by-product"
+   ],
+   "answer": 3,
+   "why": "뜻하지 않게 딸려 나온 것은 by-product다."
+  },
+  {
+   "q": "Empty shelves are a ______ sign of poor planning.",
+   "options": [
+    "tallied",
+    "talkative",
+    "telltale",
+    "tangled"
+   ],
+   "answer": 2,
+   "why": "속사정을 드러내는 표시는 a telltale sign이다."
+  },
+  {
+   "q": "Neither side would give an inch, and the talks reached a ______.",
+   "options": [
+    "compromise",
+    "concession",
+    "consensus",
+    "stalemate"
+   ],
+   "answer": 3,
+   "why": "양보가 없으니 교착이다."
+  },
+  {
+   "q": "Who should wash the pan is a ______ of contention in our flat.",
+   "options": [
+    "crux",
+    "stone",
+    "bone",
+    "core"
+   ],
+   "answer": 2,
+   "why": "a bone of contention이 다툼거리라는 덩어리다."
+  },
+  {
+   "q": "Small shops bore the ______ of the road closure and lost the most money.",
+   "options": [
+    "bulk",
+    "upshot",
+    "gist",
+    "brunt"
+   ],
+   "answer": 3,
+   "why": "bear the brunt of가 타격을 가장 크게 받는다는 덩어리다."
+  },
+  {
+   "q": "The ______ is on the landlord to prove that the damage was already there.",
+   "options": [
+    "bonus",
+    "opus",
+    "omen",
+    "onus"
+   ],
+   "answer": 3,
+   "why": "책임이 누구에게 있다는 덩어리는 the onus is on이다."
+  },
+  {
+   "q": "The accountant found a ______ that let the club pay less tax without breaking the law.",
+   "options": [
+    "glitch",
+    "shortfall",
+    "loophole",
+    "drawback"
+   ],
+   "answer": 2,
+   "why": "법을 어기지 않고 빠져나가는 구멍은 loophole이다."
+  },
+  {
+   "q": "A printed receipt lent ______ to his claim that he had paid.",
+   "options": [
+    "credence",
+    "creed",
+    "credential",
+    "cadence"
+   ],
+   "answer": 0,
+   "why": "lend credence to는 신빙성을 더한다는 덩어리다."
+  },
+  {
+   "q": "She had ______ about signing, since two pages seemed to be missing.",
+   "options": [
+    "kudos",
+    "misgivings",
+    "affinity",
+    "penchant"
+   ],
+   "answer": 1,
+   "why": "페이지가 빠졌으니 꺼림칙한 것이다."
+  },
+  {
+   "q": "He has a ______ for spicy food and adds pepper to everything.",
+   "options": [
+    "qualm",
+    "penchant",
+    "grievance",
+    "misgiving"
+   ],
+   "answer": 1,
+   "why": "즐기는 버릇은 a penchant for다."
+  },
+  {
+   "q": "You can get the same chair second-hand for a ______ of the price.",
+   "options": [
+    "fraction",
+    "faction",
+    "friction",
+    "function"
+   ],
+   "answer": 0,
+   "why": "a fraction of the price는 훨씬 싼 값이다."
+  },
+  {
+   "q": "A ______ of complaints arrived one after another in the week after the update.",
+   "options": [
+    "spate",
+    "scope",
+    "magnitude",
+    "brunt"
+   ],
+   "answer": 0,
+   "why": "잇따라 몰려온 것은 a spate of다."
+  },
+  {
+   "q": "The museum gained public support, ______ slowly at first.",
+   "options": [
+    "despite",
+    "albeit",
+    "whereby",
+    "lest"
+   ],
+   "answer": 1,
+   "why": "부사만 붙어 \"~이긴 해도\"가 되는 말은 albeit다."
+  },
+  {
+   "q": "The club has a rule ______ newcomers pay half for the first month.",
+   "options": [
+    "thereby",
+    "albeit",
+    "whereby",
+    "notwithstanding"
+   ],
+   "answer": 2,
+   "why": "그 규칙에 따라 ~한다는 관계어는 whereby다."
+  },
+  {
+   "q": "Guests who skip daily room cleaning get a meal voucher in ______ of the service.",
+   "options": [
+    "front",
+    "lieu",
+    "account",
+    "virtue"
+   ],
+   "answer": 1,
+   "why": "~ 대신에는 in lieu of다."
+  },
+  {
+   "q": "The experiment failed for ______ of clean water.",
+   "options": [
+    "want",
+    "wish",
+    "short",
+    "loss"
+   ],
+   "answer": 0,
+   "why": "for want of가 ~이 없어서라는 덩어리다."
+  },
+  {
+   "q": "In ______, I should have asked for directions before we set off.",
+   "options": [
+    "retrospect",
+    "respect",
+    "prospect",
+    "perspective"
+   ],
+   "answer": 0,
+   "why": "지나고 보니라는 덩어리는 in retrospect다."
+  },
+  {
+   "q": "Please check that the new wiring is in ______ with the building code.",
+   "options": [
+    "complacency",
+    "complaint",
+    "compliance",
+    "complement"
+   ],
+   "answer": 2,
+   "why": "규정을 따른다는 덩어리는 in compliance with다."
+  }
+ ]
+}

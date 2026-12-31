@@ -1,0 +1,956 @@
+{
+ "id": "grammar-relative",
+ "title": "관계사",
+ "summary": "앞에 명사가 있는지, 뒤 문장에 빈자리가 있는지 두 가지로 고른다.",
+ "steps": [
+  {
+   "do": "보기에서 갈림길 보기",
+   "seconds": 3,
+   "how": "who, whose, which, what, where, that이 섞여 있으면 관계사 문제다. 빈칸 앞 명사와 뒤 문장을 본다."
+  },
+  {
+   "do": "앞에 명사가 있는지 보기",
+   "seconds": 4,
+   "how": "명사가 없으면 what이나 -ever형을 먼저 본다. 명사가 있으면 사람, 사물, 장소, 때 가운데 무엇인지 정한다."
+  },
+  {
+   "do": "뒤 문장의 빈자리 찾기",
+   "seconds": 8,
+   "how": "주어나 목적어가 빠졌으면 관계대명사다. 다 갖췄으면 whose + 명사, 전치사 + which, where, when을 본다."
+  },
+  {
+   "do": "콤마와 전치사 확인하기",
+   "seconds": 4,
+   "how": "콤마 뒤와 전치사 뒤에는 that을 쓰지 않는다. most of, one of 뒤는 which나 whom이다."
+  },
+  {
+   "do": "넣고 다시 읽기",
+   "seconds": 5,
+   "how": "관계절 안에 them, it 같은 말이 겹치지 않는지, 주격이면 동사 수가 앞 명사에 맞는지 본다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "대화형: 뒤가 완전할 때",
+   "text": "M: Did you find a studio for your dance class?\nW: Yes, it's {{y|a room above the flower shop}}, ____ {{g|we can practice until midnight}}.",
+   "question": "Choose the best answer for the blank.",
+   "options": [
+    "which",
+    "where",
+    "what",
+    "whose"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "앞 명사 보기",
+     "say": "콤마 앞은 a room above the flower shop이다. 장소다."
+    },
+    {
+     "do": "뒤 빈자리 찾기",
+     "say": "we can practice until midnight은 주어와 동사가 있고 빠진 말이 없다."
+    },
+    {
+     "do": "고르기",
+     "say": "장소 뒤에 완전한 문장이 오므로 where다. in which와 같은 뜻이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "빈자리",
+     "why": "which는 뒤에 주어나 목적어가 비어야 한다. 전치사 in도 없다."
+    },
+    {
+     "at": 2,
+     "tag": "앞 명사",
+     "why": "what은 앞에 명사가 있으면 쓰지 않는다."
+    },
+    {
+     "at": 3,
+     "tag": "뒤 명사",
+     "why": "whose 뒤에는 관사 없는 명사가 온다. we는 올 수 없다."
+    }
+   ]
+  },
+  {
+   "title": "문장형: 부분을 가리킬 때",
+   "text": "The library received {{y|three hundred donated books}}, {{g|the majority of}} ____ {{p|were in excellent condition}}.",
+   "question": "Choose the best answer for the blank.",
+   "options": [
+    "them",
+    "what",
+    "which",
+    "that"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "구조 보기",
+     "say": "콤마 뒤에 접속사 없이 the majority of ____ were가 이어진다."
+    },
+    {
+     "do": "이을 말 찾기",
+     "say": "두 문장을 이어야 하므로 대명사 them으로는 부족하고 관계대명사가 필요하다."
+    },
+    {
+     "do": "고르기",
+     "say": "앞 명사가 books라는 사물이고 of 뒤이므로 which다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "접속사 없음",
+     "why": "them은 문장을 잇지 못한다. 앞에 and가 있으면 맞는다."
+    },
+    {
+     "at": 1,
+     "tag": "앞 명사",
+     "why": "what은 앞의 명사를 가리키지 못한다."
+    },
+    {
+     "at": 3,
+     "tag": "전치사 뒤",
+     "why": "that은 of 같은 전치사 뒤에 오지 않는다."
+    }
+   ]
+  },
+  {
+   "title": "오류 찾기: 대화 네 줄",
+   "text": "(a) M: How was your first week at the bakery?\n(b) W: Busy. The owner, who opens the shop at five, expects us early.\n(c) M: Do you get along with your coworkers?\n(d) W: Yes, but {{g|the one which I work with him}} hardly ever talks.",
+   "question": "Choose the option with a grammatical error.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 3,
+   "walk": [
+    {
+     "do": "관계사 찾기",
+     "say": "(b)의 who와 (d)의 which에 관계절이 있다."
+    },
+    {
+     "do": "(b) 확인",
+     "say": "The owner 뒤에 who opens로 주어 자리가 채워진다. 맞다."
+    },
+    {
+     "do": "(d) 확인",
+     "say": "the one은 동료, 곧 사람이다. which도 틀리고 with 뒤 him도 겹친다."
+    },
+    {
+     "do": "고치기",
+     "say": "the one I work with 또는 the one with whom I work로 쓴다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "정상",
+     "why": "How was ~ at the bakery는 바른 의문문이다."
+    },
+    {
+     "at": 1,
+     "tag": "정상",
+     "why": "계속적 용법의 who다. 관계절 동사 opens도 단수에 맞는다."
+    },
+    {
+     "at": 2,
+     "tag": "정상",
+     "why": "get along with는 ~와 잘 지내다라는 바른 표현이다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "앞에 명사가 있는데 what",
+   "bad": "the gift what you sent",
+   "good": "the gift that you sent",
+   "why": "what은 the thing that이라 앞에 명사를 두지 않는다."
+  },
+  {
+   "name": "콤마 뒤 that",
+   "bad": "My bike, that I bought in May, is gone.",
+   "good": "My bike, which I bought in May, is gone.",
+   "why": "덧붙이는 관계절에는 that을 쓰지 않는다."
+  },
+  {
+   "name": "장소면 무조건 where",
+   "bad": "the cafe where I visited yesterday",
+   "good": "the cafe which I visited yesterday",
+   "why": "visited의 목적어가 비었으므로 관계대명사다."
+  },
+  {
+   "name": "목적어가 두 번",
+   "bad": "the song that I keep humming it",
+   "good": "the song that I keep humming",
+   "why": "관계대명사가 이미 목적어라 it을 쓰지 않는다."
+  },
+  {
+   "name": "I think에 속아 whom",
+   "bad": "a coach whom I think is fair",
+   "good": "a coach who I think is fair",
+   "why": "I think를 빼면 is의 주어 자리가 비어 있다."
+  },
+  {
+   "name": "대명사로 두 문장 잇기",
+   "bad": "She has two cats, both of them are shy.",
+   "good": "She has two cats, both of whom are shy.",
+   "why": "접속사가 없으면 관계대명사로 잇는다. 반려동물은 whom이나 which를 쓴다."
+  },
+  {
+   "name": "to에 끌려 whomever",
+   "bad": "Give it to whomever asks first.",
+   "good": "Give it to whoever asks first.",
+   "why": "뒤의 asks에 주어가 필요하다. 격은 절 안에서 정한다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "사람이 앞에 있을 때",
+   "lead": "뒤에 빠진 자리를 보고 고른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "who + 동사",
+     "ko": "주어 자리",
+     "ex": "The nurse who checked my arm was gentle.",
+     "exKo": "내 팔을 살핀 간호사는 친절했다."
+    },
+    {
+     "en": "who(m) + 주어 + 동사",
+     "ko": "목적어 자리. 말할 때는 who도 쓴다",
+     "ex": "The man whom we hired starts Monday.",
+     "exKo": "우리가 뽑은 남자는 월요일에 시작한다."
+    },
+    {
+     "en": "whose + 명사",
+     "ko": "~의. 명사 앞 관사는 없다",
+     "ex": "I met a girl whose brother plays the cello.",
+     "exKo": "오빠가 첼로를 켜는 여자아이를 만났다."
+    },
+    {
+     "en": "전치사 + whom",
+     "ko": "전치사 바로 뒤는 who가 아니라 whom",
+     "ex": "The friend with whom I travel is very calm.",
+     "exKo": "함께 여행하는 친구는 아주 차분하다."
+    },
+    {
+     "en": "those who",
+     "ko": "~하는 사람들. 복수 동사",
+     "ex": "Those who arrive late must wait outside.",
+     "exKo": "늦게 오는 사람은 밖에서 기다려야 한다."
+    }
+   ]
+  },
+  {
+   "title": "사물이 앞에 있을 때",
+   "lead": "which와 that의 자리를 나눈다",
+   "view": "words",
+   "items": [
+    {
+     "en": "which / that + 동사",
+     "ko": "주어 자리",
+     "ex": "We need a tent that keeps out the rain.",
+     "exKo": "비를 막아 주는 천막이 필요하다."
+    },
+    {
+     "en": "which / that + 주어 + 동사",
+     "ko": "목적어 자리. 생략할 수 있다",
+     "ex": "The soup which you made was great.",
+     "exKo": "네가 만든 수프는 훌륭했다."
+    },
+    {
+     "en": "사물 + whose + 명사",
+     "ko": "whose는 사물에도 쓴다",
+     "ex": "She chose a chair whose back can be adjusted.",
+     "exKo": "등받이를 조절할 수 있는 의자를 골랐다."
+    },
+    {
+     "en": "the + 명사 + of which",
+     "ko": "whose를 풀어 쓴 격식체",
+     "ex": "It is a tool the price of which keeps rising.",
+     "exKo": "값이 계속 오르는 도구다."
+    },
+    {
+     "en": "all, everything, the only + that",
+     "ko": "이런 말 뒤는 주로 that",
+     "ex": "This is all that I can carry.",
+     "exKo": "이게 내가 들 수 있는 전부다."
+    }
+   ]
+  },
+  {
+   "title": "what과 that",
+   "lead": "앞 명사와 뒤 빈자리로 가른다",
+   "view": "pair",
+   "heads": [
+    "what (앞 명사 없음)",
+    "that (명사 뒤나 접속사)"
+   ],
+   "items": [
+    {
+     "en": "what + 빈자리 있는 절",
+     "ko": "~하는 것",
+     "form": "명사 + that + 빈자리 있는 절",
+     "ex": "What I need is a long nap.",
+     "exKo": "내게 필요한 건 긴 낮잠이다."
+    },
+    {
+     "en": "I know what he wants.",
+     "ko": "원하는 것",
+     "form": "I know that he wants soup.",
+     "ex": "I know what he wants for dinner.",
+     "exKo": "그가 저녁에 뭘 원하는지 안다."
+    },
+    {
+     "en": "what you said",
+     "ko": "네가 한 말",
+     "form": "the thing that you said",
+     "ex": "What you said made me think.",
+     "exKo": "네 말을 듣고 생각하게 됐다."
+    },
+    {
+     "en": "I forgot what I bought.",
+     "ko": "산 물건을 잊음",
+     "form": "I forgot that I bought it.",
+     "ex": "I forgot what I bought yesterday.",
+     "exKo": "어제 뭘 샀는지 잊었다."
+    },
+    {
+     "en": "What pleased me was ~",
+     "ko": "기쁘게 한 것",
+     "form": "It pleased me that ~",
+     "ex": "What pleased me was the warm welcome.",
+     "exKo": "나를 기쁘게 한 건 따뜻한 환영이었다."
+    }
+   ]
+  },
+  {
+   "title": "전치사 + 관계대명사",
+   "lead": "전치사를 관계대명사 앞으로 옮기면 오른쪽이 된다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "the desk which I work at",
+     "ko": "일하는 책상",
+     "form": "the desk at which I work",
+     "ex": "The desk at which I work faces a window.",
+     "exKo": "내가 일하는 책상은 창을 본다."
+    },
+    {
+     "en": "the day which I was born on",
+     "ko": "태어난 날",
+     "form": "the day on which I was born",
+     "ex": "I remember the day on which I got my license.",
+     "exKo": "면허를 딴 날을 기억한다."
+    },
+    {
+     "en": "the speed which it grows at",
+     "ko": "자라는 속도",
+     "form": "the speed at which it grows",
+     "ex": "Look at the speed at which the vine grows.",
+     "exKo": "덩굴이 자라는 속도를 봐라."
+    },
+    {
+     "en": "the extent which it helps to",
+     "ko": "돕는 정도",
+     "form": "the extent to which it helps",
+     "ex": "The extent to which it helps is unclear.",
+     "exKo": "얼마나 도움이 되는지는 분명치 않다."
+    },
+    {
+     "en": "the people whom I rely on",
+     "ko": "믿는 사람들",
+     "form": "the people on whom I rely",
+     "ex": "The people on whom I rely live nearby.",
+     "exKo": "내가 의지하는 사람들은 가까이 산다."
+    },
+    {
+     "en": "look after 같은 동사구",
+     "ko": "전치사를 뒤에 남기는 편이 자연스럽다",
+     "form": "the dog that I look after",
+     "ex": "This is the dog that I look after.",
+     "exKo": "이 개가 내가 돌보는 개다."
+    }
+   ]
+  },
+  {
+   "title": "전치사는 뒤 절에서 고른다",
+   "lead": "관계절을 평서문으로 되돌려 본다",
+   "view": "words",
+   "items": [
+    {
+     "en": "the way in which",
+     "ko": "~하는 방식",
+     "ex": "I like the way in which she teaches.",
+     "exKo": "그가 가르치는 방식이 좋다."
+    },
+    {
+     "en": "the degree to which",
+     "ko": "~하는 정도",
+     "ex": "Test the degree to which the fabric stretches.",
+     "exKo": "천이 늘어나는 정도를 시험해라."
+    },
+    {
+     "en": "the period during which",
+     "ko": "~하는 기간",
+     "ex": "Summer is the period during which we close.",
+     "exKo": "여름은 우리가 문을 닫는 기간이다."
+    },
+    {
+     "en": "the reason for which",
+     "ko": "~한 이유. why와 같다",
+     "ex": "That is the reason for which I left early.",
+     "exKo": "그게 내가 일찍 나온 이유다."
+    },
+    {
+     "en": "the means by which",
+     "ko": "~하는 수단",
+     "ex": "Bees have a means by which they share directions.",
+     "exKo": "벌은 방향을 알려 주는 수단이 있다."
+    },
+    {
+     "en": "a point at which",
+     "ko": "~하는 지점",
+     "ex": "There is a point at which rest matters more.",
+     "exKo": "휴식이 더 중요해지는 지점이 있다."
+    }
+   ]
+  },
+  {
+   "title": "관계부사",
+   "lead": "뒤 문장이 완전하면 쓴다",
+   "view": "words",
+   "items": [
+    {
+     "en": "where",
+     "ko": "장소. in, at + which",
+     "ex": "This is the bench where we first talked.",
+     "exKo": "여기가 우리가 처음 이야기한 벤치다."
+    },
+    {
+     "en": "when",
+     "ko": "때. on, in + which",
+     "ex": "June is the month when the roses open.",
+     "exKo": "6월은 장미가 피는 달이다."
+    },
+    {
+     "en": "why",
+     "ko": "the reason 뒤. that도 되고 생략도 된다",
+     "ex": "Tell me the reason why you quit.",
+     "exKo": "그만둔 이유를 말해 줘."
+    },
+    {
+     "en": "how / the way",
+     "ko": "둘 중 하나만 쓴다. the way how는 틀린다",
+     "ex": "Show me how you fold it.",
+     "exKo": "어떻게 접는지 보여 줘."
+    },
+    {
+     "en": "a case / situation where",
+     "ko": "경우, 상황 뒤의 where",
+     "ex": "I had a case where the file vanished.",
+     "exKo": "파일이 사라진 경우가 있었다."
+    }
+   ]
+  },
+  {
+   "title": "장소 뒤: where냐 which냐",
+   "lead": "장소 명사라는 것만으로 정하지 않는다",
+   "view": "pair",
+   "heads": [
+    "뒤가 완전",
+    "뒤에 빈자리"
+   ],
+   "items": [
+    {
+     "en": "the town where I grew up",
+     "ko": "자란 곳",
+     "form": "the town which I love",
+     "ex": "We drove past the town where I grew up.",
+     "exKo": "내가 자란 마을을 지나갔다."
+    },
+    {
+     "en": "a shop where they fix radios",
+     "ko": "고치는 가게",
+     "form": "a shop which fixes radios",
+     "ex": "I found a shop where they fix radios.",
+     "exKo": "라디오를 고치는 가게를 찾았다."
+    },
+    {
+     "en": "the hall where we sang",
+     "ko": "노래한 곳",
+     "form": "the hall which we rented",
+     "ex": "The hall where we sang was cold.",
+     "exKo": "우리가 노래한 강당은 추웠다."
+    },
+    {
+     "en": "the year when I moved",
+     "ko": "이사한 해",
+     "form": "the year which I miss most",
+     "ex": "2010 was the year when I moved.",
+     "exKo": "2010년은 내가 이사한 해였다."
+    }
+   ]
+  },
+  {
+   "title": "콤마 뒤 계속적 용법",
+   "lead": "앞말에 설명을 덧붙인다",
+   "view": "words",
+   "items": [
+    {
+     "en": ", which",
+     "ko": "사물 설명. that은 안 된다",
+     "ex": "My laptop, which is very old, still works.",
+     "exKo": "내 노트북은 아주 낡았지만 아직 된다."
+    },
+    {
+     "en": ", which (앞 문장 전체)",
+     "ko": "그 일이. 동사는 단수",
+     "ex": "He arrived on time, which surprised us.",
+     "exKo": "그가 제때 와서 우리는 놀랐다."
+    },
+    {
+     "en": ", who / whom / whose",
+     "ko": "사람 설명",
+     "ex": "My aunt, who paints, lives by the sea.",
+     "exKo": "그림을 그리는 이모는 바닷가에 산다."
+    },
+    {
+     "en": ", where / when",
+     "ko": "장소, 때를 덧붙임",
+     "ex": "We stopped in Gyeongju, where we had lunch.",
+     "exKo": "경주에 들러 점심을 먹었다."
+    },
+    {
+     "en": ", in which case",
+     "ko": "그런 경우에는",
+     "ex": "It may snow, in which case we will stay home.",
+     "exKo": "눈이 올 수 있고 그러면 집에 있겠다."
+    },
+    {
+     "en": ", by which time",
+     "ko": "그때쯤에는",
+     "ex": "I got there at nine, by which time he had left.",
+     "exKo": "아홉 시에 갔는데 그때 그는 떠난 뒤였다."
+    }
+   ]
+  },
+  {
+   "title": "부분 + of which / whom",
+   "lead": "왼쪽 and 문장은 오른쪽 관계사로 바꾼다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "and most of them",
+     "ko": "대부분은",
+     "form": ", most of which",
+     "ex": "I bought ten eggs, most of which were brown.",
+     "exKo": "달걀 열 개를 샀는데 대부분 갈색이었다."
+    },
+    {
+     "en": "and some of them",
+     "ko": "일부는",
+     "form": ", some of whom",
+     "ex": "She has many cousins, some of whom I know.",
+     "exKo": "그는 사촌이 많고 몇 명은 나도 안다."
+    },
+    {
+     "en": "and none of it",
+     "ko": "하나도",
+     "form": ", none of which",
+     "ex": "He gave me advice, none of which helped.",
+     "exKo": "그가 조언했지만 하나도 소용없었다."
+    },
+    {
+     "en": "and neither of them",
+     "ko": "둘 다 아니다",
+     "form": ", neither of which",
+     "ex": "I tried two keys, neither of which fit.",
+     "exKo": "열쇠 두 개를 써 봤지만 둘 다 안 맞았다."
+    },
+    {
+     "en": "and one of them",
+     "ko": "하나는",
+     "form": ", one of which",
+     "ex": "We have three printers, one of which is broken.",
+     "exKo": "프린터가 세 대인데 하나는 고장이다."
+    },
+    {
+     "en": "and the best of them",
+     "ko": "가장 좋은 것은",
+     "form": ", the best of which",
+     "ex": "He told five jokes, the best of which was short.",
+     "exKo": "농담 다섯 개 중 제일 좋은 건 짧았다."
+    }
+   ]
+  },
+  {
+   "title": "복합 관계대명사",
+   "lead": "명사 자리에 온다. 격은 절 안에서 정한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "whoever + 동사",
+     "ko": "~하는 누구든",
+     "ex": "Whoever finishes first can go home.",
+     "exKo": "먼저 끝내는 사람은 누구든 집에 가도 된다."
+    },
+    {
+     "en": "whomever + 주어 + 동사",
+     "ko": "목적어 자리. 말할 때는 whoever도 쓴다",
+     "ex": "Invite whomever you like.",
+     "exKo": "좋아하는 사람 누구든 초대해라."
+    },
+    {
+     "en": "whatever",
+     "ko": "~하는 무엇이든",
+     "ex": "Take whatever you need from the shelf.",
+     "exKo": "선반에서 필요한 건 뭐든 가져가라."
+    },
+    {
+     "en": "whichever",
+     "ko": "정해진 것 중 어느 쪽이든",
+     "ex": "Choose whichever seat is free.",
+     "exKo": "비어 있는 자리 아무 데나 골라라."
+    },
+    {
+     "en": "no matter who / what",
+     "ko": "어떻든. 부사절에만 쓴다. whatever류는 부사절도 된다",
+     "ex": "No matter what he says, stay calm.",
+     "exKo": "그가 뭐라 하든 침착해라."
+    }
+   ]
+  },
+  {
+   "title": "복합 관계부사",
+   "lead": "부사절을 만든다. 뒤 문장은 완전하다",
+   "view": "words",
+   "items": [
+    {
+     "en": "wherever",
+     "ko": "어디든",
+     "ex": "Sit wherever you like.",
+     "exKo": "앉고 싶은 곳에 앉아라."
+    },
+    {
+     "en": "whenever",
+     "ko": "언제든, ~할 때마다",
+     "ex": "Whenever I bake, the cat appears.",
+     "exKo": "빵을 구울 때마다 고양이가 나타난다."
+    },
+    {
+     "en": "however + 형용사, 부사 + 주어",
+     "ko": "아무리 ~해도",
+     "ex": "However tired I am, I read before bed.",
+     "exKo": "아무리 피곤해도 자기 전에 읽는다."
+    },
+    {
+     "en": "however + 주어 + 동사",
+     "ko": "어떤 식으로 ~하든",
+     "ex": "You may arrange it however you want.",
+     "exKo": "원하는 대로 배치해도 된다."
+    }
+   ]
+  },
+  {
+   "title": "생략",
+   "lead": "왼쪽에서 관계사를 빼면 오른쪽이 된다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "the book that I borrowed",
+     "ko": "빌린 책. 목적격 생략",
+     "form": "the book I borrowed",
+     "ex": "The book I borrowed is overdue.",
+     "exKo": "빌린 책이 연체됐다."
+    },
+    {
+     "en": "the man who is standing there",
+     "ko": "서 있는 남자. 주격 + be 생략",
+     "form": "the man standing there",
+     "ex": "The man standing there is my uncle.",
+     "exKo": "저기 서 있는 남자는 삼촌이다."
+    },
+    {
+     "en": "a cake which was made by hand",
+     "ko": "손으로 만든 케이크",
+     "form": "a cake made by hand",
+     "ex": "We ordered a cake made by hand.",
+     "exKo": "손으로 만든 케이크를 주문했다."
+    },
+    {
+     "en": "the room that I slept in",
+     "ko": "잔 방. 전치사는 뒤에 남는다",
+     "form": "the room I slept in",
+     "ex": "The room I slept in had no curtains.",
+     "exKo": "내가 잔 방에는 커튼이 없었다."
+    },
+    {
+     "en": "주격 하나만은 빼지 않는다",
+     "ko": "주격 관계대명사만 홀로는 생략하지 않는다. be와 함께면 뺀다",
+     "form": "a tailor who works fast",
+     "ex": "I know a tailor who works fast.",
+     "exKo": "일이 빠른 재단사를 안다."
+    }
+   ]
+  },
+  {
+   "title": "관계절의 동사 수",
+   "lead": "주격 관계사의 동사는 앞 명사를 따른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "a person who is",
+     "ko": "단수 선행사",
+     "ex": "I want a partner who is patient.",
+     "exKo": "참을성 있는 짝을 원한다."
+    },
+    {
+     "en": "people who are",
+     "ko": "복수 선행사",
+     "ex": "People who are early get a free drink.",
+     "exKo": "일찍 온 사람은 음료를 무료로 받는다."
+    },
+    {
+     "en": "one of the + 복수 + who are",
+     "ko": "주로 복수 동사",
+     "ex": "She is one of the players who are injured.",
+     "exKo": "그는 부상당한 선수 중 한 명이다."
+    },
+    {
+     "en": "the only one of + 복수 + who is",
+     "ko": "only가 붙으면 단수 동사",
+     "ex": "He is the only one of us who is awake.",
+     "exKo": "우리 중 깨어 있는 사람은 그뿐이다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "A: Who fixed your bike?\nB: A neighbor ____ garage is full of tools.",
+   "options": [
+    "who",
+    "which",
+    "whose",
+    "of whom"
+   ],
+   "answer": 2,
+   "why": "garage 앞에 소유를 나타내는 말이 필요하다."
+  },
+  {
+   "q": "The recipe calls for an herb ____ I have never heard of.",
+   "options": [
+    "that",
+    "what",
+    "of that",
+    "whose"
+   ],
+   "answer": 0,
+   "why": "of의 목적어가 빈 목적격 자리다. 앞 명사가 있어 what은 안 된다."
+  },
+  {
+   "q": "A: Why are you smiling?\nB: ____ the dentist told me was good news: no cavities.",
+   "options": [
+    "That",
+    "What",
+    "Which",
+    "Whatever thing"
+   ],
+   "answer": 1,
+   "why": "앞 명사 없이 told의 목적어가 빈 절이므로 What이다."
+  },
+  {
+   "q": "The volunteers planted forty trees, several of ____ already reach the roof.",
+   "options": [
+    "them",
+    "that",
+    "whom",
+    "which"
+   ],
+   "answer": 3,
+   "why": "접속사 없이 두 절을 잇고 of 뒤에서 사물을 가리킨다."
+  },
+  {
+   "q": "This is the drawer ____ my grandmother kept her letters.",
+   "options": [
+    "which",
+    "where",
+    "what",
+    "whose"
+   ],
+   "answer": 1,
+   "why": "kept her letters까지 완전한 문장이고 앞은 장소다."
+  },
+  {
+   "q": "This is the drawer ____ my grandmother never opened.",
+   "options": [
+    "where",
+    "in which",
+    "which",
+    "what"
+   ],
+   "answer": 2,
+   "why": "opened의 목적어가 비어 있다."
+  },
+  {
+   "q": "The ferry was cancelled, ____ meant we had to stay another night.",
+   "options": [
+    "which",
+    "that",
+    "what",
+    "it"
+   ],
+   "answer": 0,
+   "why": "콤마 뒤에서 앞 문장 전체를 받는 말은 which다."
+  },
+  {
+   "q": "The ladder ____ he was standing suddenly slipped.",
+   "options": [
+    "which",
+    "on that",
+    "where on",
+    "on which"
+   ],
+   "answer": 3,
+   "why": "stand on the ladder이므로 on which다."
+  },
+  {
+   "q": "The print shop will give a free poster to ____ sends in the best photo.",
+   "options": [
+    "whomever",
+    "whoever",
+    "anyone",
+    "who"
+   ],
+   "answer": 1,
+   "why": "sends의 주어이면서 to의 목적어절을 이끈다."
+  },
+  {
+   "q": "____ hard the exercise looks, try it once before you give up.",
+   "options": [
+    "Whatever",
+    "How",
+    "However",
+    "Although"
+   ],
+   "answer": 2,
+   "why": "형용사나 부사 앞에서 아무리 ~해도를 뜻하는 말은 However다."
+  },
+  {
+   "q": "She hired a gardener ____ she believes can save the old roses.",
+   "options": [
+    "who",
+    "whom",
+    "whose",
+    "which"
+   ],
+   "answer": 0,
+   "why": "she believes를 빼면 can save의 주어 자리가 빈다."
+  },
+  {
+   "q": "Our guide spoke three languages, ____ was a great help on the trip.",
+   "options": [
+    "that",
+    "what",
+    "who",
+    "which"
+   ],
+   "answer": 3,
+   "why": "세 언어를 한다는 앞 내용 전체를 받는다."
+  },
+  {
+   "q": "A: Which tent should we rent?\nB: ____ one is lighter. We'll be walking a lot.",
+   "options": [
+    "Whoever",
+    "Whichever",
+    "Wherever",
+    "However"
+   ],
+   "answer": 1,
+   "why": "정해진 것 중 어느 쪽이든을 명사 앞에서 나타낸다."
+  },
+  {
+   "q": "I admire the calm way ____ the pharmacist handles complaints.",
+   "options": [
+    "how",
+    "which",
+    "in which",
+    "what"
+   ],
+   "answer": 2,
+   "why": "the way 뒤에는 how를 겹쳐 쓰지 않고 in which를 쓴다."
+  },
+  {
+   "q": "Call me after six, ____ I will have finished my shift.",
+   "options": [
+    "by which time",
+    "by that time",
+    "which time",
+    "until when"
+   ],
+   "answer": 0,
+   "why": "콤마 뒤를 접속사 없이 이으려면 관계사가 필요하다."
+  },
+  {
+   "q": "He is the only one of the trainees who ____ passed the safety test.",
+   "options": [
+    "have",
+    "are",
+    "were",
+    "has"
+   ],
+   "answer": 3,
+   "why": "the only one에 맞춰 단수 동사를 쓰고 passed와 함께 has가 된다."
+  },
+  {
+   "q": "틀린 문장은? (a) We adopted a puppy last month. (b) He has ears that are too big for him. (c) The toy which he likes it most is a sock. (d) Nobody knows why he chose it.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "why": "관계대명사 which가 likes의 목적어라 it이 겹친다."
+  },
+  {
+   "q": "틀린 문장은? (a) A: I toured the new aquarium. (b) B: The one that opened in April? (c) A: Yes. The main tank, that holds sharks, is huge. (d) B: That's what I want to see.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 2,
+   "why": "콤마로 덧붙이는 관계절에는 that 대신 which를 쓴다."
+  },
+  {
+   "q": "틀린 문장은? (a) My sister runs a small cafe. (b) The customers, most of whom live nearby, come daily. (c) She knows what they like. (d) The street where it faces is always busy.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 3,
+   "why": "faces의 목적어가 비었으므로 where가 아니라 which다."
+  },
+  {
+   "q": "The club needs someone to ____ members can bring their questions.",
+   "options": [
+    "who",
+    "whom",
+    "whose",
+    "that"
+   ],
+   "answer": 1,
+   "why": "bring questions to someone의 to 뒤 사람이 관계대명사가 되면 whom이다."
+  }
+ ]
+}

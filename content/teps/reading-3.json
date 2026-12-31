@@ -1,0 +1,1038 @@
+[
+ {
+  "id": "r1-3-01",
+  "part": "R1",
+  "set": 3,
+  "passage": "When people hear a recording of themselves, many insist that the voice cannot possibly be theirs. It seems higher and thinner than the one they know, and some are even a little embarrassed by it. The recording is usually not at fault. While we speak, sound reaches our inner ear by two routes: through the air and through the bones of the head. The second route tends to strengthen the lower tones. A microphone picks up only what travels through the air, so what we hear on playback is ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "a version of our voice that the machine has seriously distorted",
+     "the same sound that normally reaches us through the bones of our head",
+     "closer to what other people have been hearing all along",
+     "much deeper than the voice we believe we are using in ordinary talk"
+    ],
+    "answer": 2,
+    "explain": "녹음기는 공기를 통해 전해진 소리만 담으므로 재생되는 목소리는 남들이 늘 듣던 목소리에 가깝다. 기계가 심하게 왜곡했다는 설명은 녹음 탓이 아니라는 앞 문장과 어긋난다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "playback",
+    "ko": "재생"
+   },
+   {
+    "en": "distort",
+    "ko": "왜곡하다"
+   }
+  ]
+ },
+ {
+  "id": "r1-3-02",
+  "part": "R1",
+  "set": 3,
+  "passage": "Dear residents, the parcel lockers in our lobby have been a great convenience since spring. Lately, however, several deliveries have had nowhere to go. Couriers have been leaving boxes on the floor beside the door, where anyone can pick them up. A check last Friday showed that more than half of the compartments held packages that had arrived over a week earlier. There is no plan to install more lockers, as the wall space is simply not available. What we can do is ask each of you to ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "collect your items soon after you are notified",
+     "order fewer goods from online shops until the end of the year",
+     "report any package that arrives damaged",
+     "pay a share toward a second set of lockers"
+    ],
+    "answer": 0,
+    "explain": "보관함의 절반 이상이 일주일 넘은 택배로 차 있고 증설은 불가능하므로 알림을 받으면 빨리 찾아 가라는 요청이 맞다. 주문을 줄이라는 말은 칸이 비지 않는 원인을 겨냥하지 않는다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "compartment",
+    "ko": "칸"
+   },
+   {
+    "en": "notify",
+    "ko": "알리다"
+   }
+  ]
+ },
+ {
+  "id": "r1-3-03",
+  "part": "R1",
+  "set": 3,
+  "passage": "My father repairs roads for the county, and he has no patience for people who think a pothole appears overnight. It begins, he says, with a crack too thin to notice. Water seeps in, freezes, and pushes the pavement apart; then it thaws and leaves a hollow behind. Heavy trucks rolling over the weak spot do the rest, breaking off the edges piece by piece. By the time drivers complain, the damage is months old. That is why he would rather see money spent on ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "filling the deepest holes as soon as anyone reports them",
+     "keeping heavy trucks off every county road",
+     "a faster way for drivers to file complaints",
+     "sealing small cracks while the road still looks fine"
+    ],
+    "answer": 3,
+    "explain": "구멍은 눈에 띄지 않는 균열에서 시작해 몇 달에 걸쳐 커지므로 아버지는 멀쩡해 보일 때 균열을 메우는 데 돈을 쓰길 원한다. 깊은 구멍을 빨리 메우는 것은 손상이 이미 진행된 뒤의 대응이다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "seep",
+    "ko": "스며들다"
+   },
+   {
+    "en": "thaw",
+    "ko": "녹다"
+   },
+   {
+    "en": "hollow",
+    "ko": "빈 곳"
+   }
+  ]
+ },
+ {
+  "id": "r1-3-04",
+  "part": "R1",
+  "set": 3,
+  "passage": "A small restaurant near my office used to close its kitchen at nine and throw out whatever was left. Everyone agreed that this was a waste. Last year the owner began selling the remaining dishes through an app at a third of the price, with one catch: buyers cannot choose what goes into their bag. Some friends of mine find this annoying. I think it is the whole point. A discount on a particular dish would tempt regulars to wait, whereas a mystery bag ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "lets each buyer pick the best items before others do",
+     "appeals mainly to those who are not set on any one meal",
+     "encourages the kitchen to cook more than it can sell",
+     "guarantees that loyal customers pay the lowest price"
+    ],
+    "answer": 1,
+    "explain": "특정 요리를 할인하면 단골이 할인을 기다리게 되지만 내용물을 고를 수 없으면 특정 메뉴를 고집하지 않는 사람만 끌리게 된다. 구매자가 먼저 고른다는 것은 선택할 수 없다는 조건과 반대다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "catch",
+    "ko": "숨은 조건"
+   },
+   {
+    "en": "be set on",
+    "ko": "~을 꼭 원하다"
+   }
+  ]
+ },
+ {
+  "id": "r1-3-05",
+  "part": "R1",
+  "set": 3,
+  "passage": "Cork is one of the few materials that can be harvested from a living tree without cutting it down. Workers carefully strip the outer bark from the trunk of the cork oak, and over the following years the tree grows a new layer. The same tree can be stripped again and again across a very long life. Few crops are so gentle on the land that produces them. The one requirement is patience: nearly a decade must pass between harvests, so a grower ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "cannot hurry to collect more when prices suddenly rise",
+     "must plant a new tree after every harvest",
+     "earns nothing unless the whole trunk is sold",
+     "has to remove the bark at the start of each year"
+    ],
+    "answer": 0,
+    "explain": "수확 사이에 거의 10년이 지나야 하므로 값이 갑자기 올라도 서둘러 더 거둘 수 없다. 나무를 베지 않으니 새로 심을 필요는 없다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "bark",
+    "ko": "나무껍질"
+   },
+   {
+    "en": "strip",
+    "ko": "벗기다"
+   }
+  ]
+ },
+ {
+  "id": "r1-3-06",
+  "part": "R1",
+  "set": 3,
+  "passage": "The committee that runs our neighborhood festival spent years asking for volunteers with a single poster that read, \"We need help!\" Few answered, and the same handful of people ended up doing everything. This spring the poster was replaced with a list of exact tasks: set up chairs from eight to nine, sell drinks for one hour, walk the grounds with a trash bag after the fireworks. Sign-ups tripled. The work had not changed. What had changed was that people could now ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "expect to be paid fairly for every hour that they gave",
+     "avoid doing any of the less pleasant jobs",
+     "see exactly how much they would be agreeing to",
+     "decide which events the festival should include"
+    ],
+    "answer": 2,
+    "explain": "할 일과 시간이 구체적으로 제시되면서 사람들은 자신이 얼마만큼을 맡게 되는지 알 수 있게 되었다. 쓰레기 줍기도 목록에 있으므로 싫은 일을 피할 수 있게 된 것은 아니다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "triple",
+    "ko": "세 배가 되다"
+   },
+   {
+    "en": "grounds",
+    "ko": "행사장"
+   }
+  ]
+ },
+ {
+  "id": "r1-3-07",
+  "part": "R1",
+  "set": 3,
+  "passage": "We like to believe that a long list of features shows how good a device is. It suggests care and value for money. When comparing washing machines in a store, the model with twenty programs seems a better buy than the one with five. At home, things look different. Most owners settle on two or three settings and never touch the rest, while the crowded control panel makes even those harder to find. The very thing that helped sell the machine can thus ____.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "save its owner a great deal of time",
+     "cause the motor to wear out sooner",
+     "persuade the next buyer to choose a simpler model instead",
+     "become a nuisance once it is in daily use"
+    ],
+    "answer": 3,
+    "explain": "가게에서는 장점처럼 보이던 많은 기능이 집에서는 자주 쓰는 설정을 찾기 어렵게 해 불편이 된다. 모터가 빨리 닳는다는 내용은 없다.",
+    "tag": "빈칸"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "feature",
+    "ko": "기능"
+   },
+   {
+    "en": "settle on",
+    "ko": "~으로 정착하다"
+   },
+   {
+    "en": "nuisance",
+    "ko": "골칫거리"
+   }
+  ]
+ },
+ {
+  "id": "r1-3-11",
+  "part": "R1",
+  "set": 3,
+  "passage": "Electronic receipts are often presented as an obvious gain for the environment. They use no paper, they cannot be lost in a coat pocket, and they are easy to find when an item must be returned. ____, they require the shopper to hand over an email address, which some stores then use to send advertisements for months. Customers who accept them may wish to check what else they are agreeing to before typing anything into the keypad at the counter.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "For this reason",
+     "In the same way",
+     "To put it briefly",
+     "On the other hand"
+    ],
+    "answer": 3,
+    "explain": "앞은 전자 영수증의 장점, 뒤는 이메일 주소를 넘겨야 하는 단점이므로 대조의 On the other hand가 맞다. For this reason은 장점 때문에 주소를 요구한다는 인과가 되어 어색하다.",
+    "tag": "연결어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "gain",
+    "ko": "이득"
+   },
+   {
+    "en": "hand over",
+    "ko": "넘겨주다"
+   }
+  ]
+ },
+ {
+  "id": "r1-3-12",
+  "part": "R1",
+  "set": 3,
+  "passage": "A new employee who is unsure about a task may hesitate to ask, fearing that the question will make her look slow. The worry is understandable, but staying silent has costs of its own. She may spend a whole afternoon on work that has to be redone, and her supervisor learns of the confusion only when the deadline is near. ____, a question that takes two minutes at the start can spare both of them hours of trouble later on.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "Even so",
+     "In short",
+     "Otherwise",
+     "By contrast"
+    ],
+    "answer": 1,
+    "explain": "앞 내용이 침묵의 비용을 보여 주고 마지막 문장이 처음의 짧은 질문이 시간을 아낀다고 요약하므로 In short가 맞다. Even so는 앞 내용에도 불구하고라는 뜻이라 흐름을 뒤집는다.",
+    "tag": "연결어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "hesitate",
+    "ko": "망설이다"
+   },
+   {
+    "en": "spare",
+    "ko": "덜어 주다"
+   }
+  ]
+ },
+ {
+  "id": "r1-3-13",
+  "part": "R1",
+  "set": 3,
+  "passage": "Planting a single kind of tree along a whole avenue gives a street a pleasing, orderly look. Planners once favored this design for that very reason. City foresters, though, have grown wary of the practice. A pest or disease that attacks that species can move from one trunk to the next with nothing to stop it. ____, a whole street may lose its shade within a few seasons, and the young trees planted to replace them take decades to reach the same size.",
+  "questions": [
+   {
+    "prompt": "Choose the option that best completes the passage.",
+    "options": [
+     "Nevertheless",
+     "For instance",
+     "As a result",
+     "Similarly"
+    ],
+    "answer": 2,
+    "explain": "병해충이 막힘 없이 번지면 그 결과 거리 전체가 그늘을 잃으므로 As a result가 맞다. For instance는 앞 문장의 사례를 드는 말인데 뒤는 그 결과다.",
+    "tag": "연결어"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "wary",
+    "ko": "경계하는"
+   },
+   {
+    "en": "pest",
+    "ko": "해충"
+   }
+  ]
+ },
+ {
+  "id": "r2-3-01",
+  "part": "R2",
+  "set": 3,
+  "passage": "A written shopping list does more than help people remember what to buy.",
+  "questions": [
+   {
+    "prompt": "Identify the sentence that does not belong.",
+    "options": [
+     "It can limit the number of things that end up in the cart on impulse.",
+     "Many supermarkets place fresh fruit and vegetables near the entrance to set a healthy mood.",
+     "Shoppers who follow one also tend to spend less time wandering between the shelves.",
+     "Drawing it up can reveal that some items are already sitting at home."
+    ],
+    "answer": 1,
+    "explain": "글은 장보기 목록의 효과를 말한다. 슈퍼마켓의 진열 위치 이야기는 장보기 소재이지만 목록과 관계가 없다.",
+    "tag": "흐름"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "impulse",
+    "ko": "충동"
+   },
+   {
+    "en": "draw up",
+    "ko": "작성하다"
+   }
+  ]
+ },
+ {
+  "id": "r2-3-02",
+  "part": "R2",
+  "set": 3,
+  "passage": "Earthworms do quiet work that benefits garden soil.",
+  "questions": [
+   {
+    "prompt": "Identify the sentence that does not belong.",
+    "options": [
+     "As they burrow, they leave narrow passages through which water and air can move.",
+     "They drag dead leaves below the surface, where the material breaks down more quickly.",
+     "What they leave behind after feeding contains nutrients in a form that plants can use.",
+     "Anglers have long relied on them as bait, since many freshwater fish find them hard to resist."
+    ],
+    "answer": 3,
+    "explain": "글은 지렁이가 정원 흙에 주는 이로움을 말한다. 낚시 미끼로 쓰인다는 내용은 흙과 무관하다.",
+    "tag": "흐름"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "burrow",
+    "ko": "굴을 파다"
+   },
+   {
+    "en": "nutrient",
+    "ko": "영양분"
+   },
+   {
+    "en": "bait",
+    "ko": "미끼"
+   }
+  ]
+ },
+ {
+  "id": "r3-3-01",
+  "part": "R3",
+  "set": 3,
+  "passage": "People who start composting at home often expect the process to take care of itself. They toss kitchen scraps into a bin and wait, only to find a wet, sour-smelling heap a few months later. The trouble is rarely the scraps themselves. The tiny organisms that do the work need air, and they need a mix of materials. Fruit peels and coffee grounds are rich in moisture, while dry leaves and torn cardboard soak up the excess and keep gaps open. Adding a handful of the dry stuff with each load, and turning the pile now and then, usually solves the problem. Compost, in other words, is less a way of throwing things away than a small thing one looks after.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Kitchen scraps are not really suitable for making compost at home.",
+     "Dry leaves break down faster than fruit peels do.",
+     "A compost bin does well only if its contents are properly managed.",
+     "Composting is the easiest way to get rid of household waste."
+    ],
+    "answer": 2,
+    "explain": "미생물에는 공기와 재료의 조합이 필요하므로 퇴비는 돌봐야 잘된다는 것이 요지다. 문제는 음식 찌꺼기 자체가 아니라고 했다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "scrap",
+    "ko": "찌꺼기"
+   },
+   {
+    "en": "moisture",
+    "ko": "수분"
+   },
+   {
+    "en": "excess",
+    "ko": "과잉"
+   }
+  ]
+ },
+ {
+  "id": "r3-3-02",
+  "part": "R3",
+  "set": 3,
+  "passage": "When a neighborhood association asks what residents want, the answers usually come from a familiar few. Those who attend evening meetings tend to have flexible schedules, no small children to put to bed, and strong feelings about the matter at hand. Their views are real and deserve attention. They are not, however, the views of the neighborhood. Some associations now send a short questionnaire to a randomly chosen set of households, or set up a table outside the grocery store on a Saturday. Such methods turn up concerns that never surface at meetings, often from people who had no idea that anyone was interested in hearing them.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Meetings alone give a narrow picture of what residents want.",
+     "Residents who regularly attend meetings should be given less say.",
+     "Questionnaires cost associations less than holding meetings.",
+     "Most residents have no opinion about local matters."
+    ],
+    "answer": 0,
+    "explain": "모임 참석자는 일부에 치우쳐 있어 다른 방법으로 의견을 들어야 한다는 내용이다. 참석자의 의견도 주목할 가치가 있다고 했으므로 발언권을 줄이라는 것은 아니다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "flexible",
+    "ko": "유연한"
+   },
+   {
+    "en": "randomly",
+    "ko": "무작위로"
+   },
+   {
+    "en": "surface",
+    "ko": "드러나다"
+   }
+  ]
+ },
+ {
+  "id": "r3-3-03",
+  "part": "R3",
+  "set": 3,
+  "passage": "The zero we write so casually has a double job. In a number such as 305, it holds a place, showing that there are no tens and keeping the 3 in the hundreds column. It is also a number in its own right, one that can be added, subtracted, and multiplied. The two roles did not arrive together. Some early counting systems marked an empty place, or simply left a gap, long before anyone treated nothing as a quantity to calculate with. Mathematicians in India set out rules for doing arithmetic with zero, and the idea later traveled west through scholars writing in Arabic. It reached much of Europe only after that.",
+  "questions": [
+   {
+    "prompt": "Which of the following is correct according to the passage?",
+    "options": [
+     "European scholars passed the idea of zero on to India.",
+     "In the number 305, zero shows that there are no hundreds.",
+     "Rules for zero appeared in Europe before they did in India.",
+     "Marking an empty place came before calculating with zero."
+    ],
+    "answer": 3,
+    "explain": "일부 초기 체계는 0을 수로 다루기 훨씬 전에 빈자리를 표시했다. 305의 0은 십의 자리가 없음을 나타내며, 개념은 인도에서 서쪽으로 전해졌다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "casually",
+    "ko": "무심코"
+   },
+   {
+    "en": "in its own right",
+    "ko": "그 자체로"
+   },
+   {
+    "en": "arithmetic",
+    "ko": "산수"
+   }
+  ]
+ },
+ {
+  "id": "r3-3-04",
+  "part": "R3",
+  "set": 3,
+  "passage": "Harbor Street Cinema will change how it sells tickets from the first of next month. Seats for evening screenings may be reserved online or by telephone, but reservations made by telephone must be paid for at the box office no later than thirty minutes before the film begins. Online buyers pay at once and receive a code to show at the door. Matinee screenings will not take reservations of any kind. Members keep their present discount on all tickets, and they may now exchange a ticket for another showing up to two hours in advance. Non-members cannot exchange tickets, although they will be refunded if a screening is canceled.",
+  "questions": [
+   {
+    "prompt": "Which of the following is correct according to the passage?",
+    "options": [
+     "Telephone bookings are paid for at the time of the call.",
+     "Afternoon showings cannot be booked ahead of time.",
+     "Members may exchange tickets until a film begins.",
+     "Non-members get no money back if a showing is canceled."
+    ],
+    "answer": 1,
+    "explain": "낮 상영(matinee)은 어떤 예약도 받지 않는다. 전화 예약은 상영 30분 전까지 현장에서 결제하고, 회원 교환은 두 시간 전까지다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "screening",
+    "ko": "상영"
+   },
+   {
+    "en": "matinee",
+    "ko": "낮 상영"
+   },
+   {
+    "en": "refund",
+    "ko": "환불하다"
+   }
+  ]
+ },
+ {
+  "id": "r3-3-05",
+  "part": "R3",
+  "set": 3,
+  "passage": "Teresa Lindahl spent nineteen years as a bookkeeper before she began making and repairing shoes. She had taken one weekend class as a diversion and then kept going back. For three years she practiced in the evenings while holding on to her job. When she finally opened a workshop, she expected most of her income to come from new shoes made to order. Instead, repairs pay the rent. Customers bring in boots they have owned for a decade and cannot bear to lose. Lindahl says she does not mind. Taking apart other makers' work has taught her more about how shoes fail than any course did, and that knowledge goes into the pairs she builds from scratch.",
+  "questions": [
+   {
+    "prompt": "Which of the following is correct according to the passage?",
+    "options": [
+     "She quit bookkeeping as soon as her first class ended.",
+     "New shoes now bring in most of her earnings.",
+     "She has learned from repairing shoes that others made.",
+     "She regrets that customers ask her for repairs."
+    ],
+    "answer": 2,
+    "explain": "남이 만든 신발을 뜯어보며 어떻게 망가지는지 배웠다고 했다. 3년간 직장을 유지했고, 주 수입은 수선이다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "diversion",
+    "ko": "취미거리"
+   },
+   {
+    "en": "from scratch",
+    "ko": "처음부터"
+   }
+  ]
+ },
+ {
+  "id": "r3-3-06",
+  "part": "R3",
+  "set": 3,
+  "passage": "Dear Mr. Banerjee, thank you for your message about the leak under your kitchen sink. A plumber can visit on Wednesday between one and four in the afternoon. You mentioned that you work on Wednesdays. If you give us permission in writing, our building manager can let him in and stay while he works. Otherwise, the next available time is the following Monday morning. In the meantime, please close the small valve on the pipe below the sink and keep a container under the joint. If water begins to reach the floor, call the emergency number posted in the lobby rather than replying to this message.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "The office does not regard the leak as an emergency at present.",
+     "Mr. Banerjee has already agreed to let the manager in.",
+     "The plumber will be unable to do the work unless the tenant is at home.",
+     "Messages sent to the office are never read after hours."
+    ],
+    "answer": 0,
+    "explain": "다음 주 월요일까지 기다리는 선택지를 주고 바닥에 물이 닿을 때에야 긴급 번호로 전화하라고 했으므로 지금은 긴급으로 보지 않는다. 관리인이 함께 있을 수 있으므로 거주자가 꼭 있어야 하는 것은 아니다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "plumber",
+    "ko": "배관공"
+   },
+   {
+    "en": "joint",
+    "ko": "이음새"
+   },
+   {
+    "en": "in the meantime",
+    "ko": "그동안"
+   }
+  ]
+ },
+ {
+  "id": "r3-3-08",
+  "part": "R3",
+  "set": 3,
+  "passage": "I play second violin in an amateur orchestra, and for years I assumed that my job during a concert was to watch the conductor and count. Our new director spent her first rehearsal disturbing that idea. She had us play a slow passage while she sat in the back row with her hands in her lap. It was ragged at first. Then people began to lean toward one another, catching the breath of the oboe or the bow of the cellist opposite, and the passage settled. She did not mean that she was unnecessary. What she wanted us to see was that a beat from the front cannot hold together players who have stopped hearing each other.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "An orchestra performs best when it has no conductor at all.",
+     "Playing together depends on musicians listening to one another.",
+     "Amateur players should spend more of their rehearsals counting.",
+     "A new director usually finds it hard to win the players' trust."
+    ],
+    "answer": 1,
+    "explain": "지휘 없이도 서로를 들으면서 연주가 맞춰졌다는 일화로, 합주는 서로 듣는 데 달려 있다는 것이 요지다. 지휘자가 필요 없다는 뜻은 아니라고 했다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "ragged",
+    "ko": "고르지 않은"
+   },
+   {
+    "en": "rehearsal",
+    "ko": "연습"
+   },
+   {
+    "en": "disturb",
+    "ko": "흔들다"
+   }
+  ]
+ },
+ {
+  "id": "r3-3-09",
+  "part": "R3",
+  "set": 3,
+  "passage": "The Northfield Food Bank thanks everyone who gave to last month's drive. Shelves that were nearly bare are full again. As we plan the next collection, a word about what helps most. Canned fish, beans, and cooking oil run out first, while we currently have more pasta than we can hand out before summer. We cannot accept home-cooked food or opened packages. Items past the date marked \"use by\" must be thrown away, which takes volunteers' time. Those who prefer to give money should know that we buy from a wholesaler at reduced rates, so each dollar goes further than it would at a supermarket checkout.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "Donations of pasta are no longer accepted at any time of year.",
+     "The food bank was unable to restock its shelves last month.",
+     "A cash gift could help fill the gaps in the food bank's supplies efficiently.",
+     "Home-cooked meals are accepted if they are clearly dated."
+    ],
+    "answer": 2,
+    "explain": "도매가로 살 수 있어 1달러의 가치가 더 크므로 기부금은 부족한 품목을 효율적으로 채울 수 있다. 파스타는 현재 남는다는 것이지 영구히 받지 않는다는 말이 아니다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "drive",
+    "ko": "모금 운동"
+   },
+   {
+    "en": "wholesaler",
+    "ko": "도매상"
+   }
+  ]
+ },
+ {
+  "id": "r3-3-11",
+  "part": "R3",
+  "set": 3,
+  "passage": "Our survey of staff who moved to a four-day week last spring has produced a mixed picture. Most respondents report sleeping better and having more time for family, and nearly all want the arrangement to continue. Output, measured by completed orders, has held steady. Less welcome is what happens on the working days: several people describe skipping lunch and finishing reports at home in order to fit five days' tasks into four. A few in customer service say that Fridays off simply means heavier Mondays. Before making the change permanent, management intends to look at which meetings and reports could be dropped altogether, not merely squeezed into less time.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "Most of the staff would now prefer to return to a five-day week.",
+     "The number of completed orders fell noticeably after the change.",
+     "Customer service workers now spend Fridays at home on reports.",
+     "Management suspects that some current tasks may be unnecessary."
+    ],
+    "answer": 3,
+    "explain": "시간에 밀어 넣는 대신 아예 없앨 수 있는 회의와 보고서를 살피겠다고 했으므로 불필요한 업무가 있을 수 있다고 본다. 거의 모두가 제도 지속을 원하고 주문량은 유지됐다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "respondent",
+    "ko": "응답자"
+   },
+   {
+    "en": "output",
+    "ko": "생산량"
+   },
+   {
+    "en": "altogether",
+    "ko": "완전히"
+   }
+  ]
+ },
+ {
+  "id": "r3-3-13",
+  "part": "R3",
+  "set": 3,
+  "passage": "Giving a reason when turning down an invitation seems like simple courtesy. Yet a detailed excuse can work against the person who offers it. Say that you cannot come on Saturday because you have to clean the garage, and a keen host may reply that Sunday would suit just as well, or that the garage can surely wait. Each reason becomes a small problem for the other side to solve. A warm but plain answer, such as thanking them and saying that you will not be able to make it, leaves nothing to argue with. It may feel abrupt to say so. In most cases, the listener takes it far more calmly than the speaker fears.",
+  "questions": [
+   {
+    "prompt": "What is the main idea of the passage?",
+    "options": [
+     "Invitations ought to be accepted unless there is a serious reason not to.",
+     "Hosts are usually offended by a short reply.",
+     "A kind refusal does not need a detailed excuse.",
+     "Honest excuses are better than invented ones."
+    ],
+    "answer": 2,
+    "explain": "이유를 자세히 대면 상대가 해결책을 내놓게 되므로 따뜻하지만 간단한 거절이 낫다는 내용이다. 변명의 정직성은 쟁점이 아니다.",
+    "tag": "주제"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "courtesy",
+    "ko": "예의"
+   },
+   {
+    "en": "keen",
+    "ko": "열성적인"
+   },
+   {
+    "en": "abrupt",
+    "ko": "퉁명스러운"
+   }
+  ]
+ },
+ {
+  "id": "r3-3-14",
+  "part": "R3",
+  "set": 3,
+  "passage": "Termites in some hot regions build mounds taller than a person, and the structures do more than shelter their builders. A colony of many thousands produces heat and uses up oxygen. The mound is pierced by channels, and as the sun warms one side and the outside air shifts through the day, air is drawn through them, carrying stale gas out and letting fresh air in through the porous walls. No single insect holds a plan of the building. Each responds to local conditions, adding soil here and removing it there. Architects have studied such mounds in the hope of cooling buildings with less machinery, though copying the principle has proved easier than copying the details.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "An individual termite need not understand the design for the mound to work.",
+     "Buildings modeled on the mounds are able to stay cool with no machinery at all.",
+     "The walls of a mound are sealed to keep outside air from entering.",
+     "Architects have reproduced every feature of the mounds."
+    ],
+    "answer": 0,
+    "explain": "개미 한 마리는 전체 설계를 갖지 않고 주변 조건에 반응할 뿐인데도 구조가 작동한다. 벽은 구멍이 많아 공기가 드나들고, 세부 모방은 어렵다고 했다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "mound",
+    "ko": "흙더미"
+   },
+   {
+    "en": "porous",
+    "ko": "구멍이 많은"
+   },
+   {
+    "en": "stale",
+    "ko": "탁한"
+   }
+  ]
+ },
+ {
+  "id": "r3-3-15",
+  "part": "R3",
+  "set": 3,
+  "passage": "Ms. Dalia Ferreira's ceramics course will not meet on the usual evening next week, as the studio's kiln is being repaired on Tuesday. The session moves to Thursday at the same hour. Students who cannot attend on that day may join the Saturday morning group instead, but they should let the front desk know by Monday, since the Saturday room holds only twelve. Pieces left to dry last week have already been fired and are on the shelf by the sink; please collect them before the end of the month. Glazing, which was planned for next week, will be put off until the session after, and no extra materials fee will be charged.",
+  "questions": [
+   {
+    "prompt": "Which of the following is correct according to the passage?",
+    "options": [
+     "The kiln is to be repaired on Thursday evening.",
+     "Students switching to Saturday are asked to give notice by Monday.",
+     "Last week's pieces are still waiting to be fired.",
+     "Students will pay an additional fee for the delayed glazing."
+    ],
+    "answer": 1,
+    "explain": "토요일 반으로 가려면 월요일까지 안내 데스크에 알려야 한다. 가마 수리는 화요일이고 작품은 이미 구워졌으며 추가 비용은 없다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "kiln",
+    "ko": "가마"
+   },
+   {
+    "en": "glaze",
+    "ko": "유약을 바르다"
+   },
+   {
+    "en": "put off",
+    "ko": "미루다"
+   }
+  ]
+ },
+ {
+  "id": "r3-3-17",
+  "part": "R3",
+  "set": 3,
+  "passage": "The town's only hardware store stopped selling certain screws in sealed packets last year and set out open bins instead, so that customers could buy exactly the number they wanted. The owner, Martin Osei, admits that he doubted the idea. Counting loose screws slows the line, and some end up in the wrong bin. Still, he has kept the bins. A customer who needs three screws no longer leaves with fifty, or, as often happened, without buying anything at all. Several have told him that they now walk in for small jobs they would once have put off. The packets have not disappeared; contractors, who use screws by the hundred, still prefer them.",
+  "questions": [
+   {
+    "prompt": "What can be inferred from the passage?",
+    "options": [
+     "Contractors have largely stopped shopping at the store since the packets were removed.",
+     "The bins have made the checkout line move more quickly.",
+     "Osei was confident from the start that the change would succeed.",
+     "Selling loose screws has brought Osei benefits that outweigh the trouble."
+    ],
+    "answer": 3,
+    "explain": "줄이 느려지고 섞이는 문제가 있어도 통을 유지하고 손님이 작은 일로도 찾아오므로 이점이 더 크다고 판단한 것이다. 시공업자는 여전히 포장품을 선호할 뿐 발길을 끊지 않았다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "hardware store",
+    "ko": "철물점"
+   },
+   {
+    "en": "contractor",
+    "ko": "시공업자"
+   },
+   {
+    "en": "outweigh",
+    "ko": "~보다 크다"
+   }
+  ]
+ },
+ {
+  "id": "r4-3-01",
+  "part": "R4",
+  "set": 3,
+  "passage": "A New Way to Share Our Music\n\nFor as long as most of us can remember, the Fairfield Community Choir has handed out printed scores at the first rehearsal of each season and collected them after the final concert. Or tried to. Last spring fourteen copies of one work never came back, and because we had rented them from a publisher, the choir paid for every one.\n\nFrom this autumn, singers will receive their music as files to read on a tablet or to print at home, wherever the publisher's license allows it. For rented works, which may not be copied, we will still lend bound copies. Each will be numbered, and you will sign for yours.\n\nWe know that not everyone owns a printer. Ms. Abara, our librarian, will bring printed sets to the first rehearsal for anyone who asked for them by August 20. There is no charge. Nor do we mind how you mark your own printout, though pencil is still the rule for anything that has to be returned.\n\nPlease bring a folder. Loose pages and a drafty church hall do not mix well.",
+  "questions": [
+   {
+    "prompt": "What is the main purpose of the announcement?",
+    "options": [
+     "To demand payment from members who lost rented scores",
+     "To announce that the choir will stop renting any music",
+     "To explain how singers will get their music from now on",
+     "To invite new singers to join before the autumn season"
+    ],
+    "answer": 2,
+    "explain": "가을부터 악보를 파일로 배부하고 대여 악보는 번호를 매겨 빌려주는 새 방식을 알린다. 분실은 배경이며 대여를 중단하지 않는다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "Which of the following is correct according to the announcement?",
+    "options": [
+     "Rented works will still be handed out as numbered copies.",
+     "Every piece of music may be copied and printed at home.",
+     "Members must pay the librarian for printed sets.",
+     "Singers may mark borrowed copies in ink."
+    ],
+    "answer": 0,
+    "explain": "복사가 금지된 대여 작품은 번호를 매긴 제본 악보로 빌려준다. 인쇄본은 무료이고 반납 악보에는 연필만 쓴다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "score",
+    "ko": "악보"
+   },
+   {
+    "en": "license",
+    "ko": "사용 허가"
+   },
+   {
+    "en": "drafty",
+    "ko": "외풍이 드는"
+   }
+  ]
+ },
+ {
+  "id": "r4-3-02",
+  "part": "R4",
+  "set": 3,
+  "passage": "The Case for the Dull Repair\n\nCities love to open things. A new footbridge gets a ribbon, a photograph, and a speech. A drain that is cleared before it floods gets nothing, because the whole point of the work is that nothing happens. I think this shapes our budgets more than we admit.\n\nLook at the plan our council published last week. It sets aside a generous sum for a riverside promenade with lighting and benches. I have nothing against benches. But the same document postpones, for the third year, the replacement of water pipes under Alder Road, which burst twice last winter. Each burst was patched, at some cost, and the patches were reported as prompt action. No one reported that the money spent on emergency crews could have gone toward new pipe.\n\nThe fault is not only the council's. We residents reward what we can see. I doubt that many of us have ever written to thank an official for a flood that did not occur. If we want maintenance to be funded, we might begin by asking about it at election time, and by treating a year without incidents as an achievement rather than as proof that the money was never needed.",
+  "questions": [
+   {
+    "prompt": "What is the writer mainly arguing?",
+    "options": [
+     "The riverside promenade will be unsafe without more lighting.",
+     "Unglamorous upkeep deserves more support than it now gets.",
+     "Emergency crews responded too slowly to the burst pipes.",
+     "Officials should stop holding ceremonies for new projects."
+    ],
+    "answer": 1,
+    "explain": "눈에 띄는 새 사업에 밀리는 유지 보수에 더 많은 지원이 필요하다는 주장이다. 긴급 대응이 느렸다는 비판은 없고 기념식을 없애라는 주장도 아니다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "What can be inferred from the column?",
+    "options": [
+     "The writer is opposed to placing any benches at all along the river.",
+     "The Alder Road pipes will be replaced this year.",
+     "The writer holds the council alone responsible.",
+     "The writer believes repeated patching can waste money."
+    ],
+    "answer": 3,
+    "explain": "긴급 대응에 쓴 돈이 새 배관에 쓰일 수 있었다고 했으므로 반복 땜질이 낭비라고 본다. 주민에게도 책임이 있다고 했다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "promenade",
+    "ko": "산책로"
+   },
+   {
+    "en": "postpone",
+    "ko": "연기하다"
+   },
+   {
+    "en": "maintenance",
+    "ko": "유지 보수"
+   }
+  ]
+ },
+ {
+  "id": "r4-3-03",
+  "part": "R4",
+  "set": 3,
+  "passage": "From: Rosa Medina\nTo: Kenji Watanabe\nSubject: Saturday's open house\n\nKenji,\n\nI have been over the plan for Saturday, and most of it looks fine. The one thing that worries me is the schedule for the school tour. You have the first group arriving at ten and the pottery demonstration starting at ten as well, in the same room. Last year we had forty people squeezed around one wheel, and the children at the back saw nothing.\n\nCould we move the demonstration to half past ten and send the school group to the print room first? Ms. Haile has said she can take them as soon as they arrive. That would also give our potter time to set up after the doors open, which he asked for.\n\nOn the signs: please do not order new ones. The set from the spring event is in the storage closet, and only the date needs covering. I checked this morning.\n\nI will be at the dentist until eleven on Friday. If the caterer calls before then, tell her we are expecting about a hundred and fifty, not the two hundred on the original form.\n\nThanks,\nRosa",
+  "questions": [
+   {
+    "prompt": "Why did Rosa write to Kenji?",
+    "options": [
+     "To suggest adjustments to the plans for an event",
+     "To explain why the school group's visit on Saturday must be canceled",
+     "To ask him to design new signs for the open house",
+     "To complain about last year's pottery demonstration"
+    ],
+    "answer": 0,
+    "explain": "토요일 행사 계획에서 시간표와 안내판, 인원수를 조정하려는 메일이다. 작년의 혼잡은 시간 변경을 제안하는 근거로만 나온다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "Which of the following is correct according to the email?",
+    "options": [
+     "Ms. Haile will lead the pottery demonstration.",
+     "Rosa will be away all day on Friday.",
+     "The expected number of guests has been revised downward.",
+     "The spring signs cannot be used again."
+    ],
+    "answer": 2,
+    "explain": "원래 신청서의 200명이 아니라 약 150명이라고 했다. Ms. Haile은 인쇄실을 맡고, Rosa는 11시까지만 자리를 비운다.",
+    "tag": "세부"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "squeeze",
+    "ko": "비집고 들어가다"
+   },
+   {
+    "en": "demonstration",
+    "ko": "시연"
+   },
+   {
+    "en": "caterer",
+    "ko": "출장 음식 업체"
+   }
+  ]
+ },
+ {
+  "id": "r4-3-04",
+  "part": "R4",
+  "set": 3,
+  "passage": "The Button Already Pressed\n\nAt a lunch counter near my office, the payment screen offers three tips, and the middle one is already highlighted. I can change it. I can also choose nothing, by way of a small link in the corner. Most days I tap the large button and collect my sandwich.\n\nI have no quarrel with tipping the people who make my lunch. What interests me is how little deciding goes on. Studies of everything from savings plans to printer settings have found that people tend to stay with whatever has been selected for them. Changing it takes effort, and the preset choice can look like advice: this is what one does here.\n\nThat influence is not wicked in itself. Every form must start somewhere, and a printer set to use both sides of the paper saves trees without anyone having to think about it. The question is whose interest the starting point serves. A default that most customers would pick after a moment's reflection is a convenience. One that they would reject, had they noticed it, is something closer to a trick.",
+  "questions": [
+   {
+    "prompt": "What is the passage mainly about?",
+    "options": [
+     "Why customers should refuse to tip at lunch counters",
+     "How to change the settings on an office printer",
+     "The decline of saving among people who work in offices",
+     "How preselected options steer choices and when that is fair"
+    ],
+    "answer": 3,
+    "explain": "미리 선택된 값이 선택을 이끄는 방식과 그것이 정당한 경우를 다룬다. 팁을 거부하라는 주장은 아니다.",
+    "tag": "주제"
+   },
+   {
+    "prompt": "What can be inferred about the writer?",
+    "options": [
+     "The writer thinks every preset option is a form of cheating.",
+     "The writer would judge a default by whom it benefits.",
+     "The writer usually selects nothing when paying for lunch.",
+     "The writer wants payment screens to offer no tips at all."
+    ],
+    "answer": 1,
+    "explain": "중요한 것은 출발점이 누구의 이익에 쓰이느냐라고 했다. 모든 기본값이 나쁘다고 보지 않으며 대개 큰 버튼을 누른다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "quarrel",
+    "ko": "불만"
+   },
+   {
+    "en": "preset",
+    "ko": "미리 정해진"
+   },
+   {
+    "en": "reflection",
+    "ko": "숙고"
+   }
+  ]
+ },
+ {
+  "id": "r4-3-07",
+  "part": "R4",
+  "set": 3,
+  "passage": "Job Opening: Weekend Visitor Guide, Hollow Creek Caves\n\nHollow Creek Caves is looking for guides to lead groups of up to fifteen visitors through the lower chambers on Saturdays, Sundays, and public holidays from April through October.\n\nNo background in geology is required. New staff complete a two-week paid training course in March, during which they learn the route, the history of the site, and what to do if the lights fail or a visitor feels unwell. What we cannot teach in two weeks is ease with strangers, so tell us about any experience you have had speaking to groups, however informal.\n\nThe route includes 140 steps and one passage where adults must stoop. The temperature underground stays near ten degrees Celsius all year, and guides spend about five hours a day below ground. Uniform jackets are provided; sturdy footwear is not.\n\nApplicants must be at least eighteen. Speakers of a second language receive a small additional hourly payment when they lead a tour in that language. Send a short letter and two references to the site office by February 10. Interviews will be held in the last week of February and will include a five-minute talk on a subject of your choosing.",
+  "questions": [
+   {
+    "prompt": "Which of the following is correct according to the posting?",
+    "options": [
+     "Applicants need to have studied geology.",
+     "The position involves work every day from April to October.",
+     "Training for new guides is paid.",
+     "The company supplies both jackets and boots."
+    ],
+    "answer": 2,
+    "explain": "3월의 2주 교육은 유급이다. 지질학 배경은 필요 없고 주말과 공휴일 근무이며 신발은 제공하지 않는다.",
+    "tag": "세부"
+   },
+   {
+    "prompt": "What can be inferred about the position?",
+    "options": [
+     "Applicants will be judged partly on how they speak to listeners.",
+     "Guides who speak two languages are paid more for every hour.",
+     "People who have never given formal speeches will not be considered.",
+     "The caves are much warmer in summer than in spring."
+    ],
+    "answer": 0,
+    "explain": "낯선 사람을 대하는 편안함을 중시하고 면접에 5분 발표가 있으므로 말하는 모습을 평가한다. 추가 수당은 그 언어로 안내할 때만 지급된다.",
+    "tag": "추론"
+   }
+  ],
+  "vocab": [
+   {
+    "en": "chamber",
+    "ko": "(동굴의) 방"
+   },
+   {
+    "en": "stoop",
+    "ko": "몸을 굽히다"
+   },
+   {
+    "en": "reference",
+    "ko": "추천인"
+   }
+  ]
+ }
+]

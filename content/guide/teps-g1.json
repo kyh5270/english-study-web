@@ -1,0 +1,891 @@
+{
+ "id": "teps-g1",
+ "title": "대화 문법",
+ "summary": "A의 말에서 때와 동사를 잡고, B의 줄인 말을 원래 문장으로 펴서 푼다.",
+ "steps": [
+  {
+   "do": "보기 네 개의 모양을 본다",
+   "seconds": 4,
+   "how": "동사 모양인지, 조동사인지, 짧은 대답인지, 어순인지 먼저 정한다. 그러면 볼 곳이 하나로 좁아진다."
+  },
+  {
+   "do": "A의 말에서 단서를 잡는다",
+   "seconds": 7,
+   "how": "때를 알리는 말, 긍정인지 부정인지, be, do, have, 조동사 중 무엇을 썼는지 본다."
+  },
+  {
+   "do": "B의 말을 원래 문장으로 편다",
+   "seconds": 8,
+   "how": "So do I, I would have처럼 줄인 말은 A의 동사를 뒤에 붙여 온전한 문장으로 만든다."
+  },
+  {
+   "do": "넣어 읽고 바로 넘어간다",
+   "seconds": 5,
+   "how": "B의 뒷말과 뜻이 이어지는지만 확인한다. 24초가 지나면 표시하고 다음 문항으로 간다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "줄인 대답 편 다음 고르기",
+   "text": "A: I {{y|haven't}} picked up my race number for Sunday.\nB: ____. {{g|Let's}} stop by the booth after lunch.",
+   "question": "빈칸에 알맞은 말을 고른다.",
+   "options": [
+    "So have I",
+    "Neither have I",
+    "Neither do I",
+    "Either have I"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "보기 보기",
+     "say": "전부 짧은 대답이다. 긍정과 부정, 그리고 조동사를 맞추는 문제다."
+    },
+    {
+     "do": "A 확인",
+     "say": "haven't picked. 부정문이고 조동사는 have다."
+    },
+    {
+     "do": "펴 보기",
+     "say": "나도 안 찾았다는 Neither have I picked mine up이다. 뒤의 Let's와도 이어진다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "긍정",
+     "why": "So는 긍정문에 맞장구칠 때 쓴다."
+    },
+    {
+     "at": 2,
+     "tag": "조동사",
+     "why": "앞 문장의 조동사가 have라서 do를 쓸 수 없다."
+    },
+    {
+     "at": 3,
+     "tag": "없는 꼴",
+     "why": "either로는 이렇게 뒤집어 맞장구치지 않는다."
+    }
+   ]
+  },
+  {
+   "title": "would rather 뒤의 과거형",
+   "text": "A: Is it all right if I {{y|practice my trumpet}} now?\nB: {{p|Actually,}} I'd rather you ____ until {{g|the baby wakes up}}.",
+   "question": "빈칸에 알맞은 말을 고른다.",
+   "options": [
+    "wait",
+    "to wait",
+    "waited",
+    "will wait"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "보기 보기",
+     "say": "wait의 모양만 다르다."
+    },
+    {
+     "do": "앞 확인",
+     "say": "I'd rather 뒤에 you라는 다른 주어가 있다. 이때 뒤에는 과거형이 온다."
+    },
+    {
+     "do": "뜻 확인",
+     "say": "아직 아기가 자니 지금부터의 일이다. 모양은 과거여도 뜻은 지금이다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "원형",
+     "why": "시험에서는 would rather 뒤에 다른 주어가 오면 과거형을 고른다. 원형은 I'd rather wait처럼 주어가 같을 때 쓴다."
+    },
+    {
+     "at": 1,
+     "tag": "to",
+     "why": "would rather 뒤에는 to가 붙지 않는다."
+    },
+    {
+     "at": 3,
+     "tag": "will",
+     "why": "would rather + 주어 뒤에는 will을 쓰지 않는다."
+    }
+   ]
+  },
+  {
+   "title": "지나간 일의 추측과 후회",
+   "text": "A: The plants on your balcony look dead.\nB: I know. I {{y|was away for two weeks}}, and I should have asked someone to water them. My roommate ____ they were there, {{g|because she never goes out on the balcony}}.",
+   "question": "빈칸에 알맞은 말을 고른다.",
+   "options": [
+    "must have noticed",
+    "should notice",
+    "had better notice",
+    "may not have noticed"
+   ],
+   "answer": 3,
+   "walk": [
+    {
+     "do": "보기 보기",
+     "say": "조동사 네 개다. 때와 뜻을 함께 본다."
+    },
+    {
+     "do": "때 확인",
+     "say": "두 주 동안 비운 때의 일이라 지나간 일이다. have p.p.가 필요하다."
+    },
+    {
+     "do": "뒤 확인",
+     "say": "룸메이트는 발코니에 안 나간다. 못 봤을 수 있다는 부정 추측이 맞다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "반대",
+     "why": "발코니에 안 나가는 사람이 분명히 봤을 리 없다."
+    },
+    {
+     "at": 1,
+     "tag": "때",
+     "why": "지나간 일인데 have p.p.가 없다."
+    },
+    {
+     "at": 2,
+     "tag": "충고",
+     "why": "had better는 앞으로 할 일에 대한 충고다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "나도 안 그래에 So를 쓴다",
+   "bad": "A: I can't swim. B: So can I.",
+   "good": "A: I can't swim. B: Neither can I.",
+   "why": "부정문에 맞장구칠 때는 Neither나 Nor를 쓴다."
+  },
+  {
+   "name": "had better에 to를 붙인다",
+   "bad": "You'd better to leave now.",
+   "good": "You'd better leave now.",
+   "why": "had better 뒤에는 동사원형이 온다. 부정은 had better not이다."
+  },
+  {
+   "name": "mind에 Yes로 허락한다",
+   "bad": "A: Do you mind if I sit here? B: Yes, please do.",
+   "good": "A: Do you mind if I sit here? B: Not at all.",
+   "why": "mind는 꺼리느냐고 묻는 말이라 No 계열이 허락이다."
+  },
+  {
+   "name": "부가의문을 뜻으로 맞춘다",
+   "bad": "You've never tried it, haven't you?",
+   "good": "You've never tried it, have you?",
+   "why": "never가 있으면 부정문이라 꼬리는 긍정이다."
+  },
+  {
+   "name": "be used to 뒤에 원형",
+   "bad": "I'm used to work at night.",
+   "good": "I'm used to working at night.",
+   "why": "~에 익숙하다의 to는 전치사다."
+  },
+  {
+   "name": "간접의문문을 의문문 어순으로",
+   "bad": "Do you know where did she park?",
+   "good": "Do you know where she parked?",
+   "why": "문장 안에 든 의문문은 주어 다음에 동사가 온다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "나도 그래, 나도 안 그래",
+   "lead": "앞 문장의 동사 종류를 그대로 받는다.",
+   "view": "words",
+   "items": [
+    {
+     "en": "So do I.",
+     "ko": "일반동사 긍정에 맞장구",
+     "ex": "A: I love jazz. B: So do I.",
+     "exKo": "나 재즈 좋아해. 나도."
+    },
+    {
+     "en": "So am I.",
+     "ko": "be동사 긍정에 맞장구",
+     "ex": "A: I'm starving. B: So am I.",
+     "exKo": "배고파 죽겠어. 나도."
+    },
+    {
+     "en": "Neither did I.",
+     "ko": "과거 부정에 맞장구",
+     "ex": "A: I didn't sleep. B: Neither did I.",
+     "exKo": "한숨도 못 잤어. 나도."
+    },
+    {
+     "en": "Neither have I.",
+     "ko": "have p.p. 부정에 맞장구",
+     "ex": "A: I've never skied. B: Neither have I.",
+     "exKo": "스키 타 본 적 없어. 나도."
+    },
+    {
+     "en": "I haven't either.",
+     "ko": "부정 + either도 같은 뜻",
+     "ex": "A: I haven't paid yet. B: I haven't either.",
+     "exKo": "아직 돈 안 냈어. 나도."
+    },
+    {
+     "en": "Me neither.",
+     "ko": "부정에 맞장구하는 입말",
+     "ex": "A: I don't get it. B: Me neither.",
+     "exKo": "이해가 안 돼. 나도."
+    }
+   ]
+  },
+  {
+   "title": "뒷말을 잘라 말하기",
+   "lead": "왼쪽이 온전한 말, 오른쪽이 시험에 나오는 줄인 말이다.",
+   "view": "swap",
+   "items": [
+    {
+     "en": "I'd love to come.",
+     "ko": "to만 남긴다",
+     "form": "I'd love to.",
+     "ex": "A: Can you join us? B: I'd love to.",
+     "exKo": "같이 갈래? 그러고 싶어."
+    },
+    {
+     "en": "I meant to call, but I didn't call.",
+     "ko": "to 뒤를 자른다",
+     "form": "I meant to, but I didn't.",
+     "ex": "I meant to, but I fell asleep.",
+     "exKo": "하려고 했는데 잠들었어."
+    },
+    {
+     "en": "I would have helped you.",
+     "ko": "have까지 남긴다",
+     "form": "I would have.",
+     "ex": "A: Did you help him? B: I would have, but I was busy.",
+     "exKo": "도와줬어? 그러려 했지만 바빴어."
+    },
+    {
+     "en": "I think it will rain.",
+     "ko": "긍정 생각",
+     "form": "I think so.",
+     "ex": "A: Will it rain? B: I think so.",
+     "exKo": "비 올까? 그럴 것 같아."
+    },
+    {
+     "en": "I'm afraid we can't come.",
+     "ko": "아쉬운 부정",
+     "form": "I'm afraid not.",
+     "ex": "A: Can you make it? B: I'm afraid not.",
+     "exKo": "올 수 있어? 안 될 것 같아."
+    },
+    {
+     "en": "I hope it isn't closed.",
+     "ko": "바라지 않는 일",
+     "form": "I hope not.",
+     "ex": "A: Is it closed? B: I hope not.",
+     "exKo": "닫았나? 아니면 좋겠다."
+    }
+   ]
+  },
+  {
+   "title": "부가의문문 꼬리",
+   "lead": "앞이 긍정이면 꼬리는 부정, 앞이 부정이면 긍정이다.",
+   "view": "pair",
+   "heads": [
+    "앞 문장",
+    "꼬리"
+   ],
+   "items": [
+    {
+     "en": "You're coming,",
+     "ko": "be를 받는다",
+     "form": "aren't you?",
+     "ex": "You're coming, aren't you?",
+     "exKo": "너 오는 거지?"
+    },
+    {
+     "en": "She didn't call,",
+     "ko": "부정 뒤 긍정",
+     "form": "did she?",
+     "ex": "She didn't call, did she?",
+     "exKo": "그 애 전화 안 했지?"
+    },
+    {
+     "en": "Let's take a break,",
+     "ko": "권유의 꼬리",
+     "form": "shall we?",
+     "ex": "Let's take a break, shall we?",
+     "exKo": "좀 쉴까?"
+    },
+    {
+     "en": "Hold this for me,",
+     "ko": "부탁의 꼬리",
+     "form": "will you?",
+     "ex": "Hold this for me, will you?",
+     "exKo": "이것 좀 들어 줄래?"
+    },
+    {
+     "en": "Nobody complained,",
+     "ko": "주어는 they",
+     "form": "did they?",
+     "ex": "Nobody complained, did they?",
+     "exKo": "아무도 불평 안 했지?"
+    },
+    {
+     "en": "There's a lift,",
+     "ko": "there를 받는다",
+     "form": "isn't there?",
+     "ex": "There's a lift, isn't there?",
+     "exKo": "승강기 있지?"
+    }
+   ]
+  },
+  {
+   "title": "had better와 would rather",
+   "lead": "둘 다 뒤에 to가 붙지 않는다.",
+   "view": "words",
+   "items": [
+    {
+     "en": "had better + 원형",
+     "ko": "~하는 게 좋다. 안 하면 곤란하다",
+     "ex": "You'd better charge your phone.",
+     "exKo": "전화기 충전해 두는 게 좋아."
+    },
+    {
+     "en": "had better not + 원형",
+     "ko": "~하지 않는 게 좋다",
+     "ex": "We'd better not be late.",
+     "exKo": "늦지 않는 게 좋겠어."
+    },
+    {
+     "en": "would rather + 원형",
+     "ko": "차라리 ~하겠다",
+     "ex": "I'd rather walk.",
+     "exKo": "차라리 걸을래."
+    },
+    {
+     "en": "would rather A than B",
+     "ko": "B하느니 A하겠다. 둘 다 원형",
+     "ex": "I'd rather cook than order in.",
+     "exKo": "시켜 먹느니 해 먹을래."
+    },
+    {
+     "en": "would rather + 주어 + 과거형",
+     "ko": "남이 ~해 주면 좋겠다. 뜻은 지금이나 앞일",
+     "ex": "I'd rather you didn't smoke here.",
+     "exKo": "여기서 담배는 안 피웠으면 해."
+    },
+    {
+     "en": "would rather + 주어 + had p.p.",
+     "ko": "~했더라면 좋았겠다",
+     "ex": "I'd rather you had told me first.",
+     "exKo": "먼저 말해 줬으면 좋았을 거야."
+    }
+   ]
+  },
+  {
+   "title": "시키고 맡기는 말",
+   "lead": "목적어가 직접 하면 원형(get은 to 원형), 당하면 p.p.다.",
+   "view": "words",
+   "items": [
+    {
+     "en": "have + 사람 + 원형",
+     "ko": "~에게 하게 하다",
+     "ex": "I'll have my brother drive you.",
+     "exKo": "동생더러 태워 주라고 할게."
+    },
+    {
+     "en": "have + 물건 + p.p.",
+     "ko": "맡겨서 하다, 당하다",
+     "ex": "I had my bike stolen.",
+     "exKo": "자전거를 도둑맞았어."
+    },
+    {
+     "en": "get + 사람 + to 원형",
+     "ko": "설득해서 ~하게 하다. to가 붙는다",
+     "ex": "I got him to sing.",
+     "exKo": "그 애가 노래하게 만들었어."
+    },
+    {
+     "en": "get + 물건 + p.p.",
+     "ko": "~을 끝내다, 맡기다",
+     "ex": "I need to get my watch fixed.",
+     "exKo": "시계를 고쳐야 해."
+    },
+    {
+     "en": "make / let + 사람 + 원형",
+     "ko": "억지로 시키다 / 하게 두다",
+     "ex": "My boss let me leave early.",
+     "exKo": "상사가 일찍 가게 해 줬어."
+    },
+    {
+     "en": "help + 사람 + (to) 원형",
+     "ko": "~하는 것을 돕다",
+     "ex": "Can you help me move this?",
+     "exKo": "이거 옮기는 거 도와줄래?"
+    }
+   ]
+  },
+  {
+   "title": "used to와 헷갈리는 꼴",
+   "lead": "to 뒤의 모양과 뜻을 함께 본다. would는 과거 상태에 못 쓴다.",
+   "view": "pair",
+   "heads": [
+    "왼쪽 모양",
+    "오른쪽 모양"
+   ],
+   "items": [
+    {
+     "en": "used to + 원형",
+     "ko": "예전 / 익숙",
+     "form": "be used to + -ing",
+     "ex": "I used to hate olives.",
+     "exKo": "예전에는 올리브를 싫어했어."
+    },
+    {
+     "en": "be used to + 원형",
+     "ko": "쓰임 / 익숙",
+     "form": "be used to + -ing",
+     "ex": "This knife is used to cut bread.",
+     "exKo": "이 칼은 빵 자르는 데 쓴다."
+    },
+    {
+     "en": "be used to + -ing",
+     "ko": "상태 / 변화",
+     "form": "get used to + -ing",
+     "ex": "You'll get used to driving here.",
+     "exKo": "여기 운전에 익숙해질 거야."
+    },
+    {
+     "en": "used to + 원형",
+     "ko": "상태도 됨 / 반복 동작만",
+     "form": "would + 원형",
+     "ex": "She would call every Sunday.",
+     "exKo": "그녀는 일요일마다 전화하곤 했다."
+    }
+   ]
+  },
+  {
+   "title": "지나간 일의 조동사",
+   "lead": "have p.p.가 붙으면 지나간 일이다.",
+   "view": "words",
+   "items": [
+    {
+     "en": "should have p.p.",
+     "ko": "했어야 했는데 안 했다",
+     "ex": "I should have saved the file.",
+     "exKo": "파일을 저장했어야 했는데."
+    },
+    {
+     "en": "could have p.p.",
+     "ko": "할 수 있었는데 안 했다",
+     "ex": "You could have asked me.",
+     "exKo": "나한테 물어볼 수도 있었잖아."
+    },
+    {
+     "en": "must have p.p.",
+     "ko": "~했던 게 틀림없다",
+     "ex": "He must have missed the bus.",
+     "exKo": "버스를 놓친 게 틀림없어."
+    },
+    {
+     "en": "can't have p.p.",
+     "ko": "~했을 리 없다",
+     "ex": "She can't have said that.",
+     "exKo": "그 애가 그런 말 했을 리 없어."
+    },
+    {
+     "en": "might have p.p.",
+     "ko": "~했을지도 모른다",
+     "ex": "I might have left it in the cab.",
+     "exKo": "택시에 두고 내렸을지도 몰라."
+    },
+    {
+     "en": "needn't have p.p.",
+     "ko": "했지만 할 필요 없었다",
+     "ex": "You needn't have brought a gift.",
+     "exKo": "선물 안 가져와도 됐는데."
+    }
+   ]
+  },
+  {
+   "title": "바람과 때를 말하는 과거형",
+   "lead": "모양은 과거지만 지금 이야기일 수 있다.",
+   "view": "words",
+   "items": [
+    {
+     "en": "I wish + 과거형",
+     "ko": "지금 그러면 좋겠다",
+     "ex": "I wish I lived closer.",
+     "exKo": "더 가까이 살면 좋겠다."
+    },
+    {
+     "en": "I wish + had p.p.",
+     "ko": "그때 그랬으면 좋았다",
+     "ex": "I wish I had bought two.",
+     "exKo": "두 개 살 걸 그랬어."
+    },
+    {
+     "en": "I wish + 주어 + would",
+     "ko": "남이 좀 ~하면 좋겠다",
+     "ex": "I wish it would stop raining.",
+     "exKo": "비 좀 그치면 좋겠다."
+    },
+    {
+     "en": "It's time + 주어 + 과거형",
+     "ko": "이제 ~할 때다",
+     "ex": "It's time you got a haircut.",
+     "exKo": "머리 자를 때 됐어."
+    },
+    {
+     "en": "as if + 과거형",
+     "ko": "마치 ~인 것처럼. 사실이 아님",
+     "ex": "He talks as if he owned the place.",
+     "exKo": "주인이라도 되는 듯이 말해."
+    }
+   ]
+  },
+  {
+   "title": "대화에서 뜻이 뒤집히는 대답",
+   "lead": "겉모양이 아니라 진짜 뜻으로 다음 말을 고른다.",
+   "view": "says",
+   "items": [
+    {
+     "en": "I {{y|couldn't agree more}}.",
+     "ko": "전적으로 동의한다"
+    },
+    {
+     "en": "{{y|I wish I could}}.",
+     "ko": "못 한다는 거절"
+    },
+    {
+     "en": "{{y|I'd rather not}}.",
+     "ko": "하고 싶지 않다"
+    },
+    {
+     "en": "You {{y|shouldn't have}}.",
+     "ko": "뭘 이런 걸 다. 고마움"
+    },
+    {
+     "en": "{{y|Don't bother}}.",
+     "ko": "굳이 안 해도 된다"
+    },
+    {
+     "en": "{{y|I'd better be going}}.",
+     "ko": "이제 가 봐야 한다"
+    }
+   ]
+  },
+  {
+   "title": "문장 속에 든 의문문",
+   "lead": "의문사 뒤는 주어 + 동사 순서다.",
+   "view": "words",
+   "items": [
+    {
+     "en": "Do you know where + 주어 + 동사",
+     "ko": "어디에 ~인지 알아?",
+     "ex": "Do you know where the glue is?",
+     "exKo": "풀이 어디 있는지 알아?"
+    },
+    {
+     "en": "Any idea what + 주어 + 동사",
+     "ko": "무엇이 ~인지 알아?",
+     "ex": "Any idea what time it starts?",
+     "exKo": "몇 시에 시작하는지 알아?"
+    },
+    {
+     "en": "I wonder if + 주어 + 동사",
+     "ko": "~인지 궁금하다",
+     "ex": "I wonder if they deliver.",
+     "exKo": "배달이 되는지 모르겠네."
+    },
+    {
+     "en": "Where do you think + 주어 + 동사",
+     "ko": "think류는 의문사가 앞으로 간다",
+     "ex": "Where do you think he went?",
+     "exKo": "그 애가 어디 갔을 것 같아?"
+    },
+    {
+     "en": "Who + 동사",
+     "ko": "의문사가 주어면 바로 동사",
+     "ex": "Do you know who broke it?",
+     "exKo": "누가 깼는지 알아?"
+    }
+   ]
+  },
+  {
+   "title": "대화 속 때 단서",
+   "lead": "A의 말에 있는 때가 B의 동사 모양을 정한다.",
+   "view": "time",
+   "items": [
+    {
+     "en": "When did you ~? / ago",
+     "ko": "지나간 한때",
+     "form": "과거형",
+     "shape": "past",
+     "ex": "When did you buy that jacket?",
+     "exKo": "그 재킷 언제 샀어?"
+    },
+    {
+     "en": "since / for + 기간 + now",
+     "ko": "그때부터 지금까지",
+     "form": "have p.p. / have been -ing",
+     "shape": "since",
+     "ex": "I have known Mina for ten years now.",
+     "exKo": "나는 미나를 안 지 이제 10년이 됐다."
+    },
+    {
+     "en": "by the time + 과거형",
+     "ko": "그보다 먼저 끝남",
+     "form": "had p.p.",
+     "shape": "before",
+     "ex": "By the time I woke up, everyone had left.",
+     "exKo": "내가 일어났을 때는 모두 떠난 뒤였다."
+    },
+    {
+     "en": "by next month / by this time next year",
+     "ko": "그때까지는 끝남",
+     "form": "will have p.p.",
+     "shape": "by",
+     "ex": "By next month, we will have moved into the new office.",
+     "exKo": "다음 달이면 우리는 새 사무실로 옮긴 뒤일 것이다."
+    },
+    {
+     "en": "right now / at the moment",
+     "ko": "지금 하는 중",
+     "form": "am, is, are -ing",
+     "shape": "now",
+     "ex": "Can I call you back? I am driving right now.",
+     "exKo": "다시 전화해도 될까? 지금 운전 중이야."
+    },
+    {
+     "en": "this time tomorrow",
+     "ko": "앞날의 그때 하는 중",
+     "form": "will be -ing",
+     "shape": "next"
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "A: I don't care for horror films.\nB: ____. They keep me up all night.",
+   "options": [
+    "So do I",
+    "Neither do I",
+    "Neither am I",
+    "So don't I"
+   ],
+   "answer": 1,
+   "why": "don't care의 부정을 받으므로 Neither + do다."
+  },
+  {
+   "q": "A: I've just signed up for the half marathon.\nB: Really? ____! We can train together.",
+   "options": [
+    "So do I",
+    "Neither have I",
+    "So am I",
+    "So have I"
+   ],
+   "answer": 3,
+   "why": "have signed의 긍정을 받고 함께 훈련하자고 하므로 So have I다."
+  },
+  {
+   "q": "A: You haven't seen my reading glasses, ____?\nB: Aren't they on your head?",
+   "options": [
+    "have you",
+    "haven't you",
+    "do you",
+    "did you"
+   ],
+   "answer": 0,
+   "why": "앞이 haven't로 부정이라 꼬리는 have you다."
+  },
+  {
+   "q": "A: Let's share a taxi to the station, ____?\nB: Good idea.",
+   "options": [
+    "will you",
+    "don't we",
+    "shall we",
+    "do we"
+   ],
+   "answer": 2,
+   "why": "Let's의 부가의문은 shall we다."
+  },
+  {
+   "q": "A: The sky is getting really dark.\nB: We'd better ____ the laundry in.",
+   "options": [
+    "to bring",
+    "bringing",
+    "bring",
+    "brought"
+   ],
+   "answer": 2,
+   "why": "had better 뒤에는 동사원형이 온다."
+  },
+  {
+   "q": "A: Shall we eat out tonight?\nB: I'd rather ____ in. I'm worn out.",
+   "options": [
+    "stay",
+    "to stay",
+    "staying",
+    "stayed"
+   ],
+   "answer": 0,
+   "why": "주어가 같은 would rather 뒤에는 원형이 온다."
+  },
+  {
+   "q": "A: Would you mind if I turned on the heater?\nB: ____. I'm freezing too.",
+   "options": [
+    "Yes, I would",
+    "I'd rather you didn't",
+    "I'm afraid so",
+    "Not at all"
+   ],
+   "answer": 3,
+   "why": "나도 춥다고 했으니 허락이고, mind의 허락은 Not at all이다."
+  },
+  {
+   "q": "A: How do you like the early shift?\nB: It was hard at first, but I'm used to ____ before dawn now.",
+   "options": [
+    "get up",
+    "getting up",
+    "got up",
+    "be getting up"
+   ],
+   "answer": 1,
+   "why": "be used to의 to는 전치사라 -ing가 온다."
+  },
+  {
+   "q": "A: Your camera strap looks new.\nB: Yes, the old one broke, so I had it ____.",
+   "options": [
+    "replaced",
+    "replace",
+    "to replace",
+    "replacing"
+   ],
+   "answer": 0,
+   "why": "it은 끈이고 교체되는 쪽이라 p.p.다."
+  },
+  {
+   "q": "A: Did Mina get her dad to try the climbing wall?\nB: No, she couldn't get him ____ his shoes off.",
+   "options": [
+    "take",
+    "taken",
+    "to take",
+    "took"
+   ],
+   "answer": 2,
+   "why": "get + 사람 뒤에는 to + 원형이 온다."
+  },
+  {
+   "q": "A: I queued for an hour, but tickets were free for members.\nB: So you ____ in line at all!",
+   "options": [
+    "mustn't have waited",
+    "needn't have waited",
+    "can't have waited",
+    "wouldn't wait"
+   ],
+   "answer": 1,
+   "why": "이미 기다렸지만 그럴 필요가 없었다는 말이다."
+  },
+  {
+   "q": "A: Jun says he locked the shed.\nB: He ____. I found it wide open and the key still on his desk.",
+   "options": [
+    "must have locked it",
+    "should lock it",
+    "had better lock it",
+    "can't have locked it"
+   ],
+   "answer": 3,
+   "why": "열려 있었으니 잠갔을 리 없다는 지난 일의 추측이다."
+  },
+  {
+   "q": "A: Traffic is terrible. Should have taken the subway.\nB: I wish we ____.",
+   "options": [
+    "did",
+    "have",
+    "would",
+    "had"
+   ],
+   "answer": 3,
+   "why": "should have taken을 받아 I wish we had (taken it)으로 줄인다."
+  },
+  {
+   "q": "A: Are you still playing that game? It's past one.\nB: Sorry. ____ bed.",
+   "options": [
+    "It's time I will go to",
+    "It's time I went to",
+    "It's time for I go to",
+    "It's time I am going to"
+   ],
+   "answer": 1,
+   "why": "It's time + 주어 뒤에는 과거형이 온다."
+  },
+  {
+   "q": "A: Do you have any idea ____?\nB: Around nine, I believe.",
+   "options": [
+    "when do the gates open",
+    "when open the gates",
+    "when the gates open",
+    "when are the gates opening"
+   ],
+   "answer": 2,
+   "why": "문장 속 의문문은 주어 + 동사 순서다."
+  },
+  {
+   "q": "A: Did you invite Sora to the picnic?\nB: I ____, but I didn't have her number.",
+   "options": [
+    "would have",
+    "would",
+    "must have",
+    "had"
+   ],
+   "answer": 0,
+   "why": "번호가 없어 못 한 지난 일이라 would have다."
+  },
+  {
+   "q": "A: Can you drop by at eight tomorrow?\nB: Not then. I ____ my morning swim.",
+   "options": [
+    "have had",
+    "will be having",
+    "had had",
+    "have been having"
+   ],
+   "answer": 1,
+   "why": "내일 그 시각에 하는 중이므로 will be -ing다."
+  },
+  {
+   "q": "A: Will the tent stay dry if it pours?\nB: ____. There's a hole near the zipper.",
+   "options": [
+    "I'm afraid so",
+    "I hope so",
+    "I don't think not",
+    "I'm afraid not"
+   ],
+   "answer": 3,
+   "why": "구멍이 있으니 안 된다는 대답이다."
+  },
+  {
+   "q": "A: How long have you two known each other?\nB: We ____ friends since the first day of middle school.",
+   "options": [
+    "are",
+    "were",
+    "have been",
+    "had been"
+   ],
+   "answer": 2,
+   "why": "since로 지금까지 이어지므로 현재완료다."
+  },
+  {
+   "q": "A: I'm dyeing my hair green this weekend.\nB: ____ you didn't. You have job interviews next week.",
+   "options": [
+    "I'd rather",
+    "I'd better",
+    "I used to",
+    "I wish to"
+   ],
+   "answer": 0,
+   "why": "뒤가 you didn't라 남의 행동을 말리는 would rather다."
+  }
+ ]
+}

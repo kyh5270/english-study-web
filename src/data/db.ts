@@ -11,7 +11,7 @@ export interface DayVoice { day: string; seconds: number; peaks: number[] }
 export interface Recording { id?: number; at: number; unitId: string; question: number; seconds: number; blob: Blob; peaks?: number[] }
 export interface Draft { taskId: string; first: string; revised: string; done: boolean; at: number }
 export interface Session { id: string; data: unknown; at: number }
-export interface Setting { key: 'goal' | 'theme' | 'lastBackup' | 'newWords' | 'wordTrack' | 'slashes' | 'accent' | 'speed' | 'voice' | 'listen' | 'cues' | 'cover' | 'coverSeen' | 'studyArea' | 'unlocked'; value: unknown; at?: number }
+export interface Setting { key: 'goal' | 'theme' | 'lastBackup' | 'newWords' | 'wordTrack' | 'slashes' | 'accent' | 'speed' | 'voice' | 'listen' | 'cues' | 'cover' | 'coverSeen' | 'studyArea' | 'guide' | 'unlocked'; value: unknown; at?: number }
 export interface Star { id: string; at: number }
 /** 기록 저장소 연결. 키가 백업 파일에 섞이지 않게 설정과 다른 표에 둔다. */
 export interface Link { id: 'main'; token: string; owner: string; syncedAt: number | null; problem: Problem | null }

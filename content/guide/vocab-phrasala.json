@@ -1,0 +1,1280 @@
+{
+ "id": "vocab-phrasala",
+ "title": "구동사 감각 1",
+ "summary": "up, down, out, off, on의 뜻 갈래를 먼저 잡고 목적어와 맞춰 고른다.",
+ "steps": [
+  {
+   "do": "목적어와 주어 먼저 보기",
+   "seconds": 3,
+   "how": "빈칸 뒤 명사와 문장의 주어를 본다. 무엇이 사라지고 무엇을 줄이는지가 답을 좁힌다."
+  },
+  {
+   "do": "상황의 방향 정하기",
+   "seconds": 5,
+   "how": "다 씀, 늘림, 줄임, 드러남, 빠짐, 막음, 계속 가운데 어느 쪽인지 한마디로 정한다."
+  },
+  {
+   "do": "작은 말의 갈래 떠올리기",
+   "seconds": 3,
+   "how": "up, down, out, off, on의 갈래 가운데 상황과 맞는 것을 고른다. 동사 뜻만으로 고르지 않는다."
+  },
+  {
+   "do": "보기를 덩어리로 대입하기",
+   "seconds": 4,
+   "how": "목적어까지 붙여 속으로 읽는다. 목적어를 못 받는 보기와 방향이 반대인 보기를 지운다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "갈래를 먼저 정하기",
+   "text": "A: Is there any more printer ink?\nB: No, {{g|the last cartridge went into the machine this morning}}. We {{y|____}} {{p|the whole box}} in just two weeks.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "used up",
+    "took up",
+    "showed up",
+    "held up"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "단서 찾기",
+     "say": "마지막 것까지 오늘 아침에 넣었다고 한다. 남은 것이 없다."
+    },
+    {
+     "do": "갈래 정하기",
+     "say": "다 써 버림이니 up의 끝까지 갈래다."
+    },
+    {
+     "do": "목적어 대입",
+     "say": "use up the whole box: 한 상자를 다 쓰다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "뜻 다름",
+     "why": "take up은 취미를 시작하거나 자리를 차지한다는 말이다."
+    },
+    {
+     "at": 2,
+     "tag": "목적어",
+     "why": "show up은 나타난다는 말이라 목적어를 받지 않는다."
+    },
+    {
+     "at": 3,
+     "tag": "뜻 다름",
+     "why": "hold up은 지연시키거나 떠받친다는 말이다."
+    }
+   ]
+  },
+  {
+   "title": "out의 뜻 가르기",
+   "text": "The village school once had ninety pupils. Now {{g|only four children remain}}, and {{y|the old songs they used to sing}} are {{p|slowly}} ____ {{g|as no one is left to learn them}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "breaking out",
+    "dying out",
+    "standing out",
+    "working out"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "주어 보기",
+     "say": "주어는 옛 노래다. 배울 사람이 없다고 한다."
+    },
+    {
+     "do": "방향 정하기",
+     "say": "서서히 없어지는 쪽이다. out의 바닥남 갈래다."
+    },
+    {
+     "do": "대입",
+     "say": "the old songs are dying out: 옛 노래가 사라지고 있다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "때 다름",
+     "why": "break out은 갑자기 터지는 일이라 slowly와 안 맞는다."
+    },
+    {
+     "at": 2,
+     "tag": "반대",
+     "why": "stand out은 눈에 띈다는 말이다."
+    },
+    {
+     "at": 3,
+     "tag": "뜻 다름",
+     "why": "work out은 잘 풀리거나 운동한다는 말이다."
+    }
+   ]
+  },
+  {
+   "title": "목적어로 고르기",
+   "text": "The rumor had spread for a week, but the manager {{g|called it nothing serious}} and tried to ____ {{y|its importance}} {{p|so that staff would not worry}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "jot down",
+    "calm down",
+    "play down",
+    "let down"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "목적어 보기",
+     "say": "목적어가 importance, 중요성이다."
+    },
+    {
+     "do": "방향 정하기",
+     "say": "별일 아니라고 했으니 낮추는 down이다."
+    },
+    {
+     "do": "대입",
+     "say": "play down its importance: 대수롭지 않게 말하다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "뜻 다름",
+     "why": "jot down은 급히 적는다는 말이다."
+    },
+    {
+     "at": 1,
+     "tag": "목적어",
+     "why": "calm down은 사람을 진정시킬 때 쓰고 중요성에는 안 쓴다."
+    },
+    {
+     "at": 3,
+     "tag": "뜻 다름",
+     "why": "let down은 사람을 실망시킨다는 말이다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "die down과 die out",
+   "bad": "The excitement will die out in a few days, then return.",
+   "good": "The excitement will die down in a few days.",
+   "why": "die down은 잦아드는 것이고 die out은 아예 없어지는 것이다."
+  },
+  {
+   "name": "put off와 take off",
+   "bad": "The plane put off on time.",
+   "good": "The plane took off on time.",
+   "why": "이륙은 take off다. put off는 미루다이다."
+  },
+  {
+   "name": "대명사의 자리",
+   "bad": "The bottle is empty. Please fill up it.",
+   "good": "The bottle is empty. Please fill it up.",
+   "why": "타동사 + up, out, off에서 목적어가 대명사면 가운데에 온다."
+  },
+  {
+   "name": "drop out 뒤의 of",
+   "bad": "He dropped out the race.",
+   "good": "He dropped out of the race.",
+   "why": "그만두는 대상을 말할 때는 drop out of를 쓴다. opt out, back out도 of가 붙는다."
+  },
+  {
+   "name": "count on 뒤의 모양",
+   "bad": "You can count on to help me.",
+   "good": "You can count on me to help.",
+   "why": "count on 뒤에는 기대는 대상이 먼저 온다."
+  },
+  {
+   "name": "lay off와 lay out",
+   "bad": "The firm laid out thirty workers.",
+   "good": "The firm laid off thirty workers.",
+   "why": "해고는 lay off다. lay out은 펼쳐 놓거나 설명하는 것이다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "up: 남김없이 끝까지",
+   "lead": "up은 다 써 버리거나 끝까지 가서 마무리하는 느낌이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "use up",
+     "ko": "다 써 버리다",
+     "ex": "We used up all the hot water, so Dad had a cold shower.",
+     "exKo": "온수를 다 써 버려서 아빠는 찬물로 씻었다."
+    },
+    {
+     "en": "eat up",
+     "ko": "남김없이 먹다. 돈, 시간을 잡아먹다",
+     "ex": "The long commute eats up most of my evening.",
+     "exKo": "긴 통근이 저녁 시간을 거의 다 잡아먹는다."
+    },
+    {
+     "en": "fill up",
+     "ko": "가득 채우다, 가득 차다",
+     "ex": "The hall filled up fast, and latecomers had to stand.",
+     "exKo": "강당이 금방 차서 늦게 온 사람들은 서 있어야 했다."
+    },
+    {
+     "en": "wrap up",
+     "ko": "마무리하다",
+     "ex": "Let's wrap up the meeting; the room is booked at three.",
+     "exKo": "회의를 마무리하자. 3시에 방 예약이 있다."
+    },
+    {
+     "en": "sum up",
+     "ko": "요약하다",
+     "ex": "To sum up, the plan saves money but takes longer.",
+     "exKo": "요약하면 그 안은 돈은 아끼지만 시간이 더 걸린다."
+    },
+    {
+     "en": "end up",
+     "ko": "결국 ~하게 되다",
+     "ex": "We missed the last train and ended up walking home.",
+     "exKo": "막차를 놓쳐서 결국 집까지 걸었다."
+    }
+   ]
+  },
+  {
+   "title": "up: 늘리고 끌어올림",
+   "lead": "up은 양, 속도, 활기를 더 높이는 쪽이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "step up",
+     "ko": "(노력, 강도를) 높이다",
+     "ex": "Police stepped up patrols after a series of break-ins.",
+     "exKo": "잇단 침입 사건 뒤 경찰이 순찰을 늘렸다."
+    },
+    {
+     "en": "beef up",
+     "ko": "보강하다",
+     "ex": "The stadium beefed up security before the final.",
+     "exKo": "경기장은 결승전 전에 보안을 보강했다."
+    },
+    {
+     "en": "liven up",
+     "ko": "활기를 띠게 하다",
+     "ex": "Some bright cushions would liven up this dull room.",
+     "exKo": "밝은 쿠션 몇 개면 이 칙칙한 방이 살아날 것이다."
+    },
+    {
+     "en": "brush up on",
+     "ko": "(녹슨 실력을) 다시 익히다",
+     "ex": "I need to brush up on my Spanish before the trip.",
+     "exKo": "여행 전에 스페인어를 다시 익혀야 한다."
+    },
+    {
+     "en": "stock up on",
+     "ko": "~을 쟁여 두다",
+     "ex": "Shoppers stocked up on water ahead of the storm.",
+     "exKo": "사람들은 폭풍 전에 물을 쟁여 두었다."
+    },
+    {
+     "en": "jack up",
+     "ko": "(값을) 확 올리다",
+     "ex": "Hotels jack up their rates during the festival.",
+     "exKo": "축제 기간에는 호텔들이 요금을 확 올린다."
+    }
+   ]
+  },
+  {
+   "title": "up: 나타나고 생겨남",
+   "lead": "up은 없던 것이 눈앞에 떠오르는 모습이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "show up",
+     "ko": "나타나다, 오다",
+     "ex": "Only five people showed up despite the free lunch.",
+     "exKo": "점심이 공짜였는데도 다섯 명만 왔다."
+    },
+    {
+     "en": "crop up",
+     "ko": "(문제가) 불쑥 생기다",
+     "ex": "A few last-minute problems cropped up, so we left late.",
+     "exKo": "막판에 몇 가지 문제가 생겨 늦게 떠났다."
+    },
+    {
+     "en": "pop up",
+     "ko": "갑자기 뜨다, 생기다",
+     "ex": "New coffee stands seem to pop up every week here.",
+     "exKo": "여기는 매주 새 커피 가판대가 생기는 것 같다."
+    },
+    {
+     "en": "dream up",
+     "ko": "(기발한 생각을) 지어내다",
+     "ex": "Who dreamed up this odd rule about hats?",
+     "exKo": "모자에 관한 이 이상한 규칙은 누가 지어냈어?"
+    },
+    {
+     "en": "conjure up",
+     "ko": "(기억, 장면을) 떠올리게 하다",
+     "ex": "The smell of pine conjures up memories of camp.",
+     "exKo": "소나무 향은 야영의 기억을 떠올리게 한다."
+    },
+    {
+     "en": "whip up",
+     "ko": "(음식을) 뚝딱 만들다",
+     "ex": "She whipped up a soup from whatever was in the fridge.",
+     "exKo": "그녀는 냉장고에 있는 것으로 수프를 뚝딱 만들었다."
+    }
+   ]
+  },
+  {
+   "title": "up: 맞서고 받쳐 줌",
+   "lead": "up은 고개를 들고 맞서거나 밑에서 떠받친다",
+   "view": "words",
+   "items": [
+    {
+     "en": "stand up for",
+     "ko": "~을 옹호하다",
+     "ex": "You should stand up for yourself when he interrupts.",
+     "exKo": "그가 말을 끊으면 네 입장을 지켜야 한다."
+    },
+    {
+     "en": "own up to",
+     "ko": "(잘못을) 인정하다",
+     "ex": "No one would own up to breaking the window.",
+     "exKo": "아무도 창문을 깼다고 인정하지 않았다."
+    },
+    {
+     "en": "face up to",
+     "ko": "(싫은 사실을) 직시하다",
+     "ex": "He has to face up to the fact that the shop is losing money.",
+     "exKo": "그는 가게가 손해라는 사실을 직시해야 한다."
+    },
+    {
+     "en": "live up to",
+     "ko": "(기대, 평판에) 부응하다",
+     "ex": "The sequel didn't live up to the hype.",
+     "exKo": "속편은 요란한 기대에 못 미쳤다."
+    },
+    {
+     "en": "back up",
+     "ko": "(사람, 주장을) 뒷받침하다",
+     "ex": "Can you back up that claim with any figures?",
+     "exKo": "그 주장을 수치로 뒷받침할 수 있어?"
+    },
+    {
+     "en": "measure up to",
+     "ko": "(기준에) 미치다",
+     "ex": "The new model doesn't measure up to the old one.",
+     "exKo": "새 모델은 예전 것만 못하다."
+    }
+   ]
+  },
+  {
+   "title": "down: 줄이고 낮춤",
+   "lead": "down은 양, 세기, 크기를 낮춘다",
+   "view": "words",
+   "items": [
+    {
+     "en": "cut down on",
+     "ko": "~을 줄이다",
+     "ex": "My doctor told me to cut down on salt.",
+     "exKo": "의사가 소금을 줄이라고 했다."
+    },
+    {
+     "en": "tone down",
+     "ko": "(표현, 색을) 누그러뜨리다",
+     "ex": "You might tone down the email before the boss sees it.",
+     "exKo": "상사가 보기 전에 메일 말투를 누그러뜨리는 게 좋겠다."
+    },
+    {
+     "en": "water down",
+     "ko": "(내용을) 약하게 만들다",
+     "ex": "The bill was watered down to win more votes.",
+     "exKo": "그 법안은 표를 더 얻으려고 내용이 약해졌다."
+    },
+    {
+     "en": "scale down",
+     "ko": "규모를 줄이다",
+     "ex": "With fewer guests coming, we scaled down the menu.",
+     "exKo": "손님이 줄어 우리는 메뉴 규모를 줄였다."
+    },
+    {
+     "en": "play down",
+     "ko": "대수롭지 않게 말하다",
+     "ex": "The coach played down the injury to calm the fans.",
+     "exKo": "감독은 팬을 안심시키려고 부상을 별것 아닌 듯 말했다."
+    },
+    {
+     "en": "wind down",
+     "ko": "긴장을 풀다, 서서히 끝내다",
+     "ex": "I like to wind down with a book after work.",
+     "exKo": "퇴근 뒤에는 책을 읽으며 긴장을 푸는 것이 좋다."
+    }
+   ]
+  },
+  {
+   "title": "down: 꺾고 무너뜨림",
+   "lead": "down은 누르거나 꺾여 내려앉는 쪽이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "let down",
+     "ko": "실망시키다",
+     "ex": "I promised to help, and I won't let you down.",
+     "exKo": "돕겠다고 약속했으니 실망시키지 않겠다."
+    },
+    {
+     "en": "shut down",
+     "ko": "문을 닫다, 가동을 멈추다",
+     "ex": "The factory shut down after the only buyer left.",
+     "exKo": "유일한 구매처가 떠난 뒤 공장은 문을 닫았다."
+    },
+    {
+     "en": "crack down on",
+     "ko": "~을 강력히 단속하다",
+     "ex": "The city is cracking down on illegal parking.",
+     "exKo": "시는 불법 주차를 강력히 단속하고 있다."
+    },
+    {
+     "en": "back down",
+     "ko": "(주장에서) 물러서다",
+     "ex": "Neither side would back down, so talks dragged on.",
+     "exKo": "어느 쪽도 물러서지 않아 협상이 길어졌다."
+    },
+    {
+     "en": "wear down",
+     "ko": "지치게 하다, 닳게 하다",
+     "ex": "Months of constant noise wore down her patience.",
+     "exKo": "몇 달간의 소음에 그녀의 인내심이 바닥났다."
+    },
+    {
+     "en": "talk down to",
+     "ko": "~을 얕보며 말하다",
+     "ex": "Good teachers never talk down to their students.",
+     "exKo": "좋은 교사는 학생을 얕보는 말투를 쓰지 않는다."
+    }
+   ]
+  },
+  {
+   "title": "down: 붙잡아 적고 정함",
+   "lead": "down은 떠다니는 것을 바닥에 고정한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "jot down",
+     "ko": "급히 적다",
+     "ex": "Let me jot down your number before I forget it.",
+     "exKo": "잊기 전에 번호를 적어 둘게."
+    },
+    {
+     "en": "pin down",
+     "ko": "(사실, 확답을) 분명히 잡아내다",
+     "ex": "Doctors could not pin down the cause of the rash.",
+     "exKo": "의사들은 발진의 원인을 분명히 짚어 내지 못했다."
+    },
+    {
+     "en": "nail down",
+     "ko": "확정하다",
+     "ex": "We need to nail down the details before Friday.",
+     "exKo": "금요일 전에 세부 사항을 확정해야 한다."
+    },
+    {
+     "en": "narrow down",
+     "ko": "(후보를) 좁히다",
+     "ex": "We narrowed down the list from twenty flats to three.",
+     "exKo": "집 후보를 스무 곳에서 세 곳으로 좁혔다."
+    },
+    {
+     "en": "settle down",
+     "ko": "자리를 잡다, 차분해지다",
+     "ex": "After years abroad, he settled down in his hometown.",
+     "exKo": "여러 해 해외에 있다가 그는 고향에 정착했다."
+    },
+    {
+     "en": "track down",
+     "ko": "(수소문해) 찾아내다",
+     "ex": "It took weeks to track down the original owner.",
+     "exKo": "원래 주인을 찾아내는 데 몇 주가 걸렸다."
+    }
+   ]
+  },
+  {
+   "title": "down: 가라앉고 전해짐",
+   "lead": "down은 잦아들거나 위에서 아래로 내려온다",
+   "view": "words",
+   "items": [
+    {
+     "en": "die down",
+     "ko": "(소리, 관심이) 잦아들다",
+     "ex": "We waited for the wind to die down before sailing.",
+     "exKo": "우리는 바람이 잦아들기를 기다렸다가 배를 띄웠다."
+    },
+    {
+     "en": "calm down",
+     "ko": "진정하다",
+     "ex": "Take a breath and calm down before you reply.",
+     "exKo": "답하기 전에 숨을 고르고 진정해."
+    },
+    {
+     "en": "simmer down",
+     "ko": "화가 가라앉다",
+     "ex": "Give him an hour to simmer down before you ask.",
+     "exKo": "묻기 전에 그가 화를 식힐 시간을 한 시간 줘."
+    },
+    {
+     "en": "hand down",
+     "ko": "(대대로) 물려주다",
+     "ex": "This recipe was handed down from my great-grandmother.",
+     "exKo": "이 요리법은 증조할머니에게서 내려왔다."
+    },
+    {
+     "en": "boil down to",
+     "ko": "결국 ~의 문제다",
+     "ex": "The whole dispute boils down to money.",
+     "exKo": "그 분쟁 전체는 결국 돈 문제다."
+    },
+    {
+     "en": "come down to",
+     "ko": "결국 ~에 달려 있다",
+     "ex": "When two offers are close, it comes down to location.",
+     "exKo": "두 제안이 비슷하면 결국 위치가 좌우한다."
+    }
+   ]
+  },
+  {
+   "title": "out: 끝까지 바닥남",
+   "lead": "out은 속이 다 빠져 남은 것이 없다",
+   "view": "words",
+   "items": [
+    {
+     "en": "sell out",
+     "ko": "다 팔리다",
+     "ex": "Tickets sold out within an hour of going on sale.",
+     "exKo": "표는 판매 한 시간 만에 매진되었다."
+    },
+    {
+     "en": "wear out",
+     "ko": "닳아 못 쓰게 되다, 녹초로 만들다",
+     "ex": "I've worn out two pairs of boots on these trails.",
+     "exKo": "이 산길에서 등산화 두 켤레가 닳았다."
+    },
+    {
+     "en": "burn out",
+     "ko": "(과로로) 완전히 지치다",
+     "ex": "If you work every weekend, you'll burn out.",
+     "exKo": "주말마다 일하면 완전히 지쳐 버릴 것이다."
+    },
+    {
+     "en": "die out",
+     "ko": "멸종하다, 사라지다",
+     "ex": "Many local customs are dying out as villages shrink.",
+     "exKo": "마을이 줄면서 많은 지역 풍습이 사라지고 있다."
+    },
+    {
+     "en": "peter out",
+     "ko": "점점 줄다가 흐지부지되다",
+     "ex": "The trail petered out halfway up the hill.",
+     "exKo": "오솔길은 언덕 중턱에서 흐지부지 끊겼다."
+    },
+    {
+     "en": "phase out",
+     "ko": "단계적으로 없애다",
+     "ex": "The airline will phase out its oldest planes.",
+     "exKo": "그 항공사는 가장 낡은 비행기를 단계적으로 없앨 것이다."
+    }
+   ]
+  },
+  {
+   "title": "out: 밖으로 드러나고 알아냄",
+   "lead": "out은 안에 숨은 것이 밖으로 나온다",
+   "view": "words",
+   "items": [
+    {
+     "en": "figure out",
+     "ko": "(곰곰이 따져) 알아내다",
+     "ex": "I can't figure out how to reset this clock.",
+     "exKo": "이 시계를 어떻게 다시 맞추는지 모르겠다."
+    },
+    {
+     "en": "make out",
+     "ko": "겨우 알아보다, 알아듣다",
+     "ex": "I could barely make out the sign through the fog.",
+     "exKo": "안개 때문에 표지판을 겨우 알아봤다."
+    },
+    {
+     "en": "point out",
+     "ko": "지적하다, 가리켜 알려 주다",
+     "ex": "She pointed out an error in the total.",
+     "exKo": "그녀는 합계의 오류를 지적했다."
+    },
+    {
+     "en": "come out",
+     "ko": "(사실이) 알려지다, 출간되다",
+     "ex": "It later came out that the report had been altered.",
+     "exKo": "그 보고서가 고쳐졌다는 사실이 나중에 드러났다."
+    },
+    {
+     "en": "work out",
+     "ko": "(답을) 알아내다, 잘 풀리다",
+     "ex": "Don't worry; things will work out in the end.",
+     "exKo": "걱정 마. 결국 잘 풀릴 거야."
+    },
+    {
+     "en": "bring out",
+     "ko": "(장점, 맛을) 끌어내다",
+     "ex": "A pinch of salt brings out the flavor of melon.",
+     "exKo": "소금 한 꼬집이 멜론 맛을 살린다."
+    }
+   ]
+  },
+  {
+   "title": "out: 빠지고 빼기",
+   "lead": "out은 무리나 목록의 바깥으로 나간다",
+   "view": "words",
+   "items": [
+    {
+     "en": "leave out",
+     "ko": "빠뜨리다, 빼다",
+     "ex": "You've left out your address on the form.",
+     "exKo": "서식에 주소를 빠뜨렸어."
+    },
+    {
+     "en": "drop out",
+     "ko": "중도에 그만두다",
+     "ex": "Two runners dropped out before the halfway point.",
+     "exKo": "주자 두 명이 절반도 안 가서 기권했다."
+    },
+    {
+     "en": "opt out",
+     "ko": "(빠지겠다고) 선택하다",
+     "ex": "You can opt out of the emails at any time.",
+     "exKo": "메일 수신은 언제든 거부할 수 있다."
+    },
+    {
+     "en": "back out",
+     "ko": "(약속에서) 발을 빼다",
+     "ex": "The sponsor backed out a week before the event.",
+     "exKo": "후원사가 행사 일주일 전에 발을 뺐다."
+    },
+    {
+     "en": "rule out",
+     "ko": "(가능성을) 배제하다",
+     "ex": "Doctors ran tests to rule out an infection.",
+     "exKo": "의사들은 감염 가능성을 배제하려고 검사했다."
+    },
+    {
+     "en": "miss out",
+     "ko": "(좋은 기회를) 놓치다",
+     "ex": "Book now, or you might miss out.",
+     "exKo": "지금 예약하지 않으면 놓칠 수 있다."
+    }
+   ]
+  },
+  {
+   "title": "out: 터져 나오고 두드러짐",
+   "lead": "out은 갑자기 바깥으로 튀어나온다",
+   "view": "words",
+   "items": [
+    {
+     "en": "break out",
+     "ko": "(불, 싸움, 병이) 갑자기 일어나다",
+     "ex": "A fire broke out in the kitchen around midnight.",
+     "exKo": "자정 무렵 주방에서 불이 났다."
+    },
+    {
+     "en": "blurt out",
+     "ko": "불쑥 말해 버리다",
+     "ex": "He blurted out the ending before we'd seen the film.",
+     "exKo": "우리가 영화를 보기도 전에 그가 결말을 불쑥 말했다."
+    },
+    {
+     "en": "stand out",
+     "ko": "눈에 띄다",
+     "ex": "Her neat handwriting made her application stand out.",
+     "exKo": "깔끔한 글씨 덕에 그녀의 지원서가 눈에 띄었다."
+    },
+    {
+     "en": "lash out at",
+     "ko": "~을 갑자기 맹비난하다",
+     "ex": "The mayor lashed out at critics of the new tax.",
+     "exKo": "시장은 새 세금을 비판하는 이들을 맹비난했다."
+    },
+    {
+     "en": "single out",
+     "ko": "하나만 콕 집어내다",
+     "ex": "It's unfair to single out one player for the loss.",
+     "exKo": "패배 탓을 한 선수에게만 돌리는 것은 부당하다."
+    },
+    {
+     "en": "burst out laughing",
+     "ko": "웃음을 터뜨리다",
+     "ex": "The whole class burst out laughing at his accent.",
+     "exKo": "그의 말투에 반 전체가 웃음을 터뜨렸다."
+    }
+   ]
+  },
+  {
+   "title": "out: 끝까지 풀고 버팀",
+   "lead": "out은 엉킨 것을 다 풀거나 끝날 때까지 간다",
+   "view": "words",
+   "items": [
+    {
+     "en": "sort out",
+     "ko": "정리하다, 해결하다",
+     "ex": "We need to sort out who pays for the repairs.",
+     "exKo": "수리비를 누가 낼지 정리해야 한다."
+    },
+    {
+     "en": "iron out",
+     "ko": "(자잘한 문제를) 해소하다",
+     "ex": "There are still a few glitches to iron out.",
+     "exKo": "아직 해소할 자잘한 결함이 몇 가지 있다."
+    },
+    {
+     "en": "hear me out",
+     "ko": "내 말을 끝까지 듣다",
+     "ex": "Please hear me out before you say no.",
+     "exKo": "거절하기 전에 내 말을 끝까지 들어 줘."
+    },
+    {
+     "en": "ride out",
+     "ko": "(어려움을) 견뎌 넘기다",
+     "ex": "Small firms struggled to ride out the slump.",
+     "exKo": "작은 업체들은 불황을 견뎌 넘기기 힘겨웠다."
+    },
+    {
+     "en": "wait out",
+     "ko": "지나갈 때까지 기다리다",
+     "ex": "We sat in a cafe to wait out the rain.",
+     "exKo": "비가 그칠 때까지 카페에서 기다렸다."
+    },
+    {
+     "en": "carry out",
+     "ko": "(조사, 계획을) 실행하다",
+     "ex": "Engineers carried out safety checks on the bridge.",
+     "exKo": "기술자들이 다리 안전 점검을 했다."
+    }
+   ]
+  },
+  {
+   "title": "off: 떠나고 떼어 냄",
+   "lead": "off는 붙어 있던 데서 떨어져 나간다",
+   "view": "words",
+   "items": [
+    {
+     "en": "take off",
+     "ko": "이륙하다, 급히 뜨다, 인기를 얻다",
+     "ex": "Her online shop really took off last year.",
+     "exKo": "그녀의 온라인 가게는 작년에 확 떴다."
+    },
+    {
+     "en": "drop off",
+     "ko": "(차로) 내려 주다, 맡기다",
+     "ex": "Could you drop me off at the station?",
+     "exKo": "역에 내려 줄래?"
+    },
+    {
+     "en": "see off",
+     "ko": "배웅하다",
+     "ex": "The whole family went to the airport to see her off.",
+     "exKo": "온 가족이 그녀를 배웅하러 공항에 갔다."
+    },
+    {
+     "en": "head off",
+     "ko": "출발하다, 미리 막다",
+     "ex": "The manager met the staff early to head off a strike.",
+     "exKo": "관리자는 파업을 미리 막으려고 일찍 직원들을 만났다."
+    },
+    {
+     "en": "cut off",
+     "ko": "끊다, 차단하다",
+     "ex": "The flood cut off the village for two days.",
+     "exKo": "홍수로 마을이 이틀 동안 고립되었다."
+    },
+    {
+     "en": "break off",
+     "ko": "(관계, 협상을) 갑자기 끊다",
+     "ex": "The two firms broke off talks over the price.",
+     "exKo": "두 회사는 가격 문제로 협상을 중단했다."
+    }
+   ]
+  },
+  {
+   "title": "off: 점점 줄고 꺼짐",
+   "lead": "off는 힘이 빠져 잠잠해지는 쪽이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "level off",
+     "ko": "(오르던 것이) 평탄해지다",
+     "ex": "House prices rose sharply and then leveled off.",
+     "exKo": "집값은 급등한 뒤 보합세가 되었다."
+    },
+    {
+     "en": "taper off",
+     "ko": "점차 줄다",
+     "ex": "The rain should taper off by evening.",
+     "exKo": "비는 저녁까지 점차 잦아들 것이다."
+    },
+    {
+     "en": "cool off",
+     "ko": "식히다, 열을 가라앉히다",
+     "ex": "We jumped in the lake to cool off.",
+     "exKo": "더위를 식히려고 호수에 뛰어들었다."
+    },
+    {
+     "en": "doze off",
+     "ko": "깜빡 졸다",
+     "ex": "I dozed off during the second half of the lecture.",
+     "exKo": "강의 후반에 깜빡 졸았다."
+    },
+    {
+     "en": "ease off",
+     "ko": "(세기가) 누그러지다",
+     "ex": "Wait until the traffic eases off a bit.",
+     "exKo": "교통량이 좀 줄 때까지 기다려."
+    },
+    {
+     "en": "drift off",
+     "ko": "스르르 잠들다",
+     "ex": "She drifted off with the radio still on.",
+     "exKo": "그녀는 라디오를 켜 둔 채 스르르 잠들었다."
+    }
+   ]
+  },
+  {
+   "title": "off: 막고 털어 냄",
+   "lead": "off는 다가오는 것을 밀어내거나 떨쳐 낸다",
+   "view": "words",
+   "items": [
+    {
+     "en": "ward off",
+     "ko": "(병, 해를) 막다",
+     "ex": "Some people take vitamins to ward off colds.",
+     "exKo": "감기를 막으려고 비타민을 먹는 사람도 있다."
+    },
+    {
+     "en": "fend off",
+     "ko": "(공격, 질문을) 받아넘기다",
+     "ex": "The speaker fended off awkward questions with jokes.",
+     "exKo": "연사는 곤란한 질문을 농담으로 받아넘겼다."
+    },
+    {
+     "en": "stave off",
+     "ko": "(나쁜 일을) 당분간 막다",
+     "ex": "A quick snack will stave off hunger until dinner.",
+     "exKo": "간단한 간식이면 저녁까지 허기를 막는다."
+    },
+    {
+     "en": "lay off",
+     "ko": "해고하다(경영 사정으로)",
+     "ex": "The plant laid off fifty workers as orders fell.",
+     "exKo": "주문이 줄자 공장은 직원 쉰 명을 해고했다."
+    },
+    {
+     "en": "write off",
+     "ko": "가망 없다고 치다, 손실 처리하다",
+     "ex": "Don't write off the team just because they lost once.",
+     "exKo": "한 번 졌다고 그 팀을 끝났다고 치지 마."
+    },
+    {
+     "en": "shrug off",
+     "ko": "대수롭지 않게 넘기다",
+     "ex": "She shrugged off the criticism and kept painting.",
+     "exKo": "그녀는 비판을 흘려넘기고 계속 그림을 그렸다."
+    }
+   ]
+  },
+  {
+   "title": "off: 터지고 거두어들임",
+   "lead": "off는 시작 신호, 결실, 해치움을 말하기도 한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "pay off",
+     "ko": "성과를 내다, 빚을 다 갚다",
+     "ex": "All those late nights finally paid off.",
+     "exKo": "밤늦게까지 애쓴 것이 마침내 성과를 냈다."
+    },
+    {
+     "en": "kick off",
+     "ko": "(행사를) 시작하다",
+     "ex": "A parade will kick off the festival on Saturday.",
+     "exKo": "토요일 행진으로 축제가 시작된다."
+    },
+    {
+     "en": "show off",
+     "ko": "뽐내다",
+     "ex": "He drove past slowly to show off his new car.",
+     "exKo": "그는 새 차를 뽐내려고 천천히 지나갔다."
+    },
+    {
+     "en": "sign off on",
+     "ko": "~을 최종 승인하다",
+     "ex": "The director has to sign off on any large purchase.",
+     "exKo": "큰 구매는 이사가 최종 승인해야 한다."
+    },
+    {
+     "en": "rattle off",
+     "ko": "줄줄 읊다",
+     "ex": "She can rattle off the names of every bird here.",
+     "exKo": "그녀는 여기 새 이름을 모두 줄줄 읊는다."
+    },
+    {
+     "en": "tick off",
+     "ko": "화나게 하다(구어), 표시하며 지우다",
+     "ex": "Ticking off items on a list feels satisfying.",
+     "exKo": "목록의 항목을 하나씩 지우면 뿌듯하다."
+    }
+   ]
+  },
+  {
+   "title": "on: 멈추지 않고 계속",
+   "lead": "on은 하던 것이 끊기지 않고 이어진다",
+   "view": "words",
+   "items": [
+    {
+     "en": "carry on",
+     "ko": "계속하다",
+     "ex": "Sorry to interrupt; please carry on.",
+     "exKo": "끼어들어 미안해. 계속해."
+    },
+    {
+     "en": "drag on",
+     "ko": "질질 끌다",
+     "ex": "The meeting dragged on until well past six.",
+     "exKo": "회의는 6시를 훌쩍 넘도록 질질 끌었다."
+    },
+    {
+     "en": "press on",
+     "ko": "(힘들어도) 밀고 나가다",
+     "ex": "Despite the sleet, the hikers pressed on to the hut.",
+     "exKo": "진눈깨비에도 등산객들은 산장까지 밀고 갔다."
+    },
+    {
+     "en": "hang on to",
+     "ko": "~을 계속 갖고 있다",
+     "ex": "Hang on to the receipt in case you need a refund.",
+     "exKo": "환불할지 모르니 영수증을 갖고 있어."
+    },
+    {
+     "en": "linger on",
+     "ko": "(오래) 남아 있다",
+     "ex": "The smell of smoke lingered on for days.",
+     "exKo": "연기 냄새가 며칠이나 남아 있었다."
+    },
+    {
+     "en": "move on",
+     "ko": "(다음으로) 넘어가다, 잊고 나아가다",
+     "ex": "If there are no questions, let's move on.",
+     "exKo": "질문 없으면 넘어갑시다."
+    }
+   ]
+  },
+  {
+   "title": "on: 기대고 달려 있음",
+   "lead": "on은 무엇 위에 올라타 의지한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "count on",
+     "ko": "~을 믿고 기대다",
+     "ex": "You can count on Jisu to be on time.",
+     "exKo": "지수가 제시간에 올 것은 믿어도 된다."
+    },
+    {
+     "en": "bank on",
+     "ko": "~일 것이라 믿고 있다",
+     "ex": "Don't bank on the weather staying this nice.",
+     "exKo": "날씨가 계속 이렇게 좋을 거라고 믿지 마."
+    },
+    {
+     "en": "rest on",
+     "ko": "~에 근거하다",
+     "ex": "His argument rests on a single small survey.",
+     "exKo": "그의 주장은 작은 조사 하나에 근거한다."
+    },
+    {
+     "en": "hinge on",
+     "ko": "~에 전적으로 달려 있다",
+     "ex": "The sale hinges on whether the bank approves the loan.",
+     "exKo": "매매는 은행이 대출을 승인하느냐에 달려 있다."
+    },
+    {
+     "en": "build on",
+     "ko": "~을 발판으로 삼다",
+     "ex": "The team hopes to build on last season's success.",
+     "exKo": "팀은 지난 시즌의 성공을 발판 삼길 바란다."
+    },
+    {
+     "en": "live on",
+     "ko": "~으로 생활하다",
+     "ex": "It's hard to live on a part-time wage.",
+     "exKo": "시간제 급여로 생활하기는 어렵다."
+    }
+   ]
+  },
+  {
+   "title": "on: 떠맡고 매달림",
+   "lead": "on은 몸에 걸치거나 한곳에 붙어 있다",
+   "view": "words",
+   "items": [
+    {
+     "en": "take on",
+     "ko": "(일, 책임을) 맡다",
+     "ex": "I can't take on any more projects this month.",
+     "exKo": "이번 달에는 일을 더 맡을 수 없다."
+    },
+    {
+     "en": "put on weight",
+     "ko": "살이 찌다",
+     "ex": "He put on weight after he stopped cycling.",
+     "exKo": "그는 자전거를 그만둔 뒤 살이 쪘다."
+    },
+    {
+     "en": "try on",
+     "ko": "(옷을) 입어 보다",
+     "ex": "May I try on this coat in a smaller size?",
+     "exKo": "이 외투를 작은 치수로 입어 봐도 될까요?"
+    },
+    {
+     "en": "dwell on",
+     "ko": "(안 좋은 일을) 곱씹다",
+     "ex": "Learn from the mistake, but don't dwell on it.",
+     "exKo": "실수에서 배우되 곱씹지는 마."
+    },
+    {
+     "en": "harp on",
+     "ko": "지겹게 되풀이해 말하다",
+     "ex": "Stop harping on one late reply.",
+     "exKo": "답장 한 번 늦은 것을 그만 물고 늘어져."
+    },
+    {
+     "en": "catch on",
+     "ko": "유행하다, 알아차리다",
+     "ex": "The new dance caught on almost overnight.",
+     "exKo": "새 춤은 거의 하룻밤 새 유행했다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "A: We're almost out of time.\nB: Then let's ____ with one last question.",
+   "options": [
+    "wrap around",
+    "put up",
+    "wrap up",
+    "roll out"
+   ],
+   "answer": 2,
+   "why": "회의나 일을 마무리하는 말은 wrap up이다."
+  },
+  {
+   "q": "The company ____ security after two laptops disappeared from the lobby.",
+   "options": [
+    "beefed up",
+    "used up",
+    "ended up",
+    "broke up"
+   ],
+   "answer": 0,
+   "why": "보안을 보강한다는 덩어리는 beef up security다."
+  },
+  {
+   "q": "I studied French years ago, so I want to ____ it before we visit Lyon.",
+   "options": [
+    "come down with",
+    "crack down on",
+    "run up against",
+    "brush up on"
+   ],
+   "answer": 3,
+   "why": "녹슨 실력을 다시 익히는 것은 brush up on이다."
+  },
+  {
+   "q": "The restaurant was praised so much that the meal could hardly ____ our expectations.",
+   "options": [
+    "own up to",
+    "live up to",
+    "get up to",
+    "add up to"
+   ],
+   "answer": 1,
+   "why": "기대에 부응한다는 말은 live up to expectations다."
+  },
+  {
+   "q": "The original proposal was strict, but it was ____ after shop owners complained.",
+   "options": [
+    "jotted down",
+    "watered down",
+    "handed down",
+    "tracked down"
+   ],
+   "answer": 1,
+   "why": "반발 뒤에 내용이 약해졌으니 watered down이다."
+  },
+  {
+   "q": "A: Which flat will you take?\nB: I've ____ it down to two.",
+   "options": [
+    "nailed",
+    "settled",
+    "calmed",
+    "narrowed"
+   ],
+   "answer": 3,
+   "why": "후보를 둘로 좁혔다는 말은 narrow down이다."
+  },
+  {
+   "q": "We sat in the car until the hail ____ and we could hear each other again.",
+   "options": [
+    "died down",
+    "died out",
+    "passed down",
+    "broke down"
+   ],
+   "answer": 0,
+   "why": "우박이 잦아드는 것은 die down이다. die out은 멸종이나 소멸이다."
+  },
+  {
+   "q": "The path was wide at first but ____ into thick bushes after a mile.",
+   "options": [
+    "sold out",
+    "phased out",
+    "petered out",
+    "ruled out"
+   ],
+   "answer": 2,
+   "why": "길이 점점 좁아져 사라지는 것은 peter out이다."
+  },
+  {
+   "q": "It was too dark to ____ the numbers on the door.",
+   "options": [
+    "leave out",
+    "hand out",
+    "wear out",
+    "make out"
+   ],
+   "answer": 3,
+   "why": "어두워서 겨우 알아보는 것은 make out이다."
+  },
+  {
+   "q": "Police have not ____ the possibility that the window was broken by hail.",
+   "options": [
+    "sold out",
+    "dropped out",
+    "ruled out",
+    "backed out"
+   ],
+   "answer": 2,
+   "why": "가능성을 배제한다는 말은 rule out이다."
+  },
+  {
+   "q": "Before you reject my idea, please ____.",
+   "options": [
+    "count me out",
+    "hear me out",
+    "see me off",
+    "let me down"
+   ],
+   "answer": 1,
+   "why": "끝까지 들어 달라는 말은 hear me out이다."
+  },
+  {
+   "q": "The contract is nearly ready; we just have to ____ a few small problems.",
+   "options": [
+    "iron out",
+    "blurt out",
+    "burst out",
+    "peter out"
+   ],
+   "answer": 0,
+   "why": "자잘한 문제를 해소하는 것은 iron out이다."
+  },
+  {
+   "q": "Eating well and sleeping enough may help you ____ illness.",
+   "options": [
+    "ward off",
+    "doze off",
+    "level off",
+    "show off"
+   ],
+   "answer": 0,
+   "why": "병이 오지 못하게 막는 것은 ward off다."
+  },
+  {
+   "q": "Sales climbed for three years and then ____, staying about the same since.",
+   "options": [
+    "kicked off",
+    "leveled off",
+    "paid off",
+    "took off"
+   ],
+   "answer": 1,
+   "why": "그 뒤로 그대로라고 했으니 leveled off다."
+  },
+  {
+   "q": "I was so tired that I ____ before the movie's opening scene ended.",
+   "options": [
+    "cooled off",
+    "broke off",
+    "dozed off",
+    "shrugged off"
+   ],
+   "answer": 2,
+   "why": "깜빡 잠드는 것은 doze off다."
+  },
+  {
+   "q": "Months of practice ____ when she played the whole piece without a mistake.",
+   "options": [
+    "laid off",
+    "wrote off",
+    "eased off",
+    "paid off"
+   ],
+   "answer": 3,
+   "why": "노력이 성과를 냈다는 말은 pay off다."
+  },
+  {
+   "q": "The trial ____ for months, and reporters gradually lost interest.",
+   "options": [
+    "caught on",
+    "counted on",
+    "dragged on",
+    "tried on"
+   ],
+   "answer": 2,
+   "why": "몇 달씩 질질 끄는 것은 drag on이다."
+  },
+  {
+   "q": "Whether we hold the picnic ____ the weather on Sunday.",
+   "options": [
+    "harps on",
+    "dwells on",
+    "presses on",
+    "hinges on"
+   ],
+   "answer": 3,
+   "why": "날씨에 달려 있다는 말은 hinge on이다."
+  },
+  {
+   "q": "A: I still feel awful about losing the game.\nB: Don't ____ it. There's another one next week.",
+   "options": [
+    "dwell on",
+    "bank on",
+    "build on",
+    "carry on"
+   ],
+   "answer": 0,
+   "why": "지난 일을 곱씹는 것은 dwell on이다."
+  },
+  {
+   "q": "We had planned to eat out, but it got late and we ____ ordering pizza.",
+   "options": [
+    "showed up",
+    "ended up",
+    "cropped up",
+    "measured up"
+   ],
+   "answer": 1,
+   "why": "결국 ~하게 되었다는 말은 end up -ing다."
+  }
+ ]
+}

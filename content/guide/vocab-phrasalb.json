@@ -1,0 +1,1194 @@
+{
+ "id": "vocab-phrasalb",
+ "title": "구동사 감각 2",
+ "summary": "over, in, away, back, through의 방향과 목적어를 맞춰 덩어리째 고른다.",
+ "steps": [
+  {
+   "do": "빈칸 뒤 목적어 보기",
+   "seconds": 3,
+   "how": "사람인지, 돈이나 시간인지, 문제나 규칙인지 본다. 목적어가 없으면 혼자 쓰는 동사만 남긴다."
+  },
+  {
+   "do": "상황을 한마디로 정하기",
+   "seconds": 5,
+   "how": "살핌, 끼어듦, 없앰, 되돌림, 해냄, 참음처럼 빈칸의 방향을 먼저 정한다."
+  },
+  {
+   "do": "작은 말로 갈래 고르기",
+   "seconds": 3,
+   "how": "over, in, into, away, back, through의 갈래와 맞춘다. 같은 동사의 보기는 작은 말만 다르다."
+  },
+  {
+   "do": "세 낱말은 통째로 대입",
+   "seconds": 4,
+   "how": "뒤의 전치사까지 넣어 읽는다. 하나라도 바뀌면 다른 뜻이 된다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "over의 갈래 고르기",
+   "text": "A: Everyone is upset about the new seating plan.\nB: {{g|Give it a week}}. It'll {{y|____}}, {{p|and nobody will even remember it}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "take over",
+    "blow over",
+    "look over",
+    "hand over"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "단서 찾기",
+     "say": "일주일만 지나면 아무도 기억 못 한다고 한다."
+    },
+    {
+     "do": "갈래 정하기",
+     "say": "소동이 지나가 버리는 over, 넘어감의 갈래다."
+    },
+    {
+     "do": "대입",
+     "say": "It will blow over: 곧 잠잠해진다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "목적어",
+     "why": "take over는 넘겨받는다는 말이라 여기 뜻이 안 선다."
+    },
+    {
+     "at": 2,
+     "tag": "목적어",
+     "why": "look over는 무엇을 훑어보는지 목적어가 필요하다."
+    },
+    {
+     "at": 3,
+     "tag": "목적어",
+     "why": "hand over는 넘겨줄 것이 있어야 한다."
+    }
+   ]
+  },
+  {
+   "title": "세 낱말 가르기",
+   "text": "The fair was expected to raise enough to repair the roof, but {{g|only half the sum came in}}. In other words, the takings {{y|____}} {{y|the goal}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "made up for",
+    "came in for",
+    "fell short of",
+    "cashed in on"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "목적어 보기",
+     "say": "목적어가 the goal, 목표액이다."
+    },
+    {
+     "do": "방향 정하기",
+     "say": "절반만 들어왔으니 못 미쳤다."
+    },
+    {
+     "do": "대입",
+     "say": "fall short of the goal: 목표에 못 미치다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "반대",
+     "why": "make up for는 모자란 것을 메운다는 말이다."
+    },
+    {
+     "at": 1,
+     "tag": "뜻 다름",
+     "why": "come in for는 비판 따위를 받는다는 말이다."
+    },
+    {
+     "at": 3,
+     "tag": "뜻 다름",
+     "why": "cash in on은 상황을 틈타 돈을 번다는 말이다."
+    }
+   ]
+  },
+  {
+   "title": "away와 through",
+   "text": "The attic held {{g|thirty boxes of letters}}. It took her a whole month to ____ {{y|them}}, {{g|reading each one}} to {{p|find the few worth keeping}}.",
+   "question": "빈칸에 알맞은 말은?",
+   "options": [
+    "sift through",
+    "explain away",
+    "pull through",
+    "shy away from"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "단서 찾기",
+     "say": "상자 속 편지를 하나씩 읽으며 남길 것을 찾는다."
+    },
+    {
+     "do": "갈래 정하기",
+     "say": "더미 속을 지나며 살피는 through다."
+    },
+    {
+     "do": "대입",
+     "say": "sift through them: 뒤져 가며 골라 살피다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "뜻 다름",
+     "why": "explain away는 문제를 둘러대 넘긴다는 말이다."
+    },
+    {
+     "at": 2,
+     "tag": "뜻 다름",
+     "why": "pull through는 병이나 위기를 이겨 낸다는 말이다."
+    },
+    {
+     "at": 3,
+     "tag": "반대",
+     "why": "shy away from은 꺼려서 피한다는 말이다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "see through의 두 뜻",
+   "bad": "I started the course, so I'll see through it.",
+   "good": "I started the course, so I'll see it through.",
+   "why": "끝까지 해내다는 see it through다. see through it은 속을 꿰뚫어 본다는 뜻이다."
+  },
+  {
+   "name": "into와 in to",
+   "bad": "The council gave into the protesters.",
+   "good": "The council gave in to the protesters.",
+   "why": "gave in이 한 덩어리이고 to가 따로 붙는다."
+  },
+  {
+   "name": "look forward to 뒤",
+   "bad": "I look forward to hear from you.",
+   "good": "I look forward to hearing from you.",
+   "why": "이 to는 전치사라 -ing가 온다. get back to -ing도 같다."
+  },
+  {
+   "name": "세 낱말의 목적어 자리",
+   "bad": "We must make up it for.",
+   "good": "We must make up for it.",
+   "why": "make up for처럼 동사, 부사, 전치사로 된 세 낱말 동사는 대명사 목적어도 전치사 뒤에 온다."
+  },
+  {
+   "name": "passed by와 passed away",
+   "bad": "The old man passed by in his sleep.",
+   "good": "The old man passed away in his sleep.",
+   "why": "pass away는 돌아가시다, pass by는 지나가다이다."
+  },
+  {
+   "name": "talk into와 talk over",
+   "bad": "She talked me over joining the club.",
+   "good": "She talked me into joining the club.",
+   "why": "설득해 ~하게 하다는 talk A into -ing다. talk over는 의논하다이다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "over: 처음부터 끝까지 살핌",
+   "lead": "over는 위에서 죽 훑으며 생각하거나 살피는 모습이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "look over",
+     "ko": "(서류를) 훑어보다",
+     "ex": "Would you look over my letter before I send it?",
+     "exKo": "보내기 전에 내 편지를 한번 봐 줄래?"
+    },
+    {
+     "en": "mull over",
+     "ko": "곰곰이 생각하다",
+     "ex": "I mulled over the offer for a week.",
+     "exKo": "그 제안을 일주일 동안 곰곰이 생각했다."
+    },
+    {
+     "en": "pore over",
+     "ko": "꼼꼼히 들여다보다",
+     "ex": "She pored over old maps, looking for the lost road.",
+     "exKo": "그녀는 사라진 길을 찾아 옛 지도를 꼼꼼히 봤다."
+    },
+    {
+     "en": "talk over",
+     "ko": "의논하다",
+     "ex": "Let's talk it over at lunch before deciding.",
+     "exKo": "정하기 전에 점심때 의논하자."
+    },
+    {
+     "en": "gloss over",
+     "ko": "(문제를) 얼버무리고 넘어가다",
+     "ex": "The report glosses over the cost of repairs.",
+     "exKo": "그 보고서는 수리 비용을 얼버무리고 넘어간다."
+    },
+    {
+     "en": "skim over",
+     "ko": "대충 훑고 지나가다",
+     "ex": "I only skimmed over the chapter, so I missed the point.",
+     "exKo": "그 장을 대충 훑어서 요점을 놓쳤다."
+    }
+   ]
+  },
+  {
+   "title": "over: 건너가고 넘어감",
+   "lead": "over는 이쪽에서 저쪽으로 넘어가는 움직임이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "hand over",
+     "ko": "넘겨주다",
+     "ex": "The retiring clerk handed over her keys on Friday.",
+     "exKo": "퇴직하는 직원은 금요일에 열쇠를 넘겨주었다."
+    },
+    {
+     "en": "win over",
+     "ko": "(반대하던 사람을) 설득해 얻다",
+     "ex": "Free samples helped win over doubtful customers.",
+     "exKo": "무료 견본이 미심쩍어하던 손님을 돌려놓았다."
+    },
+    {
+     "en": "tide over",
+     "ko": "(어려운 때를) 넘기게 해 주다",
+     "ex": "A few snacks will tide you over until dinner.",
+     "exKo": "간식을 좀 먹으면 저녁때까지 버틸 수 있을 거야."
+    },
+    {
+     "en": "carry over",
+     "ko": "(다음 기간으로) 이월하다",
+     "ex": "Unused leave can't be carried over to next year.",
+     "exKo": "쓰지 않은 휴가는 내년으로 넘길 수 없다."
+    },
+    {
+     "en": "blow over",
+     "ko": "(소동이) 가라앉고 지나가다",
+     "ex": "Keep quiet and wait for the fuss to blow over.",
+     "exKo": "조용히 소동이 지나가기를 기다려."
+    },
+    {
+     "en": "boil over",
+     "ko": "끓어 넘치다, (화가) 폭발하다",
+     "ex": "Years of resentment finally boiled over.",
+     "exKo": "여러 해 쌓인 원망이 마침내 터졌다."
+    }
+   ]
+  },
+  {
+   "title": "in: 끼어들고 거들기",
+   "lead": "in은 이미 벌어지는 일 안으로 들어간다",
+   "view": "words",
+   "items": [
+    {
+     "en": "chip in",
+     "ko": "돈이나 손을 보태다",
+     "ex": "Everyone chipped in to buy her a farewell gift.",
+     "exKo": "모두가 돈을 보태 작별 선물을 샀다."
+    },
+    {
+     "en": "pitch in",
+     "ko": "(일을) 함께 거들다",
+     "ex": "If we all pitch in, we'll finish by noon.",
+     "exKo": "모두 거들면 정오까지 끝낸다."
+    },
+    {
+     "en": "step in",
+     "ko": "나서서 개입하다",
+     "ex": "The teacher stepped in before the argument got worse.",
+     "exKo": "말다툼이 커지기 전에 선생님이 나섰다."
+    },
+    {
+     "en": "cut in",
+     "ko": "말이나 줄에 끼어들다",
+     "ex": "A man cut in ahead of us at the ticket counter.",
+     "exKo": "한 남자가 매표소에서 우리 앞에 새치기했다."
+    },
+    {
+     "en": "butt in",
+     "ko": "주제넘게 참견하다",
+     "ex": "Sorry to butt in, but I think I can help.",
+     "exKo": "끼어들어 미안한데, 내가 도울 수 있을 것 같아."
+    },
+    {
+     "en": "weigh in",
+     "ko": "의견을 보태다",
+     "ex": "Several readers weighed in on the parking debate.",
+     "exKo": "여러 독자가 주차 논쟁에 의견을 보탰다."
+    }
+   ]
+  },
+  {
+   "title": "in: 받아들이고 무너짐",
+   "lead": "in은 밖의 힘이나 말이 안으로 들어온다",
+   "view": "words",
+   "items": [
+    {
+     "en": "give in",
+     "ko": "(결국) 굴복하다, 들어주다",
+     "ex": "After much pleading, her parents gave in.",
+     "exKo": "한참 조른 끝에 부모님이 들어주었다."
+    },
+    {
+     "en": "cave in",
+     "ko": "무너지다, 압력에 굴하다",
+     "ex": "The council caved in to pressure and kept the pool open.",
+     "exKo": "의회는 압력에 굴해 수영장을 계속 열었다."
+    },
+    {
+     "en": "take in",
+     "ko": "이해해 받아들이다, 속이다",
+     "ex": "There was too much information to take in at once.",
+     "exKo": "정보가 너무 많아 한 번에 소화할 수 없었다."
+    },
+    {
+     "en": "sink in",
+     "ko": "(말, 사실이) 실감 나다",
+     "ex": "The news of my promotion hasn't sunk in yet.",
+     "exKo": "승진 소식이 아직 실감 나지 않는다."
+    },
+    {
+     "en": "fit in",
+     "ko": "(무리에) 어울리다",
+     "ex": "It took him a while to fit in at the new school.",
+     "exKo": "그가 새 학교에 적응하는 데는 시간이 걸렸다."
+    },
+    {
+     "en": "rein in",
+     "ko": "(지출, 행동을) 억제하다",
+     "ex": "The board is trying to rein in spending.",
+     "exKo": "이사회는 지출을 억제하려 한다."
+    }
+   ]
+  },
+  {
+   "title": "in: 시작되고 자리 잡음",
+   "lead": "in은 새것이 들어와 효과를 내기 시작한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "set in",
+     "ko": "(반갑지 않은 것이) 시작되다",
+     "ex": "Get the roof done before winter sets in.",
+     "exKo": "겨울이 시작되기 전에 지붕을 마쳐라."
+    },
+    {
+     "en": "kick in",
+     "ko": "효과가 나타나기 시작하다",
+     "ex": "I feel better now that the medicine has kicked in.",
+     "exKo": "약효가 돌기 시작하니 좀 낫다."
+    },
+    {
+     "en": "phase in",
+     "ko": "단계적으로 도입하다",
+     "ex": "The new fees will be phased in over three years.",
+     "exKo": "새 요금은 3년에 걸쳐 단계적으로 적용된다."
+    },
+    {
+     "en": "usher in",
+     "ko": "(새 시대를) 열다",
+     "ex": "The railway ushered in an era of cheap travel.",
+     "exKo": "철도는 값싼 여행의 시대를 열었다."
+    },
+    {
+     "en": "factor in",
+     "ko": "(계산에) 넣다",
+     "ex": "The estimate doesn't factor in delivery costs.",
+     "exKo": "그 견적은 배송비를 계산에 넣지 않았다."
+    },
+    {
+     "en": "zero in on",
+     "ko": "~에 초점을 딱 맞추다",
+     "ex": "The inspectors zeroed in on the old wiring.",
+     "exKo": "점검원들은 낡은 배선에 초점을 맞췄다."
+    }
+   ]
+  },
+  {
+   "title": "into: 파고들고 뛰어듦",
+   "lead": "into는 속으로 깊이 들어가거나 갑자기 뛰어든다",
+   "view": "words",
+   "items": [
+    {
+     "en": "look into",
+     "ko": "조사하다",
+     "ex": "We'll look into your complaint and call you back.",
+     "exKo": "불만 사항을 조사해 다시 전화드리겠다."
+    },
+    {
+     "en": "delve into",
+     "ko": "깊이 파고들다",
+     "ex": "The book delves into the history of street food.",
+     "exKo": "그 책은 길거리 음식의 역사를 깊이 다룬다."
+    },
+    {
+     "en": "tap into",
+     "ko": "(자원, 수요를) 끌어 쓰다",
+     "ex": "The shop hopes to tap into the tourist market.",
+     "exKo": "가게는 관광객 수요를 잡으려 한다."
+    },
+    {
+     "en": "talk into",
+     "ko": "설득해 ~하게 하다",
+     "ex": "She talked her brother into painting the fence.",
+     "exKo": "그녀는 남동생을 설득해 울타리를 칠하게 했다."
+    },
+    {
+     "en": "burst into",
+     "ko": "갑자기 ~하기 시작하다",
+     "ex": "She burst into tears when she heard the result.",
+     "exKo": "그녀는 결과를 듣고 울음을 터뜨렸다."
+    },
+    {
+     "en": "bump into",
+     "ko": "우연히 마주치다, 부딪치다",
+     "ex": "I bumped into an old neighbor at the pharmacy.",
+     "exKo": "약국에서 옛 이웃을 마주쳤다."
+    }
+   ]
+  },
+  {
+   "title": "away: 없애고 흘려보냄",
+   "lead": "away는 멀리 보내 눈앞에서 사라지게 한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "do away with",
+     "ko": "없애다, 폐지하다",
+     "ex": "The library has done away with late fees.",
+     "exKo": "도서관은 연체료를 없앴다."
+    },
+    {
+     "en": "give away",
+     "ko": "거저 주다, (비밀을) 드러내다",
+     "ex": "His grin gave away the surprise.",
+     "exKo": "그의 웃음 때문에 깜짝 선물이 들통났다."
+    },
+    {
+     "en": "fade away",
+     "ko": "서서히 사라지다",
+     "ex": "The music faded away as the parade moved on.",
+     "exKo": "행렬이 멀어지며 음악이 서서히 사라졌다."
+    },
+    {
+     "en": "while away",
+     "ko": "(시간을) 느긋하게 보내다",
+     "ex": "We whiled away the afternoon playing cards.",
+     "exKo": "우리는 카드놀이를 하며 오후를 보냈다."
+    },
+    {
+     "en": "explain away",
+     "ko": "둘러대 별것 아닌 듯 넘기다",
+     "ex": "You can't explain away three errors on one page.",
+     "exKo": "한 쪽에 오류가 셋인 것은 둘러댈 수 없다."
+    },
+    {
+     "en": "waste away",
+     "ko": "(몸이) 쇠약해지다",
+     "ex": "Unable to eat, the old dog was slowly wasting away.",
+     "exKo": "먹지 못해 늙은 개는 서서히 야위어 갔다."
+    }
+   ]
+  },
+  {
+   "title": "away: 꾸준히, 따로, 휩쓸림",
+   "lead": "away는 계속 해 대거나 멀찍이 두는 느낌이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "chip away at",
+     "ko": "조금씩 줄이거나 해 나가다",
+     "ex": "She kept chipping away at her student debt.",
+     "exKo": "그녀는 학자금 빚을 조금씩 갚아 나갔다."
+    },
+    {
+     "en": "work away",
+     "ko": "꾸준히 일하다",
+     "ex": "He was working away in the shed all morning.",
+     "exKo": "그는 아침 내내 창고에서 묵묵히 일했다."
+    },
+    {
+     "en": "stash away",
+     "ko": "몰래 모아 두다",
+     "ex": "Grandpa had stashed away cash in old tea tins.",
+     "exKo": "할아버지는 낡은 차 깡통에 돈을 숨겨 모았다."
+    },
+    {
+     "en": "shy away from",
+     "ko": "~을 꺼려 피하다",
+     "ex": "Don't shy away from asking basic questions.",
+     "exKo": "기본적인 질문을 하는 것을 꺼리지 마."
+    },
+    {
+     "en": "get carried away",
+     "ko": "너무 들떠 지나치게 하다",
+     "ex": "I got carried away and bought six plants.",
+     "exKo": "들떠서 화분을 여섯 개나 사 버렸다."
+    },
+    {
+     "en": "turn away",
+     "ko": "돌려보내다",
+     "ex": "The museum had to turn away visitors at the door.",
+     "exKo": "박물관은 입구에서 관람객을 돌려보내야 했다."
+    }
+   ]
+  },
+  {
+   "title": "back: 되갚고 되돌림",
+   "lead": "back은 온 길을 거슬러 제자리로 간다",
+   "view": "words",
+   "items": [
+    {
+     "en": "pay back",
+     "ko": "(빌린 돈을) 갚다",
+     "ex": "I'll pay you back as soon as I get paid.",
+     "exKo": "월급을 받는 대로 갚을게."
+    },
+    {
+     "en": "get back to",
+     "ko": "나중에 다시 연락하다",
+     "ex": "Let me check the dates and get back to you.",
+     "exKo": "날짜를 확인하고 다시 알려 줄게."
+    },
+    {
+     "en": "bounce back",
+     "ko": "(실패에서) 금방 회복하다",
+     "ex": "The team bounced back after two straight losses.",
+     "exKo": "팀은 2연패 뒤 금세 살아났다."
+    },
+    {
+     "en": "win back",
+     "ko": "되찾다, 되돌리다",
+     "ex": "The bakery lowered prices to win back customers.",
+     "exKo": "빵집은 손님을 되찾으려고 값을 내렸다."
+    },
+    {
+     "en": "look back on",
+     "ko": "~을 돌이켜보다",
+     "ex": "I look back on my school days with fondness.",
+     "exKo": "학창 시절을 정겹게 돌이켜본다."
+    },
+    {
+     "en": "date back to",
+     "ko": "(시기가) ~까지 거슬러 올라가다",
+     "ex": "The stone bridge dates back to the 1600s.",
+     "exKo": "그 돌다리는 1600년대에 지어진 것이다."
+    }
+   ]
+  },
+  {
+   "title": "back: 누르고 줄이고 참음",
+   "lead": "back은 앞으로 나가려는 것을 뒤로 당긴다",
+   "view": "words",
+   "items": [
+    {
+     "en": "hold back",
+     "ko": "참다, 억누르다, 알리지 않다",
+     "ex": "She couldn't hold back her laughter.",
+     "exKo": "그녀는 웃음을 참을 수 없었다."
+    },
+    {
+     "en": "cut back on",
+     "ko": "~을 줄이다",
+     "ex": "We're cutting back on eating out this month.",
+     "exKo": "이번 달은 외식을 줄이고 있다."
+    },
+    {
+     "en": "scale back",
+     "ko": "(계획 규모를) 축소하다",
+     "ex": "The city scaled back plans for the new park.",
+     "exKo": "시는 새 공원 계획을 축소했다."
+    },
+    {
+     "en": "claw back",
+     "ko": "(잃은 것을) 힘들게 되찾다",
+     "ex": "The team clawed back a two-goal deficit.",
+     "exKo": "팀은 두 골 차를 힘겹게 따라잡았다."
+    },
+    {
+     "en": "talk back",
+     "ko": "(어른에게) 말대꾸하다",
+     "ex": "He was sent to his room for talking back.",
+     "exKo": "그는 말대꾸해서 방으로 보내졌다."
+    },
+    {
+     "en": "push back",
+     "ko": "(일정을) 미루다, 반발하다",
+     "ex": "They pushed the launch back a week.",
+     "exKo": "출시를 일주일 미뤘다."
+    }
+   ]
+  },
+  {
+   "title": "through: 끝까지 해냄",
+   "lead": "through는 처음에서 끝까지 뚫고 지나간다",
+   "view": "words",
+   "items": [
+    {
+     "en": "see through",
+     "ko": "속셈을 간파하다",
+     "ex": "I could see through his excuse right away.",
+     "exKo": "그의 핑계는 바로 속이 보였다."
+    },
+    {
+     "en": "see it through",
+     "ko": "끝까지 해내다",
+     "ex": "It's a long course, but I'm determined to see it through.",
+     "exKo": "긴 과정이지만 끝까지 해낼 생각이다."
+    },
+    {
+     "en": "follow through",
+     "ko": "(약속, 계획을) 끝까지 실천하다",
+     "ex": "He makes big plans but rarely follows through.",
+     "exKo": "그는 큰 계획을 세우지만 거의 실천하지 않는다."
+    },
+    {
+     "en": "pull through",
+     "ko": "(중병, 위기를) 이겨 내다",
+     "ex": "The doctors think she'll pull through.",
+     "exKo": "의사들은 그녀가 이겨 낼 것으로 본다."
+    },
+    {
+     "en": "sail through",
+     "ko": "(시험을) 거뜬히 통과하다",
+     "ex": "He sailed through the driving test.",
+     "exKo": "그는 운전면허 시험을 거뜬히 붙었다."
+    },
+    {
+     "en": "scrape through",
+     "ko": "간신히 통과하다",
+     "ex": "I only scraped through the final with 61 points.",
+     "exKo": "기말시험을 61점으로 겨우 통과했다."
+    }
+   ]
+  },
+  {
+   "title": "through: 뒤지고 훑어봄",
+   "lead": "through는 더미 속이나 책장 사이를 지나간다",
+   "view": "words",
+   "items": [
+    {
+     "en": "sift through",
+     "ko": "(많은 것에서) 골라 살피다",
+     "ex": "Volunteers sifted through boxes of old photos.",
+     "exKo": "자원봉사자들이 옛 사진 상자를 뒤져 살폈다."
+    },
+    {
+     "en": "leaf through",
+     "ko": "책장을 휙휙 넘겨 보다",
+     "ex": "I leafed through a magazine while I waited.",
+     "exKo": "기다리며 잡지를 넘겨 봤다."
+    },
+    {
+     "en": "run through",
+     "ko": "빠르게 훑거나 연습하다",
+     "ex": "Let's run through the lines once before the show.",
+     "exKo": "공연 전에 대사를 한번 맞춰 보자."
+    },
+    {
+     "en": "think through",
+     "ko": "충분히 따져 보다",
+     "ex": "You should think the move through before signing.",
+     "exKo": "계약 전에 이사를 충분히 따져 봐야 한다."
+    },
+    {
+     "en": "break through",
+     "ko": "돌파하다",
+     "ex": "The sun finally broke through the clouds.",
+     "exKo": "마침내 해가 구름을 뚫고 나왔다."
+    },
+    {
+     "en": "muddle through",
+     "ko": "어찌어찌 해 나가다",
+     "ex": "With no manual, we just muddled through.",
+     "exKo": "설명서 없이 우리는 어찌어찌 해냈다."
+    }
+   ]
+  },
+  {
+   "title": "around: 빙빙 돌며 함",
+   "lead": "around는 목표 없이 돌거나 여기저기 다닌다",
+   "view": "words",
+   "items": [
+    {
+     "en": "mess around",
+     "ko": "빈둥거리다, 장난치다",
+     "ex": "Stop messing around and finish your homework.",
+     "exKo": "그만 빈둥거리고 숙제를 끝내."
+    },
+    {
+     "en": "shop around",
+     "ko": "여러 곳을 비교해 보다",
+     "ex": "Shop around before you choose an insurer.",
+     "exKo": "보험사를 고르기 전에 여러 곳을 비교해."
+    },
+    {
+     "en": "show around",
+     "ko": "둘러보게 안내하다",
+     "ex": "Let me show you around the office.",
+     "exKo": "사무실을 안내해 줄게."
+    },
+    {
+     "en": "boss around",
+     "ko": "이래라저래라 부리다",
+     "ex": "Her older brother likes to boss her around.",
+     "exKo": "오빠는 그녀에게 이래라저래라 하기를 좋아한다."
+    },
+    {
+     "en": "skirt around",
+     "ko": "(민감한 말을) 피해 돌아가다",
+     "ex": "He skirted around the question of pay.",
+     "exKo": "그는 급여 문제를 슬쩍 피해 갔다."
+    },
+    {
+     "en": "kick around",
+     "ko": "(안을) 이리저리 의논하다",
+     "ex": "We kicked around a few names for the cafe.",
+     "exKo": "우리는 카페 이름을 몇 개 놓고 이야기해 봤다."
+    }
+   ]
+  },
+  {
+   "title": "by: 곁에 들르고 지나감",
+   "lead": "by는 곁을 스치거나 곁에 있는 모습이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "stop by",
+     "ko": "잠깐 들르다",
+     "ex": "Stop by my desk when you have a minute.",
+     "exKo": "시간 날 때 내 자리에 들러."
+    },
+    {
+     "en": "stand by",
+     "ko": "곁을 지키다, (말을) 고수하다",
+     "ex": "The company stands by its earlier statement.",
+     "exKo": "회사는 앞선 발표를 고수한다."
+    },
+    {
+     "en": "swear by",
+     "ko": "~의 효과를 굳게 믿다",
+     "ex": "My aunt swears by ginger tea for a sore throat.",
+     "exKo": "이모는 목 아플 때 생강차가 최고라고 믿는다."
+    },
+    {
+     "en": "go by",
+     "ko": "(시간이) 흐르다",
+     "ex": "As the weeks went by, the job got easier.",
+     "exKo": "몇 주가 지나며 일이 쉬워졌다."
+    },
+    {
+     "en": "pass by",
+     "ko": "지나가다",
+     "ex": "A bus passed by without stopping.",
+     "exKo": "버스가 서지 않고 지나갔다."
+    },
+    {
+     "en": "abide by",
+     "ko": "(규칙, 결정을) 따르다",
+     "ex": "All players must abide by the referee's decision.",
+     "exKo": "모든 선수는 심판의 판정을 따라야 한다."
+    }
+   ]
+  },
+  {
+   "title": "with: 상대를 다루기",
+   "lead": "with는 곁의 사람이나 문제를 상대한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "bear with",
+     "ko": "참고 기다려 주다",
+     "ex": "Please bear with me while I find the file.",
+     "exKo": "파일을 찾는 동안 잠시만 기다려 줘."
+    },
+    {
+     "en": "part with",
+     "ko": "(아끼는 것을) 내놓다",
+     "ex": "He couldn't bear to part with his old guitar.",
+     "exKo": "그는 낡은 기타를 차마 내놓지 못했다."
+    },
+    {
+     "en": "side with",
+     "ko": "~의 편을 들다",
+     "ex": "My sister always sides with Mom.",
+     "exKo": "언니는 늘 엄마 편을 든다."
+    },
+    {
+     "en": "dispense with",
+     "ko": "~없이 지내다, 생략하다",
+     "ex": "Let's dispense with the formalities and begin.",
+     "exKo": "격식은 생략하고 시작합시다."
+    },
+    {
+     "en": "tamper with",
+     "ko": "함부로 손대 망가뜨리다",
+     "ex": "Someone had tampered with the lock.",
+     "exKo": "누군가 자물쇠에 손을 댔다."
+    },
+    {
+     "en": "grapple with",
+     "ko": "(어려운 문제와) 씨름하다",
+     "ex": "Many towns grapple with a shortage of doctors.",
+     "exKo": "많은 소도시가 의사 부족과 씨름한다."
+    }
+   ]
+  },
+  {
+   "title": "세 낱말: 사람을 대함",
+   "lead": "뒤의 두 말까지 붙여 하나의 동사로 외운다",
+   "view": "words",
+   "items": [
+    {
+     "en": "look up to",
+     "ko": "우러러보다",
+     "ex": "I've always looked up to my first coach.",
+     "exKo": "첫 코치를 늘 우러러봤다."
+    },
+    {
+     "en": "look down on",
+     "ko": "깔보다",
+     "ex": "Don't look down on people for the work they do.",
+     "exKo": "하는 일로 사람을 깔보지 마."
+    },
+    {
+     "en": "walk out on",
+     "ko": "(사람을) 버리고 떠나다",
+     "ex": "He walked out on the band just before the tour.",
+     "exKo": "그는 순회 공연 직전에 밴드를 버리고 나갔다."
+    },
+    {
+     "en": "drop in on",
+     "ko": "예고 없이 잠깐 찾아가다",
+     "ex": "We dropped in on Grandma on our way home.",
+     "exKo": "집에 가는 길에 할머니 댁에 들렀다."
+    },
+    {
+     "en": "get back at",
+     "ko": "~에게 되갚아 주다",
+     "ex": "She hid his shoes to get back at him.",
+     "exKo": "그녀는 그에게 복수하려고 신발을 숨겼다."
+    },
+    {
+     "en": "stick up for",
+     "ko": "편들어 감싸다",
+     "ex": "Thanks for sticking up for me in the meeting.",
+     "exKo": "회의에서 내 편을 들어 줘서 고마워."
+    }
+   ]
+  },
+  {
+   "title": "세 낱말: 메우고 놓치고 어김",
+   "lead": "목적어가 일, 시간, 약속이면 이 묶음이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "make up for",
+     "ko": "(부족을) 메우다, 보상하다",
+     "ex": "We drove faster to make up for lost time.",
+     "exKo": "잃은 시간을 만회하려고 더 빨리 달렸다."
+    },
+    {
+     "en": "catch up on",
+     "ko": "밀린 것을 하다",
+     "ex": "I spent Sunday catching up on sleep.",
+     "exKo": "밀린 잠을 자며 일요일을 보냈다."
+    },
+    {
+     "en": "miss out on",
+     "ko": "(기회를) 놓치다",
+     "ex": "Sign up early so you don't miss out on a place.",
+     "exKo": "자리를 놓치지 않으려면 일찍 신청해."
+    },
+    {
+     "en": "go back on",
+     "ko": "(약속을) 어기다",
+     "ex": "He went back on his promise to help us move.",
+     "exKo": "그는 이사를 돕겠다는 약속을 어겼다."
+    },
+    {
+     "en": "cash in on",
+     "ko": "~을 틈타 이득을 보다",
+     "ex": "Vendors cashed in on the sudden heat wave.",
+     "exKo": "상인들은 갑작스러운 폭염으로 돈을 벌었다."
+    },
+    {
+     "en": "sit in on",
+     "ko": "(수업, 회의를) 참관하다",
+     "ex": "May I sit in on your class tomorrow?",
+     "exKo": "내일 수업을 참관해도 될까요?"
+    }
+   ]
+  },
+  {
+   "title": "세 낱말: 겪고 감당함",
+   "lead": "닥치는 일을 마주하는 말들이다",
+   "view": "words",
+   "items": [
+    {
+     "en": "come in for",
+     "ko": "(비판을) 받다",
+     "ex": "The new schedule came in for heavy criticism.",
+     "exKo": "새 시간표는 거센 비판을 받았다."
+    },
+    {
+     "en": "run up against",
+     "ko": "(장애에) 부딪히다",
+     "ex": "The project ran up against strict zoning rules.",
+     "exKo": "그 사업은 엄격한 구역 규제에 부딪혔다."
+    },
+    {
+     "en": "put in for",
+     "ko": "~을 정식으로 신청하다",
+     "ex": "I've put in for a week off in May.",
+     "exKo": "5월에 일주일 휴가를 신청했다."
+    },
+    {
+     "en": "fall short of",
+     "ko": "~에 못 미치다",
+     "ex": "Donations fell short of the target.",
+     "exKo": "기부금은 목표에 못 미쳤다."
+    },
+    {
+     "en": "be cut out for",
+     "ko": "~이 적성에 맞다",
+     "ex": "I'm not cut out for night shifts.",
+     "exKo": "나는 야간 근무 체질이 아니다."
+    },
+    {
+     "en": "put up with",
+     "ko": "~을 참고 견디다",
+     "ex": "I can't put up with the noise any longer.",
+     "exKo": "그 소음을 더는 참을 수 없다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "Could you ____ this draft and tell me if anything sounds odd?",
+   "options": [
+    "look up to",
+    "run into",
+    "look over",
+    "get over"
+   ],
+   "answer": 2,
+   "why": "글을 훑어봐 달라는 말은 look over다."
+  },
+  {
+   "q": "The mayor's speech ____ the housing problem, barely mentioning it at all.",
+   "options": [
+    "glossed over",
+    "mulled over",
+    "pored over",
+    "tided over"
+   ],
+   "answer": 0,
+   "why": "거의 언급하지 않고 넘어갔으니 gloss over다."
+  },
+  {
+   "q": "A small grant was enough to ____ the theater over until ticket sales recovered.",
+   "options": [
+    "gloss",
+    "blow",
+    "boil",
+    "tide"
+   ],
+   "answer": 3,
+   "why": "어려운 때를 넘기게 해 주는 것은 tide over다."
+  },
+  {
+   "q": "When the neighbors started shouting, a passerby ____ and calmed them down.",
+   "options": [
+    "gave in",
+    "stepped in",
+    "set in",
+    "sank in"
+   ],
+   "answer": 1,
+   "why": "다툼에 나서서 개입하는 것은 step in이다."
+  },
+  {
+   "q": "Several of us ____ to pay for the broken window.",
+   "options": [
+    "cut in",
+    "chipped in",
+    "sank in",
+    "set in"
+   ],
+   "answer": 1,
+   "why": "여럿이 돈을 보태는 것은 chip in이다."
+  },
+  {
+   "q": "It was days before the fact that I had won really ____.",
+   "options": [
+    "fit in",
+    "broke in",
+    "chipped in",
+    "sank in"
+   ],
+   "answer": 3,
+   "why": "사실이 실감 나는 것은 sink in이다."
+  },
+  {
+   "q": "The painkiller takes about half an hour to ____.",
+   "options": [
+    "kick in",
+    "set out",
+    "come in for",
+    "cave in"
+   ],
+   "answer": 0,
+   "why": "약효가 나타나는 것은 kick in이다."
+  },
+  {
+   "q": "I had no plan to buy a tent, but the clerk ____ it.",
+   "options": [
+    "talked me out of",
+    "talked over",
+    "talked me into",
+    "talked back to"
+   ],
+   "answer": 2,
+   "why": "살 생각이 없었지만(but) 이어지므로 결국 사게 되었다. talk into다."
+  },
+  {
+   "q": "The school plans to ____ uniforms, so students will wear what they like.",
+   "options": [
+    "come up against",
+    "put in for",
+    "make up for",
+    "do away with"
+   ],
+   "answer": 3,
+   "why": "원하는 옷을 입게 되니 교복을 없애는 것이다."
+  },
+  {
+   "q": "We ____ the long wait by guessing what other passengers did for a living.",
+   "options": [
+    "wasted away",
+    "faded away",
+    "whiled away",
+    "turned away"
+   ],
+   "answer": 2,
+   "why": "시간을 느긋하게 보내는 것은 while away the wait다."
+  },
+  {
+   "q": "A: Can we afford the bigger van?\nB: Let me check the figures and ____ you.",
+   "options": [
+    "get back at",
+    "get back to",
+    "go back on",
+    "look back on"
+   ],
+   "answer": 1,
+   "why": "확인해 보고 다시 알려 주겠다는 말은 get back to다."
+  },
+  {
+   "q": "The festival's roots ____ a harvest custom practiced centuries ago.",
+   "options": [
+    "date back to",
+    "look back on",
+    "cut back on",
+    "get back at"
+   ],
+   "answer": 0,
+   "why": "기원이 거슬러 올라간다는 말은 date back to다."
+  },
+  {
+   "q": "He promised to lend us his truck, but he ____ his word at the last minute.",
+   "options": [
+    "went back on",
+    "looked down on",
+    "cashed in on",
+    "sat in on"
+   ],
+   "answer": 0,
+   "why": "약속을 어기는 것은 go back on one's word다."
+  },
+  {
+   "q": "I didn't really pass the exam with ease; I just ____.",
+   "options": [
+    "sailed through",
+    "scraped through",
+    "leafed through",
+    "saw through"
+   ],
+   "answer": 1,
+   "why": "수월하지 않았다고 했으니 간신히 통과한 scrape through다."
+  },
+  {
+   "q": "Please ____ us while we fix a problem with the sound.",
+   "options": [
+    "side with",
+    "part with",
+    "bear with",
+    "dispense with"
+   ],
+   "answer": 2,
+   "why": "잠시 참고 기다려 달라는 말은 bear with다."
+  },
+  {
+   "q": "You can tell someone has ____ the meter because the seal is broken.",
+   "options": [
+    "grappled with",
+    "dispensed with",
+    "parted with",
+    "tampered with"
+   ],
+   "answer": 3,
+   "why": "봉인이 깨졌으니 함부로 손댄 것이다."
+  },
+  {
+   "q": "The referee ____ heavy criticism after the match.",
+   "options": [
+    "came up with",
+    "dropped in on",
+    "came in for",
+    "put in for"
+   ],
+   "answer": 2,
+   "why": "비판을 받다는 come in for criticism이다."
+  },
+  {
+   "q": "After a month in the call center, she realized she wasn't ____ the job.",
+   "options": [
+    "cut back on",
+    "looked up to",
+    "made up for",
+    "cut out for"
+   ],
+   "answer": 3,
+   "why": "적성에 안 맞는다는 말은 not cut out for다."
+  },
+  {
+   "q": "My grandfather ____ garlic as a cure for colds, though doctors are unconvinced.",
+   "options": [
+    "swears by",
+    "drops by",
+    "abides by",
+    "comes by"
+   ],
+   "answer": 0,
+   "why": "효과를 굳게 믿는 것은 swear by다."
+  },
+  {
+   "q": "Exhausted as they were, the climbers were determined to ____.",
+   "options": [
+    "see through it",
+    "see it through",
+    "see it off",
+    "see to it"
+   ],
+   "answer": 1,
+   "why": "끝까지 해내겠다는 말은 see it through다."
+  }
+ ]
+}

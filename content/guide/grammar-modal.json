@@ -1,0 +1,913 @@
+{
+ "id": "grammar-modal",
+ "title": "조동사",
+ "summary": "뒷말의 증거를 보고 때와 뜻을 정해 조동사 덩어리를 고른다",
+ "steps": [
+  {
+   "do": "뒷말까지 읽는다",
+   "seconds": 7,
+   "how": "빈칸 뒤 문장이나 상대 말에 이유가 있다. 증거, 후회, 필요 없음 가운데 무엇인지 잡는다."
+  },
+  {
+   "do": "때를 정한다",
+   "seconds": 5,
+   "how": "지난 일의 추측이나 후회면 have p.p.가 붙은 보기를 본다. had to, used to, was able to는 그 자체로 과거다. 지금이나 앞일이면 원형이 붙은 보기를 본다."
+  },
+  {
+   "do": "뜻을 고른다",
+   "seconds": 8,
+   "how": "확신, 추측, 의무, 금지, 불필요, 충고, 후회 중 하나를 우리말로 먼저 말해 본다."
+  },
+  {
+   "do": "뒤 모양을 확인한다",
+   "seconds": 5,
+   "how": "had better, would rather, may as well 뒤는 원형이다. cannot help는 -ing, be used to(익숙)도 -ing다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "G1 대화: 지난 일 추측",
+   "text": "M: The tent is soaking wet, even the inside.\nW: Someone ____ the flap open. {{g|It rained all night}}, and {{y|the zipper is not broken}}.",
+   "options": [
+    "must leave",
+    "should have left",
+    "must have left",
+    "would leave"
+   ],
+   "answer": 2,
+   "walk": [
+    {
+     "do": "뒷말 읽기",
+     "say": "밤새 비가 왔고 지퍼는 멀쩡하다. 안이 젖은 까닭을 따지는 말이다."
+    },
+    {
+     "do": "때 정하기",
+     "say": "문을 연 것은 지난밤의 일이다. have p.p.를 본다."
+    },
+    {
+     "do": "뜻 고르기",
+     "say": "증거로 확신한다. must have left다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "때",
+     "why": "must leave는 지금이나 앞으로의 의무다"
+    },
+    {
+     "at": 1,
+     "tag": "뜻",
+     "why": "열어 두었어야 했다는 말이 되어 어색하다"
+    },
+    {
+     "at": 3,
+     "tag": "때",
+     "why": "would leave는 지난밤의 확신을 담지 못한다"
+    }
+   ]
+  },
+  {
+   "title": "G2 문장: 헛수고",
+   "text": "We {{y|____}} extra blankets, since the cabin {{g|turned out to have}} more than enough.",
+   "options": [
+    "needn't have packed",
+    "mustn't pack",
+    "couldn't have packed",
+    "had better not pack"
+   ],
+   "answer": 0,
+   "walk": [
+    {
+     "do": "뒷말 읽기",
+     "say": "산장에 담요가 넉넉했다는 것을 나중에 알았다."
+    },
+    {
+     "do": "때와 사실",
+     "say": "이미 담요를 챙겨 간 뒤의 말이다."
+    },
+    {
+     "do": "뜻 고르기",
+     "say": "했는데 필요 없었다는 needn't have packed다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 1,
+     "tag": "뜻",
+     "why": "앞으로 챙기면 안 된다는 금지다"
+    },
+    {
+     "at": 2,
+     "tag": "뜻",
+     "why": "챙겼을 리 없다는 추측이라 우리 일에 어색하다"
+    },
+    {
+     "at": 3,
+     "tag": "때",
+     "why": "had better not은 앞일의 충고다"
+    }
+   ]
+  },
+  {
+   "title": "G3 오류 찾기",
+   "text": "(a) A: My wrist hurts from all this gardening.\n(b) B: You {{y|had better to}} {{g|rest}} it for a few days.\n(c) A: I {{g|might as well}}. Nothing else needs planting.\n(d) B: And you {{g|should have worn}} a support {{p|from the start}}.",
+   "question": "문법적으로 틀린 문장을 고른다.",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "(d)"
+   ],
+   "answer": 1,
+   "walk": [
+    {
+     "do": "조동사 뒤 보기",
+     "say": "조동사 덩어리 뒤에 원형이 왔는지 차례로 본다."
+    },
+    {
+     "do": "(b) 확인",
+     "say": "had better 뒤에 to가 끼어 있다."
+    },
+    {
+     "do": "확정",
+     "say": "had better rest로 고친다."
+    }
+   ],
+   "wrong": [
+    {
+     "at": 0,
+     "tag": "맞음",
+     "why": "hurts from은 지금의 통증과 원인을 말한다"
+    },
+    {
+     "at": 2,
+     "tag": "맞음",
+     "why": "might as well 뒤의 rest가 생략된 말이다"
+    },
+    {
+     "at": 3,
+     "tag": "맞음",
+     "why": "처음부터 했어야 할 일이라 should have p.p.다"
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "지난 추측에 원형",
+   "bad": "He is not here. He must miss the bus.",
+   "good": "He is not here. He must have missed the bus.",
+   "why": "지난 일의 추측은 have p.p.를 쓴다."
+  },
+  {
+   "name": "mustn't와 don't have to",
+   "bad": "You must not come if you are busy.",
+   "good": "You don't have to come if you are busy.",
+   "why": "안 와도 된다는 말은 금지가 아니라 불필요다."
+  },
+  {
+   "name": "확신의 부정에 mustn't",
+   "bad": "She mustn't have seen it; she was asleep then.",
+   "good": "She can't have seen it; she was asleep then.",
+   "why": "했을 리 없다는 주로 can't have p.p.로 쓴다."
+  },
+  {
+   "name": "used to와 be used to",
+   "bad": "I am used to live in a small town.",
+   "good": "I used to live in a small town.",
+   "why": "예전의 일은 used to + 원형이다."
+  },
+  {
+   "name": "not의 자리",
+   "bad": "You had not better call now.",
+   "good": "You had better not call now.",
+   "why": "not은 had better 뒤에 온다."
+  },
+  {
+   "name": "조동사 두 개",
+   "bad": "We will can meet on Friday.",
+   "good": "We will be able to meet on Friday.",
+   "why": "조동사는 나란히 쓰지 않는다."
+  },
+  {
+   "name": "could로 한 번의 성공",
+   "bad": "The door was locked, but I could get in.",
+   "good": "The door was locked, but I managed to get in.",
+   "why": "과거에 한 번 해낸 일은 주로 was able to나 managed to다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "지난 일을 추측한다",
+   "lead": "확신의 정도에 맞춰 조동사를 고른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "must have p.p.",
+     "ko": "~했음이 틀림없다",
+     "ex": "The shelves are empty. They must have sold everything.",
+     "exKo": "선반이 비었다. 다 판 것이 틀림없다."
+    },
+    {
+     "en": "can't have p.p.",
+     "ko": "~했을 리가 없다",
+     "ex": "He can't have painted it; he was abroad.",
+     "exKo": "그가 칠했을 리 없다. 외국에 있었다."
+    },
+    {
+     "en": "couldn't have p.p.",
+     "ko": "~했을 리가 없다. can't have p.p.와 비슷하다",
+     "ex": "She couldn't have heard us through that wall.",
+     "exKo": "그 벽 너머로 우리 말을 들었을 리 없다."
+    },
+    {
+     "en": "may have p.p. / might have p.p.",
+     "ko": "~했을지도 모른다",
+     "ex": "I may have left my scarf at the bakery.",
+     "exKo": "빵집에 목도리를 두고 왔을지도 모른다."
+    },
+    {
+     "en": "could have p.p. (추측)",
+     "ko": "~했을 수도 있다",
+     "ex": "The cat could have slipped out the window.",
+     "exKo": "고양이가 창문으로 나갔을 수도 있다."
+    },
+    {
+     "en": "should have p.p. (추측)",
+     "ko": "지금쯤 ~했을 것이다",
+     "ex": "The parcel was sent Monday, so it should have arrived.",
+     "exKo": "소포를 월요일에 보냈으니 도착했을 것이다."
+    }
+   ]
+  },
+  {
+   "title": "지난 일의 후회와 결과",
+   "lead": "실제로는 어땠는지를 함께 떠올린다",
+   "view": "says",
+   "items": [
+    {
+     "en": "I {{y|should have}} booked earlier.",
+     "ko": "예약을 일찍 안 했다"
+    },
+    {
+     "en": "You {{y|shouldn't have}} washed it in hot water.",
+     "ko": "뜨거운 물에 빨아 버렸다"
+    },
+    {
+     "en": "She {{y|ought to have}} apologized.",
+     "ko": "사과했어야 하는데 안 했다"
+    },
+    {
+     "en": "I {{y|could have}} won that race.",
+     "ko": "이길 수 있었지만 졌다"
+    },
+    {
+     "en": "We {{y|would have}} joined you.",
+     "ko": "함께했겠지만 못 했다"
+    },
+    {
+     "en": "He {{y|was supposed to}} lock up.",
+     "ko": "잠그기로 되어 있었다. 대개 안 했다는 뜻이다"
+    }
+   ]
+  },
+  {
+   "title": "needn't have와 구별",
+   "lead": "needn't have는 했다는 뜻이고, didn't need to는 했는지까지는 말하지 않는다",
+   "view": "pair",
+   "items": [
+    {
+     "en": "needn't have cooked",
+     "ko": "요리를 함",
+     "form": "didn't need to cook",
+     "ex": "You needn't have cooked; we ate on the way.",
+     "exKo": "요리할 필요 없었는데. 우리는 오다가 먹었어."
+    },
+    {
+     "en": "needn't have hurried",
+     "ko": "서두름",
+     "form": "didn't need to hurry",
+     "ex": "We needn't have hurried; the show started late.",
+     "exKo": "서두를 필요 없었다. 공연이 늦게 시작했다."
+    },
+    {
+     "en": "needn't have brought one",
+     "ko": "가져옴",
+     "form": "didn't need to bring one",
+     "ex": "I needn't have brought one; they give them out.",
+     "exKo": "가져올 필요 없었다. 나눠 준다."
+    }
+   ],
+   "heads": [
+    "했는데 헛일",
+    "필요가 없었다"
+   ]
+  },
+  {
+   "title": "의무와 금지",
+   "lead": "부정하면 뜻이 크게 갈린다",
+   "view": "words",
+   "items": [
+    {
+     "en": "must + 원형",
+     "ko": "꼭 해야 한다",
+     "ex": "You must wear a life jacket on the boat.",
+     "exKo": "배에서는 구명조끼를 입어야 한다."
+    },
+    {
+     "en": "have to + 원형",
+     "ko": "해야 한다. 과거는 had to",
+     "ex": "I had to repair the gate yesterday.",
+     "exKo": "어제 대문을 고쳐야 했다."
+    },
+    {
+     "en": "must not",
+     "ko": "하면 안 된다",
+     "ex": "You must not feed the fish.",
+     "exKo": "물고기에게 먹이를 주면 안 된다."
+    },
+    {
+     "en": "don't have to / need not",
+     "ko": "할 필요가 없다",
+     "ex": "You don't have to tip here.",
+     "exKo": "여기서는 팁을 줄 필요가 없다."
+    },
+    {
+     "en": "be supposed to",
+     "ko": "~하기로 되어 있다",
+     "ex": "We are supposed to sort the bottles.",
+     "exKo": "병을 분리하기로 되어 있다."
+    }
+   ]
+  },
+  {
+   "title": "충고와 선택",
+   "lead": "뒤에 원형이 온다. 부정 위치를 본다",
+   "view": "words",
+   "items": [
+    {
+     "en": "had better + 원형",
+     "ko": "~하는 게 좋다. 안 하면 탈이 난다",
+     "ex": "You'd better take an umbrella.",
+     "exKo": "우산을 챙기는 게 좋다."
+    },
+    {
+     "en": "had better not + 원형",
+     "ko": "~하지 않는 게 좋다",
+     "ex": "We'd better not wake the baby.",
+     "exKo": "아기를 깨우지 않는 게 좋다."
+    },
+    {
+     "en": "ought to / ought not to",
+     "ko": "~해야 한다 / 안 된다",
+     "ex": "You ought not to skip meals.",
+     "exKo": "끼니를 거르면 안 된다."
+    },
+    {
+     "en": "would rather A than B",
+     "ko": "B보다 A를 하겠다",
+     "ex": "I would rather cycle than drive.",
+     "exKo": "운전하느니 자전거를 타겠다."
+    },
+    {
+     "en": "would rather not",
+     "ko": "~하고 싶지 않다",
+     "ex": "I'd rather not sing tonight.",
+     "exKo": "오늘 밤은 노래하지 않겠다."
+    }
+   ]
+  },
+  {
+   "title": "may, might가 든 말",
+   "lead": "모양이 비슷해도 뜻이 다르다",
+   "view": "words",
+   "items": [
+    {
+     "en": "may as well / might as well",
+     "ko": "그러는 편이 낫다. 딱히 다른 수가 없다",
+     "ex": "The rain will not stop, so we might as well stay.",
+     "exKo": "비가 안 그치니 그냥 있는 게 낫겠다."
+    },
+    {
+     "en": "may well + 원형",
+     "ko": "~할 가능성이 크다",
+     "ex": "Fares may well rise next year.",
+     "exKo": "내년에 요금이 오를 가능성이 크다."
+    },
+    {
+     "en": "may well + 원형 (당연)",
+     "ko": "~하는 것도 당연하다",
+     "ex": "You may well ask why I left.",
+     "exKo": "내가 왜 떠났는지 물을 만도 하다."
+    },
+    {
+     "en": "may + 주어 + 원형",
+     "ko": "~하기를 빈다. 격식 있는 말",
+     "ex": "May you both be happy.",
+     "exKo": "두 분 행복하기를 빈다."
+    }
+   ]
+  },
+  {
+   "title": "cannot이 든 관용 표현",
+   "lead": "뒤에 오는 모양까지 외운다",
+   "view": "words",
+   "items": [
+    {
+     "en": "cannot help -ing",
+     "ko": "~하지 않을 수 없다",
+     "ex": "I cannot help laughing at his jokes.",
+     "exKo": "그의 농담에는 웃지 않을 수 없다."
+    },
+    {
+     "en": "cannot help but + 원형",
+     "ko": "~하지 않을 수 없다",
+     "ex": "We could not help but notice the smell.",
+     "exKo": "냄새를 알아차리지 않을 수 없었다."
+    },
+    {
+     "en": "cannot but + 원형",
+     "ko": "~할 수밖에 없다. 격식",
+     "ex": "One cannot but admire her patience.",
+     "exKo": "그녀의 인내심은 감탄할 수밖에 없다."
+    },
+    {
+     "en": "have no choice but to",
+     "ko": "~하는 수밖에 없다",
+     "ex": "We had no choice but to walk.",
+     "exKo": "걷는 수밖에 없었다."
+    },
+    {
+     "en": "cannot ~ too",
+     "ko": "아무리 ~해도 지나치지 않다",
+     "ex": "You cannot be too careful with knives.",
+     "exKo": "칼은 아무리 조심해도 지나치지 않다."
+    },
+    {
+     "en": "cannot ~ without -ing",
+     "ko": "~하면 꼭 ~한다",
+     "ex": "I cannot see this photo without smiling.",
+     "exKo": "이 사진을 보면 꼭 웃게 된다."
+    }
+   ]
+  },
+  {
+   "title": "used to 세 가지",
+   "lead": "to 앞의 말과 뒤의 모양을 본다",
+   "view": "words",
+   "items": [
+    {
+     "en": "used to + 원형",
+     "ko": "예전에는 ~했다. 지금은 아니다",
+     "ex": "I used to swim every morning.",
+     "exKo": "예전에는 매일 아침 수영했다."
+    },
+    {
+     "en": "be used to + -ing / 명사",
+     "ko": "~에 익숙하다",
+     "ex": "She is used to working at night.",
+     "exKo": "그녀는 밤일에 익숙하다."
+    },
+    {
+     "en": "get used to + -ing / 명사",
+     "ko": "~에 익숙해지다",
+     "ex": "You will get used to the cold.",
+     "exKo": "추위에 익숙해질 것이다."
+    },
+    {
+     "en": "be used to + 원형",
+     "ko": "~하는 데 쓰인다",
+     "ex": "This brush is used to clean bottles.",
+     "exKo": "이 솔은 병을 닦는 데 쓰인다."
+    },
+    {
+     "en": "didn't use to / did ~ use to",
+     "ko": "did 뒤에는 use to로 쓴다",
+     "ex": "I didn't use to like olives.",
+     "exKo": "예전에는 올리브를 안 좋아했다."
+    }
+   ]
+  },
+  {
+   "title": "used to와 would",
+   "lead": "과거 상태는 would로 말하지 않는다",
+   "view": "pair",
+   "items": [
+    {
+     "en": "used to fish",
+     "ko": "반복한 동작",
+     "form": "would fish",
+     "ex": "As a boy, he would fish after school.",
+     "exKo": "어릴 때 그는 방과 후 낚시를 하곤 했다."
+    },
+    {
+     "en": "used to sit",
+     "ko": "되풀이한 버릇",
+     "form": "would sit",
+     "ex": "She would sit by the window for hours.",
+     "exKo": "그녀는 몇 시간씩 창가에 앉아 있곤 했다."
+    },
+    {
+     "en": "used to have",
+     "ko": "과거 상태",
+     "form": "would 불가",
+     "ex": "I used to have long hair.",
+     "exKo": "예전에는 머리가 길었다."
+    },
+    {
+     "en": "There used to be",
+     "ko": "과거에 있었음",
+     "form": "would 불가",
+     "ex": "There used to be a well here.",
+     "exKo": "여기에는 우물이 있었다."
+    }
+   ],
+   "heads": [
+    "used to",
+    "would"
+   ]
+  },
+  {
+   "title": "can, could, was able to",
+   "lead": "과거에 한 번 해낸 일은 따로 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "could + 원형",
+     "ko": "과거에 늘 할 수 있던 능력",
+     "ex": "At ten, I could juggle.",
+     "exKo": "열 살 때 저글링을 할 수 있었다."
+    },
+    {
+     "en": "was able to / managed to",
+     "ko": "그때 실제로 해냈다",
+     "ex": "We were able to catch the last bus.",
+     "exKo": "마지막 버스를 잡아 탔다."
+    },
+    {
+     "en": "couldn't",
+     "ko": "못 했다. 한 번의 일에도 쓴다",
+     "ex": "I couldn't open the jar.",
+     "exKo": "병을 열지 못했다."
+    },
+    {
+     "en": "could + see / hear",
+     "ko": "감각 동사는 한 번에도 could",
+     "ex": "I could hear an owl outside.",
+     "exKo": "밖에서 부엉이 소리가 들렸다."
+    },
+    {
+     "en": "will be able to",
+     "ko": "미래의 능력. will can은 없다",
+     "ex": "Soon you will be able to read it.",
+     "exKo": "곧 그것을 읽을 수 있게 된다."
+    }
+   ]
+  },
+  {
+   "title": "대화에서 쓰는 말투",
+   "lead": "부탁, 제안, 허락을 부드럽게 말한다",
+   "view": "words",
+   "items": [
+    {
+     "en": "Would you mind -ing?",
+     "ko": "~해 주겠어? No가 승낙",
+     "ex": "Would you mind holding this?",
+     "exKo": "이것 좀 들어 주겠어?"
+    },
+    {
+     "en": "Could you ~?",
+     "ko": "~해 줄래?",
+     "ex": "Could you pass the salt?",
+     "exKo": "소금 좀 건네줄래?"
+    },
+    {
+     "en": "May I ~?",
+     "ko": "~해도 될까?",
+     "ex": "May I try this on?",
+     "exKo": "이거 입어 봐도 될까?"
+    },
+    {
+     "en": "Shall I / Shall we ~?",
+     "ko": "내가 ~할까, 우리 ~할까",
+     "ex": "Shall I water the roses?",
+     "exKo": "장미에 물을 줄까?"
+    },
+    {
+     "en": "You might want to ~",
+     "ko": "~하는 게 어때. 조심스러운 충고",
+     "ex": "You might want to check the oven.",
+     "exKo": "오븐을 확인해 보는 게 좋겠다."
+    }
+   ]
+  },
+  {
+   "title": "조동사 뒤의 모양",
+   "lead": "왼쪽은 틀린 모양, 오른쪽이 맞는 모양",
+   "view": "swap",
+   "items": [
+    {
+     "en": "can to swim",
+     "ko": "수영할 수 있다",
+     "form": "can swim",
+     "ex": "He can swim well.",
+     "exKo": "그는 수영을 잘한다."
+    },
+    {
+     "en": "must has left",
+     "ko": "떠난 게 틀림없다",
+     "form": "must have left",
+     "ex": "She must have left.",
+     "exKo": "그녀는 떠난 것이 틀림없다."
+    },
+    {
+     "en": "should of called",
+     "ko": "전화했어야 했다",
+     "form": "should have called",
+     "ex": "You should have called.",
+     "exKo": "전화했어야지."
+    },
+    {
+     "en": "had better to go",
+     "ko": "가는 게 좋다",
+     "form": "had better go",
+     "ex": "You had better go now.",
+     "exKo": "지금 가는 게 좋다."
+    },
+    {
+     "en": "would rather to stay",
+     "ko": "머무르겠다",
+     "form": "would rather stay",
+     "ex": "I would rather stay home.",
+     "exKo": "집에 있겠다."
+    }
+   ]
+  },
+  {
+   "title": "통째로 굳은 조동사 말",
+   "lead": "낱말 뜻이 아니라 덩어리 뜻으로 안다",
+   "view": "words",
+   "items": [
+    {
+     "en": "I wouldn't miss it for anything.",
+     "ko": "무슨 일이 있어도 꼭 간다",
+     "ex": "Your concert? I wouldn't miss it for anything.",
+     "exKo": "네 연주회? 무슨 일이 있어도 갈게."
+    },
+    {
+     "en": "I couldn't care less.",
+     "ko": "전혀 상관없다",
+     "ex": "I couldn't care less who wins.",
+     "exKo": "누가 이기든 전혀 상관없다."
+    },
+    {
+     "en": "You can say that again.",
+     "ko": "정말 맞는 말이다",
+     "ex": "A: It's hot. B: You can say that again.",
+     "exKo": "덥다. 정말 그래."
+    },
+    {
+     "en": "It can't be helped.",
+     "ko": "어쩔 수 없다",
+     "ex": "The trip is off. It can't be helped.",
+     "exKo": "여행은 취소다. 어쩔 수 없다."
+    },
+    {
+     "en": "I wouldn't know.",
+     "ko": "나야 모르지",
+     "ex": "I wouldn't know. I've never been there.",
+     "exKo": "나야 모르지. 가 본 적이 없어."
+    },
+    {
+     "en": "I wouldn't dream of -ing.",
+     "ko": "~할 생각은 꿈에도 없다",
+     "ex": "I wouldn't dream of leaving without you.",
+     "exKo": "너를 두고 갈 생각은 꿈에도 없다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "A: The bakery's lights are off.\nB: They ____ early today. It's only four.",
+   "options": [
+    "must close",
+    "must have closed",
+    "should close",
+    "had better close"
+   ],
+   "answer": 1,
+   "why": "불이 꺼진 지금의 증거로 지난 일을 확신하므로 must have p.p.다."
+  },
+  {
+   "q": "A: I think Junho ate your sandwich.\nB: He ____. He has been at a workshop in another city all day.",
+   "options": [
+    "must have",
+    "should have",
+    "needn't have",
+    "can't have"
+   ],
+   "answer": 3,
+   "why": "다른 도시에 있었으니 했을 리가 없다."
+  },
+  {
+   "q": "I can't find my library card. I ____ it in the coat I lent to my brother.",
+   "options": [
+    "might have left",
+    "must leave",
+    "should leave",
+    "would leave"
+   ],
+   "answer": 0,
+   "why": "확실하지 않은 지난 일은 might have p.p.다."
+  },
+  {
+   "q": "A: My sweater shrank to half its size.\nB: You ____ it in hot water. The label says cold only.",
+   "options": [
+    "couldn't have washed",
+    "needn't wash",
+    "shouldn't have washed",
+    "mustn't wash"
+   ],
+   "answer": 2,
+   "why": "이미 해 버린 잘못이라 shouldn't have p.p.다."
+  },
+  {
+   "q": "I ____ all those chairs. The hall already had plenty.",
+   "options": [
+    "mustn't have carried",
+    "needn't have carried",
+    "can't have carried",
+    "wouldn't carry"
+   ],
+   "answer": 1,
+   "why": "날랐는데 필요 없었으므로 needn't have p.p.다."
+  },
+  {
+   "q": "Admission is free on Sundays, so you ____ buy a ticket.",
+   "options": [
+    "must not",
+    "had better not to",
+    "ought not",
+    "don't have to"
+   ],
+   "answer": 3,
+   "why": "필요가 없다는 뜻은 don't have to다."
+  },
+  {
+   "q": "A: Should we tell Mom about the broken vase now?\nB: We'd better ____ until after dinner.",
+   "options": [
+    "not mention it",
+    "not to mention it",
+    "don't mention it",
+    "not mentioning it"
+   ],
+   "answer": 0,
+   "why": "had better의 부정은 had better not + 원형이다."
+  },
+  {
+   "q": "A: The last train has gone.\nB: Then we ____ share a taxi. There's nothing else.",
+   "options": [
+    "would rather to",
+    "used to",
+    "might as well",
+    "may well have"
+   ],
+   "answer": 2,
+   "why": "다른 수가 없어 그러는 편이 낫다는 말이다."
+  },
+  {
+   "q": "When the clown tripped over his own shoes, I couldn't help ____.",
+   "options": [
+    "to laugh",
+    "laugh",
+    "laughed",
+    "laughing"
+   ],
+   "answer": 3,
+   "why": "cannot help 뒤는 -ing다."
+  },
+  {
+   "q": "The road was flooded, so we had no choice but ____ back.",
+   "options": [
+    "turning",
+    "to turn",
+    "turned",
+    "turn to"
+   ],
+   "answer": 1,
+   "why": "have no choice but 뒤는 to + 원형이다."
+  },
+  {
+   "q": "There ____ a cinema on this corner before the bank was built.",
+   "options": [
+    "would be",
+    "was used to be",
+    "used to be",
+    "used to being"
+   ],
+   "answer": 2,
+   "why": "과거에 있었던 상태는 used to be다."
+  },
+  {
+   "q": "A: Isn't the early shift hard for you?\nB: Not anymore. I'm used to ____ at five.",
+   "options": [
+    "getting up",
+    "get up",
+    "got up",
+    "have got up"
+   ],
+   "answer": 0,
+   "why": "be used to의 to는 전치사라 -ing다."
+  },
+  {
+   "q": "This small hammer ____ crack the shells of nuts.",
+   "options": [
+    "used to be",
+    "is used to being",
+    "used to have",
+    "is used to"
+   ],
+   "answer": 3,
+   "why": "~하는 데 쓰인다는 be used to + 원형이다."
+  },
+  {
+   "q": "The boat's engine failed, but we ____ row back to shore before dark.",
+   "options": [
+    "could have",
+    "were able to",
+    "used to",
+    "had better to"
+   ],
+   "answer": 1,
+   "why": "그때 실제로 해낸 일은 was able to를 쓴다."
+  },
+  {
+   "q": "A: Will you come to my graduation?\nB: Of course. I _____ it for anything.",
+   "options": [
+    "mustn't miss",
+    "can't have missed",
+    "wouldn't miss",
+    "shouldn't have missed"
+   ],
+   "answer": 2,
+   "why": "wouldn't miss it for anything은 꼭 간다는 굳은 말이다."
+  },
+  {
+   "q": "A: Would you mind closing the window?\nB: ____ It is getting chilly.",
+   "options": [
+    "Not at all.",
+    "Yes, I would.",
+    "No, you shouldn't.",
+    "Yes, I do mind."
+   ],
+   "answer": 0,
+   "why": "mind를 쓴 부탁은 부정으로 답해야 승낙이다."
+  },
+  {
+   "q": "문법이 틀린 문장을 고른다.",
+   "options": [
+    "A: The cake is completely flat.",
+    "B: Oh no. I think I must forget the baking powder.",
+    "A: We can still serve it with cream.",
+    "B: Good idea. Nobody has to know."
+   ],
+   "answer": 1,
+   "why": "지난 일의 추측이라 must have forgotten이어야 한다."
+  },
+  {
+   "q": "문법이 틀린 문장을 고른다.",
+   "options": [
+    "My grandmother ran a flower shop for many years.",
+    "She would rise before dawn to visit the market.",
+    "She would own a small blue truck in those days.",
+    "I still cannot smell lilies without thinking of her."
+   ],
+   "answer": 2,
+   "why": "own은 상태라 would를 못 쓰고 used to own이나 owned로 쓴다."
+  },
+  {
+   "q": "A: I waited outside the gym for half an hour.\nB: Sorry. I ____ you that practice was off.",
+   "options": [
+    "must have told",
+    "should have told",
+    "should tell",
+    "had better tell"
+   ],
+   "answer": 1,
+   "why": "알렸어야 하는데 안 했으므로 should have p.p.다."
+  },
+  {
+   "q": "Given how popular her first album was, the second ____ sell out on the first day.",
+   "options": [
+    "may as well",
+    "had better",
+    "would rather",
+    "may well"
+   ],
+   "answer": 3,
+   "why": "가능성이 크다는 뜻은 may well이다."
+  }
+ ]
+}

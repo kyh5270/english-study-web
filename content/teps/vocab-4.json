@@ -1,0 +1,782 @@
+[
+  {
+    "id": "v1-4-01",
+    "part": "V1",
+    "set": 4,
+    "passage": "A: How are you getting on with your new flatmate?\nB: Like a house on ____. We were trading recipes within an hour.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "fire",
+          "sale",
+          "hill",
+          "wheels"
+        ],
+        "answer": 0,
+        "explain": "금세 죽이 맞아 친해졌다는 뜻은 like a house on fire이다. on wheels는 '아주 순조롭게'라는 뜻으로 runs on wheels처럼 쓰며 a house와 결합하지 않는다.",
+        "tag": "관용 표현"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "like a house on fire",
+        "ko": "금세 친해지는"
+      }
+    ]
+  },
+  {
+    "id": "v1-4-02",
+    "part": "V1",
+    "set": 4,
+    "passage": "A: Our app developer quit two days before the release.\nB: Wow, that leaves you in a real ____.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "paste",
+          "syrup",
+          "sauce",
+          "pickle"
+        ],
+        "answer": 3,
+        "explain": "곤란한 처지를 in a pickle이라고 한다. sauce, paste, syrup은 이 뜻의 관용구를 이루지 않는다.",
+        "tag": "관용 표현"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "in a pickle",
+        "ko": "곤경에 처한"
+      }
+    ]
+  },
+  {
+    "id": "v1-4-03",
+    "part": "V1",
+    "set": 4,
+    "passage": "A: The repair estimate came to six hundred. I offered four hundred.\nB: Why not ____ the difference and settle on five?",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "split",
+          "share",
+          "cut",
+          "break"
+        ],
+        "answer": 0,
+        "explain": "양쪽 금액의 중간에서 합의한다는 뜻은 split the difference이다. share는 나눠 가진다는 뜻이지 절충한다는 표현이 아니다.",
+        "tag": "관용 표현"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "split the difference",
+        "ko": "중간 금액으로 합의하다"
+      }
+    ]
+  },
+  {
+    "id": "v1-4-04",
+    "part": "V1",
+    "set": 4,
+    "passage": "A: I was going to sign up for the night hike, but I ____ out at the last minute.\nB: Was it the dark or the distance?",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "chickened",
+          "spaced",
+          "wiped",
+          "ruled"
+        ],
+        "answer": 0,
+        "explain": "겁이 나서 그만둔다는 뜻은 chicken out이다. wipe out은 완전히 없앤다는 뜻이다.",
+        "tag": "구동사"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "chicken out",
+        "ko": "겁먹고 빠지다"
+      }
+    ]
+  },
+  {
+    "id": "v1-4-06",
+    "part": "V1",
+    "set": 4,
+    "passage": "A: I'm thinking of telling my boss exactly what I think of the new rota.\nB: In the heat of the moment? Sleep on it, or you might say something you can't ____.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "call back",
+          "take back",
+          "take down",
+          "hold back"
+        ],
+        "answer": 1,
+        "explain": "이미 한 말을 취소한다는 뜻은 take back이다. hold back은 말하기 전에 참는다는 뜻이라 you can't와 이어지면 문맥에 맞지 않는다.",
+        "tag": "구동사"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "take back",
+        "ko": "(한 말을) 취소하다"
+      }
+    ]
+  },
+  {
+    "id": "v1-4-07",
+    "part": "V1",
+    "set": 4,
+    "passage": "A: The last bus had already started moving when I waved.\nB: But you got on? Talk about the ____ of time.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "brink",
+          "nick",
+          "tip",
+          "edge"
+        ],
+        "answer": 1,
+        "explain": "아슬아슬하게 때맞췄다는 뜻은 in the nick of time에서 온 표현이다. edge나 brink는 '직전 상태'를 말할 때 on the ... of로 쓴다.",
+        "tag": "관용 표현"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "in the nick of time",
+        "ko": "아슬아슬하게 때맞춰"
+      }
+    ]
+  },
+  {
+    "id": "v1-4-08",
+    "part": "V1",
+    "set": 4,
+    "passage": "A: Do you really need a car now that you've moved downtown?\nB: Not really. I can ____ without one.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "get through to",
+          "get ahead",
+          "get by",
+          "get over"
+        ],
+        "answer": 2,
+        "explain": "없이도 그럭저럭 지낸다는 뜻은 get by이다. get over는 어려움이나 병을 극복한다는 뜻이다.",
+        "tag": "구동사"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "get by",
+        "ko": "그럭저럭 지내다"
+      }
+    ]
+  },
+  {
+    "id": "v1-4-11",
+    "part": "V1",
+    "set": 4,
+    "passage": "A: Why don't you like the new account manager?\nB: I can't put my finger on it. Something about him just rubs me the wrong ____.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "end",
+          "side",
+          "way",
+          "turn"
+        ],
+        "answer": 2,
+        "explain": "이유 없이 거슬린다는 뜻은 rub someone the wrong way이다. side는 the wrong side of someone처럼 다른 표현에 쓴다.",
+        "tag": "관용 표현"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "rub someone the wrong way",
+        "ko": "~의 비위를 거스르다"
+      }
+    ]
+  },
+  {
+    "id": "v1-4-12",
+    "part": "V1",
+    "set": 4,
+    "passage": "A: He signed his message with just his initial. Do you think he's annoyed with me?\nB: You're ____ too much into it. He's probably just busy.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "putting",
+          "going",
+          "taking",
+          "reading"
+        ],
+        "answer": 3,
+        "explain": "별것 아닌 일에 지나친 의미를 부여한다는 뜻은 read too much into something이다. put much into는 노력이나 돈을 많이 들인다는 뜻이라 해석이 지나치다는 말이 되지 않는다.",
+        "tag": "관용 표현"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "read too much into",
+        "ko": "~에 지나친 의미를 두다"
+      }
+    ]
+  },
+  {
+    "id": "v1-4-14",
+    "part": "V1",
+    "set": 4,
+    "passage": "A: Has the contractor given you a finishing date?\nB: I've asked three times, but I can't ____ him down.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "stick",
+          "nail up",
+          "pin",
+          "hook"
+        ],
+        "answer": 2,
+        "explain": "확답을 받아 낸다는 뜻은 pin someone down이다. stick someone down은 이 뜻으로 쓰지 않는다.",
+        "tag": "구동사"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "pin someone down",
+        "ko": "~에게 확답을 받아 내다"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-01",
+    "part": "V2",
+    "set": 4,
+    "passage": "The pilot program gained little ____ until a popular local shop agreed to take part.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "tension",
+          "friction",
+          "traction",
+          "attraction"
+        ],
+        "answer": 2,
+        "explain": "지지나 관심을 얻기 시작한다는 연어는 gain traction이다. attraction은 '끌어당기는 매력'이라 gain little과 함께 이 뜻을 내지 않는다.",
+        "tag": "연어"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "gain traction",
+        "ko": "힘을 얻다"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-02",
+    "part": "V2",
+    "set": 4,
+    "passage": "The short trial period is designed to ____ out applicants who are not prepared for night work.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "trim",
+          "mow",
+          "prune",
+          "weed"
+        ],
+        "answer": 3,
+        "explain": "부적합한 사람을 걸러 낸다는 뜻은 weed out이다. mow, trim, prune은 식물을 다듬는 말이지만 out과 함께 '걸러 내다'라는 뜻이 되지 않는다.",
+        "tag": "구동사"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "weed out",
+        "ko": "걸러 내다"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-03",
+    "part": "V2",
+    "set": 4,
+    "passage": "The manager's remarks were meant to reassure the team, but the effect was quite the ____.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "opposed",
+          "opposite",
+          "opposition",
+          "opposing"
+        ],
+        "answer": 1,
+        "explain": "의도와 정반대라는 표현은 quite the opposite이다. opposed와 opposing은 형용사라 the 뒤에 홀로 올 수 없다.",
+        "tag": "의미 구별"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "quite the opposite",
+        "ko": "정반대"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-04",
+    "part": "V2",
+    "set": 4,
+    "passage": "Because the witness had a financial ____ in the outcome, the panel treated his testimony warily.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "bet",
+          "prize",
+          "stake",
+          "claim"
+        ],
+        "answer": 2,
+        "explain": "결과에 걸린 이해관계는 a stake in이다. claim은 on이나 to와 쓰는 '청구권'이라 빈칸 뒤 in과 맞지 않는다.",
+        "tag": "연어"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "have a stake in",
+        "ko": "~에 이해관계가 있다"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-05",
+    "part": "V2",
+    "set": 4,
+    "passage": "The first draft was so ____ that the editor cut it to a third of its length without losing a single idea.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "dense",
+          "vivid",
+          "verbose",
+          "succinct"
+        ],
+        "answer": 2,
+        "explain": "내용에 비해 말이 지나치게 많다는 뜻은 verbose이다. dense는 내용이 빽빽하다는 뜻이라 생각을 잃지 않고 삼분의 일로 줄였다는 설명과 맞지 않는다.",
+        "tag": "의미 구별"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "verbose",
+        "ko": "장황한"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-06",
+    "part": "V2",
+    "set": 4,
+    "passage": "The government is under pressure to ____ down on websites that sell unlicensed medicine.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "clasp",
+          "clump",
+          "clench",
+          "clamp"
+        ],
+        "answer": 3,
+        "explain": "강력히 단속한다는 뜻은 clamp down on이다. 나머지는 down on과 함께 이 뜻의 구동사를 만들지 않는다.",
+        "tag": "구동사"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "clamp down on",
+        "ko": "~을 엄중 단속하다"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-07",
+    "part": "V2",
+    "set": 4,
+    "passage": "The library's quiet reading room is at a ____ during exam season, when every seat is taken by eight.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "premium",
+          "price tag",
+          "bonus",
+          "profit"
+        ],
+        "answer": 0,
+        "explain": "구하기 어려워 귀하다는 표현은 at a premium이다. at a profit은 '이익을 남기고'라는 뜻이다.",
+        "tag": "관용 표현"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "at a premium",
+        "ko": "귀해서 구하기 힘든"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-08",
+    "part": "V2",
+    "set": 4,
+    "passage": "The scientists stressed that the technology is still in its ____ and may not be affordable for many years.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "birth",
+          "youthfulness",
+          "infancy",
+          "childhood"
+        ],
+        "answer": 2,
+        "explain": "발달 초기 단계라는 표현은 in its infancy이다. childhood는 사람의 어린 시절을 가리키며 이 관용 표현에 쓰지 않는다.",
+        "tag": "관용 표현"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "in its infancy",
+        "ko": "초기 단계에 있는"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-09",
+    "part": "V2",
+    "set": 4,
+    "passage": "Critics of the plan argue that building more lanes merely ____ traffic jams rather than preventing them.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "excuses",
+          "cancels",
+          "postpones",
+          "adjourns"
+        ],
+        "answer": 2,
+        "explain": "막는 것이 아니라 뒤로 미룰 뿐이라는 대조이므로 postpones가 맞다. adjourns는 회의나 재판을 휴정할 때 쓴다.",
+        "tag": "의미 구별"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "postpone",
+        "ko": "뒤로 미루다"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-10",
+    "part": "V2",
+    "set": 4,
+    "passage": "The rumor about layoffs spread so quickly that the director felt compelled to ____ it at once.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "squat",
+          "squeeze",
+          "quench",
+          "quash"
+        ],
+        "answer": 3,
+        "explain": "소문을 잠재운다는 연어는 quash a rumor이다. quench는 갈증이나 불을 끈다는 뜻이라 소문과 결합하지 않는다.",
+        "tag": "학술 어휘"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "quash a rumor",
+        "ko": "소문을 잠재우다"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-12",
+    "part": "V2",
+    "set": 4,
+    "passage": "Without fresh investment, the region's small dairies are likely to ____ out one by one.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "peter",
+          "melt",
+          "shrink",
+          "pale"
+        ],
+        "answer": 0,
+        "explain": "점점 줄어 사라진다는 뜻은 peter out이다. shrink는 '줄어들다'라는 뜻은 있지만 out과 함께 이 구동사를 만들지 않는다.",
+        "tag": "구동사"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "peter out",
+        "ko": "점차 사라지다"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-13",
+    "part": "V2",
+    "set": 4,
+    "passage": "Sponsored articles that look like news reports ____ the line between journalism and advertising.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "smear",
+          "fade",
+          "blot",
+          "blur"
+        ],
+        "answer": 3,
+        "explain": "둘의 경계를 흐린다는 연어는 blur the line between이다. fade는 주로 자동사로 색이나 기억이 희미해질 때 쓴다.",
+        "tag": "연어"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "blur the line",
+        "ko": "경계를 흐리다"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-14",
+    "part": "V2",
+    "set": 4,
+    "passage": "The bridge repairs are now ____ swing, with crews working in shifts around the clock.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "by entire",
+          "in full",
+          "on total",
+          "at whole"
+        ],
+        "answer": 1,
+        "explain": "한창 진행 중이라는 표현은 in full swing이다. 다른 전치사와 형용사 조합은 swing과 쓰이지 않는다.",
+        "tag": "관용 표현"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "in full swing",
+        "ko": "한창 진행 중인"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-15",
+    "part": "V2",
+    "set": 4,
+    "passage": "Some animals are remarkably ____ to the cold, surviving for months in water just above freezing.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "imperative",
+          "impartial",
+          "impatient",
+          "impervious"
+        ],
+        "answer": 3,
+        "explain": "영향을 받지 않는다는 뜻은 impervious to이다. impartial은 '공정한'이라는 뜻이다.",
+        "tag": "학술 어휘"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "impervious to",
+        "ko": "~의 영향을 받지 않는"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-16",
+    "part": "V2",
+    "set": 4,
+    "passage": "The company offered a voucher to ____ customers who had waited more than two hours for their orders.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "replicate",
+          "placate",
+          "implicate",
+          "duplicate"
+        ],
+        "answer": 1,
+        "explain": "화난 사람을 달랜다는 뜻은 placate이다. implicate는 범행 등에 연루시킨다는 뜻이다.",
+        "tag": "학술 어휘"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "placate",
+        "ko": "달래다"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-17",
+    "part": "V2",
+    "set": 4,
+    "passage": "The festival's success is largely ____ to the dozens of shop owners who donated food and space.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "caused",
+          "owing",
+          "resulting",
+          "thank"
+        ],
+        "answer": 1,
+        "explain": "덕분이라는 뜻의 형용사구는 owing to이다. resulting은 from이나 in과 쓰고 to와는 결합하지 않으며, caused는 뒤에 by가 온다.",
+        "tag": "의미 구별"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "owing to",
+        "ko": "~ 덕분인"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-18",
+    "part": "V2",
+    "set": 4,
+    "passage": "Tenants who ____ behind on their rent for three months may be asked to leave the building.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "fall",
+          "stay off",
+          "drop down",
+          "lag to"
+        ],
+        "answer": 0,
+        "explain": "지불이 밀린다는 표현은 fall behind on이다. drop down behind나 lag to behind는 쓰지 않는다.",
+        "tag": "구동사"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "fall behind on",
+        "ko": "(지불이) 밀리다"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-21",
+    "part": "V2",
+    "set": 4,
+    "passage": "Housing prices in the area have risen ____ with the arrival of two large technology firms.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "in step",
+          "in line of",
+          "at stride",
+          "on par of"
+        ],
+        "answer": 0,
+        "explain": "무엇과 보조를 맞춰 함께 움직인다는 표현은 in step with이다. on par와 in line은 with가 와야 하며 of를 붙일 수 없다.",
+        "tag": "관용 표현"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "in step with",
+        "ko": "~와 발맞추어"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-23",
+    "part": "V2",
+    "set": 4,
+    "passage": "The panel's members were chosen to ensure that rural and urban interests received ____ attention.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "equitable",
+          "equivalent to",
+          "equable",
+          "equivocal"
+        ],
+        "answer": 0,
+        "explain": "공평한 관심이라는 뜻은 equitable attention이다. equivocal은 '모호한', equable은 성격이나 기후가 온화하다는 뜻이다.",
+        "tag": "학술 어휘"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "equitable",
+        "ko": "공평한"
+      }
+    ]
+  },
+  {
+    "id": "v2-4-28",
+    "part": "V2",
+    "set": 4,
+    "passage": "Whether the discount will attract new members is anyone's ____.",
+    "questions": [
+      {
+        "prompt": "Choose the best answer for the blank.",
+        "options": [
+          "bet on",
+          "guess",
+          "wonder",
+          "doubt"
+        ],
+        "answer": 1,
+        "explain": "아무도 알 수 없다는 관용 표현은 anyone's guess이다. doubt와 wonder는 anyone's 뒤에서 이 뜻을 이루지 않는다.",
+        "tag": "관용 표현"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "anyone's guess",
+        "ko": "아무도 모르는 일"
+      }
+    ]
+  }
+]

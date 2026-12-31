@@ -1,0 +1,1122 @@
+{
+ "id": "speak-opinion",
+ "title": "의견 제시",
+ "summary": "의견, 첫 이유와 예와 결과, 둘째 이유, 마무리 순서로 60초를 채운다.",
+ "steps": [
+  {
+   "do": "준비: 편 정하기",
+   "seconds": 10,
+   "how": "사실과 달라도 된다. 이유와 예가 바로 떠오르는 쪽을 고른다."
+  },
+  {
+   "do": "준비: 이유와 경험",
+   "seconds": 35,
+   "how": "이유 두 개를 낱말로 정하고 첫 이유에 붙일 경험 하나를 언제, 무엇, 결과 순서로 떠올린다."
+  },
+  {
+   "do": "답: 의견",
+   "seconds": 8,
+   "how": "질문의 말을 받아 입장을 한두 문장으로 말한다. 첫 마디가 안 나오면 I think로 바로 연다. 질문은 화면에서 다시 본다."
+  },
+  {
+   "do": "답: 첫 이유와 경험",
+   "seconds": 27,
+   "how": "The main reason is that로 열고 For example로 내 경험을 세 문장쯤 말한 뒤 결과를 붙인다."
+  },
+  {
+   "do": "답: 다른 이유",
+   "seconds": 17,
+   "how": "Another reason is that 뒤에 이유 하나와 뒷받침 한 문장을 말한다."
+  },
+  {
+   "do": "답: 마무리",
+   "seconds": 8,
+   "how": "For these reasons 뒤에 입장을 다시 말하고 새 이유는 안 꺼낸다. 시간이 모자라면 문장을 끝내고 멈춘다."
+  }
+ ],
+ "worked": [
+  {
+   "title": "직원 식당",
+   "question": "질문: Do you agree or disagree that companies should offer a cafeteria for their employees? Give specific reasons and examples.",
+   "text": "I agree that companies should offer a cafeteria for their employees. I have two reasons. {{y|The main reason is that}} {{g|it saves a lot of time}}. {{y|For example,}} last year I worked at an office with no place to eat. I had to walk fifteen minutes to a restaurant and then wait in line. {{g|As a result,}} I often went back late and felt rushed all afternoon. With a cafeteria downstairs, I could have used that time to rest. {{y|Another reason is that}} {{g|eating together helps people get to know each other}}. {{y|At lunch,}} coworkers can talk about things other than work, {{y|and}} that makes teamwork much easier when they go back to their desks. {{y|Even though}} a cafeteria costs money, I still think it is worth it. {{y|For these reasons,}} I strongly believe companies should have one.",
+   "walk": [
+    {
+     "do": "편 정하기",
+     "say": "밥 먹으러 오가던 일이 떠오르는 찬성을 고른다."
+    },
+    {
+     "do": "이유 두 개",
+     "say": "첫째는 시간, 둘째는 동료 사이. 서로 겹치지 않는다."
+    },
+    {
+     "do": "경험",
+     "say": "last year, 걸어간 시간, 줄, 늦은 복귀 순서로 과거형을 쓴다."
+    },
+    {
+     "do": "둘째 이유",
+     "say": "점심 대화라는 장면 하나로 뒷받침한다."
+    },
+    {
+     "do": "인정하고 닫기",
+     "say": "비용을 인정한 뒤 그래도 값어치가 있다고 닫는다."
+    }
+   ]
+  },
+  {
+   "title": "셋 중 고르기: 집 고를 때",
+   "text": "Among these three, I think the location is the most important. I have two reasons. {{y|The main reason is that}} {{g|it decides how much time I spend on the road every day}}. {{y|For example,}} two years ago I rented a large, cheap room far from my office. I had to spend almost three hours a day on buses, {{g|so I was too tired to cook or exercise}}. {{y|Another reason is that}} {{g|a good location makes daily errands easy}}. {{y|When}} a market and a clinic are nearby, I do not need a car for small things, and I can finish them quickly on my way home. {{y|Even though}} rent and size also matter, I would be happy with a smaller room if it saved me time. {{y|For these reasons,}} I would choose the location first when looking for a place to live.",
+   "question": "질문: Which is the most important when choosing a place to live: the rent, the location, or the size of the home? Give reasons and examples.",
+   "walk": [
+    {
+     "do": "하나 고르기",
+     "say": "셋 가운데 경험이 바로 떠오르는 location을 고른다."
+    },
+    {
+     "do": "첫 문장",
+     "say": "Among these three, I think ~ is the most important로 연다."
+    },
+    {
+     "do": "경험",
+     "say": "멀고 싼 방에 살던 일을 시간과 결과로 말한다."
+    },
+    {
+     "do": "둘째 이유",
+     "say": "가까운 가게와 병원이라는 장면으로 뒷받침한다."
+    },
+    {
+     "do": "나머지 인정",
+     "say": "다른 둘도 중요하다고 한 문장만 인정하고 닫는다."
+    }
+   ]
+  },
+  {
+   "title": "단점 묻기: 재택근무",
+   "text": "I think there are two main disadvantages of working from home. {{y|The first one is that}} {{g|it is hard to separate work from rest}}. {{y|For example,}} when I worked in my bedroom last winter, I kept checking my email late at night, {{g|so I did not sleep well}}. The next morning, I often felt tired before I even started working. {{y|Another drawback is that}} {{g|people can feel lonely}}. {{y|At the office,}} I can ask a coworker a quick question and chat over lunch. {{y|At home,}} I sometimes spend the whole day without talking to anyone, {{y|and}} small problems take longer to solve. {{y|Of course,}} working from home saves travel time and money. {{y|However,}} I think these two problems are serious enough that companies should think about them carefully before letting people stay home every day.",
+   "question": "질문: What are the disadvantages of working from home? Give specific reasons and examples.",
+   "walk": [
+    {
+     "do": "질문 모양",
+     "say": "찬반이 아니라 단점을 묻는다. 편을 고르지 않고 단점 두 개를 말한다."
+    },
+    {
+     "do": "첫 문장",
+     "say": "two main disadvantages of -ing로 질문의 말을 받는다."
+    },
+    {
+     "do": "첫 단점",
+     "say": "일과 휴식이 섞인 일을 밤의 메일 확인으로 보여 준다."
+    },
+    {
+     "do": "둘째 단점",
+     "say": "Another drawback is that으로 열고 사무실과 집을 견준다."
+    },
+    {
+     "do": "닫기",
+     "say": "장점을 한 문장 인정하고 단점이 크다고 닫는다."
+    }
+   ]
+  },
+  {
+   "title": "방법 묻기: 직원 건강",
+   "text": "I think there are two good ways for companies to help their employees stay healthy. {{y|First,}} companies can give workers a short break for exercise. {{y|For example,}} my last office had a ten-minute stretching time every afternoon. This was very helpful because I usually sat at my desk all day. {{g|Because everyone joined, I did not feel shy,}} {{y|and}} after a few weeks my back hurt much less. {{y|Second,}} companies can offer healthy snacks. Many people eat cookies or chips at work {{g|because there is nothing else nearby}}. {{y|If}} there is fresh fruit in the kitchen, they will probably choose it more often. {{y|That way,}} {{g|workers can stay healthy without spending extra time or money}}. {{y|So}} I believe these two small changes would help a lot, and they would not cost the company very much.",
+   "question": "질문: What are some ways that companies can help their employees stay healthy? Give specific reasons and examples.",
+   "walk": [
+    {
+     "do": "질문 모양",
+     "say": "방법을 묻는다. 방법 두 개를 정하고 companies can으로 말한다."
+    },
+    {
+     "do": "첫 문장",
+     "say": "two good ways to ~로 개수를 먼저 알린다."
+    },
+    {
+     "do": "첫 방법",
+     "say": "예전 사무실의 스트레칭 시간을 과거형으로 말한다."
+    },
+    {
+     "do": "둘째 방법",
+     "say": "Second, they can으로 잇고 If로 달라질 일을 말한다."
+    },
+    {
+     "do": "닫기",
+     "say": "두 가지가 도움이 된다고 한 문장으로 닫는다."
+    }
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "name": "이유가 흐린 답",
+   "bad": "I agree. A cafeteria is good. It is very good for workers. They can eat. So I agree cafeteria.",
+   "good": "I agree, mainly because workers can save time. They do not have to walk far or wait in line.",
+   "why": "good만 되풀이하면 이유가 분명하지 않다. 무엇이 어떻게 좋은지 말한다."
+  },
+  {
+   "name": "예가 이유와 따로 놈",
+   "bad": "It saves time. For example, my company is very big.",
+   "good": "It saves time. For example, I used to spend thirty minutes going out for lunch.",
+   "why": "예는 바로 앞 이유가 참임을 보여야 한다."
+  },
+  {
+   "name": "양쪽 다 고르기",
+   "bad": "Both are good. It depends on people and situations.",
+   "good": "I prefer working in a team, although working alone has some good points.",
+   "why": "60초 안에 양쪽을 다 펴면 의견이 흐려진다. 한쪽을 고르고 반대는 한 문장만 인정한다."
+  },
+  {
+   "name": "동의 표현의 모양",
+   "bad": "I am agree with this idea.",
+   "good": "I agree with this idea.",
+   "why": "agree는 동사라 am을 붙이지 않는다."
+  },
+  {
+   "name": "although와 but 겹치기",
+   "bad": "Although it is expensive, but it is useful.",
+   "good": "Although it is expensive, it is useful.",
+   "why": "영어는 두 절을 잇는 말을 하나만 쓴다."
+  },
+  {
+   "name": "for example 뒤의 시제",
+   "bad": "For example, last year I take a class.",
+   "good": "For example, last year I took a class.",
+   "why": "지난 경험은 과거형으로 말한다."
+  },
+  {
+   "name": "마무리에서 새 이유",
+   "bad": "For these reasons, I agree. Also, it is cheap, and another thing is health.",
+   "good": "For these reasons, I agree that it is a good idea.",
+   "why": "끝에서 새 이유를 열면 설명 없이 끊긴다."
+  },
+  {
+   "name": "단점 질문에 장점 말하기",
+   "bad": "What are the disadvantages of online shopping? I think it is very convenient.",
+   "good": "I think there are two main disadvantages of online shopping.",
+   "why": "묻는 것이 단점이면 첫 문장에 disadvantages를 받아 말한다."
+  }
+ ],
+ "cards": [
+  {
+   "title": "다섯 칸 뼈대",
+   "lead": "의견 8초, 첫 이유와 예 27초, 둘째 이유 17초, 마무리 8초",
+   "view": "chain",
+   "items": [
+    {
+     "en": "I think that",
+     "ko": "의견",
+     "ex": "I think that flexible hours are helpful.",
+     "exKo": "유연 근무가 도움이 된다고 생각한다."
+    },
+    {
+     "en": "This is mainly because",
+     "ko": "이유",
+     "ex": "This is mainly because people can avoid rush hour.",
+     "exKo": "주로 출근 혼잡을 피할 수 있어서다."
+    },
+    {
+     "en": "When I worked at",
+     "ko": "경험",
+     "ex": "When I worked at a bank, I stood on a packed train for an hour.",
+     "exKo": "은행에 다닐 때 꽉 찬 열차에서 한 시간을 서 있었다."
+    },
+    {
+     "en": "Because of that,",
+     "ko": "결과",
+     "ex": "Because of that, I was tired before work started.",
+     "exKo": "그 때문에 일 시작 전부터 지쳤다."
+    },
+    {
+     "en": "So I strongly believe",
+     "ko": "마무리",
+     "ex": "So I strongly believe flexible hours are a good idea.",
+     "exKo": "그래서 유연 근무가 좋은 생각이라고 굳게 믿는다."
+    }
+   ]
+  },
+  {
+   "title": "의견 열기",
+   "lead": "질문 모양에 맞춰 고른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "I agree that",
+     "ko": "~라는 데 동의한다",
+     "ex": "I agree that schools should teach cooking.",
+     "exKo": "학교가 요리를 가르쳐야 한다는 데 동의한다."
+    },
+    {
+     "en": "I don't think",
+     "ko": "~라고 생각하지 않는다",
+     "ex": "I don't think meetings should be longer.",
+     "exKo": "회의가 더 길어져야 한다고 생각하지 않는다."
+    },
+    {
+     "en": "I prefer A to B",
+     "ko": "B보다 A가 좋다",
+     "ex": "I prefer mornings to evenings for study.",
+     "exKo": "공부는 저녁보다 아침이 좋다."
+    },
+    {
+     "en": "In my opinion,",
+     "ko": "내 생각에는",
+     "ex": "In my opinion, every office needs plants.",
+     "exKo": "내 생각에 사무실마다 화분이 필요하다."
+    },
+    {
+     "en": "I would choose A over B",
+     "ko": "B 대신 A를 고르겠다",
+     "ex": "I would choose experience over money.",
+     "exKo": "돈보다 경험을 고르겠다."
+    },
+    {
+     "en": "I disagree that ~ / I don't agree with the idea that",
+     "ko": "~에 반대한다",
+     "ex": "I don't agree with the idea that homework should be banned.",
+     "exKo": "숙제를 없애야 한다는 생각에 반대한다."
+    }
+   ]
+  },
+  {
+   "title": "질문을 의견 문장으로",
+   "lead": "질문의 말을 그대로 옮긴다",
+   "view": "swap",
+   "items": [
+    {
+     "en": "Do you agree that ~?",
+     "ko": "찬반",
+     "form": "I agree(또는 disagree) that ~.",
+     "ex": "Yes, I agree that children should do chores.",
+     "exKo": "아이도 집안일을 해야 한다는 데 동의한다."
+    },
+    {
+     "en": "Which do you prefer?",
+     "ko": "선택",
+     "form": "I prefer A to B.",
+     "ex": "I prefer cooking at home to eating out.",
+     "exKo": "외식보다 집 요리가 좋다."
+    },
+    {
+     "en": "What are the advantages of ~?",
+     "ko": "장점",
+     "form": "There are two main advantages.",
+     "ex": "There are two main advantages of living downtown.",
+     "exKo": "시내에 살면 큰 장점이 두 가지다."
+    },
+    {
+     "en": "What is the most important ~?",
+     "ko": "최우선",
+     "form": "The most important thing is ~.",
+     "ex": "The most important thing in a job is growth.",
+     "exKo": "일에서 가장 중요한 것은 성장이다."
+    }
+   ]
+  },
+  {
+   "title": "이유를 여는 말",
+   "lead": "두 이유의 머리말을 다르게 둔다",
+   "view": "words",
+   "items": [
+    {
+     "en": "The main reason is that",
+     "ko": "가장 큰 이유는",
+     "ex": "The main reason is that it saves money.",
+     "exKo": "가장 큰 이유는 돈이 절약되기 때문이다."
+    },
+    {
+     "en": "First of all,",
+     "ko": "우선",
+     "ex": "First of all, students can learn at their own speed.",
+     "exKo": "우선 학생이 자기 속도로 배운다."
+    },
+    {
+     "en": "Another reason is that",
+     "ko": "또 다른 이유는",
+     "ex": "Another reason is that it is good for health.",
+     "exKo": "또 다른 이유는 건강에 좋아서다."
+    },
+    {
+     "en": "On top of that,",
+     "ko": "게다가",
+     "ex": "On top of that, it reduces waste.",
+     "exKo": "게다가 쓰레기를 줄인다."
+    },
+    {
+     "en": "This is because",
+     "ko": "이는 ~ 때문이다",
+     "ex": "This is because people focus better in quiet places.",
+     "exKo": "조용한 곳에서 집중이 잘되기 때문이다."
+    }
+   ]
+  },
+  {
+   "title": "예와 결과",
+   "lead": "이유가 참임을 보여 준다",
+   "view": "words",
+   "items": [
+    {
+     "en": "For example, last year I",
+     "ko": "예를 들어 작년에 나는",
+     "ex": "For example, last year I joined a study group.",
+     "exKo": "예를 들어 작년에 스터디에 들었다."
+    },
+    {
+     "en": "In my case,",
+     "ko": "내 경우에는",
+     "ex": "In my case, I learn best by doing.",
+     "exKo": "내 경우 해 보면서 가장 잘 배운다."
+    },
+    {
+     "en": "As a result,",
+     "ko": "그 결과",
+     "ex": "As a result, my grades improved.",
+     "exKo": "그 결과 성적이 올랐다."
+    },
+    {
+     "en": "This allowed me to",
+     "ko": "덕분에 ~할 수 있었다",
+     "ex": "This allowed me to finish the work early.",
+     "exKo": "덕분에 일을 일찍 끝냈다."
+    },
+    {
+     "en": "If this had not happened,",
+     "ko": "그러지 않았다면",
+     "ex": "If this had not happened, I would have given up.",
+     "exKo": "그러지 않았다면 포기했을 것이다."
+    }
+   ]
+  },
+  {
+   "title": "어떤 질문에도 쓸 경험 틀",
+   "lead": "시기, 문제, 한 일, 결과를 채운다",
+   "view": "words",
+   "items": [
+    {
+     "en": "When I was a college student,",
+     "ko": "대학 시절에",
+     "ex": "When I was a college student, I worked at a cafe.",
+     "exKo": "대학 시절에 카페에서 일했다."
+    },
+    {
+     "en": "At first, I had trouble",
+     "ko": "처음에는 ~가 힘들었다",
+     "ex": "At first, I had trouble talking to customers.",
+     "exKo": "처음에는 손님에게 말 거는 게 힘들었다."
+    },
+    {
+     "en": "so I decided to",
+     "ko": "그래서 ~하기로 했다",
+     "ex": "I was nervous, so I decided to practice every day.",
+     "exKo": "긴장돼서 날마다 연습하기로 했다."
+    },
+    {
+     "en": "After a few months,",
+     "ko": "몇 달 뒤",
+     "ex": "After a few months, I became much more confident.",
+     "exKo": "몇 달 뒤 훨씬 자신 있어졌다."
+    },
+    {
+     "en": "That experience taught me",
+     "ko": "그 경험에서 배운 것",
+     "ex": "That experience taught me the value of patience.",
+     "exKo": "그 경험에서 참을성의 가치를 배웠다."
+    }
+   ]
+  },
+  {
+   "title": "남의 경험 틀",
+   "lead": "내 경험이 없으면 가까운 사람으로",
+   "view": "words",
+   "items": [
+    {
+     "en": "One of my friends",
+     "ko": "내 친구 하나가",
+     "ex": "One of my friends works from a shared office.",
+     "exKo": "친구 하나가 공유 사무실에서 일한다."
+    },
+    {
+     "en": "My older sister",
+     "ko": "우리 언니가",
+     "ex": "My older sister takes an online art class.",
+     "exKo": "언니는 온라인 미술 수업을 듣는다."
+    },
+    {
+     "en": "Before that,",
+     "ko": "그 전에는",
+     "ex": "Before that, she had no hobby at all.",
+     "exKo": "그 전에는 취미가 전혀 없었다."
+    },
+    {
+     "en": "Ever since,",
+     "ko": "그 뒤로 줄곧",
+     "ex": "Ever since, she has looked much happier.",
+     "exKo": "그 뒤로 훨씬 행복해 보인다."
+    }
+   ]
+  },
+  {
+   "title": "반대쪽 인정하기",
+   "lead": "한 문장만 인정하고 돌아온다",
+   "view": "words",
+   "items": [
+    {
+     "en": "Even though ~, I still think",
+     "ko": "~이지만 그래도",
+     "ex": "Even though it costs money, I still think it is useful.",
+     "exKo": "돈이 들지만 그래도 쓸모 있다고 본다."
+    },
+    {
+     "en": "Some people may say",
+     "ko": "~라는 사람도 있다",
+     "ex": "Some people may say it is boring, but I disagree.",
+     "exKo": "지루하다는 사람도 있지만 동의하지 않는다."
+    },
+    {
+     "en": "It is true that",
+     "ko": "~인 것은 맞다",
+     "ex": "It is true that it takes time, but the result is worth it.",
+     "exKo": "시간이 드는 건 맞지만 결과는 값지다."
+    },
+    {
+     "en": "Of course,",
+     "ko": "물론",
+     "ex": "Of course, there are some risks. However, they are small.",
+     "exKo": "물론 위험도 있다. 하지만 작다."
+    },
+    {
+     "en": "However,",
+     "ko": "하지만",
+     "ex": "However, the benefits are much bigger.",
+     "exKo": "하지만 이점이 훨씬 크다."
+    }
+   ]
+  },
+  {
+   "title": "마무리",
+   "lead": "시간에 맞춰 길고 짧은 것을 고른다",
+   "view": "words",
+   "items": [
+    {
+     "en": "For these reasons,",
+     "ko": "이런 이유로",
+     "ex": "For these reasons, I agree with the idea.",
+     "exKo": "이런 이유로 그 생각에 동의한다."
+    },
+    {
+     "en": "That is why",
+     "ko": "그래서",
+     "ex": "That is why I prefer small classes.",
+     "exKo": "그래서 작은 수업이 좋다."
+    },
+    {
+     "en": "So, overall,",
+     "ko": "그러니 전체적으로",
+     "ex": "So, overall, I believe it is a good change.",
+     "exKo": "전체적으로 좋은 변화라고 믿는다."
+    },
+    {
+     "en": "Therefore,",
+     "ko": "따라서",
+     "ex": "Therefore, I would choose the first option.",
+     "exKo": "따라서 첫째 것을 고르겠다."
+    }
+   ]
+  },
+  {
+   "title": "말감: 직장",
+   "lead": "근무 방식, 동료, 회사 제도",
+   "view": "words",
+   "items": [
+    {
+     "en": "work more efficiently",
+     "ko": "더 효율적으로 일하다",
+     "ex": "People can work more efficiently in a quiet space.",
+     "exKo": "조용한 곳에서 더 효율적으로 일한다."
+    },
+    {
+     "en": "boost morale",
+     "ko": "사기를 높이다",
+     "ex": "A short trip can boost morale.",
+     "exKo": "짧은 여행이 사기를 높인다."
+    },
+    {
+     "en": "reduce stress",
+     "ko": "스트레스를 줄이다",
+     "ex": "Flexible hours reduce stress.",
+     "exKo": "유연 근무는 스트레스를 줄인다."
+    },
+    {
+     "en": "keep good employees",
+     "ko": "좋은 직원을 붙잡다",
+     "ex": "Fair pay helps keep good employees.",
+     "exKo": "공정한 급여는 좋은 직원을 붙잡는다."
+    },
+    {
+     "en": "work-life balance",
+     "ko": "일과 삶의 균형",
+     "ex": "It improves my work-life balance.",
+     "exKo": "일과 삶의 균형이 좋아진다."
+    },
+    {
+     "en": "build teamwork",
+     "ko": "협동심을 기르다",
+     "ex": "Group projects build teamwork.",
+     "exKo": "공동 과제는 협동심을 기른다."
+    }
+   ]
+  },
+  {
+   "title": "말감: 교육",
+   "lead": "학교, 수업, 배움",
+   "view": "words",
+   "items": [
+    {
+     "en": "gain hands-on experience",
+     "ko": "직접 경험을 쌓다",
+     "ex": "Students gain hands-on experience in a lab.",
+     "exKo": "학생은 실험실에서 직접 경험을 쌓는다."
+    },
+    {
+     "en": "learn at their own pace",
+     "ko": "자기 속도로 배우다",
+     "ex": "With videos, students learn at their own pace.",
+     "exKo": "영상으로 자기 속도에 맞춰 배운다."
+    },
+    {
+     "en": "stay motivated",
+     "ko": "의욕을 유지하다",
+     "ex": "Clear goals help me stay motivated.",
+     "exKo": "분명한 목표가 의욕을 유지해 준다."
+    },
+    {
+     "en": "develop social skills",
+     "ko": "사회성을 기르다",
+     "ex": "Children develop social skills at school.",
+     "exKo": "아이들은 학교에서 사회성을 기른다."
+    },
+    {
+     "en": "prepare for a career",
+     "ko": "진로를 준비하다",
+     "ex": "Internships help students prepare for a career.",
+     "exKo": "인턴은 진로 준비를 돕는다."
+    }
+   ]
+  },
+  {
+   "title": "말감: 기술",
+   "lead": "앱, 기기, 인터넷",
+   "view": "words",
+   "items": [
+    {
+     "en": "save time and effort",
+     "ko": "시간과 수고를 덜다",
+     "ex": "Online banking saves time and effort.",
+     "exKo": "온라인 뱅킹은 시간과 수고를 던다."
+    },
+    {
+     "en": "have access to",
+     "ko": "~을 이용할 수 있다",
+     "ex": "We have access to a lot of information.",
+     "exKo": "많은 정보를 이용할 수 있다."
+    },
+    {
+     "en": "be distracted by",
+     "ko": "~에 정신이 팔리다",
+     "ex": "I am easily distracted by messages.",
+     "exKo": "나는 메시지에 쉽게 정신이 팔린다."
+    },
+    {
+     "en": "rely too much on",
+     "ko": "~에 지나치게 기대다",
+     "ex": "People may rely too much on maps.",
+     "exKo": "사람들이 지도에 지나치게 기댈 수 있다."
+    },
+    {
+     "en": "protect personal information",
+     "ko": "개인 정보를 지키다",
+     "ex": "Users should protect personal information.",
+     "exKo": "이용자는 개인 정보를 지켜야 한다."
+    }
+   ]
+  },
+  {
+   "title": "말감: 건강과 생활",
+   "lead": "생활 방식, 여가, 건강",
+   "view": "words",
+   "items": [
+    {
+     "en": "stay healthy",
+     "ko": "건강을 지키다",
+     "ex": "Walking helps people stay healthy.",
+     "exKo": "걷기는 건강을 지켜 준다."
+    },
+    {
+     "en": "recharge",
+     "ko": "기운을 채우다",
+     "ex": "A quiet weekend helps me recharge.",
+     "exKo": "조용한 주말이 기운을 채워 준다."
+    },
+    {
+     "en": "form a habit",
+     "ko": "습관을 들이다",
+     "ex": "It is easier to form a habit with a friend.",
+     "exKo": "친구와 하면 습관 들이기가 쉽다."
+    },
+    {
+     "en": "broaden one's horizons",
+     "ko": "시야를 넓히다",
+     "ex": "Travel broadens my horizons.",
+     "exKo": "여행은 시야를 넓힌다."
+    },
+    {
+     "en": "feel more confident",
+     "ko": "더 자신감이 생기다",
+     "ex": "Exercise makes me feel more confident.",
+     "exKo": "운동하면 자신감이 더 생긴다."
+    }
+   ]
+  },
+  {
+   "title": "말감: 돈과 환경",
+   "lead": "비용, 쓰레기, 동네",
+   "view": "words",
+   "items": [
+    {
+     "en": "cut costs",
+     "ko": "비용을 줄이다",
+     "ex": "Shared desks can cut costs.",
+     "exKo": "공용 책상은 비용을 줄일 수 있다."
+    },
+    {
+     "en": "afford",
+     "ko": "형편이 되다",
+     "ex": "Not everyone can afford a car.",
+     "exKo": "누구나 차를 살 형편은 아니다."
+    },
+    {
+     "en": "a waste of money",
+     "ko": "돈 낭비",
+     "ex": "Unused gym memberships are a waste of money.",
+     "exKo": "안 쓰는 회원권은 돈 낭비다."
+    },
+    {
+     "en": "reduce waste",
+     "ko": "쓰레기를 줄이다",
+     "ex": "Refill shops reduce waste.",
+     "exKo": "리필 가게는 쓰레기를 줄인다."
+    },
+    {
+     "en": "benefit the community",
+     "ko": "지역에 이롭다",
+     "ex": "Local markets benefit the community.",
+     "exKo": "지역 시장은 동네에 이롭다."
+    }
+   ]
+  },
+  {
+   "title": "비슷해 보이는 이유 말",
+   "lead": "뒤에 오는 모양이 다르다",
+   "view": "pair",
+   "items": [
+    {
+     "en": "because",
+     "ko": "때문에",
+     "form": "because of",
+     "ex": "I stayed home because of the rain.",
+     "exKo": "비 때문에 집에 있었다."
+    },
+    {
+     "en": "although",
+     "ko": "~이지만",
+     "form": "despite",
+     "ex": "Despite the cost, I support it.",
+     "exKo": "비용에도 불구하고 지지한다."
+    },
+    {
+     "en": "while",
+     "ko": "~ 동안",
+     "form": "during",
+     "ex": "I learned a lot during the internship.",
+     "exKo": "인턴 동안 많이 배웠다."
+    }
+   ],
+   "heads": [
+    "뒤에 절",
+    "뒤에 명사"
+   ]
+  },
+  {
+   "title": "피할 모양",
+   "lead": "왼쪽은 틀린 모양, 오른쪽이 맞는 모양",
+   "view": "swap",
+   "items": [
+    {
+     "en": "make me to feel",
+     "ko": "시키는 동사",
+     "form": "make me feel",
+     "ex": "Music can make me feel calm.",
+     "exKo": "음악은 마음을 차분하게 한다."
+    },
+    {
+     "en": "help to reducing",
+     "ko": "help 뒤",
+     "form": "help reduce",
+     "ex": "It can help reduce traffic.",
+     "exKo": "교통량을 줄이는 데 도움이 된다."
+    },
+    {
+     "en": "many informations",
+     "ko": "셀 수 없음",
+     "form": "a lot of information",
+     "ex": "We can find a lot of information online.",
+     "exKo": "온라인에서 많은 정보를 찾는다."
+    },
+    {
+     "en": "discuss about it",
+     "ko": "바로 목적어",
+     "form": "discuss it",
+     "ex": "Teams can discuss it in person.",
+     "exKo": "팀은 직접 만나 그것을 논의할 수 있다."
+    },
+    {
+     "en": "people can able to",
+     "ko": "조동사 겹침",
+     "form": "people can",
+     "ex": "People can work from anywhere.",
+     "exKo": "어디서든 일할 수 있다."
+    }
+   ]
+  },
+  {
+   "title": "말이 막혔을 때",
+   "lead": "시간을 조금 벌고 바로 이어 간다",
+   "view": "words",
+   "items": [
+    {
+     "en": "What I mean is that",
+     "ko": "내 말은",
+     "ex": "What I mean is that practice matters.",
+     "exKo": "내 말은 연습이 중요하다는 것이다."
+    },
+    {
+     "en": "In other words,",
+     "ko": "다시 말해",
+     "ex": "In other words, it gives people more choice.",
+     "exKo": "다시 말해 선택이 늘어난다."
+    },
+    {
+     "en": "Let me give you an example.",
+     "ko": "예를 들어 보겠다",
+     "ex": "Let me give you an example. My cousin sells bread online.",
+     "exKo": "예를 들어 보겠다. 사촌은 빵을 온라인으로 판다."
+    },
+    {
+     "en": "Things like that",
+     "ko": "그런 것들",
+     "ex": "I mean reading, sketching, and things like that.",
+     "exKo": "독서, 그림 그리기 같은 것들 말이다."
+    },
+    {
+     "en": "I mean,",
+     "ko": "말을 고칠 때",
+     "ex": "It saves money, I mean, it saves time.",
+     "exKo": "돈이, 아니 시간이 절약된다."
+    }
+   ]
+  },
+  {
+   "title": "질문 모양별 첫 문장",
+   "lead": "묻는 모양을 보고 빈칸만 바꿔 넣는다",
+   "view": "words",
+   "items": [
+    {
+     "en": "I think there are two main disadvantages of -ing.",
+     "ko": "단점을 묻는다",
+     "ex": "I think there are two main disadvantages of living alone.",
+     "exKo": "혼자 살면 큰 단점이 두 가지라고 본다."
+    },
+    {
+     "en": "Another drawback is that",
+     "ko": "또 다른 단점은",
+     "ex": "Another drawback is that it costs more.",
+     "exKo": "또 다른 단점은 돈이 더 든다는 것이다."
+    },
+    {
+     "en": "Among these three, I think ~ is the most important.",
+     "ko": "보기 셋 중 고르기",
+     "ex": "Among these three, I think the pay is the most important.",
+     "exKo": "셋 중에는 급여가 가장 중요하다고 본다."
+    },
+    {
+     "en": "I think there are two good ways to",
+     "ko": "방법, 해결책",
+     "ex": "I think there are two good ways to reduce traffic.",
+     "exKo": "교통을 줄이는 좋은 방법은 두 가지라고 본다."
+    },
+    {
+     "en": "I think ~ will become more common, for two reasons.",
+     "ko": "앞일 예측",
+     "ex": "I think online classes will become more common, for two reasons.",
+     "exKo": "온라인 수업은 두 가지 이유로 더 흔해질 것이다."
+    },
+    {
+     "en": "I think a good ~ should be able to",
+     "ko": "자질",
+     "ex": "I think a good leader should be able to listen well.",
+     "exKo": "좋은 지도자는 잘 들을 수 있어야 한다."
+    }
+   ]
+  },
+  {
+   "title": "비교, 가정, 절반 동의",
+   "lead": "절반만 동의해도 결론은 한쪽으로 낸다",
+   "view": "words",
+   "items": [
+    {
+     "en": "I think it is better to ~ than to",
+     "ko": "~하는 것보다 ~이 낫다",
+     "ex": "I think it is better to save first than to borrow.",
+     "exKo": "빌리기보다 먼저 모으는 것이 낫다."
+    },
+    {
+     "en": "If I could ~, I would ~, because",
+     "ko": "가정 질문",
+     "ex": "If I could live anywhere, I would live by the sea, because I love swimming.",
+     "exKo": "어디서든 살 수 있다면 수영이 좋아 바닷가에 살겠다."
+    },
+    {
+     "en": "If companies did not ~, many workers would",
+     "ko": "회사가 ~하지 않는다면 많은 직원이 ~할 것이다(가정)",
+     "ex": "If companies did not offer lunch, many workers would skip it.",
+     "exKo": "회사가 점심을 안 주면 많은 직원이 거를 것이다."
+    },
+    {
+     "en": "To some extent, I agree, but",
+     "ko": "어느 정도는 맞지만 그래도",
+     "ex": "To some extent, I agree, but I still think rules are needed.",
+     "exKo": "어느 정도 동의하지만 규칙은 필요하다고 본다."
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "q": "Do you agree that offices should allow pets? 첫 문장으로 가장 알맞은 것은?",
+   "options": [
+    "Pets are cute animals in the world.",
+    "I am disagree with pets.",
+    "I don't think offices should allow pets.",
+    "There are many opinions, so I do not know."
+   ],
+   "answer": 2,
+   "why": "질문의 말을 받아 입장을 바로 밝힌다."
+  },
+  {
+   "q": "The main reason is that it saves time. 다음에 가장 알맞은 문장은?",
+   "options": [
+    "For example, I used to spend an hour on the bus.",
+    "For example, time is very important thing.",
+    "Another reason is that it saves time.",
+    "For these reasons, I agree."
+   ],
+   "answer": 0,
+   "why": "바로 뒤에는 이유를 보여 주는 구체적인 예가 온다."
+  },
+  {
+   "q": "다섯 칸의 순서로 알맞은 것은?",
+   "options": [
+    "예, 의견, 마무리, 이유, 결과",
+    "이유, 마무리, 의견, 예, 결과",
+    "의견, 마무리, 이유, 예, 결과",
+    "의견, 이유, 예, 결과, 마무리"
+   ],
+   "answer": 3,
+   "why": "입장을 먼저 밝히고 뒷받침한 뒤 닫는다."
+  },
+  {
+   "q": "___ it is expensive, I still think it is worth it.",
+   "options": [
+    "Despite",
+    "Even though",
+    "Because of",
+    "However"
+   ],
+   "answer": 1,
+   "why": "뒤에 주어와 동사가 오는 양보의 말이다."
+  },
+  {
+   "q": "I had no car at that time. ___, I had to leave home early.",
+   "options": [
+    "For example",
+    "On the contrary",
+    "As a result",
+    "Even though"
+   ],
+   "answer": 2,
+   "why": "앞일 때문에 생긴 결과다."
+  },
+  {
+   "q": "첫 이유와 예에 쓸 시간으로 알맞은 것은?",
+   "options": [
+    "약 8초",
+    "약 27초",
+    "약 50초",
+    "약 3초"
+   ],
+   "answer": 1,
+   "why": "60초를 8, 27, 17, 8초로 나눈다."
+  },
+  {
+   "q": "I prefer reading paper books ___ reading on a screen.",
+   "options": [
+    "to",
+    "than",
+    "over than",
+    "from"
+   ],
+   "answer": 0,
+   "why": "prefer A to B로 쓴다."
+  },
+  {
+   "q": "For example, when I was in college, I ___ a part-time job.",
+   "options": [
+    "have",
+    "am having",
+    "will have",
+    "had"
+   ],
+   "answer": 3,
+   "why": "대학 시절의 일이므로 과거형이다."
+  },
+  {
+   "q": "Which is better, a big city or a small town? 가장 분명한 답은?",
+   "options": [
+    "Both have good and bad points, so both.",
+    "A city is a city, and a town is a town.",
+    "A small town is better for me because it is quiet and cheap.",
+    "It is a difficult question for many people."
+   ],
+   "answer": 2,
+   "why": "한쪽을 고르고 이유를 바로 붙였다."
+  },
+  {
+   "q": "Online classes are convenient. ___ is that students can replay them.",
+   "options": [
+    "Other advantages",
+    "Another advantage",
+    "The another advantage",
+    "Advantage another"
+   ],
+   "answer": 1,
+   "why": "장점 하나를 더할 때 Another advantage is that을 쓴다."
+  },
+  {
+   "q": "A flexible schedule helps workers ___ stress.",
+   "options": [
+    "reduce",
+    "reducing",
+    "reduced",
+    "to reducing"
+   ],
+   "answer": 0,
+   "why": "help 뒤에는 원형이나 to 부정사가 온다."
+  },
+  {
+   "q": "마무리로 가장 알맞은 것은?",
+   "options": [
+    "Also, meetings need coffee and good chairs.",
+    "That is all. I do not know more.",
+    "Finally, another reason is the room.",
+    "For these reasons, I think shorter meetings are better."
+   ],
+   "answer": 3,
+   "why": "새 이유 없이 입장을 다시 말한다."
+  },
+  {
+   "q": "I agree. 다음에 이유가 가장 분명한 것은?",
+   "options": [
+    "It is good for students in many ways.",
+    "Students are young people who study.",
+    "Students who work part-time learn to manage their time.",
+    "Many students like it very much."
+   ],
+   "answer": 2,
+   "why": "무엇이 어떻게 좋은지 드러난다."
+  },
+  {
+   "q": "내 경험이 떠오르지 않는다. 가장 좋은 대처는?",
+   "options": [
+    "이유 문장을 세 번 되풀이한다.",
+    "친구나 가족의 일로 구체적인 예를 말한다.",
+    "예를 건너뛰고 40초를 쉰다.",
+    "질문 문장을 다시 읽는다."
+   ],
+   "answer": 1,
+   "why": "가까운 사람의 일도 이유를 뒷받침하는 예가 된다."
+  },
+  {
+   "q": "___ more people use bikes, the air will get cleaner.",
+   "options": [
+    "If",
+    "Despite",
+    "During",
+    "Because of"
+   ],
+   "answer": 0,
+   "why": "조건을 말하며 뒤에 주어와 동사가 온다."
+  },
+  {
+   "q": "Some people may say remote work is lonely. 다음에 알맞은 문장은?",
+   "options": [
+    "So I agree that it is very lonely.",
+    "For example, lonely people work.",
+    "Despite it is lonely.",
+    "However, I think video calls can solve that problem."
+   ],
+   "answer": 3,
+   "why": "반대 의견을 인정한 뒤 내 편으로 돌아온다."
+  },
+  {
+   "q": "Do you agree that all meetings should be online? 반대할 때 알맞은 첫 문장은?",
+   "options": [
+    "I am not agree to online.",
+    "I don't agree with the idea that all meetings should be online.",
+    "I disagree with that meetings online.",
+    "No agree, meetings."
+   ],
+   "answer": 1,
+   "why": "agree with the idea that 뒤에 주어와 동사를 쓴다."
+  },
+  {
+   "q": "What are the disadvantages of owning a car? 첫 문장으로 알맞은 것은?",
+   "options": [
+    "Cars are very useful for families.",
+    "I agree that owning a car.",
+    "I think there are two main disadvantages of owning a car.",
+    "Disadvantages is many for car."
+   ],
+   "answer": 2,
+   "why": "질문의 disadvantages of를 그대로 받는다."
+  },
+  {
+   "q": "What are some ways to save energy at home? 알맞은 시작은?",
+   "options": [
+    "I think there are two good ways to save energy.",
+    "I agree that energy is important.",
+    "I prefer energy to money.",
+    "Energy saving way is good."
+   ],
+   "answer": 0,
+   "why": "방법 질문은 ways to로 개수를 먼저 말한다."
+  },
+  {
+   "q": "If I ___ change one thing about my city, I would add more parks.",
+   "options": [
+    "can to",
+    "will",
+    "am able",
+    "could"
+   ],
+   "answer": 3,
+   "why": "지금 사실이 아닌 가정은 could와 would를 쓴다."
+  }
+ ]
+}
