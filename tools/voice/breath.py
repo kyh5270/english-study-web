@@ -3,7 +3,7 @@ import json,re
 END=re.compile(r'[,.;:?!—…]["”\')]*$')
 STRONG=set('that which who when while because if and but so or before after until since where although unless than'.split())
 WEAK=set('with for during without through instead'.split())
-MOST=12 # 쉼 없이 이어 읽는 낱말 수. 전치사 앞에서는 MOST+4를 넘을 때만 쉰다
+MOST=10 # 쉼 없이 이어 읽는 낱말 수. 전치사 앞에서는 MOST+4를 넘을 때만 쉰다
 def cuts_of(path):
     """pauses.json의 '/' 자리. 문장 -> 그 앞에서 쉬는 낱말 번호"""
     out={}
@@ -27,4 +27,7 @@ def breathe(text,cuts=None):
     if cuts is None:
         for a,b in zip(edge,edge[1:]): halve(w,a,b,cut)
     out=[x+',' if i+1 in cut and not END.search(x) else x for i,x in enumerate(w)]
-    return ' '.join(out),sum(bool(END.search(x)) and not re.fullmatch(r'(Mr|Ms|Mrs|Dr|[ap]\.m|[A-D])\.',x) for x in out[:-1])
+    return ' '.join(out),sum(bool(END.search(x)) and not re.fullmatch(r'(Mr|Ms|Mrs|Dr|[ap]\.m|[A-Z])\.',x) for x in out[:-1])
+def letters(text):
+    """'A. The man', 'in Hall B. The first'의 마침표를 머리글자가 아닌 끝맺음으로 읽게 떼어 놓고, 늘어난 쉼의 수와 함께 돌려준다."""
+    return re.subn(r'(?<![.\w])([A-Z])\.(?=\s)',r'\1 .',text)

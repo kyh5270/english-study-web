@@ -24,15 +24,15 @@ def loud(x,n=240): return np.sqrt((x[:len(x)//n*n].reshape(-1,n)**2).mean(1))
 def trim(x,th=0.006):
     i=np.where(loud(x)>th)[0]
     return x[max(0,i[0]-3)*240:(i[-1]+6)*240] if len(i) else x
-def measure(x):
-    """0.14초 넘게 조용한 곳의 수와, 쉬지 않고 이어 읽은 가장 긴 시간(초)"""
-    q=loud(x);q=q<max(q)*.04;runs=[];s=0;n=len(q)
+def measure(x,least=14,hush=.04):
+    """least(1/100초) 넘게 조용한 곳의 수와, 쉬지 않고 이어 읽은 가장 긴 시간(초). 만들 때는 압축하면 흐려질 몫만큼 더 길고 조용하기를 요구한다."""
+    q=loud(x);q=q<max(q)*hush;runs=[];s=0;n=len(q)
     i=0
     while i<n:
         if q[i]:
             j=i
             while j<n and q[j]: j+=1
-            if j-i>=14 and i>0 and j<n: runs.append((i-s)/100);s=j
+            if j-i>=least and min((~q[:i]).sum(),(~q[j:]).sum())>=12: runs.append((i-s)/100);s=j
             i=j
         else: i+=1
     return len(runs),max(runs+[(n-s)/100])
@@ -44,7 +44,7 @@ def make(k,l,v):
     def whole(speed): return join([trim(k(p,v,speed)) for p in ps],7000)
     def apart(speed): return join([trim(k(c,v,speed)) for p in ps for c in re.split(r'(?<=[,.;:?!—]) ',p) if re.search('[a-zA-Zəɪʊɛæɔɑʌɜɒ]',c)],5800)
     for how in (lambda:whole(base),lambda:whole(base-.05),lambda:apart(base-.02)):
-        x=how();n,longest=measure(x);short=max(0,l['stops']-n)+max(0,longest-LONGEST)
+        x=how();n,longest=measure(x,18,.025);short=max(0,l['stops']-n)+max(0,longest-LONGEST)
         if best is None or short<best[0]: best=(short,x,n,longest)
         if short==0: break
     return best[1],best

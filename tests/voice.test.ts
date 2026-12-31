@@ -19,7 +19,9 @@ it.each(['us', 'gb'] as const)('%s: 음성 목록과 실제 파일이 같고, �
   expect(kept.filter((f) => !wanted.has(f))).toEqual([])
   expect(names.size).toBe(kept.length)
 }, 30_000)
-it.todo('모든 말에 음성 파일이 있다 (음성을 다 만들면 켠다)')
+it.each(['us', 'gb'] as const)('%s: 앱이 읽는 모든 말에 녹음이 있다', async (accent) => {
+  expect([...(await everyLine()).values()].filter((l) => !existsSync(`public/${voicePath(l, accent)}`)).map((l) => l.text)).toEqual([])
+}, 30_000)
 it('숙어의 물결표와 줄임표는 읽지 않는다', () => {
   expect([spoken('Would you be up for ...ing?'), spoken('be short (two people)'), spoken("What's the point of ~?")]).toEqual(['Would you be up for?', 'be short', "What's the point of?"])
 })

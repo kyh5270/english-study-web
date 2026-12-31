@@ -1,7 +1,7 @@
 """앱이 읽는 말을 발음 기호로 바꾼다. 사용법: prep.py us|gb 말목록.json 결과.json"""
 import json,re,sys,pathlib,warnings;warnings.filterwarnings('ignore')
 from pron import conv,IPA,V
-from breath import breathe,cuts_of
+from breath import breathe,cuts_of,letters
 from misaki import en
 import misaki.espeak as es
 from kokoro_onnx.config import DEFAULT_VOCAB as VOC
@@ -25,7 +25,7 @@ for l in L:
     if k in ours and l['who'] in 'WM':
         l['one']=1;l['p']=BR['one'].get(k) or g(t)[0] if GB else ours[k] if k in USE else g(t)[0]
     else:
-        l['ex']=int(t in P);t,l['stops']=breathe(t,P.get(t))
+        l['ex']=int(t in P);t,l['stops']=breathe(t,P.get(t));t,n=letters(t);l['stops']+=n
         for w,ip in xs.get(l['text'],{}).items(): t=re.sub(rf'\b({w})\b',lambda m:f'[{m[1]}](/{ip}/)',t,count=1,flags=re.I)
         ps=[]
         # 긴 글은 문장 단위로 나눈다

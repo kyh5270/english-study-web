@@ -17,3 +17,10 @@ it.each(['us', 'gb'] as const)('%s: 긴 말은 모두 쉼을 쟀고, 몰아서 �
   expect(long.filter((l) => !row(l)).map((l) => l.text)).toEqual([])
   expect(long.filter((l) => { const [stops, pauses, longest] = row(l)!; return longest > LONGEST || (pauses < stops && longest > CALM) }).map((l) => `${l.text} ${JSON.stringify(row(l))}`)).toEqual([])
 }, 30_000)
+
+it.each(['us', 'gb'] as const)('%s: 청해 보기는 A, B, C, D 뒤에서 한 번 쉰다', async (accent) => {
+  const made = [...(await everyLine()).values()].filter((l) => /^[A-D]\. /.test(l.text) && existsSync(`public/${voicePath(l, accent)}`))
+  const rushed = made.filter((l) => { const r = rhythm[accent][voiceName(l).slice(0, 8)]; return !r || r[1] < r[0] })
+  expect(made.length).toBeGreaterThan(0)
+  expect(rushed.map((l) => l.text)).toEqual([])
+}, 30_000)
