@@ -23,12 +23,14 @@ export default function Review({ path }: { path: string[] }) {
   const minute = useMinute()
   const data = useLiveQuery(async () => ({
     due: await dueCards().sortBy('due'),
+    soon: (await dueCards(Date.now() + 600_000).count()) > 0,
     total: await db.cards.filter((c) => !isWordCard(c)).count(),
     next: await db.cards.orderBy('due').filter((c) => !isWordCard(c)).first(),
   }), [done, minute])
   /** 다 마친 화면은 10분 뒤 카드가 돌아와도 스스로 바뀌지 않는다. */
   const [rest, setRest] = useState(false)
-  const short = path[0] === 'short' && done >= SHORT
+  const [limit, setLimit] = useState(path[0] === 'short' ? SHORT : Infinity)
+  const short = done >= limit
   const stopped = short || rest
   const card = stopped ? undefined : data?.due[0]
   const open = card !== undefined && openId === card.id
@@ -56,8 +58,8 @@ export default function Review({ path }: { path: string[] }) {
   if (!data) return <Loading />
   if (!card)
     return (
-      <Finish scores={scores} title={done ? `${done}장을 복습했다` : '지금 복습할 카드가 없다'} more={rest && data.due.length > 0 && <button type="button" className="btn" onClick={() => setRest(false)}>{data.due.length}장 이어서 복습</button>}>
-        <p className="muted">{stopped && data.due.length > 0 ? (short ? `남은 카드는 ${data.due.length}장이다.` : `다시 볼 때가 된 카드가 ${data.due.length}장 있다.`) : data.next ? `다음 카드는 ${new Date(data.next.due).toLocaleString('ko-KR', { month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' })}에 나온다.${scores.includes(0) ? ' 모른 카드는 10분 뒤에 한 번 더 묻는다.' : ''} 전체 ${data.total}장.` : '틀린 문항과 담아 둔 표현이 여기에 모인다.'} <PlanLeft /></p>
+      <Finish scores={scores} title={done ? `${done}장을 복습했다` : '지금 복습할 카드가 없다'} more={stopped && data.due.length > 0 && <button type="button" className="btn" onClick={() => { setRest(false); setLimit(Infinity) }}>{data.due.length}장 이어서 복습</button>}>
+        <p className="muted">{stopped && data.due.length > 0 ? (short ? `남은 카드는 ${data.due.length}장이다.` : `다시 볼 때가 된 카드가 ${data.due.length}장 있다.`) : data.next ? `다음 카드는 ${new Date(data.next.due).toLocaleString('ko-KR', { month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' })}에 나온다.${data.soon && scores.includes(0) ? ' 모른 카드는 10분 뒤에 한 번 더 묻는다.' : ''} 전체 ${data.total}장.` : '틀린 문항과 담아 둔 표현이 여기에 모인다.'} <PlanLeft /></p>
       </Finish>
     )
   const now = new Date()
@@ -65,7 +67,7 @@ export default function Review({ path }: { path: string[] }) {
   return (
     <div className="stack reader center">
       <Bar to="#/" title="복습"><p className="muted"><span className="num">{data.due.length}</span>장 남음</p></Bar>
-      <Marks scores={scores} total={done + (path[0] === 'short' ? Math.min(SHORT - done, data.due.length) : data.due.length)} />
+      <Marks scores={scores} total={done + Math.min(limit - done, data.due.length)} />
       <div className="panel flash">
         <p className="small muted">{SOURCE[card.source]}</p>
         {face?.sound && <><p>{open ? '들려준 말' : '다시 듣고 답을 고른다.'}</p><div><Listen key={card.id} lines={face.sound} label="문제 듣기" /></div></>}
