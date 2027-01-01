@@ -29,6 +29,10 @@ it.each(['us', 'gb'] as const)('%s: 앱이 읽는 모든 말에 녹음이 있다
 it('숙어의 물결표와 줄임표는 읽지 않는다', () => {
   expect([spoken('Would you be up for ...ing?'), spoken('be short (two people)'), spoken("What's the point of ~?")]).toEqual(['Would you be up for?', 'be short', "What's the point of?"])
 })
+/** 소리로 읽을 수 있는 글자만 녹음으로 넘긴다. 공부법의 화살표를 arrow라고 읽은 일이 있었다. */
+it('읽을 수 없는 기호는 녹음하는 말에 들어가지 않는다', async () => {
+  expect([...(await everyLine()).values()].map((l) => spoken(l.text)).filter((t) => !/^[A-Za-z0-9é ,.?!'’"“”;:\-–—$%&]+$/.test(t))).toEqual([])
+})
 it('끊는 자리는 원래 문장의 빈칸이다', () => {
   expect([...readPauses(['I waited / because it rained.'])]).toEqual([['I waited because it rained.', [8]]])
 })

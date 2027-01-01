@@ -8,8 +8,8 @@ export type Voice = 'W' | 'M'
 export interface Line { who?: Speaker; other?: true; text: string; cuts?: readonly number[] }
 export const cast = (line: Line, mine: Voice): Line => (line.who ? line : { ...line, who: (mine === 'W') === !line.other ? 'W' : 'M' })
 
-/** 화면 표기를 읽을 말로 바꾼다. 물결표와 줄임표 자리는 읽지 않는다. */
-export const spoken = (text: string): string => text.replace(/\([^)]*\)/g, ' ').replace(/(^|\s)-ing\b/g, ' ').replace(/~|\.{3}(?:ing\b)?|…/g, ' ').replace(/\s+/g, ' ').replace(/ ([,.?!])/g, '$1').trim()
+/** 화면 표기를 읽을 말로 바꾼다. 물결표와 줄임표 자리, 억양을 보이는 화살표는 읽지 않는다. */
+export const spoken = (text: string): string => text.replace(/\([^)]*\)/g, ' ').replace(/(^|\s)-ing\b/g, ' ').replace(/~|\.{3}(?:ing\b)?|…|[\u2190-\u21ff]/g, ' ').replace(/\s+/g, ' ').replace(/ ([,.?!])/g, '$1').trim()
 /** 읽을 말과 목소리로 정해지는 음성 파일 이름(FNV-1a 두 벌, 64비트). */
 export function voiceName({ who = 'W', text }: Line): string {
   const s = `${who}|${spoken(text)}`
