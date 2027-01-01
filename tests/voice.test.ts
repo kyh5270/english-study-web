@@ -36,6 +36,6 @@ it('읽을 수 없는 기호는 녹음하는 말에 들어가지 않는다', asy
 it('끊는 자리는 원래 문장의 빈칸이다', () => {
   expect([...readPauses(['I waited / because it rained.'])]).toEqual([['I waited because it rained.', [8]]])
 })
-it('고른 목소리가 내 말을, 반대 목소리가 상대 말을 맡고, 정해진 배역은 바뀌지 않는다', () => {
-  expect([cast({ text: 'a' }, 'M').who, cast({ text: 'a', other: true }, 'M').who, cast({ text: 'a', who: 'W' }, 'M').who]).toEqual(['M', 'W', 'W'])
+it('고른 목소리로 읽고, 정해진 배역은 바뀌지 않는다', () => {
+  expect([cast({ text: 'a' }, 'W').who, cast({ text: 'a' }, 'M').who, cast({ text: 'a', who: 'W' }, 'M').who]).toEqual(['W', 'M', 'W'])
 })

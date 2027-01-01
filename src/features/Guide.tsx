@@ -89,7 +89,7 @@ function Example({ id, worked: w }: { id: string; worked: Worked }) {
       <div className="stack">
         <h2>{w.title}</h2>
         {w.photo && <Photo id={w.photo} alt={(w.question ?? '').replace(/^사진: /, '')} />}
-        {lines.length > 0 && <VoiceBar><Listen lines={lines} /></VoiceBar>}
+        {lines.length > 0 && <VoiceBar lines={lines}><Listen lines={lines} /></VoiceBar>}
         <div className="panel"><p className={open ? 'en pre' : 'en pre unmarked'} lang="en"><Marked text={w.text} /></p></div>
         {open && <p className="keys-hl small" aria-label="색 표시">{legendOf(id).map(([as, label]) => <mark key={as} className={`hl ${as}`}>{label}</mark>)}</p>}
       </div>

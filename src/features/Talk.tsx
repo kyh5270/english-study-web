@@ -4,7 +4,7 @@ import { loadTalk } from '../data/content'
 import { addCards, attemptsOf, saveAttempts, saveRecording } from '../data/store'
 import type { TalkScene } from '../domain/content'
 import type { Attempt } from '../domain/progress'
-import { focusHere, goHere } from '../ui/hooks/focus'
+import { focusHere, goHere, showHere } from '../ui/hooks/focus'
 import { useOnce } from '../ui/hooks/once'
 import { useRecorder, type Take } from '../ui/hooks/recorder'
 import { Browse } from '../ui/Browse'
@@ -117,7 +117,7 @@ function Scene({ first, back = '#/talk', only }: { first: TalkScene; back?: stri
         {scene.turns.slice(0, at).map((t, i) => <li key={i} className={t.who === 'me' ? 'turn me' : 'turn'}><p className="en" lang="en">{t.who === 'me' ? t.sample : t.en}</p></li>)}
           <li key={at} ref={only && at > 0 ? goHere : step > 0 ? focusHere : undefined} tabIndex={-1} className={turn.who === 'me' ? 'turn now me stack' : 'turn now stack'}>
             {turn.who === 'partner' ? (
-              <ReadAlong key={at} line={{ other: true, text: turn.en }}>{(lit, button) => <>
+              <ReadAlong key={at} line={{ text: turn.en }}>{(lit, button) => <>
                 <p className="en sheet" lang="en"><Slashed text={turn.en} lit={lit} /></p>
                 {shown ? <p className="muted">{turn.ko}</p> : null}
                 <div className="row">
@@ -139,7 +139,7 @@ function Scene({ first, back = '#/talk', only }: { first: TalkScene; back?: stri
                       <div><p className="en sheet" lang="en"><Slashed text={turn.sample} lit={lit} /></p><p className="en muted" lang="en">{turn.simpler}</p></div>
                       {button}
                     </>}</ReadAlong>
-                    <Choice label="방금 내 말은" value={undefined as number | undefined} options={[[0, '막혔다'], [0.5, '더듬었다'], [1, '바로 나왔다']]} onChange={(v) => void rate(v)} />
+                    <div ref={showHere}><Choice label="방금 내 말은" value={undefined as number | undefined} options={[[0, '막혔다'], [0.5, '더듬었다'], [1, '바로 나왔다']]} onChange={(v) => void rate(v)} /></div>
                   </>
                 ) : (
                   <div className="row">

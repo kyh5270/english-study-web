@@ -408,6 +408,10 @@ summary { cursor: pointer; font-weight: 700; padding: var(--s3) 0; }
 .lit { border-radius: 0.2em; background: var(--lit); box-shadow: 0 0 0 0.12em var(--lit); color: var(--on-lit); }
 .brand small { color: var(--muted); font-size: 0.75rem; font-weight: 600; }
 .voice-bar { display: grid; gap: var(--s3); }
+.listen-pair { display: inline-flex; align-items: center; }
+.listen-pair .icon[aria-pressed='true'] { background: var(--f); color: var(--on-f); }
+.seg button:disabled { cursor: default; opacity: 0.45; }
+.voice-set .whole { grid-column: 1 / -1; }
 .voice-now { display: inline-flex; align-items: center; gap: 0.4em; min-height: 44px; padding: 0 var(--s3); border: 0; border-radius: 99px; background: var(--sunken); color: var(--muted); font-weight: 650; font-size: 0.9rem; cursor: pointer; white-space: nowrap; touch-action: manipulation; }
 .voice-bar > .row > .voice-now { margin-inline-start: auto; }
 .voice-now:hover, .voice-now[aria-expanded='true'] { color: var(--ink); }

@@ -1,6 +1,6 @@
 import { focusHere } from './hooks/focus'
 import { useState, type ReactNode } from 'react'
-import { BookmarkSimpleIcon, CheckCircleIcon, PauseIcon, PlayIcon, SpeakerHighIcon, StopIcon, TrashIcon } from '@phosphor-icons/react'
+import { BookmarkSimpleIcon, CheckCircleIcon, PauseIcon, PlayIcon, RepeatIcon, SpeakerHighIcon, StopIcon, TrashIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../data/db'
 import { addCards } from '../data/store'
@@ -23,11 +23,16 @@ export function ReadAlong({ line, label = '듣기', children }: { line: Line; la
 export function DeviceVoice({ lines }: { lines: readonly Line[] }) {
   return useDeviceVoice(lines) ? <span className="device-voice">기기 음성</span> : null
 }
-function ListenButton({ say: { state, play, stop }, lines, label }: { say: ReturnType<typeof useSay>; lines: readonly Line[]; label: string }) {
+/** 한 번 듣기와, 멈출 때까지 같은 말을 되풀이하는 단추 */
+export function ListenButton({ say: { state, looping, play, loop, stop }, lines, label }: { say: ReturnType<typeof useSay>; lines: readonly Line[]; label: string }) {
+  const on = state === 'playing'
   return (
-    <button type="button" className="btn quiet" onClick={() => (state === 'playing' ? stop() : void play(lines))}>
-      {state === 'playing' ? <StopIcon size={20} weight="fill" aria-hidden="true" /> : <SpeakerHighIcon size={20} weight="fill" aria-hidden="true" />}{state === 'playing' ? '멈추기' : state === 'cut' ? '끊겼다. 다시 듣기' : state === 'unavailable' ? '소리가 안 난다. 다시 듣기' : label}<DeviceVoice lines={lines} />
-    </button>
+    <span className="listen-pair">
+      <button type="button" className="btn quiet" onClick={() => (on ? stop() : void play(lines))}>
+        {on ? <StopIcon size={20} weight="fill" aria-hidden="true" /> : <SpeakerHighIcon size={20} weight="fill" aria-hidden="true" />}{on ? '멈추기' : state === 'cut' ? '끊겼다. 다시 듣기' : state === 'unavailable' ? '소리가 안 난다. 다시 듣기' : label}<DeviceVoice lines={lines} />
+      </button>
+      <button type="button" className="btn quiet icon" aria-label={`${label.replace(/\s*(다시 )?(듣기|들어).*$/, '')} 계속 반복`.trim()} title="계속 반복" aria-pressed={on && looping} onClick={() => (on && looping ? stop() : void loop(lines))}><RepeatIcon size={20} weight="bold" aria-hidden="true" /></button>
+    </span>
   )
 }
 
@@ -114,6 +119,6 @@ export function Choice<T extends string | number>({ label, value, options, onCha
     </fieldset>
   )
 }
-export function Segments<T extends string | number>({ label, value, options, onChange }: ChoiceProps<T>) {
-  return <div className="seg" role="group" aria-label={label}>{options.map(([v, text]) => <button type="button" key={String(v)} aria-pressed={value === v} onClick={() => onChange(v)}>{text}</button>)}</div>
+export function Segments<T extends string | number>({ label, value, options, onChange, locked }: ChoiceProps<T> & { locked?: boolean }) {
+  return <div className="seg" role="group" aria-label={label}>{options.map(([v, text]) => <button type="button" key={String(v)} disabled={locked} aria-pressed={value === v} onClick={() => onChange(v)}>{text}</button>)}</div>
 }

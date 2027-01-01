@@ -4,9 +4,9 @@ export type Accent = 'us' | 'gb'
 export const SPEEDS = [0.7, 0.8, 0.9, 1, 1.1, 1.2] as const
 /** 고를 수 있는 목소리. W는 여성, M은 남성이다. */
 export type Voice = 'W' | 'M'
-/** who가 없으면 고른 목소리로, other면 그 반대 목소리로 읽는다. cuts는 끊어 읽는 자리다. */
-export interface Line { who?: Speaker; other?: true; text: string; cuts?: readonly number[] }
-export const cast = (line: Line, mine: Voice): Line => (line.who ? line : { ...line, who: (mine === 'W') === !line.other ? 'W' : 'M' })
+/** who가 없으면 고른 목소리로 읽는다. who는 시험처럼 배역이 정해진 말에만 쓴다. cuts는 끊어 읽는 자리다. */
+export interface Line { who?: Speaker; text: string; cuts?: readonly number[] }
+export const cast = (line: Line, mine: Voice): Line => (line.who ? line : { ...line, who: mine })
 
 /** 화면 표기를 읽을 말로 바꾼다. 물결표와 줄임표 자리, 억양을 보이는 화살표는 읽지 않는다. */
 export const spoken = (text: string): string => text.replace(/\([^)]*\)/g, ' ').replace(/(^|\s)-ing\b/g, ' ').replace(/~|\.{3}(?:ing\b)?|…|[\u2190-\u21ff]/g, ' ').replace(/\s+/g, ' ').replace(/ ([,.?!])/g, '$1').trim()

@@ -1,3 +1,4 @@
+import { voicePath } from '../../src/domain/voice'
 import { expect, test } from './base'
 
 /** 사파리처럼 취소 직후의 말을 버리고, 내려받지 않은 음성은 아무 신호 없이 조용한 음성 장치 */
@@ -108,5 +109,44 @@ test.describe('녹음된 음성', () => {
     await expect(page.locator('.entries li')).toHaveCount(1)
     const spokeAtOnce = await page.getByRole('complementary', { name: '고른 단어' }).getByRole('button', { name: '발음 듣기' }).evaluate((b: HTMLButtonElement) => { b.click(); return speechSynthesis.speaking })
     expect(spokeAtOnce).toBe(true)
+  })
+})
+
+test.describe('고른 목소리와 계속 반복', () => {
+  test.use({ serviceWorkers: 'block' })
+  test('회화 상대의 말도 고른 목소리로 읽고, 반복은 멈출 때까지 같은 말만 되풀이한다', async ({ page }) => {
+    const files: string[] = []
+    await page.route(/\/voice(-gb)?\//, (route) => { files.push(new URL(route.request().url()).pathname); return route.fulfill({ path: 'public/voice/silent.mp3', contentType: 'audio/mpeg' }) })
+    const heard = (who: 'W' | 'M') => { const end = voicePath({ who, text: "Here's your caramel latte. Have a good one!" }, 'us'); return files.filter((f) => f.endsWith(end)).length }
+    await page.goto('#/talk/daily-01')
+    await page.getByRole('button', { name: '듣기', exact: true }).click()
+    await expect.poll(() => heard('W')).toBeGreaterThan(0)
+    expect(heard('M')).toBe(0)
+    await expect(page.getByRole('button', { name: '듣기', exact: true })).toBeVisible()
+    await page.evaluate(() => { const set = Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype, 'src')!; const log: string[] = []; Object.assign(window, { log }); Object.defineProperty(HTMLMediaElement.prototype, 'src', { ...set, set(v: string) { log.push(v); set.set!.call(this, v) } }) })
+    const plays = (who: 'W' | 'M') => page.evaluate((end) => (window as unknown as { log: string[] }).log.filter((f) => f.endsWith(end)).length, voicePath({ who, text: "Here's your caramel latte. Have a good one!" }, 'us'))
+    const loop = page.getByRole('button', { name: '계속 반복' })
+    await loop.click()
+    await expect(loop).toHaveAttribute('aria-pressed', 'true')
+    await expect.poll(() => plays('W'), { timeout: 15_000 }).toBeGreaterThan(2)
+    await page.getByRole('button', { name: '소리 설정' }).click()
+    await page.getByRole('group', { name: '목소리' }).getByRole('button', { name: '남성' }).click()
+    await expect.poll(() => plays('M'), { timeout: 15_000 }).toBeGreaterThan(1)
+    await loop.click()
+    await expect(loop).toHaveAttribute('aria-pressed', 'false')
+    await expect(page.getByRole('button', { name: '듣기', exact: true })).toBeVisible()
+    const stopped = await plays('M')
+    await page.waitForTimeout(2500)
+    expect(await plays('M')).toBe(stopped)
+  })
+  test('배역이 정해진 청해에서는 목소리를 고를 수 없다고 알린다', async ({ page }) => {
+    await page.goto('#/teps/drill/L3')
+    await page.getByRole('button', { name: '시작' }).click()
+    await page.getByRole('button', { name: '소리 설정' }).click()
+    const voices = page.getByRole('group', { name: '목소리' })
+    await expect(voices.getByRole('button', { name: '여성' })).toBeDisabled()
+    await expect(voices.getByRole('button', { name: '남성' })).toBeDisabled()
+    await expect(page.getByText('목소리가 정해져 있어 바꿀 수 없다')).toBeVisible()
+    await expect(page.getByRole('group', { name: '영어 발음' }).getByRole('button', { name: '영국' })).toBeEnabled()
   })
 })

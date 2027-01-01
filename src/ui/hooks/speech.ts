@@ -49,8 +49,11 @@ function pickVoice(line: Line): SpeechSynthesisVoice | null {
   const list = english()
   const near = accent === 'gb' ? ['GB', 'AU'] : ['US']
   const pool = near.map((r) => list.filter((v) => v.lang.includes(r))).find((l) => l.length > 0) ?? list
-  const match = line.who === 'M' ? MALE : FEMALE
-  return pool.find((v) => match.test(v.name)) ?? pool.find((v) => v.default) ?? pool[0] ?? null
+  const [match, wrong] = line.who === 'M' ? [MALE, FEMALE] : [FEMALE, MALE]
+  const named = (from: SpeechSynthesisVoice[]) => from.find((v) => match.test(v.name))
+  /** 고른 발음에 맞는 성별이 없으면 다른 나라 발음에서라도 찾는다. 성별이 바뀌는 쪽이 더 헷갈린다. */
+  const rest = pool.filter((v) => !wrong.test(v.name))
+  return named(pool) ?? named(list) ?? rest.find((v) => v.default) ?? rest[0] ?? pool[0] ?? null
 }
 
 type OnSpot = (spot: Spot | null) => void
@@ -98,12 +101,8 @@ let recorded: Awaited<ReturnType<typeof loadVoiceNames>> | null = null
 void loadVoiceNames().then((names) => { recorded = names; changed() }, () => undefined)
 /** 파일이 없는 말은 누른 순간에 바로 기기 음성으로 읽는다. 파일을 기다린 뒤에는 iOS가 소리를 막는다. */
 const hasFile = (line: Line) => navigator.onLine && (recorded?.[accent].has(voiceName(line).slice(0, 8)) ?? false)
-/** 고른 목소리의 파일이 아직 없으면 다른 성별의 녹음으로, 그것도 없으면 기기 음성으로 읽는다. */
-function pickLine(raw: Line): Line {
-  const line = cast(raw, mine)
-  const swap = cast(raw, mine === 'W' ? 'M' : 'W')
-  return hasFile(line) || !hasFile(swap) ? line : swap
-}
+/** 고른 목소리의 녹음이 없으면 다른 성별로 바꾸지 않고 기기 음성으로 읽는다. */
+const pickLine = (raw: Line): Line => cast(raw, mine)
 const watch = (tell: () => void) => {
   watchers.add(tell)
   return () => { watchers.delete(tell) }
@@ -270,22 +269,33 @@ export function unlockAudio() {
   void context()?.resume().catch(() => undefined)
 }
 
+const LOOP_GAP = 900
 /** follow를 켜면 지금 읽는 낱말의 자리를 spot으로 알려 준다. */
 export function useSay(follow = false) {
   const [state, setState] = useState<'idle' | 'playing' | 'unavailable' | 'cut'>('idle')
   const [player] = useState(() => new Player())
   const [spot, setSpot] = useState<Spot | null>(null)
+  const [looping, setLooping] = useState(false)
   useEffect(() => () => player.stop(), [player])
   const stop = () => player.stop()
-  const play = async (lines: readonly Line[], rate = speed): Promise<void> => {
+  const run = async (lines: readonly Line[], rate: number | undefined, again: boolean): Promise<void> => {
     const signal = player.begin()
     setState('playing')
+    setLooping(again)
     dead = false
-    const said = await say(lines, signal, rate, follow ? (next) => { if (player.owns(signal)) setSpot((now) => (now?.start === next?.start ? now : next)) } : undefined)
+    let said: Said
+    do {
+      said = await say(lines, signal, rate ?? speed, follow ? (next) => { if (player.owns(signal)) setSpot((now) => (now?.start === next?.start ? now : next)) } : undefined)
+      if (again && said === 'done' && !signal.aborted) { if (player.owns(signal)) setSpot(null); await quiet(LOOP_GAP, signal) }
+    } while (again && said === 'done' && !signal.aborted)
+    if (player.owns(signal)) setLooping(false)
     if (player.owns(signal)) setSpot(null)
     if (player.owns(signal)) setState(said === 'done' || signal.aborted ? 'idle' : said === 'missing' ? 'unavailable' : 'cut')
   }
-  return { state, spot, play, stop }
+  const play = (lines: readonly Line[], rate?: number) => run(lines, rate, false)
+  /** 멈출 때까지 같은 말을 되풀이한다. 도는 동안 바꾼 목소리와 속도는 다음 번부터 따른다. */
+  const loop = (lines: readonly Line[]) => run(lines, undefined, true)
+  return { state, spot, looping, play, loop, stop }
 }
 
 let audio: AudioContext | null = null

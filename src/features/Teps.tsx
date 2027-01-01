@@ -1,5 +1,5 @@
 import { lazy, use, useState, type ReactNode } from 'react'
-import { CheckIcon, FlagIcon, SpeakerHighIcon, StopIcon } from '@phosphor-icons/react'
+import { CheckIcon, FlagIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { loadTeps, loadTepsAll } from '../data/content'
 import { db } from '../data/db'
@@ -18,7 +18,7 @@ import { useExamScreen } from '../ui/hooks/device'
 import { useLatch } from '../ui/hooks/once'
 import { unlockAudio, useSay } from '../ui/hooks/speech'
 import { useCountdown, useEvery, useKeys, useOnMount } from '../ui/hooks/timing'
-import { Clock, Phrases, Verdict } from '../ui/parts'
+import { ListenButton, Clock, Phrases, Verdict } from '../ui/parts'
 import { Back, Bar, Bars, Head, Loading, Marks, Meter, PartIcon } from '../ui/kit'
 import { GuideDoor } from '../ui/GuideDoor'
 import { MoreTeps } from './MoreTeps'
@@ -84,13 +84,14 @@ function Tray({ on, children }: { on: boolean; children: ReactNode }) {
 }
 /** 실제 시험처럼 질문과 보기도 소리로만 낸다. 답을 확인했거나 대본을 열면 글이 보인다. */
 function Listening({ item, alone, revealed, children }: { item: TepsItem; alone: boolean; revealed: boolean; children: (shown: boolean) => ReactNode }) {
-  const { state, play, stop } = useSay()
+  const say = useSay()
+  const { state, play } = say
   const [script, setScript] = useState(false)
   useOnMount(() => { void play(listeningLines(item, true, alone)) })
   const show = revealed || script || state === 'unavailable'
   return (
     <div className="stack">
-      <VoiceBar><button type="button" className="btn quiet" onClick={() => (state === 'playing' ? stop() : void play(listeningLines(item, true, true)))}>{state === 'playing' ? <StopIcon size={20} weight="fill" aria-hidden="true" /> : <SpeakerHighIcon size={20} weight="fill" aria-hidden="true" />}{state === 'playing' ? '멈추기' : '다시 듣기'}</button>{!show && <button type="button" className="btn quiet" onClick={() => setScript(true)}>대본 보기</button>}</VoiceBar>
+      <VoiceBar lines={listeningLines(item, true, true)}><ListenButton say={say} lines={listeningLines(item, true, true)} label="다시 듣기" />{!show && <button type="button" className="btn quiet" onClick={() => setScript(true)}>대본 보기</button>}</VoiceBar>
       {state === 'cut' && <p className="note">음성이 중간에 끊겼다. 다시 듣는다.</p>}
       {state === 'unavailable' && <p className="note">소리를 내지 못해 대본으로 푼다. 인터넷 연결을 확인한다.</p>}
       {show && <div className="panel stack tight en" lang="en">{(item.unit.script ?? []).map((l, i) => <p key={i}>{l.who === 'N' ? '' : <strong>{l.who}: </strong>}{l.text}</p>)}</div>}
