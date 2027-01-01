@@ -16,6 +16,8 @@ jobs:
         with: { node-version: 22, cache: npm }
       - run: npm ci
       - run: npx playwright install --with-deps chromium webkit firefox
+      # 서버에는 소리 장치가 없어 파이어폭스가 재생을 끝내지 못한다. 가상 장치를 붙인다.
+      - run: sudo apt-get install -yq pulseaudio pulseaudio-utils && pulseaudio --start --exit-idle-time=-1 && pactl load-module module-null-sink sink_name=test
       - run: npm run check
         env: { ALL_BROWSERS: '1' }
       - if: failure()

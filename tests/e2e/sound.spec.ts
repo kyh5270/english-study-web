@@ -1,4 +1,5 @@
 import { voicePath } from '../../src/domain/voice'
+import type { Page } from '@playwright/test'
 import { expect, test } from './base'
 
 /** 사파리처럼 취소 직후의 말을 버리고, 내려받지 않은 음성은 아무 신호 없이 조용한 음성 장치 */
@@ -21,11 +22,20 @@ function fakeSynth(options: { broken: boolean }) {
     },
   } })
 }
+/** 넓은 화면은 옆 칸에, 폰은 누른 줄 아래에 단어가 열린다. */
+async function openCard(page: Page) {
+  const side = page.getByRole('complementary', { name: '고른 단어' })
+  await page.locator('.entries').waitFor()
+  if (await side.isVisible()) return side
+  const first = page.locator('.entries button').first()
+  if ((await first.getAttribute('aria-expanded')) === 'false') await first.click()
+  return page.locator('.inline')
+}
 for (const broken of [false, true])
   test(broken ? '고른 음성이 조용하면 기본 음성으로 다시 읽는다' : '취소 직후의 말을 버리는 사파리에서도 소리가 난다', async ({ page }) => {
     await page.addInitScript(fakeSynth, { broken })
     await page.goto('#/words/talk')
-    const button = page.getByRole('complementary', { name: '고른 단어' }).getByRole('button', { name: '발음 듣기' })
+    const button = (await openCard(page)).getByRole('button', { name: '발음 듣기' })
     const said = () => page.evaluate(() => (window as unknown as { said: string[] }).said.length)
     await button.click()
     await expect.poll(said, { timeout: 8000 }).toBe(1)
@@ -41,7 +51,7 @@ test.describe('녹음된 음성', () => {
     page.on('response', (r) => { if (r.url().includes('/voice/')) files.push(`${r.status()}`) })
     await page.addInitScript(fakeSynth, { broken: false })
     await page.goto('#/words/talk')
-    const card = page.getByRole('complementary', { name: '고른 단어' })
+    const card = await openCard(page)
     await card.getByRole('button', { name: '발음 듣기' }).click()
     await expect(card.getByRole('button', { name: '멈추기' })).toBeVisible()
     await expect(card.getByRole('button', { name: '발음 듣기' })).toBeVisible({ timeout: 8000 })
@@ -54,7 +64,7 @@ test.describe('녹음된 음성', () => {
     await card.getByRole('button', { name: '멈추기' }).click()
     await expect(card.getByRole('button', { name: '예문 듣기' })).toBeVisible()
     expect(files.length).toBeGreaterThanOrEqual(2)
-    expect(files.every((f) => f === '200' || f === '206')).toBe(true)
+    expect(files.filter((f) => f !== '200' && f !== '206')).toEqual([])
     expect(await page.evaluate(() => (window as unknown as { said: string[] }).said)).toEqual([])
   })
   test('영국 발음을 고르면 영국 음성 파일을 찾고, 다시 열어도 유지한다', async ({ page }) => {
@@ -62,7 +72,7 @@ test.describe('녹음된 음성', () => {
     page.on('request', (r) => { if (r.url().includes('/voice')) files.push(r.url()) })
     await page.route('**/voice-gb/**', (route) => route.fulfill({ path: 'public/voice/silent.mp3', contentType: 'audio/mpeg' }))
     await page.goto('#/words/talk')
-    const card = page.getByRole('complementary', { name: '고른 단어' })
+    const card = await openCard(page)
     const now = card.getByRole('button', { name: '소리 설정' })
     await expect(now).toContainText('미국')
     await now.click()
@@ -71,6 +81,7 @@ test.describe('녹음된 음성', () => {
     await accent.getByRole('button', { name: '영국' }).click()
     await expect(now).toContainText('영국')
     await page.reload()
+    await openCard(page)
     await expect(now).toContainText('영국')
     await card.getByRole('button', { name: '발음 듣기' }).click()
     await expect.poll(() => files.length).toBeGreaterThan(0)
@@ -81,7 +92,7 @@ test.describe('녹음된 음성', () => {
     const files: string[] = []
     page.on('response', (r) => { if (/\/voice(-gb)?\/[0-9a-f]{2}\//.test(r.url()) && r.ok()) files.push(new URL(r.url()).pathname) })
     await page.goto('#/words/talk')
-    const card = page.getByRole('complementary', { name: '고른 단어' })
+    const card = await openCard(page)
     await card.getByRole('button', { name: '소리 설정' }).click()
     const heard = new Set<string>()
     for (const accent of ['미국', '영국']) for (const voice of ['여성', '남성']) {
@@ -107,7 +118,7 @@ test.describe('녹음된 음성', () => {
     await page.getByRole('button', { name: '넣기', exact: true }).click()
     await page.getByLabel('단어 찾기').fill('시험용 말')
     await expect(page.locator('.entries li')).toHaveCount(1)
-    const spokeAtOnce = await page.getByRole('complementary', { name: '고른 단어' }).getByRole('button', { name: '발음 듣기' }).evaluate((b: HTMLButtonElement) => { b.click(); return speechSynthesis.speaking })
+    const spokeAtOnce = await (await openCard(page)).getByRole('button', { name: '발음 듣기' }).evaluate((b: HTMLButtonElement) => { b.click(); return speechSynthesis.speaking })
     expect(spokeAtOnce).toBe(true)
   })
 })
@@ -165,12 +176,11 @@ test.describe('고른 목소리와 계속 반복', () => {
       await page.waitForFunction((n) => { const own = (window as unknown as { log: string[] }).log; return own.length > n && own.at(-1)!.endsWith('silent.mp3') }, from)
     }
     await page.goto('#/words/talk')
-    const card = page.getByRole('complementary', { name: '고른 단어' }).or(page.locator('.inline'))
-    await page.locator('.entries button').first().click()
-    await card.filter({ visible: true }).getByRole('button', { name: '발음 계속 반복' }).click()
+    const card = await openCard(page)
+    await card.getByRole('button', { name: '발음 계속 반복' }).click()
     await resting()
-    await card.filter({ visible: true }).getByRole('button', { name: '예문 듣기' }).click()
-    await expect(card.filter({ visible: true }).getByRole('button', { name: '예문 듣기' })).toBeVisible({ timeout: 8000 })
+    await card.getByRole('button', { name: '예문 듣기' }).click()
+    await expect(card.getByRole('button', { name: '예문 듣기' })).toBeVisible({ timeout: 8000 })
     await page.waitForTimeout(600)
     expect(await said()).toEqual([])
     await page.goto('#/listen')

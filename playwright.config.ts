@@ -15,7 +15,7 @@ export default defineConfig({
   webServer: { command: 'npm run preview', url: 'http://localhost:4173/english-study-web/', reuseExistingServer: true },
   projects: [
     { name: 'pc', use: { viewport: { width: 1440, height: 900 }, ...mic } },
-    { name: 'iphone', testMatch: /past|screens|graded|tap/, use: { viewport: { width: 402, height: 660 }, isMobile: true, hasTouch: true, ...mic } },
+    { name: 'iphone', testMatch: /past|screens|graded|tap|sound/, use: { viewport: { width: 402, height: 660 }, isMobile: true, hasTouch: true, ...mic } },
     { name: 'ipad', testMatch: /past|screens|graded/, use: { viewport: { width: 834, height: 1110 }, isMobile: true, hasTouch: true, colorScheme: 'dark', ...mic } },
     ...(ALL ? [
       { name: 'iphone-safari', testMatch: MORE, use: { browserName: 'webkit' as const, viewport: { width: 402, height: 660 }, isMobile: true, hasTouch: true } },
