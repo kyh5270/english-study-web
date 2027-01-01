@@ -36,6 +36,7 @@ function Body({ tape, script, onFix, state, ready, start, cancel }: Omit<Props, 
     <div className="heard stack tight">
       {state.at === 'fail' && <p className="note bad" role="alert">{FAIL[state.why]}</p>}
       <button type="button" ref={state.at === 'fail' || (state.at === 'idle' && state.back) ? focusLost : null} className="btn main" disabled={state.at === 'hear'} onClick={() => void start()}>{state.at === 'hear' ? '글로 옮기는 중' : '내 답변 글로 보기'}</button>
+      {state.at === 'hear' && <button type="button" className="btn" onClick={cancel}>그만하기</button>}
       {!ready && <p className="muted small">목소리는 이 기기 안에서만 처리한다. 처음 한 번 {EAR_MB}MB를 내려받고, 그다음부터는 인터넷 없이도 된다.</p>}
     </div>
   )

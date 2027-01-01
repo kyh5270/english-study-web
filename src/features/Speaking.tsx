@@ -218,7 +218,7 @@ function Answer({ step, take, score, numbered, onScore }: { step: Step; take: Ta
   const fixer = useRef<HTMLElement>(null)
   /** 이미 적어 둔 글은 지우지 않고, 바꿀지 묻는다. */
   const openFix = (said: string) => {
-    if (!transcript.trim() || transcript === said) setTranscript(said)
+    if (!transcript.trim() || transcript === said) { setTranscript(said); setOffer(null) }
     else setOffer(said)
     setFixing(true)
     fixer.current?.focus()
@@ -229,7 +229,7 @@ function Answer({ step, take, score, numbered, onScore }: { step: Step; take: Ta
   const fix = unit.part === 'read' ? null : (
     <details open={fixing} onToggle={(e) => setFixing(e.currentTarget.open)}>
       <summary ref={fixer}>말한 내용을 적고 고치기</summary>
-      <div className="stack">{offer !== null && <div className="note row between" role="status">먼저 적어 둔 글을 그대로 두었다.<button type="button" className="btn" onClick={() => { setTranscript(offer); setOffer(null) }}>글로 옮긴 말로 바꾸기</button></div>}<label className="field">내가 한 말<textarea lang="en" value={transcript} onChange={(e) => setTranscript(e.target.value)} /></label><p className="muted small">실제로 한 말과 다르게 적힌 곳만 고친다. 문법이 틀린 말은 그대로 둔다.</p>
+      <div className="stack">{offer !== null && <div className="note row between" role="status">먼저 적어 둔 글을 그대로 두었다.<button type="button" className="btn" onClick={() => { setTranscript(offer); setOffer(null) }}>글로 옮긴 말로 바꾸기</button></div>}<label className="field">내가 한 말<textarea lang="en" value={transcript} onChange={(e) => setTranscript(e.target.value)} /></label><p className="muted small">실제로 한 말 그대로 적는다. 문법이 틀린 말도 고치지 않는다.</p>
         <FeedbackBox open kind={`토익 스피킹 ${SPEAKING[unit.part].label}`} task={unit.part === 'info' ? `${JSON.stringify(unit.table)}\n질문: ${text}` : unit.part === 'picture' ? `사진 묘사. 장면: ${unit.points.join(' / ')}` : text} answer={transcript} criteria="질문에 맞는 내용, 문법, 어휘, 이어지는 흐름. 발음은 글로 판단하지 않는다." scope={`${unit.id}:${question}`} /></div>
     </details>
   )

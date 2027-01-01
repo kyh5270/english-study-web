@@ -51,6 +51,8 @@ const inLine = <T,>(run: () => Promise<T>): Promise<T> => {
 }
 async function transcribe(blob: Blob, signal: AbortSignal, show: (s: Hearing) => void): Promise<HeardWord[]> {
   signal.throwIfAborted()
+  /** 압축을 못 푸는 옛 기기는 36MB를 받기 전에 알린다. */
+  if (!('DecompressionStream' in globalThis)) throw new Failed('engine')
   const sound = await toSound(blob).catch(failed('sound'))
   const files = await loadEar(signal, (share) => show({ at: 'load', share })).catch(failed('network'))
   void look()
@@ -75,7 +77,7 @@ export function useHear(blob: Blob) {
   const start = async () => {
     const signal = task.begin()
     const show = (s: Hearing) => { if (!signal.aborted) setState(s) }
-    show({ at: 'hear' })
+    show(kept ? { at: 'hear' } : { at: 'load', share: 0 })
     try {
       const words = await inLine(() => transcribe(blob, signal, show))
       show({ at: 'done', words })
