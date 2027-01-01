@@ -5,7 +5,7 @@ import { cardFace } from '../data/cards'
 import { db } from '../data/db'
 import { dueCards, gradeCard } from '../data/store'
 import { isWordCard } from '../domain/words'
-import { intervalLabel, type CardSource } from '../domain/srs'
+import { intervalLabel, type CardSource, type ReviewCard } from '../domain/srs'
 import { useOnce } from '../ui/hooks/once'
 import { useKeys, useMinute, useOnMount } from '../ui/hooks/timing'
 import { Finish, PlanLeft } from '../ui/Finish'
@@ -16,21 +16,21 @@ const GRADES: readonly (readonly [Grade, string])[] = [[Rating.Again, '모름'],
 const SOURCE: Record<CardSource, string> = { teps: 'TEPS', talk: '회화', writing: '작문', speaking: '토익 스피킹', feedback: 'AI 피드백' }
 
 const SHORT = 8
+const version = (card: ReviewCard) => `${card.id}:${card.state.reps}`
 export default function Review({ path }: { path: string[] }) {
   const [openId, setOpenId] = useState<string | null>(null)
   const [scores, setScores] = useState<number[]>([])
   const done = scores.length
   const minute = useMinute()
-  const [graded, setGraded] = useState('')
+  const [graded, setGraded] = useState<readonly string[]>([])
   const loadedData = useLiveQuery(async () => ({
-    done,
     due: await dueCards().sortBy('due'),
     soon: (await dueCards(Date.now() + 600_000).count()) > 0,
     total: await db.cards.filter((c) => !isWordCard(c)).count(),
     next: await db.cards.orderBy('due').filter((c) => !isWordCard(c)).first(),
   }), [done, minute])
-  /** 채점한 카드는 목록을 다시 읽기 전에도 바로 뺀다. 남아 있으면 그사이에 누른 것이 사라진다. */
-  const data = loadedData && loadedData.done !== done ? { ...loadedData, due: loadedData.due.filter((c) => c.id !== graded) } : loadedData
+  /** 채점하기 전의 카드가 늦게 읽혀 와도 다시 묻지 않는다. 채점할 때마다 reps가 늘어 같은 카드라도 구별된다. */
+  const data = loadedData && { ...loadedData, due: loadedData.due.filter((c) => !graded.includes(version(c))) }
   /** 다 마친 화면은 10분 뒤 카드가 돌아와도 스스로 바뀌지 않는다. */
   const [rest, setRest] = useState(false)
   const [limit, setLimit] = useState(path[0] === 'short' ? SHORT : Infinity)
@@ -43,14 +43,15 @@ export default function Review({ path }: { path: string[] }) {
   const loaded = useLiveQuery(async () => (card ? cardFace(card) : null), [card?.id])
   const face = loaded && loaded.id === card?.id ? loaded : null
   useOnMount(() => { shownAt.current = Date.now() })
-  const grade = (g: Grade) => once(`${card?.id}:${done}`, async () => {
+  const grade = (g: Grade) => once(card ? version(card) : '', async () => {
     if (!card) return
     const seconds = Math.min(90, (Date.now() - shownAt.current) / 1000)
     shownAt.current = Date.now()
     await gradeCard(card, g, seconds)
-    setGraded(card.id)
+    const left = await dueCards().count()
+    setGraded((list) => [...list, version(card)])
     setOpenId(null)
-    setRest((await dueCards().count()) === 0)
+    setRest(left === 0)
     setScores((s) => [...s, g === Rating.Again ? 0 : 1])
   })
   useKeys((key) => {

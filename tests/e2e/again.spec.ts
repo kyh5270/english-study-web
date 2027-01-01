@@ -92,10 +92,10 @@ test('복습에서 떠올린 카드는 어려웠어도 오늘 다시 나오지 �
   await expect(page.getByRole('heading', { name: '지금 복습할 카드가 없다' })).toBeVisible()
 })
 
-test('짧은 복습은 8장에서 멈추고, 이어서 복습을 누르면 나머지가 나온다', async ({ page }) => {
+async function seed(page: Page, count: number) {
   await page.goto('#/review')
   await expect(page.getByRole('heading', { name: '지금 복습할 카드가 없다' })).toBeVisible()
-  const cards = Array.from({ length: 10 }, (_, i) => newCard({ id: `talk:test:${i}번`, source: 'talk', front: `뜻 ${i}`, back: `Card ${i}`, note: '' }, new Date(Date.now() - 60_000)))
+  const cards = Array.from({ length: count }, (_, i) => newCard({ id: `talk:test:${i}번`, source: 'talk', front: `뜻 ${i}`, back: `Card ${i}`, note: '' }, new Date(Date.now() - 60_000)))
   await page.evaluate((list) => new Promise<void>((done) => {
     const open = indexedDB.open('english-study')
     open.onsuccess = () => {
@@ -104,6 +104,26 @@ test('짧은 복습은 8장에서 멈추고, 이어서 복습을 누르면 나�
       tx.oncomplete = () => { open.result.close(); done() }
     }
   }), cards)
+}
+test('목록을 다시 읽기 전에 잇달아 채점해도 카드마다 한 번만 채점된다', async ({ page }) => {
+  await seed(page, 12)
+  await page.reload()
+  await expect(page.getByRole('button', { name: '말해 본 뒤 답 보기' })).toBeVisible()
+  const cdp = await page.context().newCDPSession(page)
+  await cdp.send('Emulation.setCPUThrottlingRate', { rate: 6 })
+  await page.evaluate(() => new Promise<void>((done) => {
+    const timer = setInterval(() => {
+      const main = document.querySelector('#main, main')!
+      if (main.querySelector('.finish')) { clearInterval(timer); done(); return }
+      (main.querySelectorAll<HTMLButtonElement>('.grades .btn')[2] ?? main.querySelector<HTMLButtonElement>('.dock .btn.main'))?.click()
+    }, 60)
+  }))
+  await expect(page.getByRole('heading', { name: '12장을 복습했다' })).toBeVisible()
+  expect(await rows(page, 'attempts')).toBe(12)
+})
+
+test('짧은 복습은 8장에서 멈추고, 이어서 복습을 누르면 나머지가 나온다', async ({ page }) => {
+  await seed(page, 10)
   await page.goto('#/review/short')
   for (let i = 0; i < 8; i++) { await page.getByRole('button', { name: '말해 본 뒤 답 보기' }).click(); await page.getByRole('button', { name: /맞음/ }).click() }
   await expect(page.getByRole('heading', { name: '8장을 복습했다' })).toBeVisible()
