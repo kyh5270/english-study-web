@@ -7,7 +7,7 @@ import type { HeardWord } from '../domain/heard'
 import type { TepsUnit } from '../domain/content'
 import type { Attempt, Track } from '../domain/progress'
 import { isWordCard, type Word } from '../domain/words'
-import { newCard, review, type ReviewCard } from '../domain/srs'
+import { newCard, recall, review, type ReviewCard } from '../domain/srs'
 import { db, goneId, type Setting } from './db'
 
 export async function saveAttempts(list: Omit<Attempt, 'at' | 'day' | 'id'>[], now = new Date()): Promise<void> {
@@ -86,7 +86,7 @@ export async function addUnits(units: readonly TepsUnit[]): Promise<number> {
 }
 export async function gradeCard(card: ReviewCard, grade: Grade, seconds: number, now = new Date()): Promise<void> {
   await db.transaction('rw', db.cards, db.attempts, async () => {
-    await db.cards.put(review(card, grade, now))
+    await db.cards.put(recall(card, grade, now))
     await saveAttempts([{ track: card.source === 'feedback' ? 'writing' : card.source, part: 'review', unitId: card.id, question: 0, score: grade === Rating.Again ? 0 : 1, seconds, tag: '복습', mode: 'drill' }], now)
   })
 }

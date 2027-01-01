@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { Rating } from 'ts-fsrs'
+import { Rating, type Grade } from 'ts-fsrs'
 import type { SpeakingUnit, TepsUnit } from '../src/domain/content'
 import { addDays, dayKey, daysBetween, yearDays } from '../src/domain/day'
 import { wordDiff } from '../src/domain/diff'
@@ -10,7 +10,7 @@ import { peaks } from '../src/domain/peaks'
 import { eul } from '../src/domain/particle'
 import { minutesLeft, planDay, planProgress, type Goal } from '../src/domain/planner'
 import { partStats, weakFirst, type Attempt } from '../src/domain/progress'
-import { intervalLabel, newCard, review } from '../src/domain/srs'
+import { intervalLabel, newCard, recall, review } from '../src/domain/srs'
 import { drillItems } from '../src/domain/teps'
 import { mockSteps } from '../src/domain/timeline'
 
@@ -133,6 +133,20 @@ describe('복습', () => {
     expect(gaps.at(-1)).toBeGreaterThan(gaps[1]!)
     expect(review(card, Rating.Again, new Date(card.due)).due - card.due).toBeLessThan(gaps.at(-1)!)
     expect(intervalLabel(card, Rating.Again, new Date(card.due))).toMatch(/분|시간|일/)
+  })
+  it('복습함은 모름만 오늘 다시 묻고, 어떤 순서로 눌러 온 카드든 떠올리면 내일 이후로 간다', () => {
+    const day = 86_400_000
+    const now = new Date('2027-01-01T09:00:00')
+    const walk = (card: ReturnType<typeof newCard>, at: Date, depth: number) => {
+      const due = [Rating.Again, Rating.Hard, Rating.Good, Rating.Easy].map((g) => recall(card, g as Grade, at))
+      expect(due[0]!.due - at.getTime()).toBe(600_000)
+      expect(due[1]!.due - at.getTime()).toBeGreaterThanOrEqual(day)
+      expect(due.map((d) => d.due)).toEqual(due.map((d) => d.due).sort((a, b) => a - b))
+      if (depth) for (const next of due) walk(next, new Date(next.due), depth - 1)
+    }
+    const fresh = newCard({ id: 'talk:a:b', source: 'talk', front: '', back: '', note: '' }, now)
+    walk(fresh, now, 3)
+    for (const old of [Rating.Again, Rating.Hard, Rating.Good] as const) walk(review(fresh, old, now), new Date(now.getTime() + 900_000), 2)
   })
 })
 

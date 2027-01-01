@@ -1,4 +1,4 @@
-import { loadLesson, loadSpeaking, loadTalk, loadTeps } from '../src/data/content'
+import { loadLesson, loadSpeaking, loadTalk, loadTeps, loadWriting } from '../src/data/content'
 import { LESSONS, lessonLines } from '../src/domain/guide'
 import { loadWords } from '../src/data/words'
 import { listeningLines, toItems } from '../src/domain/teps'
@@ -15,6 +15,8 @@ export async function everyLine(): Promise<Map<string, Line>> {
     if (u.part === 'respond' || u.part === 'info') lines.push({ who: 'W', text: questionText(u, s.question) })
     lines.push({ text: sampleText(u, s.question) })
   }
+  /** 복습 카드는 단어장에서 줄인 말이 아니라 담을 때의 원문을 읽는다. */
+  for (const u of [...await loadTalk(), ...await loadWriting(), ...await loadSpeaking()]) for (const e of u.expressions) lines.push({ text: e.en })
   for (const i of toItems(await loadTeps.listening())) lines.push(...listeningLines(i, true))
   for (const id of [...LESSONS.teps, ...LESSONS.speaking].flatMap((g) => g.ids)) lines.push(...((l) => (l ? lessonLines(l) : []))(await loadLesson(id)))
   return new Map(lines.filter((l) => l.text).flatMap((l) => [cast(l, 'W'), cast(l, 'M')]).map((l) => [voiceName(l), l]))
