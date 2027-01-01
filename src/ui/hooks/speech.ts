@@ -267,7 +267,7 @@ export function unlockAudio() {
     silent.volume = 0
     s.speak(silent)
   }
-  void context()?.resume()
+  void context()?.resume().catch(() => undefined)
 }
 
 /** follow를 켜면 지금 읽는 낱말의 자리를 spot으로 알려 준다. */
@@ -299,7 +299,7 @@ export function context(): AudioContext | null {
 export function beep(high = true) {
   const out = context()
   if (!out) return
-  if (out.state !== 'running') void out.resume()
+  if (out.state !== 'running') void out.resume().catch(() => undefined)
   const osc = out.createOscillator()
   const gain = out.createGain()
   osc.frequency.value = high ? 880 : 520

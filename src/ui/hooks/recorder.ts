@@ -32,7 +32,7 @@ class Mic {
   }
   /** 권한을 묻는 사이 화면을 떠났으면 받은 마이크를 바로 끈다. */
   async ask(turn: number): Promise<boolean> {
-    void this.context?.close()
+    void this.context?.close().catch(() => undefined)
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true })
       if (turn !== this.turn) {
@@ -94,7 +94,7 @@ class Mic {
     void this.stop()
     this.stream?.getTracks().forEach((t) => t.stop())
     this.stream = null
-    void this.context?.close()
+    void this.context?.close().catch(() => undefined)
     this.context = null
     this.analyser = null
   }

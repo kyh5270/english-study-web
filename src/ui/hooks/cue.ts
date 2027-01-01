@@ -9,7 +9,7 @@ liveQuery(() => db.settings.get('cues')).subscribe((s) => { on = s?.value !== fa
 export function cue(right: boolean, always = false) {
   const out = on || always ? context() : null
   if (!out) return
-  if (out.state !== 'running') void out.resume()
+  if (out.state !== 'running') void out.resume().catch(() => undefined)
   const notes = right ? [659, 988] : [262]
   notes.forEach((frequency, i) => {
     const at = out.currentTime + i * 0.09
