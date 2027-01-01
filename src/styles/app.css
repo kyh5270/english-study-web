@@ -120,6 +120,12 @@ textarea.short { min-height: 7rem; }
 .tile:hover { transform: translateY(-2px); }
 .tile .icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 15px; background: var(--f-soft); color: var(--f-text); }
 .tile strong { display: block; line-height: 1.35; letter-spacing: -0.015em; }
+.past .tile { grid-template-columns: minmax(0, 1fr) auto; }
+.past .mark { display: grid; justify-items: end; }
+.past .missed { color: var(--bad); }
+.clip { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.95rem; }
+.past-answers { padding: 0; list-style: none; }
+.past-answers > li + li { padding-top: var(--s4); border-top: 1px solid var(--line); }
 .tile .meter { grid-column: 1 / -1; }
 .tiles .lead { grid-column: 1 / -1; }
 .lead .tile { padding: var(--s5); background: var(--f-soft); }

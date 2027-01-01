@@ -39,6 +39,14 @@ export interface Said { words: HeardWord[]; text: string; ai: Feedback | null; /
 export interface AnswerNote { startedAt: number; first: Said; second: Said; secondId: number | null; fixes: Feedback['corrections'] }
 const noteId = (key: string) => `speaking-note:${key}`
 export const saveNote = (key: string, note: AnswerNote) => db.sessions.put({ id: noteId(key), data: note, at: Date.now() })
+/** 받은 AI 답은 채점을 저장한 뒤에도 문항마다 마지막 것을 남겨, 다시 풀기 전에 읽어 볼 수 있게 한다. */
+export interface Reply { at: number; ai: Feedback }
+const replyId = (key: string) => `speaking-ai:${key}`
+export const saveReply = (key: string, ai: Feedback, at = Date.now()) => db.sessions.put({ id: replyId(key), data: { at, ai } satisfies Reply, at })
+export async function loadReplies(keys: readonly string[]): Promise<Map<string, Reply>> {
+  const found = await db.sessions.bulkGet(keys.map(replyId))
+  return new Map(found.flatMap((s, i) => (s ? [[keys[i]!, s.data as Reply] as const] : [])))
+}
 export const dropNotes = (keys: readonly string[]): Promise<void> => db.sessions.bulkDelete(keys.map(noteId))
 export async function loadNotes(keys: readonly string[], startedAt: number): Promise<Map<string, AnswerNote>> {
   const found = await db.sessions.bulkGet(keys.map(noteId))

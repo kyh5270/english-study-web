@@ -7,7 +7,7 @@ import { addCards, attemptsOf, saveAttempts } from '../data/store'
 import type { TepsPart, TepsUnit } from '../domain/content'
 import { paceSeconds, sectionOf, TEPS_PART, TEPS_PARTS_LIST, TEPS_SECTIONS, TEPS_STAGES, type TepsSectionId } from '../domain/exam-spec'
 import { eul } from '../domain/particle'
-import { partStats, rawRate } from '../domain/progress'
+import { partStats, rawRate, type Attempt } from '../domain/progress'
 import { drillItems, freshMock, listeningLines, readMock, sectionItems, type MockState, type TepsItem } from '../domain/teps'
 import { TOPICS, type Topic } from '../domain/weak'
 import { Finish, NextPlan, PlanLeft } from '../ui/Finish'
@@ -21,6 +21,7 @@ import { Clock, Phrases, Verdict } from '../ui/parts'
 import { Back, Bar, Bars, Head, Loading, Marks, Meter, PartIcon } from '../ui/kit'
 import { GuideDoor } from '../ui/GuideDoor'
 import { MoreTeps } from './MoreTeps'
+import { isArea, pastItems, PastTeps, type TepsArea } from './Past'
 import { Weak } from './Weak'
 import { VoiceBar } from '../ui/VoiceBar'
 
@@ -38,6 +39,9 @@ export default function Teps({ path }: { path: string[] }) {
   const stats = new Map(partStats(attempts).map((s) => [s.part, s]))
   const set = Number(path[1])
   if (path[0] === 'guide') return <Guide track="teps" path={path.slice(1)} />
+  if (path[0] === 'again' && path[1] === 'one' && path[2]) return <Again key={path[2]} only={decodeURIComponent(path[2])} area="all" attempts={attempts} extra={extra} />
+  if (path[0] === 'again' && path[1] === 'wrong' && isArea(path[2])) return <Again key={path[2]} area={path[2]} attempts={attempts} extra={extra} />
+  if (path[0] === 'again') return <PastTeps attempts={attempts} extra={extra} />
   const topic = TOPICS.find((t) => t.id === path[1])
   if (path[0] === 'weak' && topic) return <Drill key={topic.id} set={{ parts: topic.parts, title: topic.label, back: '#/teps/weak', topic }} last={last} extra={extra} count={10} />
   if (path[0] === 'weak') return <Weak attempts={attempts} />
@@ -122,10 +126,30 @@ const attemptOf = (item: TepsItem, answer: number | undefined, seconds: number) 
 }
 
 interface DrillSet { parts: readonly TepsPart[]; title: string; back: string; topic?: Topic }
-function Drill({ set: { parts, title, back, topic }, last, extra, count }: { set: DrillSet; last: ReadonlyMap<string, number>; extra: readonly TepsUnit[]; count: number }) {
+function Drill({ set, last, extra, count }: { set: DrillSet; last: ReadonlyMap<string, number>; extra: readonly TepsUnit[]; count: number }) {
+  const { parts, topic } = set
   const units = use(loadTeps[sectionOf(parts[0]!)]())
-  const audio = sectionOf(parts[0]!) === 'listening'
   const [items] = useState(() => drillItems([...extra, ...units], parts, last, count, topic?.tag))
+  return <Solve items={items} title={set.title} back={set.back} more={topic ? <><a className="btn quiet" href="#/teps/weak">다른 항목</a><a className="btn quiet" href={`#/teps/guide/${topic.lesson}`}>풀이법 보기</a></> : <><a className="btn quiet" href="#/teps">다른 파트</a><a className="btn quiet" href={`#/teps/guide/teps-${parts[0]!.toLowerCase()}`}>풀이법 보기</a><a className="btn quiet" href={`#/teps/more/${parts[0]!}`}>새 문항 더하기</a></>}><Recent parts={parts} tag={topic?.tag} /></Solve>
+}
+const MANY = 10
+/** 했던 문제를 다시 낸다. 틀린 문제는 오래된 것부터 10개씩 낸다. */
+function Again(props: { only?: string; area: TepsArea; attempts: readonly Attempt[]; extra: readonly TepsUnit[] }) {
+  const [round, setRound] = useState(0)
+  return <AgainRound key={round} {...props} onMore={() => setRound(round + 1)} />
+}
+function AgainRound({ only, area, attempts, extra, onMore }: { only?: string; area: TepsArea; attempts: readonly Attempt[]; extra: readonly TepsUnit[]; onMore: () => void }) {
+  const all = use(loadTepsAll())
+  const past = pastItems([...extra, ...all.listening, ...all.language, ...all.reading], attempts, area)
+  const wrong = past.filter((p) => p.rate < 1)
+  const [items] = useState(() => (only === undefined ? wrong.slice(-MANY).reverse() : past.filter((p) => p.key === only)).map((p) => p.item))
+  const list = <a className="btn quiet" href="#/teps/again">했던 문제</a>
+  if (!items.length) return <div className="stack reader"><Bar to="#/teps/again" title="다시 풀기" /><p className="note">다시 풀 문제가 없다.</p><div className="row">{list}</div></div>
+  return <Solve items={items} title="다시 풀기" back="#/teps/again" more={<>{only === undefined && wrong.length > 0 && <button type="button" className="btn" onClick={() => { window.scrollTo(0, 0); onMore() }}>남은 틀린 문제 {wrong.length}개 풀기</button>}{list}</>} />
+}
+function Solve({ items, title, back, more, children }: { items: readonly TepsItem[]; title: string; back: string; more: ReactNode; children?: ReactNode }) {
+  const sound = (i: TepsItem) => sectionOf(i.unit.part) === 'listening'
+  const audio = items.some(sound)
   const [started, setStarted] = useState(!audio)
   const [at, setAt] = useState(0)
   const [chosen, setChosen] = useState<number | undefined>()
@@ -166,14 +190,14 @@ function Drill({ set: { parts, title, back, topic }, last, extra, count }: { set
     return (
       <div className="stack reader">
         <Bar to={back} title={title} />
-        <p>{items.length}문항. 실제 시험처럼 보기까지 음성으로 나온다. 소리를 켜고 시작한다.</p>
+        <p>{items.length}문항. 청해는 실제 시험처럼 보기까지 음성으로 나온다. 소리를 켜고 시작한다.</p>
         <div className="dock"><button type="button" className="btn main" onClick={() => { unlockAudio(); setSince(Date.now()); setStarted(true) }}>시작</button></div>
       </div>
     )
   if (!item)
     return (
-      <Finish scores={scores} title={`${eul(title)} 끝냈다`} result={{ right, total: items.length, unit: '문항' }} more={topic ? <><a className="btn quiet" href="#/teps/weak">다른 항목</a><a className="btn quiet" href={`#/teps/guide/${topic.lesson}`}>풀이법 보기</a></> : <><a className="btn quiet" href="#/teps">다른 파트</a><a className="btn quiet" href={`#/teps/guide/teps-${parts[0]!.toLowerCase()}`}>풀이법 보기</a><a className="btn quiet" href={`#/teps/more/${parts[0]!}`}>새 문항 더하기</a></>}>
-        <Recent parts={parts} tag={topic?.tag} />
+      <Finish scores={scores} title={`${eul(title)} 끝냈다`} result={{ right, total: items.length, unit: '문항' }} more={more}>
+        {children}
         <p>{right < items.length ? `틀린 ${items.length - right}문항은 복습함에 담았다. 내일 계획에 나온다.` : '틀린 문항이 없다.'} <span className="muted"><PlanLeft /></span></p>
       </Finish>
     )
@@ -192,7 +216,7 @@ function Drill({ set: { parts, title, back, topic }, last, extra, count }: { set
       <div className={reading ? 'split two' : item.unit.passage ? 'split reader center duo' : 'split reader center'}>
         <Passage unit={item.unit} />
         <Tray key={item.key} on={reading && !revealed}>
-          {audio ? <Listening key={item.key} item={item} alone={items[at - 1]?.unit.id !== item.unit.id} revealed={revealed}>{ask}</Listening> : ask(true)}
+          {sound(item) ? <Listening key={item.key} item={item} alone={items[at - 1]?.unit.id !== item.unit.id} revealed={revealed}>{ask}</Listening> : ask(true)}
           {revealed
             ? <><Phrases items={item.unit.vocab} source="teps" scope={item.unit.id} />
               <Verdict ok={chosen === q.answer} title={chosen === q.answer ? '맞았다' : `정답은 ${LETTERS[q.answer]}`} onNext={next}><p>{q.explain}</p>{pace && <p className="small">{took}초 걸렸다. 권하는 속도는 {pace}초다.</p>}{chosen === q.answer && <button type="button" className="btn guess" disabled={guessed} onClick={() => { setGuessed(true); void addCards([wrongCard(item)], true) }}>{guessed ? '복습함에 담았다' : '찍었다'}</button>}</Verdict></>
