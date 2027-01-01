@@ -7,7 +7,7 @@ import { useCompare, useHear } from './hooks/hear'
 import { Meter } from './kit'
 import type { Tape } from './parts'
 
-interface Props { blob: Blob; tape: Tape; script: string | null; onFix: (said: string) => void }
+interface Props { blob: Blob; tape: Tape; script: string | null; onFix: (said: string) => void; onWords: (words: HeardWord[]) => void }
 const FAIL = {
   network: '받아쓰는 파일을 다 받지 못했다. 인터넷 연결을 확인하고 다시 누른다.',
   sound: '이 녹음을 읽지 못했다. 위에서 재생되는지 먼저 확인한다.',
@@ -15,12 +15,12 @@ const FAIL = {
 }
 
 /** 내 녹음을 기기 안에서 글로 옮겨 보여 준다. 지문 읽기에서는 지문과 견준다. */
-export function Heard({ blob, ...rest }: Props) {
-  const hearing = useHear(blob)
+export function Heard({ blob, onWords, ...rest }: Props) {
+  const hearing = useHear(blob, onWords)
   const { at } = hearing.state
   return <><p className="sr" role="status">{at === 'load' ? '받아쓰는 파일을 내려받는 중' : at === 'hear' ? '글로 옮기는 중' : at === 'done' ? '글로 옮겼다' : ''}</p><Body {...rest} {...hearing} /></>
 }
-function Body({ tape, script, onFix, state, ready, start, cancel }: Omit<Props, 'blob'> & ReturnType<typeof useHear>) {
+function Body({ tape, script, onFix, state, ready, start, cancel }: Omit<Props, 'blob' | 'onWords'> & ReturnType<typeof useHear>) {
   if (state.at === 'done') return script === null ? <Said words={state.words} tape={tape} onFix={onFix} /> : <Compared script={script} words={state.words} tape={tape} />
   if (state.at === 'load')
     return (
@@ -64,7 +64,7 @@ function Said({ words, tape, onFix }: { words: readonly HeardWord[]; tape: Tape;
       <Words words={words} tape={tape} />
       <p className="muted small">낱말을 누르면 그 자리부터 들린다.</p>
       <dl className="facts"><div><dt>말한 단어</dt><dd>{count}개</dd></div><div><dt>말한 시간</dt><dd>{seconds}초</dd></div><div><dt>2초 넘게 쉼</dt><dd>{rests}번</dd></div></dl>
-      <div className="row"><button type="button" className="btn main" onClick={() => onFix(heardText(words))}>고치고 피드백 받기</button></div>
+      <div className="row"><button type="button" className="btn" onClick={() => onFix(heardText(words))}>잘못 적힌 곳 고치기</button></div>
       <p className="muted small">기계가 적은 글이라 틀릴 수 있다. 발음 점수가 아니다.</p>
     </section>
   )

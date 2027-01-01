@@ -8,7 +8,7 @@ import type { MyWord } from '../domain/words'
 import type { Gone } from '../domain/merge'
 
 export interface DayVoice { day: string; seconds: number; peaks: number[] }
-export interface Recording { id?: number; at: number; unitId: string; question: number; seconds: number; blob: Blob; peaks?: number[] }
+export interface Recording { id?: number; at: number; unitId: string; question: number; seconds: number; blob: Blob; peaks?: number[]; /** 기기가 매긴 점수 */ mark?: { total: number; max: number }; /** 채점 화면에서 다시 말한 답 */ again?: true }
 export interface Draft { taskId: string; first: string; revised: string; done: boolean; at: number }
 export interface Session { id: string; data: unknown; at: number }
 export interface Setting { key: 'goal' | 'theme' | 'lastBackup' | 'newWords' | 'wordTrack' | 'slashes' | 'accent' | 'speed' | 'voice' | 'listen' | 'cues' | 'cover' | 'coverSeen' | 'studyArea' | 'guide' | 'unlocked'; value: unknown; at?: number }

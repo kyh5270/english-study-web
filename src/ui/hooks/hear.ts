@@ -69,7 +69,7 @@ class Task {
   stop() { this.control?.abort() }
 }
 /** 내 녹음을 기기 안에서 글로 옮긴다. */
-export function useHear(blob: Blob) {
+export function useHear(blob: Blob, onWords: (words: HeardWord[]) => void) {
   const [state, setState] = useState<Hearing>({ at: 'idle', back: false })
   const ready = useSyncExternalStore(watch, () => kept)
   const [task] = useState(() => new Task())
@@ -80,6 +80,7 @@ export function useHear(blob: Blob) {
     show(kept ? { at: 'hear' } : { at: 'load', share: 0 })
     try {
       const words = await inLine(() => transcribe(blob, signal, show))
+      if (!signal.aborted) onWords(words)
       show({ at: 'done', words })
     } catch (e) {
       show({ at: 'fail', why: e instanceof Failed ? e.why : 'engine' })

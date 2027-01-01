@@ -56,13 +56,14 @@ export async function gradeWord(track: Track, word: Word, grade: Grade, seconds:
 }
 /** 단어는 단어 화면에서만 복습하므로 복습함에서는 뺀다. */
 export const dueCards = (now = Date.now()) => db.cards.where('due').belowOrEqual(now).filter((c) => !isWordCard(c))
-export async function saveRecording(input: { unitId: string; question: number; seconds: number; blob: Blob; peaks: number[] }, now = new Date()): Promise<void> {
+export async function saveRecording(input: { unitId: string; question: number; seconds: number; blob: Blob; peaks: number[]; again?: true }, now = new Date()): Promise<number | undefined> {
   const { peaks } = input
   const day = dayKey(now)
-  await db.transaction('rw', db.recordings, db.voices, async () => {
-    await db.recordings.add({ ...input, at: now.getTime() })
+  return db.transaction('rw', db.recordings, db.voices, async () => {
+    const id = await db.recordings.add({ ...input, at: now.getTime() })
     const before = await db.voices.get(day)
     await db.voices.put({ day, peaks: peaks.length ? peaks : (before?.peaks ?? []), seconds: (before?.seconds ?? 0) + input.seconds })
+    return id
   })
 }
 const PLAN_DAY = 'plan-day'
@@ -89,8 +90,12 @@ export const changeSetting = <T>(key: Setting['key'], change: (saved: Partial<T>
   await setSetting(key, change((await db.settings.get(key))?.value as Partial<T> | undefined))
 })
 export const removeRecording = async (id: number | undefined): Promise<void> => { if (id !== undefined) await db.recordings.delete(id) }
+const takeOf = (unitId: string, question: number, since: number) => db.recordings.where('unitId').equals(unitId).filter((r) => r.question === question && r.at >= since && !r.again)
+/** 다음에 같은 문항을 풀 때 견주도록 기기가 매긴 점수를 녹음 옆에 적어 둔다. */
+export const markTake = (unitId: string, question: number, since: number, mark: { total: number; max: number }): Promise<number> => takeOf(unitId, question, since).modify({ mark })
+export const markRecording = async (id: number | undefined, mark: { total: number; max: number }): Promise<void> => { if (id !== undefined) await db.recordings.update(id, { mark }) }
 /** 이번 훈련에서 한 문항에 답한 녹음을 지운다. 예전 훈련의 녹음은 남는다. */
-export const removeTake = (unitId: string, question: number, since: number): Promise<number> => db.recordings.where('unitId').equals(unitId).filter((r) => r.question === question && r.at >= since).delete()
+export const removeTake = (unitId: string, question: number, since: number): Promise<number> => takeOf(unitId, question, since).delete()
 export async function removeOldRecordings(days: number, now = Date.now()): Promise<number> {
   return db.recordings.where('at').below(now - days * 86_400_000).delete()
 }

@@ -1,9 +1,9 @@
-import { readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { z } from 'zod'
 import { SCENES, speakingUnit, talkScene, talkWord, tepsUnit, writingTask, writingWord, type WordEntry } from '../src/domain/content'
 import { wordCount } from '../src/domain/diff'
-import { itemLine, lesson, LESSON_TITLE, LESSONS, plain } from '../src/domain/guide'
+import { GUIDE_PHOTOS, itemLine, lesson, LESSON_TITLE, LESSONS, plain } from '../src/domain/guide'
 import { TOPICS } from '../src/domain/weak'
 import { TEPS_PART, TEPS_PARTS_LIST, TEPS_SECTIONS, type TepsSectionId } from '../src/domain/exam-spec'
 import { sectionItems } from '../src/domain/teps'
@@ -58,6 +58,7 @@ describe('토익 스피킹', () => {
     expect(drill).toBeGreaterThanOrEqual(60)
   })
   it('장면은 하나씩 쓰이고 표의 칸 수가 맞는다', () => {
+    for (const id of [...SCENES, ...GUIDE_PHOTOS]) expect(existsSync(`photos/${id}.webp`), id).toBe(true)
     expect(speaking.flatMap((u) => (u.part === 'picture' ? [u.scene] : [])).sort()).toEqual([...SCENES].sort())
     for (const u of speaking) if (u.part === 'info') for (const row of u.table.rows) expect(row, u.id).toHaveLength(u.table.columns.length)
   })

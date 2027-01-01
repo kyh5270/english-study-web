@@ -8,4 +8,9 @@ export const focusLost = (el: HTMLElement | null) => {
 }
 /** 글을 쓸 칸은 자판에 가리지 않게 브라우저가 보이는 곳으로 옮기게 둔다. */
 export const focusField = (el: HTMLElement | null) => el?.focus()
+/** 누른 자리에서 떨어진 곳에 새 칸이 열릴 때 그리로 데려간다. */
+export const goHere = (el: HTMLElement | null) => {
+  el?.focus({ preventScroll: true })
+  el?.scrollIntoView({ block: 'center' })
+}
 export const showHere = (el: HTMLElement | null) => el?.scrollIntoView({ block: 'nearest' })

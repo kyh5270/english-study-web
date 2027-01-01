@@ -13,6 +13,7 @@ import { go } from '../ui/hooks/route'
 import { useKeys } from '../ui/hooks/timing'
 import { Bar, Marks } from '../ui/kit'
 import { Listen, Segments, Verdict } from '../ui/parts'
+import { Photo } from '../ui/Photo'
 import { VoiceBar } from '../ui/VoiceBar'
 import { GuideHome } from './GuideHome'
 
@@ -87,12 +88,13 @@ function Example({ id, worked: w }: { id: string; worked: Worked }) {
     <div className="split two">
       <div className="stack">
         <h2>{w.title}</h2>
+        {w.photo && <Photo id={w.photo} alt={(w.question ?? '').replace(/^사진: /, '')} />}
         {lines.length > 0 && <VoiceBar><Listen lines={lines} /></VoiceBar>}
         <div className="panel"><p className={open ? 'en pre' : 'en pre unmarked'} lang="en"><Marked text={w.text} /></p></div>
         {open && <p className="keys-hl small" aria-label="색 표시">{legendOf(id).map(([as, label]) => <mark key={as} className={`hl ${as}`}>{label}</mark>)}</p>}
       </div>
       <div className="stack">
-        {w.question && <p className="en ask pre" lang={/[가-힣]/.test(w.question) ? undefined : 'en'}><strong>{w.question}</strong></p>}
+        {w.question && !w.photo && <p className="en ask pre" lang={/[가-힣]/.test(w.question) ? undefined : 'en'}><strong>{w.question}</strong></p>}
         {w.options && <div className="options" role="group" aria-label="보기">{w.options.map((o, i) => {
           const wrong = w.wrong?.find((x) => x.at === i)
           return (

@@ -37,6 +37,7 @@
  "worked": [
   {
    "title": "우체국 창구",
+   "photo": "guide-post-office",
    "question": "사진: 우체국 안. 가운데 창구에서 파란 셔츠를 입은 직원이 저울에 상자를 올린다. 손님 여자는 카드를 꺼낸다. 뒤에는 상자가 쌓인 선반, 오른쪽에는 줄을 선 남자 두 명이 있다.",
    "text": "This picture was taken at a post office. {{y|In the middle of the picture,}} a clerk in a blue shirt is putting a box on a scale. {{y|Across the counter,}} a woman is taking a card out of her wallet, {{g|probably to pay for the package}}. {{y|In the background,}} many boxes are stacked on the shelves. {{y|On the right side,}} two men are waiting in line. {{y|Overall,}} it seems to be a busy day.",
    "walk": [
@@ -64,6 +65,7 @@
   },
   {
    "title": "자전거 수리점",
+   "photo": "guide-bike-repair",
    "question": "사진: 작은 가게. 앞쪽에 앞치마를 두른 남자가 무릎을 꿇고 자전거 바퀴를 고친다. 옆에 공구함이 열려 있다. 뒤 벽에는 타이어가 걸려 있고, 왼쪽에는 헬멧을 든 여자가 서서 지켜본다.",
    "text": "This looks like a bicycle repair shop. {{y|In the foreground,}} a man wearing an apron is kneeling on the floor and fixing a wheel. {{y|Next to him,}} there is an open toolbox. {{y|On the left side,}} a woman is holding a helmet and watching him carefully, {{g|so the bike is probably hers}}. {{y|Behind them,}} some tires are hanging on the wall. {{y|It looks like}} she is waiting for him to finish.",
    "walk": [
@@ -91,6 +93,7 @@
   },
   {
    "title": "악기 상점",
+   "photo": "guide-music-store",
    "question": "사진: 악기 가게. 가운데에서 노란 스웨터를 입은 여자아이가 의자에 앉아 기타를 쳐 보고 있다. 옆에는 직원이 몸을 숙여 손가락 위치를 알려 준다. 벽에는 기타가 줄지어 걸려 있고 오른쪽 앞에는 피아노가 있다.",
    "text": "This picture was taken in a music store. {{y|In the center,}} a girl in a yellow sweater is sitting on a stool and trying out a guitar. {{y|Beside her,}} a staff member is bending over to show her where to put her fingers. {{y|Along the wall,}} several guitars are hanging in a row. {{y|On the right,}} I can see a black piano. {{y|Overall,}} she looks very focused. {{g|Since someone is showing her what to do,}} she may be a beginner.",
    "walk": [

@@ -21,10 +21,14 @@ const card = z.strictObject({ title: short(26), lead: short(60), view: z.enum(Ob
   .refine((c) => !['pair', 'swap', 'time'].includes(c.view) || c.items.every((i) => i.form), 'pair, swap, time은 form이 있어야 한다')
   .refine((c) => VIEWS[c.view].length === 0 ? c.items.every((i) => !i.shape) : c.items.every((i) => (VIEWS[c.view] as readonly string[]).includes(i.shape ?? '')), 'shape가 그림과 맞지 않는다')
   .refine((c) => ['says', 'tone', 'place', 'time'].includes(c.view) || c.items.every((i) => i.ex), '예문이 있어야 한다')
+export const GUIDE_PHOTOS = ['guide-post-office', 'guide-bike-repair', 'guide-music-store'] as const
+export type GuidePhoto = (typeof GUIDE_PHOTOS)[number]
 const worked = z.strictObject({
   title: short(30),
   text: text.max(1500),
   question: text.optional(),
+  /** 사진이 있으면 question은 사진을 볼 수 없을 때 읽는 설명이 된다. */
+  photo: z.enum(GUIDE_PHOTOS).optional(),
   options: z.array(text).length(4).optional(),
   answer: z.number().int().min(0).max(3).optional(),
   walk: z.array(z.strictObject({ do: short(24), say: short(140) })).min(2).max(6),

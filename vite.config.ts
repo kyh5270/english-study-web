@@ -17,7 +17,9 @@ export default defineConfig({
         background_color: '#F1F3F9', theme_color: '#3A3FE0',
         icons: [{ src: 'icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' }, { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }],
       },
-      workbox: { globPatterns: ['**/*.{js,css,html,svg,png,woff2}'], maximumFileSizeToCacheInBytes: 4_000_000 },
+      workbox: { globPatterns: ['**/*.{js,css,html,svg,png,woff2}'], maximumFileSizeToCacheInBytes: 4_000_000,
+        /** 사진은 처음 볼 때 받아 두고, 다음부터는 인터넷 없이도 보인다. */
+        runtimeCaching: [{ urlPattern: /\/assets\/.+\.webp$/, handler: 'CacheFirst', options: { cacheName: 'photos', expiration: { maxEntries: 60 }, cacheableResponse: { statuses: [200] } } }] },
     }),
   ],
   define: { 'import.meta.env.VITE_APP_VERSION': JSON.stringify(pkg.version) },

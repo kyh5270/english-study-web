@@ -87,3 +87,20 @@ test('마이크가 중간에 끊겨도 앞 녹음이 남고, 채점 전에 나�
   await page.getByRole('button', { name: '바로 한 번 더' }).click()
   await expect(page.getByRole('button', { name: '시작', exact: true })).toBeVisible()
 })
+
+test('사진을 못 받으면 알리고 다시 받으며, 공부법 예제에도 사진이 나온다', async ({ page }) => {
+  const photo = /\/assets\/.+\.webp/
+  await page.route(photo, (route) => route.abort('internetdisconnected'))
+  await page.goto('#/speaking/drill/picture')
+  await page.getByRole('button', { name: '시작', exact: true }).click()
+  await expect(page.getByText('사진을 받지 못했다.')).toBeVisible()
+  await page.unroute(photo)
+  await page.getByRole('button', { name: '사진 다시 받기' }).click()
+  const shown = page.locator('img.photo')
+  const drawn = () => shown.evaluate((el) => (el as HTMLImageElement).naturalWidth)
+  await expect.poll(drawn).toBe(1200)
+  await page.goto('#/speaking/guide/speak-picture')
+  await page.getByRole('button', { name: /예제/ }).first().click()
+  await expect.poll(drawn).toBe(1200)
+  await expect(shown).toHaveAttribute('alt', /우체국/)
+})

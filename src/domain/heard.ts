@@ -55,6 +55,8 @@ export function digits(words: readonly string[]): string | null {
 }
 const FULL: readonly (readonly [RegExp, string])[] = [[/^won['’]t$/, 'willnot'], [/^can['’]t$/, 'cannot'], [/n['’]t$/, 'not'], [/['’]re$/, 'are'], [/['’]ll$/, 'will'], [/['’]ve$/, 'have'], [/^i['’]m$/, 'iam'], [/^(it|that|he|she|there|here|what|who|where)['’]s$/, '$1is'], [/^let['’]s$/, 'letus'], [/^dr\.?$/, 'doctor'], [/^mr\.?$/, 'mister'], [/^ok$/, 'okay'], [/^centre$/, 'center'], [/^theatre$/, 'theater']]
 const spread = (w: string) => { const low = w.toLowerCase().replace(/[.,;:?!"”]+$/, ''); const [from, to] = FULL.find(([r]) => r.test(low)) ?? [/$/, '']; return key(low.replace(from, to)) }
+/** 줄임말을 펴고 문장 부호를 뺀 낱말들 */
+export const said = (text: string): string[] => text.split(/[\s–—-]+/).map(spread).filter(Boolean)
 /** 띄어쓰기, 줄임말, ll을 l로 적는 철자, 값이 같은 숫자의 표기만 다르면 같은 말로 본다. 다른 겹글자는 meet과 met처럼 다른 말이 된다. */
 const alike = (a: readonly string[], b: readonly string[]) => {
   const [x, y] = [a, b].map((ws) => ws.map(spread).join('').replace(/ll/g, 'l'))
