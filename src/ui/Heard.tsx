@@ -7,7 +7,7 @@ import { useCompare, useHear } from './hooks/hear'
 import { Meter } from './kit'
 import type { Tape } from './parts'
 
-interface Props { blob: Blob; tape: Tape; script: string | null; onFix: (said: string) => void; onWords: (words: HeardWord[]) => void }
+interface Props { blob: Blob; tape: Tape; script: string | null; onFix: (said: string) => void; onWords: (words: HeardWord[]) => void; /** 지난번에 옮겨 둔 글 */ known?: readonly HeardWord[] }
 const FAIL = {
   network: '받아쓰는 파일을 다 받지 못했다. 인터넷 연결을 확인하고 다시 누른다.',
   sound: '이 녹음을 읽지 못했다. 위에서 재생되는지 먼저 확인한다.',
@@ -15,13 +15,13 @@ const FAIL = {
 }
 
 /** 내 녹음을 기기 안에서 글로 옮겨 보여 준다. 지문 읽기에서는 지문과 견준다. */
-export function Heard({ blob, onWords, ...rest }: Props) {
-  const hearing = useHear(blob, onWords)
+export function Heard({ blob, onWords, known, ...rest }: Props) {
+  const hearing = useHear(blob, onWords, known)
   const { at } = hearing.state
   return <><p className="sr" role="status">{at === 'load' ? '받아쓰는 파일을 내려받는 중' : at === 'hear' ? '글로 옮기는 중' : at === 'done' ? '글로 옮겼다' : ''}</p><Body {...rest} {...hearing} /></>
 }
-function Body({ tape, script, onFix, state, ready, start, cancel }: Omit<Props, 'blob' | 'onWords'> & ReturnType<typeof useHear>) {
-  if (state.at === 'done') return script === null ? <Said words={state.words} tape={tape} onFix={onFix} /> : <Compared script={script} words={state.words} tape={tape} />
+function Body({ tape, script, onFix, state, ready, start, cancel }: Omit<Props, 'blob' | 'onWords' | 'known'> & ReturnType<typeof useHear>) {
+  if (state.at === 'done') return script === null ? <Said words={state.words} tape={tape} onFix={onFix} old={state.old} /> : <Compared script={script} words={state.words} tape={tape} old={state.old} />
   if (state.at === 'load')
     return (
       <div className="heard stack tight">
@@ -55,12 +55,12 @@ function Words({ words, tape, marked }: { words: readonly HeardWord[]; tape: Tap
     </p>
   )
 }
-function Said({ words, tape, onFix }: { words: readonly HeardWord[]; tape: Tape; onFix: (said: string) => void }) {
+function Said({ words, tape, onFix, old }: { words: readonly HeardWord[]; tape: Tape; old: true | undefined; onFix: (said: string) => void }) {
   if (words.length === 0) return <Silent />
   const { count, seconds, rests } = heardFacts(words)
   return (
     <section className="heard stack tight" aria-label="내가 한 말">
-      <h3 ref={focusLost} tabIndex={-1}>내가 한 말</h3>
+      <h3 ref={old ? null : focusLost} tabIndex={-1}>내가 한 말</h3>
       <Words words={words} tape={tape} />
       <p className="muted small">낱말을 누르면 그 자리부터 들린다.</p>
       <dl className="facts"><div><dt>말한 단어</dt><dd>{count}개</dd></div><div><dt>말한 시간</dt><dd>{seconds}초</dd></div><div><dt>2초 넘게 쉼</dt><dd>{rests}번</dd></div></dl>
@@ -75,7 +75,7 @@ const short = (text: string) => {
   const ws = text.replace(/[,.;:?!]+$/, '').split(/\s+/)
   return ws.length > 5 ? `${ws.slice(0, 2).join(' ')} … ${ws.slice(-2).join(' ')}` : ws.join(' ')
 }
-function Compared({ script, words, tape }: { script: string; words: readonly HeardWord[]; tape: Tape }) {
+function Compared({ script, words, tape, old }: { script: string; old: true | undefined; words: readonly HeardWord[]; tape: Tape }) {
   const [found] = useState(() => mismatches(script, words))
   const { now, play, stop } = useCompare()
   if (words.length === 0) return <Silent />
@@ -89,7 +89,7 @@ function Compared({ script, words, tape }: { script: string; words: readonly Hea
         <div className="stack tight"><h3>지문</h3><p className="en said" lang="en">{edges.slice(0, -1).map((e, i) => <span key={e + i / 1000} className={i % 2 ? 'off' : undefined}>{script.slice(e, edges[i + 1])}</span>)}</p></div>
         <div className="stack tight"><h3>이렇게 들렸다</h3><Words words={words} tape={tape} marked={(i) => found.some((m) => i >= m.from && i < m.to)} /></div>
       </div>
-      <h3 ref={focusLost} tabIndex={-1}>{found.length ? `다르게 들린 ${found.length}곳` : '지문과 똑같이 들렸다'}</h3>
+      <h3 ref={old ? null : focusLost} tabIndex={-1}>{found.length ? `다르게 들린 ${found.length}곳` : '지문과 똑같이 들렸다'}</h3>
       {found.length > 0 && <div className="row">{found.map((m, i) => <button type="button" key={i} className="btn" onClick={() => (now === i ? stop() : hear(m, i))}>{now === i && <StopIcon size={20} weight="fill" aria-hidden="true" />}{name(m)}{m.from === m.to && <small>안 들림</small>}</button>)}</div>}
       <p className="muted small">{found.length > 0 && '누르면 내 목소리와 예시 목소리를 이어서 들려준다. '}기계가 잘못 들었을 수도 있으니 직접 듣고 판단한다. 발음 점수가 아니다.</p>
     </section>

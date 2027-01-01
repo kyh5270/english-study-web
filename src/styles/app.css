@@ -267,7 +267,9 @@ ins { color: var(--good); text-decoration-thickness: 2px; font-weight: 650; }
 .rated > .row > .btn:not(.quiet), .retake > .row > .btn.main { flex: 1 1 14rem; }
 .rated-wait { height: 8px; border-radius: 99px; background: repeating-linear-gradient(90deg, var(--line) 0 8px, transparent 8px 14px); }
 .rated-next, .retake { padding: var(--s4); border-radius: var(--r); background: var(--f-soft); }
+.retake .stage { position: static; min-height: 0; }
 .retake .stage .clock { font-size: 4.5rem; }
+.retake > .row > .btn { scroll-margin-block: var(--s4) 7rem; }
 .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s2); margin: 0; }
 .facts dt { color: var(--muted); font-size: 0.875rem; }
 .facts dd { margin: 0; font-size: 1.2rem; font-weight: 800; letter-spacing: -0.02em; }

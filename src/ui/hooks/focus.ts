@@ -13,4 +13,9 @@ export const goHere = (el: HTMLElement | null) => {
   el?.focus({ preventScroll: true })
   el?.scrollIntoView({ block: 'center' })
 }
+/** 녹음을 끝내는 단추처럼 누른 단추와 자리를 바꾼 것은 초점을 이어받고 가려지지 않게 한다. */
+export const takeOver = (el: HTMLElement | null) => {
+  el?.focus({ preventScroll: true })
+  el?.scrollIntoView({ block: 'nearest' })
+}
 export const showHere = (el: HTMLElement | null) => el?.scrollIntoView({ block: 'nearest' })

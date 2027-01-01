@@ -8,7 +8,7 @@ import { Player, sayPart, unlockAudio, type Line } from './speech'
 const RATE = 16_000
 const LIMIT = 120_000
 export type Hearing =
-  | { at: 'idle'; back: boolean } | { at: 'hear' } | { at: 'load'; share: number } | { at: 'done'; words: HeardWord[] }
+  | { at: 'idle'; back: boolean } | { at: 'hear' } | { at: 'load'; share: number } | { at: 'done'; words: readonly HeardWord[]; old?: true }
   | { at: 'fail'; why: Why }
 type Why = 'network' | 'sound' | 'engine'
 class Failed extends Error {
@@ -69,8 +69,8 @@ class Task {
   stop() { this.control?.abort() }
 }
 /** 내 녹음을 기기 안에서 글로 옮긴다. */
-export function useHear(blob: Blob, onWords: (words: HeardWord[]) => void) {
-  const [state, setState] = useState<Hearing>({ at: 'idle', back: false })
+export function useHear(blob: Blob, onWords: (words: HeardWord[]) => void, known: readonly HeardWord[] = []) {
+  const [state, setState] = useState<Hearing>(known.length ? { at: 'done', words: known, old: true } : { at: 'idle', back: false })
   const ready = useSyncExternalStore(watch, () => kept)
   const [task] = useState(() => new Task())
   useEffect(() => () => task.stop(), [task])

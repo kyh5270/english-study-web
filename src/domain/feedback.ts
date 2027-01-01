@@ -1,11 +1,16 @@
 import { z } from 'zod'
 
-const point = z.object({ points: z.number().min(0).max(20).transform(Math.round), why: z.string().min(1) })
+/** 요청문에 적힌 본보기 "..."는 답이 아니다. */
+const words = z.string().trim().min(1).refine((t) => !/^(\.{2,}|…)$/.test(t), '본보기가 그대로 남아 있다')
+/** 점수를 "15"나 "15/20"으로 적는 AI도 있다. */
+const point = z.object({ points: z.preprocess((v) => (typeof v === 'string' ? Number(/^\s*(\d+(?:\.\d+)?)\s*(?:\/\s*20|점)?/.exec(v)?.[1]) : v), z.number().min(0).max(20).transform(Math.round)), why: words })
+const correction = z.object({ original: words, better: words, why: words })
 export const feedbackSchema = z.object({
-  summary: z.string().min(1),
-  corrections: z.array(z.object({ original: z.string().min(1), better: z.string().min(1), why: z.string().min(1) })).max(12),
-  upgraded: z.string().min(1),
-  next: z.string().min(1),
+  summary: words,
+  /** 잘못 적힌 줄은 버리고 나머지를 살린다. */
+  corrections: z.preprocess((v) => (Array.isArray(v) ? v.filter((c) => correction.safeParse(c).success).slice(0, 12) : v), z.array(correction)),
+  upgraded: words,
+  next: words,
   /** 점수가 빠졌거나 이상해도 고친 말은 살린다. */
   scores: z.object({ content: point, language: point }).optional().catch(undefined),
 })
@@ -50,10 +55,30 @@ export function extractJson(raw: string, open: '{' | '['): { ok: true; value: un
   }
 }
 
+/** 글 안에서 짝이 맞는 { } 덩어리를 모두 찾는다. 따옴표 안의 괄호는 세지 않는다. */
+function objects(raw: string): unknown[] {
+  const out: unknown[] = []
+  for (let start = raw.indexOf('{'); start >= 0; start = raw.indexOf('{', start + 1)) {
+    let [depth, quoted, end] = [0, false, -1]
+    for (let i = start; i < raw.length && end < 0; i++) {
+      if (quoted && raw[i] === '\\') i++
+      else if (raw[i] === '"') quoted = !quoted
+      else if (!quoted && raw[i] === '{') depth++
+      else if (!quoted && raw[i] === '}' && --depth === 0) end = i
+    }
+    if (end < 0) continue
+    try { out.push(JSON.parse(raw.slice(start, end + 1))); start = end } catch { continue }
+  }
+  return out
+}
 export function parseFeedback(raw: string): { ok: true; value: Feedback } | { ok: false; message: string } {
+  const found = objects(raw)
+  const all = found.length ? found : objects(raw.replace(/[“”]/g, '"'))
+  const read = all.map((v) => feedbackSchema.safeParse(v))
+  const good = read.findLast((x) => x.success)
+  if (good) return { ok: true, value: good.data }
+  if (raw.includes('[학습자 답안]')) return { ok: false, message: '복사한 요청문이다. AI에 붙여 넣은 뒤, AI가 한 답을 여기에 붙인다.' }
   const json = extractJson(raw, '{')
   if (!json.ok) return json
-  const result = feedbackSchema.safeParse(json.value)
-  if (!result.success) return { ok: false, message: `빠졌거나 잘못된 항목이 있다: ${result.error.issues[0]?.path.join('.') || '전체'}` }
-  return { ok: true, value: result.data }
+  return { ok: false, message: `빠졌거나 잘못된 항목이 있다: ${read.at(-1)?.error?.issues[0]?.path.join('.') || '전체'}` }
 }

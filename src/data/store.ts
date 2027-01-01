@@ -2,6 +2,8 @@ import Dexie from 'dexie'
 import { Rating, type Grade } from 'ts-fsrs'
 import type { Activity } from '../domain/activity'
 import { dayKey } from '../domain/day'
+import type { Feedback } from '../domain/feedback'
+import type { HeardWord } from '../domain/heard'
 import type { TepsUnit } from '../domain/content'
 import type { Attempt, Track } from '../domain/progress'
 import { isWordCard, type Word } from '../domain/words'
@@ -22,6 +24,25 @@ export async function addCards(list: Pick<ReviewCard, 'id' | 'source' | 'front' 
     if (again) await db.cards.bulkPut(found.filter((c) => c !== undefined && c.due > now.getTime()).map((c) => ({ ...c!, due: now.getTime() })))
     return fresh.length
   })
+}
+/** 고쳐 준 말을 복습함에 담는다. 같은 말을 다르게 고쳐 주었으면 새로 고친 말로 바꾸고 복습 일정은 그대로 둔다. */
+export async function saveFixes(scope: string, fixes: Feedback['corrections']): Promise<number> {
+  const cards = [...new Map(fixes.map((c) => [`feedback:${scope}:${c.original}`, { front: `고쳐 쓰기: ${c.original}`, back: c.better, note: c.why }])).entries()]
+  return db.transaction('rw', db.cards, async () => {
+    await addCards(cards.map(([id, c]) => ({ id, source: 'feedback', ...c })))
+    for (const [id, { back, note }] of cards) await db.cards.update(id, { back, note })
+    return cards.length
+  })
+}
+/** 채점하다 앱이 닫혀도 받아쓴 글, 고친 글, AI 답이 남게 한 문항씩 적어 둔다. 이 기기에만 있고 채점을 저장하면 지운다. */
+export interface Said { words: HeardWord[]; text: string; ai: Feedback | null }
+export interface AnswerNote { startedAt: number; first: Said; second: Said; secondId: number | null; fixes: Feedback['corrections'] }
+const noteId = (key: string) => `speaking-note:${key}`
+export const saveNote = (key: string, note: AnswerNote) => db.sessions.put({ id: noteId(key), data: note, at: Date.now() })
+export const dropNotes = (keys: readonly string[]): Promise<void> => db.sessions.bulkDelete(keys.map(noteId))
+export async function loadNotes(keys: readonly string[], startedAt: number): Promise<Map<string, AnswerNote>> {
+  const found = await db.sessions.bulkGet(keys.map(noteId))
+  return new Map(found.flatMap((s, i) => { const note = s?.data as AnswerNote | undefined; return note?.startedAt === startedAt ? [[keys[i]!, note] as const] : [] }))
 }
 export async function addUnits(units: readonly TepsUnit[]): Promise<number> {
   return db.transaction('rw', db.extra, async () => {

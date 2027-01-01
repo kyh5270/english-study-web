@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import type { SpeakingUnit } from '../src/domain/content'
 import { feedbackPrompt, parseFeedback } from '../src/domain/feedback'
 import type { HeardWord } from '../src/domain/heard'
-import { deviceScore, facts, hasFact, used } from '../src/domain/score'
+import { counted, deviceScore, facts, hasFact, keyFacts, used } from '../src/domain/score'
 import { SPEAKING } from '../src/domain/exam-spec'
 import { sampleText } from '../src/domain/timeline'
 import { loadSpeaking } from '../src/data/content'
@@ -57,10 +57,28 @@ describe('말하기 점수', () => {
 describe('표의 사실', () => {
   it('숫자와 이름을 뽑고 표기가 달라도 알아듣는다', () => {
     expect(facts("The film starts at one thirty in Room two-oh-one, and Grace Liu is leading it.")).toEqual(['one thirty', 'Room', 'two-oh-one', 'Grace Liu'])
-    for (const [fact, heard] of [['one thirty', 'at 1:30.'], ['seven forty', 'at 7:40 AM'], ['fourteenth', 'May 14,'], ['Hannah', 'with Hanna Choi'], ['four hundred fifty-five', '$455']] as const) expect(hasFact(fact, heard), `${fact} / ${heard}`).toBe(true)
+    for (const [fact, heard] of [['one thirty', 'at 1:30.'], ['seven forty', 'at 7:40 AM'], ['fourteenth', 'May 14,'], ['Hannah', 'with Hanna Choi'], ['four hundred fifty-five', '$455'], ['one thirty', 'at 1.30'], ['one thirty', 'half past one'], ['twelve', 'at noon'], ['four oh one', 'Room 401'], ['2016', 'two thousand sixteen'], ['two', 'June 8, 2 PM']] as const) expect(hasFact(fact, heard), `${fact} / ${heard}`).toBe(true)
   })
   it('다른 숫자나 다른 이름은 맞다고 하지 않는다', () => {
-    for (const [fact, heard] of [['one thirty', 'at 2:30'], ['Grace Liu', 'Grace Miller'], ['fourteenth', 'May 15'], ['two', 'three of them']] as const) expect(hasFact(fact, heard), `${fact} / ${heard}`).toBe(false)
+    for (const [fact, heard] of [['one thirty', 'at 2:30'], ['Grace Liu', 'Grace Miller'], ['fourteenth', 'May 15'], ['two', 'three of them'], ['Room B', 'in Room D'], ['two', 'at two thirty'], ['one hundred eighty', 'for eighty dollars']] as const) expect(hasFact(fact, heard), `${fact} / ${heard}`).toBe(false)
+  })
+})
+describe('정보 활용의 공정함', () => {
+  const info = all.flatMap(({ u, q, sample }) => (u.part === 'info' ? [{ u, q, sample }] : []))
+  it('맞장구는 사실로 세지 않는다', () => {
+    expect(info.flatMap(({ u, q }) => keyFacts(u, q)).filter((f) => /^(I['’]|Later|Certainly|Sure|Actually|Unfortunately)/.test(f))).toEqual([])
+  })
+  it('묻는 것과 읊는 것에는 거의 모두 견줄 사실이 있다', () => {
+    expect(info.filter(({ u, q }) => q !== 1 && !keyFacts(u, q).length).length).toBeLessThan(12)
+  })
+  it('확인 질문은 하나만 바로잡아도 깎지 않는다', () => {
+    for (const { u, q } of info.filter((x) => x.q === 1)) { const [one] = keyFacts(u, q); if (one) expect(part(deviceScore(u, q, say(`No, it is not. It is ${one}.`)), '표의 사실').got, `${u.id} ${one}`).toBe(20) }
+  })
+})
+describe('단어 수', () => {
+  it('머뭇거린 소리와 되풀이는 빼고 센다', () => {
+    expect(counted('Um I uh like like movies')).toBe(3)
+    expect(counted(Array(10).fill("I don't know").join(' '))).toBeLessThan(8)
   })
 })
 describe('고친 말을 썼는지', () => {
@@ -69,6 +87,9 @@ describe('고친 말을 썼는지', () => {
     expect(used('My friend teached me', 'My friend taught me', 'Then my friend teached me easy chords.')).toBe(false)
     expect(used('discuss about it', 'discuss it', 'We discuss about it every day.')).toBe(false)
     expect(used('discuss about it', 'discuss it', 'We discuss it every day.')).toBe(true)
+    expect(used('on last year', 'last year', 'I went there on last year.')).toBe(false)
+    expect(used('more cheaper', 'cheaper', 'It is more cheaper.')).toBe(false)
+    expect(used('I go there', 'I went there with my friend', 'I went there yesterday with my friend')).toBe(true)
   })
 })
 describe('AI가 매기는 점수', () => {
@@ -83,5 +104,13 @@ describe('AI가 매기는 점수', () => {
     expect(parseFeedback(JSON.stringify({ ...base, scores }))).toEqual({ ok: true, value: { ...base, scores } })
     expect(parseFeedback(JSON.stringify({ ...base, scores: { ...scores, content: { points: 95, why: '가' } } }))).toMatchObject({ ok: true, value: { upgraded: 'B.' } })
     expect(parseFeedback(JSON.stringify(base)).ok).toBe(true)
+  })
+  it('AI마다 다르게 적어도 읽고, 요청문은 거절한다', () => {
+    const scores = { content: { points: '15/20', why: '가' }, language: { points: '11', why: '나' } }
+    const want = { content: { points: 15, why: '가' }, language: { points: 11, why: '나' } }
+    const text = JSON.stringify({ ...base, scores, corrections: [{ original: 'a', better: '', why: 'x' }, { original: 'a', better: 'b', why: 'c' }] })
+    for (const raw of [text, `{참고} 아래와 같습니다 ${text} 끝 {이상}`, text.replace(/"/g, '”')]) expect(parseFeedback(raw)).toMatchObject({ ok: true, value: { scores: want, corrections: [{ better: 'b' }] } })
+    const asked = parseFeedback(feedbackPrompt({ kind: 'k', task: 't', answer: 'a', criteria: 'c', seconds: 60 }))
+    expect(asked.ok ? '' : asked.message).toContain('복사한 요청문')
   })
 })
