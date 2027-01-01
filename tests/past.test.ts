@@ -2,7 +2,7 @@ import 'fake-indexeddb/auto'
 import { expect, it } from 'vitest'
 import { db } from '../src/data/db'
 import { addToLast, dropNotes, loadLast, loadNotes, ofRun, saveLast, saveNote, saveRecording, type Said } from '../src/data/store'
-import { itemKey, lastTakes, meanMark, oldestFirst, pastOf, unitKey, unseen } from '../src/domain/past'
+import { itemKey, lastTakes, meanMark, oldestFirst, pastOf, scoreOfWriting, takeOfTurn, talkPast, unitKey, unseen, wordPast, writtenOf } from '../src/domain/past'
 import type { Attempt } from '../src/domain/progress'
 
 const attempt = (unitId: string, question: number, at: number, score: number): Attempt => ({ unitId, question, at, score, day: '2027-01-01', track: 'speaking', part: 'respond', seconds: 15, tag: '', mode: 'drill' })
@@ -77,4 +77,27 @@ it('v1.9.0에서 적어 둔 글을 이어 받고, 저장하면 함께 지운다'
   expect((await loadNotes(['u:0'], 1)).get('u:0')?.first.text).toBe('new')
   await dropNotes(['u:0'], 1)
   expect(await db.sessions.count()).toBe(0)
+})
+it('회화는 문장마다 마지막 채점과 그 답을 하며 남긴 녹음을 고른다', () => {
+  const t = (q: number, at: number, score: number, seconds = 10) => ({ ...attempt('s', q, at, score), seconds })
+  const [p] = talkPast([t(1, 100_000, 0), t(3, 120_000, 1), t(1, 900_000, 0.5)])
+  expect(p).toMatchObject({ key: 's', at: 900_000, times: 2 })
+  expect([...p!.turns].map(([q, x]) => [q, x.score])).toEqual([[1, 0.5], [3, 1]])
+  /** 채점하지 않고 나간 녹음(700초)은 그 답의 것이 아니다. */
+  const takes = [{ at: 95_000, question: 1 }, { at: 700_000, question: 1 }, { at: 950_000, question: 1 }]
+  expect(takeOfTurn(takes, 1, p!.turns.get(1)!)).toBeUndefined()
+  expect(takeOfTurn([...takes, { at: 895_000, question: 1 }], 1, p!.turns.get(1)!)?.at).toBe(895_000)
+})
+it('단어는 마지막 두 번을 이어서 맞혀야 틀린 것에서 빠진다', () => {
+  const w = (id: string, at: number, score: number, day: string) => ({ ...attempt(id, 0, at, score), part: 'word', day })
+  const rows = [w('a', 1, 0, 'd1'), w('a', 2, 1, 'd1'), w('b', 3, 1, 'd1'), { ...attempt('x', 0, 9, 1), part: 'review' }]
+  expect(wordPast(rows).map((p) => [p.key, p.ok, p.asked, p.right])).toEqual([['b', true, 1, 1], ['a', false, 2, 1]])
+  const [a] = wordPast([...rows, w('a', 10, 1, 'd2')])
+  expect(a).toMatchObject({ key: 'a', ok: true, day: 'd2', days: [{ day: 'd2', asked: 1, right: 1 }, { day: 'd1', asked: 2, right: 1 }] })
+})
+it('끝낸 글만 새것부터 모으고, 같은 글을 두 번 세지 않는다', () => {
+  const d = (taskId: string, at: number, done = true) => ({ taskId, at, done })
+  expect(writtenOf([d('w', 30), d('w@30', 30), d('w@10', 10), d('w2', 40), d('w@20', 20, false)], 'w').map((x) => x.at)).toEqual([30, 10])
+  expect(scoreOfWriting([attempt('w', 0, 31, 0.5)], 'w', 30)).toBe(0.5)
+  expect(scoreOfWriting([attempt('w', 0, 90_000, 0.5)], 'w', 30)).toBeNull()
 })

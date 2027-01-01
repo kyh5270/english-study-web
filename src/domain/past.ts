@@ -42,3 +42,44 @@ export function oldestFirst<T extends { at: number; item: { number: number; unit
   for (const p of picked) if (!turn.has(p.item.unit.id)) turn.set(p.item.unit.id, turn.size)
   return picked.sort((a, b) => turn.get(a.item.unit.id)! - turn.get(b.item.unit.id)! || a.item.number - b.item.number)
 }
+
+export interface TurnPast { score: number; at: number; /** 이 답을 하기 시작한 때. 너무 오래 걸려 모르면 앞에 답한 때다. */ from: number }
+export interface TalkPast { key: string; at: number; times: number; turns: Map<number, TurnPast> }
+/** 회화는 문장마다 따로 저장하므로, 문장마다 마지막 채점을 모은다. */
+export function talkPast(attempts: readonly Attempt[]): TalkPast[] {
+  const own = new Map<string, TalkPast & { count: Map<number, number> }>()
+  for (const a of [...attempts].sort((x, y) => x.at - y.at)) {
+    const p = own.get(a.unitId) ?? { key: a.unitId, at: 0, times: 0, turns: new Map<number, TurnPast>(), count: new Map<number, number>() }
+    p.turns.set(a.question, { score: a.score, at: a.at, from: a.seconds < 180 ? a.at - a.seconds * 1000 - 1000 : (p.turns.get(a.question)?.at ?? 0) })
+    p.count.set(a.question, (p.count.get(a.question) ?? 0) + 1)
+    own.set(a.unitId, { ...p, at: a.at, times: Math.max(...p.count.values()) })
+  }
+  return [...own.values()].sort((a, b) => b.at - a.at)
+}
+/** 채점하지 않고 나간 녹음은 빼고, 그 답을 하는 동안 남긴 녹음만 고른다. */
+export const takeOfTurn = <T extends { at: number; question: number }>(takes: readonly T[], question: number, turn: TurnPast): T | undefined =>
+  takes.filter((t) => t.question === question && t.at >= turn.from && t.at <= turn.at).sort((a, b) => b.at - a.at)[0]
+
+export interface WordPast { key: string; track: Attempt['track']; at: number; day: string; asked: number; right: number; ok: boolean; days: { day: string; at: number; asked: number; right: number }[] }
+/** 틀린 단어는 그 자리에서 다시 물어 맞히게 한다. 그래서 마지막 두 번을 이어서 맞혀야 틀린 것에서 뺀다. */
+export function wordPast(attempts: readonly Attempt[]): WordPast[] {
+  const own = new Map<string, Attempt[]>()
+  for (const a of attempts) if (a.part === 'word') { const list = own.get(a.unitId); if (list) list.push(a); else own.set(a.unitId, [a]) }
+  return [...own].map(([key, all]) => {
+    const list = all.sort((a, b) => b.at - a.at)
+    const days = new Map<string, WordPast['days'][number]>()
+    for (const a of list) { const d = days.get(a.day) ?? { day: a.day, at: a.at, asked: 0, right: 0 }; days.set(a.day, { ...d, asked: d.asked + 1, right: d.right + Number(a.score > 0) }) }
+    const last = list[0]!
+    return { key, track: last.track, at: last.at, day: last.day, asked: list.length, right: list.filter((a) => a.score > 0).length, ok: list.slice(0, 2).every((a) => a.score > 0), days: [...days.values()] }
+  }).sort((a, b) => b.at - a.at)
+}
+
+interface Written { taskId: string; done: boolean; at: number }
+/** 끝낸 글을 새것부터 모은다. 다시 쓰면 앞의 글은 `과제@쓴 때`로 남는다. */
+export function writtenOf<T extends Written>(drafts: readonly T[], taskId: string): T[] {
+  const own = drafts.filter((d) => d.done && (d.taskId === taskId || d.taskId.startsWith(`${taskId}@`)))
+  return [...new Map(own.map((d) => [d.at, d])).values()].sort((a, b) => b.at - a.at)
+}
+/** 글을 끝낸 순간에 저장한 채점. 몇 초 안의 것만 그 글의 것으로 본다. */
+export const scoreOfWriting = (attempts: readonly Attempt[], taskId: string, at: number): number | null =>
+  attempts.find((a) => a.unitId === taskId && Math.abs(a.at - at) < 5000)?.score ?? null

@@ -17,12 +17,13 @@ import { VoiceBar } from '../ui/VoiceBar'
 import { Slashed, SlashToggle, useSlashes } from '../ui/Slashed'
 import { WordNav } from '../ui/WordNav'
 import { Cover, FILTERS } from './Cover'
+import { PastWords, PastWordsDoor } from './PastWords'
 import { WordStudy } from './WordStudy'
 
 const PAGE = 30
 const SHORT = 5
 
-function status(card: ReviewCard | undefined, now: number): string {
+export function status(card: ReviewCard | undefined, now: number): string {
   if (!card) return '새 단어'
   if (isKnown(card)) return '외움'
   const left = daysBetween(dayKey(new Date(now)), dayKey(new Date(card.due)))
@@ -114,6 +115,7 @@ function Book({ track }: { track: Track }) {
         <div className="stack tight"><h1>{name}</h1><p>{due + fresh > 0 ? `새 단어 ${fresh}개, 복습 ${due}개. 약 ${Math.max(1, Math.round(fresh * 0.6 + due * 0.2))}분.` : '오늘 분량을 마쳤다. 더 하고 싶으면 이어서 한다.'}</p><p className="small">전체 {words.length}개 중 {known}개 외움</p></div>
         <a className="btn main big" href={`#/words/${track}/${due + fresh > 0 ? 'study' : 'more'}`}>{due + fresh > 0 ? '시작하기' : '6개 더 하기'}<ArrowRightIcon size={20} weight="bold" aria-hidden="true" /></a>
       </header>
+      <PastWordsDoor track={track} />
       <div className="row between"><Segments label="하루 새 단어 수" value={data.daily} options={[[6, '하루 6개'], [12, '12개'], [20, '20개']]} onChange={(v) => void setSetting('newWords', v)} /><p className="muted small">네 영역을 합친 새 단어 수</p></div>
       <div className="wordbook">
         <section className="stack" aria-label="단어장">
@@ -141,6 +143,7 @@ function Book({ track }: { track: Track }) {
 export default function Words({ path }: { path: string[] }) {
   const last = useLiveQuery(async () => ({ track: (await db.settings.get('wordTrack'))?.value as Track | undefined }), [])
   const asked = WORD_AREAS.find((a) => a.track === path[0])?.track
+  if (path[1] === 'again') return <PastWords area={asked ?? 'all'} path={path.slice(2)} />
   if (path[1] === 'cover') return <Cover key={path.join('/')} track={asked} picked={{ filter: FILTERS.find(([f]) => f === path[2])?.[0] ?? 'all', topic: path[3] && path[3] in WORD_TOPIC ? path[3] as WordTopic : null }} />
   if (!asked && !last) return <Loading />
   const track = asked ?? last?.track ?? 'talk'

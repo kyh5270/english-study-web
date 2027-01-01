@@ -1,20 +1,21 @@
-import { use, useState, type ReactNode } from 'react'
+import { use } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { loadSpeaking, loadTepsAll } from '../data/content'
 import { db, type Recording } from '../data/db'
 import { allLast, loadLast, type LastAnswer } from '../data/store'
 import type { SpeakingPart, SpeakingUnit, TepsUnit } from '../domain/content'
+import { dateText } from '../domain/day'
 import { SPEAKING, TEPS_PART } from '../domain/exam-spec'
 import { itemKey, lastTakes, meanMark, pastOf, unitKey, unseen, type Past } from '../domain/past'
 import type { Attempt } from '../domain/progress'
 import { toItems, type TepsItem } from '../domain/teps'
 import { questionText } from '../domain/timeline'
+import { useKept } from '../ui/hooks/kept'
 import { Bar, Loading, Meter } from '../ui/kit'
+import { Nothing, Rows } from '../ui/PastList'
 import { Scene } from '../ui/Photo'
 import { Playback, Segments } from '../ui/parts'
 
-const PAGE = 24
-const dateText = (at: number) => new Date(at).toLocaleDateString('ko-KR', { month: 'long', day: 'numeric' })
 const percent = (rate: number) => `${Math.round(rate * 100)}%`
 const timesText = (p: Past) => (p.times > 1 ? `, ${p.times}번 풀었다` : '')
 
@@ -27,26 +28,11 @@ function kept(past: Past, unit: SpeakingUnit, takes: readonly Recording[], last:
     return { take, mark: (own?.at === past.at ? own.mark : take?.mark) ?? undefined }
   })
 }
-/** 한 문제를 보고 돌아왔을 때 고르던 자리를 지킨다. */
-const seen: { part: SpeakingPart | 'all'; order: 'new' | 'low'; area: TepsArea; only: 'all' | 'wrong'; speaking: number; teps: number } = { part: 'all', order: 'new', area: 'all', only: 'all', speaking: PAGE, teps: PAGE }
-const remember = (next: Partial<typeof seen>) => { Object.assign(seen, next) }
-
-function Rows<T extends { key: string }>({ track, items, children }: { track: 'speaking' | 'teps'; items: readonly T[]; children: (item: T) => ReactNode }) {
-  const [shown, setShown] = useState(seen[track])
-  return (
-    <>
-      <ul className="tiles past">{items.slice(0, shown).map((i) => <li key={i.key}>{children(i)}</li>)}</ul>
-      {items.length > shown && <button type="button" className="btn" style={{ justifySelf: 'center' }} onClick={() => { setShown(shown + PAGE); remember({ [track]: shown + PAGE }) }}>{items.length - shown}개 더 보기</button>}
-    </>
-  )
-}
-const Nothing = ({ href }: { href: string }) => <div className="note stack tight"><p>아직 푼 문제가 없다. 한 문제를 풀고 채점하면 여기에 모인다.</p><div className="row"><a className="btn" href={href}>풀러 가기</a></div></div>
-
 const PARTS: readonly (readonly [SpeakingPart | 'all', string])[] = [['all', '전체'], ['read', '읽기'], ['picture', '사진'], ['respond', '응답'], ['info', '정보'], ['opinion', '의견']]
 export function PastSpeaking({ attempts }: { attempts: readonly Attempt[] }) {
   const units = new Map(use(loadSpeaking()).map((u) => [u.id, u]))
-  const [part, setPart] = useState(seen.part)
-  const [order, setOrder] = useState(seen.order)
+  const [part, setPart] = useKept<SpeakingPart | 'all'>('speaking:part', 'all')
+  const [order, setOrder] = useKept<'new' | 'low'>('speaking:order', 'new')
   const data = useLiveQuery(async () => ({ takes: await db.recordings.toArray(), last: await allLast() }), [])
   if (!data) return <Loading />
   const takes = new Map<string, Recording[]>()
@@ -62,12 +48,12 @@ export function PastSpeaking({ attempts }: { attempts: readonly Attempt[] }) {
   return (
     <div className="stack wide">
       <Bar to="#/speaking" title="했던 문제" />
-      {all.length === 0 ? <Nothing href="#/speaking" /> : <>
+      {all.length === 0 ? <Nothing href="#/speaking">아직 푼 문제가 없다. 한 문제를 풀고 채점하면 여기에 모인다.</Nothing> : <>
         <p className="muted">눌러서 지난 답을 보고 다시 푼다.</p>
-        <div className="row"><Segments label="파트" value={part} options={PARTS} onChange={(v) => { remember({ part: v, speaking: PAGE }); setPart(v) }} /></div>
-        <div className="row between"><p className="muted small">{list.length}문제</p><Segments label="순서" value={order} options={[['new', '최근 것'], ['low', '점수 낮은 것']]} onChange={(v) => { remember({ order: v, speaking: PAGE }); setOrder(v) }} /></div>
+        <div className="row"><Segments label="파트" value={part} options={PARTS} onChange={setPart} /></div>
+        <div className="row between"><p className="muted small">{list.length}문제</p><Segments label="순서" value={order} options={[['new', '최근 것'], ['low', '점수 낮은 것']]} onChange={setOrder} /></div>
         {list.length === 0 && <p className="note">이 파트는 아직 풀지 않았다.</p>}
-        <Rows track="speaking" key={`${part}:${order}`} items={list}>{(p) => <a className="tile" href={`#/speaking/again/${p.key}`}><span><strong>{p.unit.title}</strong><span className="muted small">{SPEAKING[p.unit.part].label}, {dateText(p.at)}{timesText(p)}</span></span><span className="mark"><strong className="num">{p.mark ? `${p.mark.total} / ${p.mark.max}` : percent(p.rate)}</strong><span className="muted small">{p.mark ? '기기가 잰 점수' : '스스로 채점'}</span></span></a>}</Rows>
+        <Rows name={`speaking:${part}:${order}`} key={`${part}:${order}`} items={list}>{(p) => <a className="tile" href={`#/speaking/again/${p.key}`}><span><strong>{p.unit.title}</strong><span className="muted small">{SPEAKING[p.unit.part].label}, {dateText(p.at)}{timesText(p)}</span></span><span className="mark"><strong className="num">{p.mark ? `${p.mark.total} / ${p.mark.max}` : percent(p.rate)}</strong><span className="muted small">{p.mark ? '기기가 잰 점수' : '스스로 채점'}</span></span></a>}</Rows>
       </>}
     </div>
   )
@@ -137,8 +123,8 @@ export function pastItems(units: readonly TepsUnit[], attempts: readonly Attempt
 const opening = ({ unit, question }: TepsItem) => (unit.part.startsWith('L') ? '' : (unit.passage ?? unit.questions[question]!.prompt).replace(/\s+/g, ' ').slice(0, 80))
 export function PastTeps({ attempts, extra }: { attempts: readonly Attempt[]; extra: readonly TepsUnit[] }) {
   const all = use(loadTepsAll())
-  const [area, setArea] = useState(seen.area)
-  const [only, setOnly] = useState(seen.only)
+  const [area, setArea] = useKept<TepsArea>('teps:area', 'all')
+  const [only, setOnly] = useKept<'all' | 'wrong'>('teps:only', 'all')
   const every = pastItems([...all.listening, ...all.language, ...all.reading, ...extra], attempts, 'all')
   const items = every.filter((p) => area === 'all' || p.part.startsWith(area))
   const wrong = items.filter((p) => p.rate < 1)
@@ -146,13 +132,13 @@ export function PastTeps({ attempts, extra }: { attempts: readonly Attempt[]; ex
   return (
     <div className="stack wide">
       <Bar to="#/teps" title="했던 문제" />
-      {every.length === 0 ? <Nothing href="#/teps" /> : <>
+      {every.length === 0 ? <Nothing href="#/teps">아직 푼 문제가 없다. 한 문제를 풀고 채점하면 여기에 모인다.</Nothing> : <>
         <p className="muted">눌러서 그 문제만 다시 푼다.</p>
-        <div className="row"><Segments label="영역" value={area} options={AREAS} onChange={(v) => { remember({ area: v, teps: PAGE }); setArea(v) }} /></div>
+        <div className="row"><Segments label="영역" value={area} options={AREAS} onChange={setArea} /></div>
         {wrong.length > 0 && <a className="door-card" href={`#/teps/again/wrong/${area}`}><strong>틀린 문제만 다시 풀기</strong><span>{wrong.length}문제{wrong.length > 10 && ', 한 번에 10문제씩'}</span></a>}
-        <div className="row between"><p className="muted small">{items.length}문제, {items.length - wrong.length}개 맞음</p><Segments label="보기" value={only} options={[['all', '모두'], ['wrong', '틀린 것']]} onChange={(v) => { remember({ only: v, teps: PAGE }); setOnly(v) }} /></div>
+        <div className="row between"><p className="muted small">{items.length}문제, {items.length - wrong.length}개 맞음</p><Segments label="보기" value={only} options={[['all', '모두'], ['wrong', '틀린 것']]} onChange={setOnly} /></div>
         {list.length === 0 && <p className="note">{items.length ? '틀린 문제가 없다.' : '이 영역은 아직 풀지 않았다.'}</p>}
-        <Rows track="teps" key={`${area}:${only}`} items={list}>{(p) => <a className="tile" href={`#/teps/again/one/${encodeURIComponent(p.key)}`}><span><strong>{p.item.unit.questions[p.item.question]!.tag || TEPS_PART[p.item.unit.part].label}</strong>{opening(p.item) ? <span className="en clip" lang="en">{opening(p.item)}</span> : <span>청해 {p.item.number}번</span>}<span className="muted small">{TEPS_PART[p.item.unit.part].label}, {dateText(p.at)}{timesText(p)}</span></span><strong className={p.rate < 1 ? 'missed' : 'muted'}>{p.rate < 1 ? '틀림' : '맞음'}</strong></a>}</Rows>
+        <Rows name={`teps:${area}:${only}`} key={`${area}:${only}`} items={list}>{(p) => <a className="tile" href={`#/teps/again/one/${encodeURIComponent(p.key)}`}><span><strong>{p.item.unit.questions[p.item.question]!.tag || TEPS_PART[p.item.unit.part].label}</strong>{opening(p.item) ? <span className="en clip" lang="en">{opening(p.item)}</span> : <span>청해 {p.item.number}번</span>}<span className="muted small">{TEPS_PART[p.item.unit.part].label}, {dateText(p.at)}{timesText(p)}</span></span><strong className={p.rate < 1 ? 'missed' : 'muted'}>{p.rate < 1 ? '틀림' : '맞음'}</strong></a>}</Rows>
       </>}
     </div>
   )

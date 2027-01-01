@@ -6,12 +6,13 @@ const clean = async (page: Page) => {
   expect((await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag22aa']).analyze()).violations.map((v) => `${v.id}: ${v.nodes[0]?.html}`)).toEqual([])
   expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0)
 }
-async function seed(page: Page, rows: { attempts: object[]; sessions?: object[] }) {
-  await page.evaluate(async ({ attempts, sessions = [] }) => {
+async function seed(page: Page, rows: { attempts: object[]; sessions?: object[]; drafts?: object[] }) {
+  await page.evaluate(async ({ attempts, sessions = [], drafts = [] }) => {
     const name = (await indexedDB.databases()).find((d) => d.name?.includes('study'))!.name!
     const db = await new Promise<IDBDatabase>((done) => { const r = indexedDB.open(name); r.onsuccess = () => done(r.result) })
-    const put = db.transaction(['attempts', 'sessions'], 'readwrite')
+    const put = db.transaction(['attempts', 'sessions', 'drafts'], 'readwrite')
     attempts.forEach((a) => put.objectStore('attempts').add(a))
+    drafts.forEach((d) => put.objectStore('drafts').put(d))
     sessions.forEach((s) => put.objectStore('sessions').put(s))
     await new Promise((done, fail) => { put.oncomplete = done; put.onabort = () => fail(put.error) })
     db.close()
@@ -97,4 +98,91 @@ test('토스에서 했던 문제의 지난 답을 보고 다시 푼다', async (
   await expect(page.getByRole('button', { name: '시작' })).toBeVisible()
   await page.getByRole('link', { name: '나가기' }).click()
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(title!)
+})
+
+const DAY = Date.parse('2026-12-20T09:00:00')
+const row = (track: string, part: string, unitId: string, question: number, score: number, at: number, day = '2026-12-20') => ({ track, part, unitId, question, score, at, seconds: 8, tag: '', mode: 'drill', day })
+test('회화에서 했던 상황을 골라 막힌 문장만 다시 말한다', async ({ page }) => {
+  await page.goto('#/talk')
+  await expect(page.getByRole('link', { name: '했던 상황 다시 하기' })).toBeVisible()
+  await seed(page, { attempts: [row('talk', 'daily', 'daily-01', 1, 1, DAY), row('talk', 'daily', 'daily-01', 3, 0, DAY + 9000), row('talk', 'daily', 'daily-01', 5, 0.5, DAY + 18_000), row('talk', 'daily', 'daily-01', 7, 1, DAY + 27_000), row('talk', 'work', 'work-01', 1, 1, DAY + 90_000)] })
+  await page.getByRole('link', { name: '했던 상황 다시 하기' }).click()
+  await expect(page.locator('.past li')).toHaveCount(2)
+  await page.getByRole('button', { name: '일상' }).click()
+  await expect(page.locator('.past li')).toContainText(['2 / 4'])
+  await clean(page)
+  await page.locator('.past a').first().click()
+  await expect(page.getByText('막혔다', { exact: true })).toBeVisible()
+  await expect(page.locator('.past-answers > li')).toHaveCount(4)
+  await clean(page)
+  await page.getByRole('link', { name: '막힌 2문장만 다시 말하기' }).click()
+  for (let i = 0; i < 2; i++) {
+    await page.getByRole('button', { name: '내 차례' }).click()
+    await page.getByRole('button', { name: '말했다, 예시 보기' }).click()
+    await page.getByRole('button', { name: '바로 나왔다' }).click()
+  }
+  await expect(page.getByRole('heading', { name: '대화를 마쳤다' })).toBeVisible()
+  await page.getByRole('link', { name: '했던 상황' }).click()
+  await expect(page.locator('.past li').first()).toContainText('4 / 4')
+  await page.locator('.past a').first().click()
+  await expect(page.getByRole('link', { name: /막힌/ })).toHaveCount(0)
+})
+test('작문에서 지난 글을 읽고 예시를 가린 채 다시 쓴다', async ({ page }) => {
+  await page.goto('#/writing')
+  await expect(page.getByRole('link', { name: '했던 글 다시 쓰기' })).toBeVisible()
+  await seed(page, {
+    attempts: [row('writing', 'report', 'report-01', 0, 0.5, DAY + 20)],
+    drafts: [{ taskId: 'report-01', first: 'I want change this.', revised: 'I would like to change this.', done: true, at: DAY }, { taskId: 'report-01@1000', first: 'Old one here.', revised: 'The very old one here.', done: true, at: 1000 }],
+  })
+  await page.getByRole('link', { name: '했던 글 다시 쓰기' }).click()
+  await expect(page.locator('.past li')).toContainText(['2번 썼다'])
+  await clean(page)
+  await page.locator('.past a').first().click()
+  await expect(page.locator('ins').filter({ hasText: 'like' }).first()).toBeVisible()
+  await clean(page)
+  await page.getByRole('group', { name: '쓴 날' }).getByRole('button').nth(1).click()
+  await expect(page.getByText('very')).toBeVisible()
+  await page.getByRole('link', { name: '예시 가리고 다시 쓰기' }).click()
+  await expect(page.getByRole('textbox', { name: '초안' })).toHaveValue('')
+  await expect(page.getByRole('heading', { name: '예시' })).toHaveCount(0)
+  await page.getByRole('textbox', { name: '초안' }).fill('one two three four five six seven eight nine ten eleven')
+  await page.getByRole('button', { name: '초안 끝내고 예시 보기' }).click()
+  await page.getByRole('button', { name: '수정 끝내기' }).click()
+  await page.getByRole('link', { name: '했던 글' }).click()
+  await expect(page.locator('.past li')).toContainText(['3번 썼다'])
+})
+test('단어에서 틀린 것만, 날짜별로, 하나만 다시 맞힌다', async ({ page }) => {
+  await page.goto('#/words/talk')
+  await page.locator('.entries').waitFor()
+  const ids = (await page.locator('.entries strong').allTextContents()).slice(0, 3).map((en) => `word:${en.toLowerCase().replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim()}`)
+  await seed(page, { attempts: [row('talk', 'word', ids[0]!, 0, 0, DAY), row('talk', 'word', ids[0]!, 0, 1, DAY + 9000), row('talk', 'word', ids[1]!, 0, 1, DAY + 18_000), row('talk', 'word', ids[2]!, 0, 1, DAY - 86_400_000, '2026-12-19')] })
+  await expect(page.getByText('3개를 했고, 틀린 단어가 1개 있다')).toBeVisible()
+  await page.getByRole('link', { name: '했던 단어 다시 하기' }).click()
+  await expect(page.getByRole('heading', { level: 2 })).toHaveText(['12월 20일', '12월 19일'])
+  await clean(page)
+  const pass = async () => {
+    const say = page.getByRole('button', { name: '말해 본 뒤 답 보기' })
+    const options = page.getByRole('group', { name: '보기' })
+    await expect(say.or(options)).toBeVisible()
+    /** 정답을 모르므로 골라 보고, 틀리면 다시 나온 같은 단어를 이어서 맞힌다. */
+    for (let i = 0; i < 30 && await page.getByText(/개 남음/).count(); i++) {
+      if (await say.isVisible()) { await say.click(); await page.getByRole('button', { name: '맞음' }).click() }
+      else { await options.getByRole('button').nth(i % 4).click(); await page.getByRole('button', { name: '다음', exact: true }).click() }
+    }
+    await expect(page.getByRole('heading', { name: '단어를 마쳤다' })).toBeVisible()
+    await page.getByRole('link', { name: '했던 단어로' }).click()
+    await expect(page.getByRole('heading', { level: 1, name: '했던 단어' })).toBeVisible()
+  }
+  await page.getByRole('link', { name: '틀린 단어만 다시 하기' }).click()
+  await expect(page.getByText('1개 남음')).toBeVisible()
+  await pass()
+  await page.getByRole('link', { name: /12월 19일에 한 단어 1개 다시 하기/ }).click()
+  await pass()
+  await page.locator('.past a').first().click()
+  await expect(page.getByRole('heading', { name: '지난 기록' })).toBeVisible()
+  await clean(page)
+  await page.getByRole('link', { name: '이 단어 다시 맞히기' }).click()
+  await pass()
+  await page.getByRole('button', { name: '텝스' }).click()
+  await expect(page.getByText('아직 물어본 단어가 없다.')).toBeVisible()
 })
