@@ -128,13 +128,32 @@ test('지문 읽기는 지문과 견주고, 받지 못하면 다시 받을 수 �
   await page.getByRole('button', { name: '내 답변 멈추기' }).or(page.getByRole('button', { name: /내 답변 재생/ })).first().click()
   await expect(pair.getByRole('button').first().locator('svg')).toHaveCount(0)
 })
-test('AI 답을 넣으면 100점으로 채우고, 다시 말하면 견준다', async ({ page }) => {
+test('AI 답을 넣으면 100점으로 채우고, 다시 말하면 견준다', async ({ page, browserName }) => {
   await serve(page)
   const unit = unitOf('respond')
   const words = sampleText(unit, 0)
-  /** 가짜 마이크로 예시 녹음을 들려준다. 녹음기와 받아쓰기 엔진은 진짜다. */
+  /** 크로뮴은 가짜 마이크의 소리를 진짜 녹음기로 녹음한다. 시험용 사파리와 파이어폭스는 그러지 못해 녹음기만 예시 녹음을 돌려주게 한다. */
   const voice = readFileSync(`public/${voicePath({ who: 'W', text: words }, 'us')}`).toString('base64')
-  await page.addInitScript((base64) => {
+  if (browserName !== 'chromium') await page.addInitScript((base64) => {
+    const bytes = Uint8Array.from(atob(base64), (c) => c.charCodeAt(0)).buffer
+    class Recorder {
+      state = 'inactive'
+      mimeType = 'audio/mpeg'
+      ondataavailable: ((e: { data: Blob }) => void) | null = null
+      onstop: (() => void) | null = null
+      start() { this.state = 'recording' }
+      stop() { this.state = 'inactive'; queueMicrotask(() => { this.ondataavailable?.({ data: new Blob([bytes]) }); this.onstop?.() }) }
+    }
+    Object.defineProperty(window, 'MediaRecorder', { value: Recorder, configurable: true })
+    Object.defineProperty(navigator, 'mediaDevices', { value: { getUserMedia: async () => ({ active: true, getTracks: () => [] }) }, configurable: true })
+    /** 비공개 창의 사파리는 Blob을 저장하지 못하므로 바이트로 바꿔 담는다. */
+    const plain = (v: unknown) => ((v as { blob?: unknown } | null)?.blob instanceof Blob ? { ...(v as object), blob: bytes } : v)
+    for (const name of ['add', 'put'] as const) {
+      const own = IDBObjectStore.prototype[name]
+      IDBObjectStore.prototype[name] = function (this: IDBObjectStore, value: unknown, key?: IDBValidKey) { return key === undefined ? own.call(this, plain(value)) : own.call(this, plain(value), key) }
+    }
+  }, voice)
+  else await page.addInitScript((base64) => {
     const media = { getUserMedia: async () => {
       const context = new AudioContext()
       const out = context.createMediaStreamDestination()
