@@ -2,6 +2,10 @@
 export const focusHere = (el: HTMLElement | null) => {
   if (el && !el.contains(document.activeElement)) el.focus({ preventScroll: true })
 }
+/** 누른 단추가 사라져 초점을 잃었을 때만 결과로 옮긴다. 그사이 다른 일을 하고 있으면 건드리지 않는다. */
+export const focusLost = (el: HTMLElement | null) => {
+  if (document.activeElement === document.body) el?.focus({ preventScroll: true })
+}
 /** 글을 쓸 칸은 자판에 가리지 않게 브라우저가 보이는 곳으로 옮기게 둔다. */
 export const focusField = (el: HTMLElement | null) => el?.focus()
 export const showHere = (el: HTMLElement | null) => el?.scrollIntoView({ block: 'nearest' })

@@ -46,5 +46,5 @@ export default ts.config(
       'no-restricted-properties': ['error', { object: 'navigator', property: 'sendBeacon' }],
     },
   },
-  { files: ['src/data/github.ts'], rules: { 'no-restricted-globals': ['error', 'XMLHttpRequest', 'WebSocket', 'EventSource', 'localStorage'] } },
+  { files: ['src/data/github.ts', 'src/data/hear.ts'], rules: { 'no-restricted-globals': ['error', 'XMLHttpRequest', 'WebSocket', 'EventSource', 'localStorage'] } },
 )

@@ -1,6 +1,6 @@
 import type { Problem } from './db'
 
-/** 밖으로 나가는 요청은 이 파일에서만, 사용자가 연결한 비공개 저장소로만 보낸다. */
+/** 학습 기록은 이 파일에서만, 사용자가 연결한 비공개 저장소로만 보낸다. */
 export const RECORDS = 'english-study-records'
 const FILE = 'records.json'
 

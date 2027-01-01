@@ -2,9 +2,9 @@ import { useState } from 'react'
 import { addCards } from '../data/store'
 import { feedbackPrompt, parseFeedback, type Feedback } from '../domain/feedback'
 
-interface Props { kind: string; task: string; answer: string; criteria: string; scope: string }
+interface Props { kind: string; task: string; answer: string; criteria: string; scope: string; open?: boolean }
 
-export function FeedbackBox({ kind, task, answer, criteria, scope }: Props) {
+export function FeedbackBox({ kind, task, answer, criteria, scope, open = false }: Props) {
   const prompt = feedbackPrompt({ kind, task, answer, criteria })
   const [raw, setRaw] = useState('')
   const [copied, setCopied] = useState<'no' | 'yes' | 'manual'>('no')
@@ -40,7 +40,7 @@ export function FeedbackBox({ kind, task, answer, criteria, scope }: Props) {
       </section>
     )
   return (
-    <details>
+    <details open={open}>
       <summary>ChatGPT나 Claude에게 피드백 받기</summary>
       <div className="stack">
         <p className="muted">요청문을 복사해 쓰던 AI에 붙여 넣고, 돌아온 답을 아래에 붙인다. 앱이 직접 보내는 내용은 없다.</p>

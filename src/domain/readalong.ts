@@ -30,3 +30,7 @@ export function spotOfChar(words: readonly Word[], said: string, index: number):
   const word = words[nth]
   return word ? { start: word.start, end: word.end } : null
 }
+/** 글의 한 부분을 읽는 때를 0~1로 어림한다. */
+export function partOf(words: readonly Word[], part: Spot): [number, number] {
+  return [words.findLast((w) => w.start <= part.start)?.at ?? 0, words.find((w) => w.start >= part.end)?.at ?? 1]
+}

@@ -2,7 +2,7 @@ import { useEffect, useState, useSyncExternalStore } from 'react'
 import { liveQuery } from 'dexie'
 import { loadVoiceNames } from '../../data/content'
 import { db } from '../../data/db'
-import { spotAt, spotOfChar, wordTimes, type Spot } from '../../domain/readalong'
+import { partOf, spotAt, spotOfChar, wordTimes, type Spot } from '../../domain/readalong'
 import { cast, spoken, voiceName, voicePath, type Accent, type Line, type Voice } from '../../domain/voice'
 
 export type { Line }
@@ -114,13 +114,16 @@ const LOAD_LIMIT = 5000
 const file = (path: string) => `${import.meta.env.BASE_URL}${path}`
 /** 따로 둔 음성도 같은 주소 아래에 있어 앱의 보안 규칙을 바꾸지 않아도 된다. */
 const fileOf = (line: Line) => (recorded?.[accent].get(voiceName(line).slice(0, 8)) === 'more' ? `/english-study-voice/${voicePath(line, accent)}` : file(voicePath(line, accent)))
+/** 낱말이 들리는 때는 어림한 값이라 앞뒤로 더 들려준다. 지문 40편으로 재면 낱말의 95%가 0.56초 안에서 맞는다. */
+const AROUND = 0.6
 /** 미리 만들어 둔 음성 파일을 읽는다. 파일이 없거나 연결이 끊겨 소리가 시작되지 않으면 silent다. */
-function playFile(line: Line, rate: number, signal: AbortSignal, onSpot?: OnSpot): Promise<Heard> {
+function playFile(line: Line, rate: number, signal: AbortSignal, onSpot?: OnSpot, part?: Spot): Promise<Heard> {
   const el = (track ??= new Audio())
   return new Promise((resolve) => {
     const life = new AbortController()
     let started = false
-    const words = onSpot ? wordTimes(line.text, line.cuts) : []
+    const words = onSpot || part ? wordTimes(line.text, line.cuts) : []
+    const range = part ? partOf(words, part) : null
     let frame = 0
     const follow = () => {
       onSpot?.(spotAt(words, el.currentTime, el.duration))
@@ -131,13 +134,17 @@ function playFile(line: Line, rate: number, signal: AbortSignal, onSpot?: OnSpot
       window.cancelAnimationFrame(frame)
       life.abort()
       window.clearTimeout(late)
-      if (heard !== 'done') el.pause()
+      if (heard !== 'done' || range) el.pause()
       resolve(heard)
     }
     const failed = () => finish(signal.aborted || started ? 'cut' : 'silent')
     const late = window.setTimeout(failed, LOAD_LIMIT)
     const on = { signal: life.signal }
     el.addEventListener('playing', () => { started = true; window.clearTimeout(late); if (onSpot && !frame) follow() }, on)
+    if (range) {
+      el.addEventListener('loadedmetadata', () => { el.currentTime = Math.max(0, range[0] * el.duration - AROUND) }, on)
+      el.addEventListener('timeupdate', () => { if (started && el.currentTime > range[1] * el.duration + AROUND) finish('done') }, on)
+    }
     el.addEventListener('ended', () => finish('done'), on)
     el.addEventListener('error', failed, on)
     el.addEventListener('pause', () => { if (!el.ended) failed() }, on)
@@ -185,6 +192,13 @@ export async function say(lines: readonly Line[], signal: AbortSignal, rate = 1,
     if (heard === 'cut' || signal.aborted) return 'cut'
   }
   return 'done'
+}
+/** 긴 글 가운데 한 곳만 읽는다. 녹음이 없으면 그 말만 기기 음성으로 읽는다. */
+export async function sayPart(raw: Line, part: Spot, signal: AbortSignal): Promise<Said> {
+  const line = pickLine(raw)
+  const heard = hasFile(line) ? await playFile(line, speed, signal, undefined, part) : 'silent'
+  if (heard !== 'silent') return heard
+  return say([{ ...raw, text: raw.text.slice(part.start, part.end) }], signal, speed)
 }
 export const pause = (ms: number, signal: AbortSignal) =>
   new Promise<void>((resolve) => {

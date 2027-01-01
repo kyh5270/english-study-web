@@ -1,11 +1,12 @@
 import { focusHere } from './hooks/focus'
-import { useRef, useState, type ReactNode } from 'react'
+import { useState, type ReactNode } from 'react'
 import { BookmarkSimpleIcon, CheckCircleIcon, PauseIcon, PlayIcon, SpeakerHighIcon, StopIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../data/db'
 import { addCards } from '../data/store'
 import type { Spot } from '../domain/readalong'
 import type { CardSource } from '../domain/srs'
+import { Deck, usePlayhead } from './hooks/hear'
 import { useObjectUrl } from './hooks/timing'
 import { useDeviceVoice, useSay, type Line } from './hooks/speech'
 import { Bars, VOICE } from './kit'
@@ -32,21 +33,24 @@ function ListenButton({ say: { state, play, stop }, lines, label }: { say: Retur
 
 const clockText = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`
 /** 내 목소리 파형을 눌러 원하는 곳부터 듣는다. 길이는 녹음 때 잰 값을 쓴다(파일에는 길이가 없을 수 있다). */
-export function Playback({ blob, label, peaks, seconds }: { blob: Blob; label: string; peaks?: readonly number[] | undefined; seconds: number }) {
+export interface Tape { at: number; playing: boolean; deck: Deck }
+export function Playback({ blob, label, peaks, seconds, children }: { blob: Blob; label: string; peaks?: readonly number[] | undefined; seconds: number; children?: (tape: Tape) => ReactNode }) {
   const url = useObjectUrl(blob)
-  const audio = useRef<HTMLAudioElement>(null)
+  const [deck] = useState(() => new Deck())
   const [playing, setPlaying] = useState(false)
   const [at, setAt] = useState(0)
+  usePlayhead(deck, playing && children !== undefined, setAt)
   if (!url) return null
   const bars = peaks?.length ? peaks : VOICE
-  return (
+  return (<>
     <div className="player">
-      <audio ref={audio} src={url} onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onEnded={() => setAt(0)} onTimeUpdate={(e) => setAt(e.currentTarget.currentTime)} />
-      <button type="button" aria-label={`${label} ${playing ? '멈추기' : '재생'}`} onClick={() => (playing ? audio.current?.pause() : void audio.current?.play().catch(() => setPlaying(false)))}>{playing ? <PauseIcon size={22} weight="fill" /> : <PlayIcon size={22} weight="fill" />}</button>
-      <span className="track"><Bars values={bars} on={Math.round((at / seconds) * bars.length)} /><input type="range" min={0} max={seconds} step={0.1} value={Math.min(at, seconds)} aria-label={`${label} 재생 위치`} onChange={(e) => { const t = Number(e.target.value); if (audio.current) audio.current.currentTime = t; setAt(t) }} /></span>
+      <audio ref={(el) => deck.attach(el)} src={url} onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onEnded={() => setAt(0)} onTimeUpdate={(e) => setAt(e.currentTarget.currentTime)} />
+      <button type="button" aria-label={`${label} ${playing ? '멈추기' : '재생'}`} onClick={() => deck.toggle()}>{playing ? <PauseIcon size={22} weight="fill" /> : <PlayIcon size={22} weight="fill" />}</button>
+      <span className="track"><Bars values={bars} on={Math.round((at / seconds) * bars.length)} /><input type="range" min={0} max={seconds} step={0.1} value={Math.min(at, seconds)} aria-label={`${label} 재생 위치`} onChange={(e) => { const t = Number(e.target.value); deck.seek(t); setAt(t) }} /></span>
       <span className="num small">{clockText(playing || at > 0 ? at : seconds)}</span>
     </div>
-  )
+    {children?.({ at, playing, deck })}
+  </>)
 }
 
 export function Clock({ ms, total, small = false }: { ms: number; total: number; small?: boolean }) {
