@@ -11,6 +11,7 @@ const watchers = new Set<() => void>()
 const changed = () => { for (const tell of watchers) tell() }
 let accent: Accent = 'us'
 let speed = 1
+for (const event of ['online', 'offline']) window.addEventListener(event, changed)
 let mine: Voice = 'W'
 liveQuery(() => db.settings.get('accent')).subscribe((s) => { accent = s?.value === 'gb' ? 'gb' : 'us'; changed() })
 liveQuery(() => db.settings.get('speed')).subscribe((s) => { speed = Number(s?.value ?? 1) })
@@ -45,15 +46,17 @@ function loadVoices(): Promise<SpeechSynthesisVoice[]> {
 /** 앱을 열 때 음성 목록을 미리 불러 둔다. 첫 재생을 누른 순간에 바로 소리를 내야 하는 기기가 있다. */
 void loadVoices()
 
-function pickVoice(line: Line): SpeechSynthesisVoice | null {
-  const list = english()
+function pickVoice(line: Line, silent?: SpeechSynthesisVoice): SpeechSynthesisVoice | null {
+  const list = english().filter((v) => v.voiceURI !== silent?.voiceURI)
   const near = accent === 'gb' ? ['GB', 'AU'] : ['US']
   const pool = near.map((r) => list.filter((v) => v.lang.includes(r))).find((l) => l.length > 0) ?? list
   const [match, wrong] = line.who === 'M' ? [MALE, FEMALE] : [FEMALE, MALE]
   const named = (from: SpeechSynthesisVoice[]) => from.find((v) => match.test(v.name))
   /** 고른 발음에 맞는 성별이 없으면 다른 나라 발음에서라도 찾는다. 성별이 바뀌는 쪽이 더 헷갈린다. */
+  const own = named(pool) ?? named(list)
+  if (own || silent) return own ?? null
   const rest = pool.filter((v) => !wrong.test(v.name))
-  return named(pool) ?? named(list) ?? rest.find((v) => v.default) ?? rest[0] ?? pool[0] ?? null
+  return rest.find((v) => v.default) ?? rest[0] ?? pool[0] ?? null
 }
 
 type OnSpot = (spot: Spot | null) => void
@@ -108,7 +111,7 @@ const watch = (tell: () => void) => {
   return () => { watchers.delete(tell) }
 }
 /** 아직 녹음이 없어서 기기 음성으로 읽을 말이 있는가. */
-export const useDeviceVoice = (lines: readonly Line[]) => useSyncExternalStore(watch, () => recorded !== null && navigator.onLine && lines.some((l) => !hasFile(pickLine(l))))
+export const useDeviceVoice = (lines: readonly Line[]) => useSyncExternalStore(watch, () => recorded !== null && lines.some((l) => !hasFile(pickLine(l))))
 const LOAD_LIMIT = 5000
 const file = (path: string) => `${import.meta.env.BASE_URL}${path}`
 /** 따로 둔 음성도 같은 주소 아래에 있어 앱의 보안 규칙을 바꾸지 않아도 된다. */
@@ -146,7 +149,7 @@ function playFile(line: Line, rate: number, signal: AbortSignal, onSpot?: OnSpot
     }
     el.addEventListener('ended', () => finish('done'), on)
     el.addEventListener('error', failed, on)
-    el.addEventListener('pause', () => { if (!el.ended) failed() }, on)
+    el.addEventListener('pause', () => { if (!el.ended && el.paused) failed() }, on)
     signal.addEventListener('abort', failed, on)
     el.src = fileOf(line)
     el.defaultPlaybackRate = rate
@@ -179,6 +182,13 @@ export async function say(lines: readonly Line[], signal: AbortSignal, rate = 1,
     if (!synth() || dead) return 'missing'
     const voice = pickVoice(line)
     let heard = await utter(line, voice, rate, signal, onSpot)
+    /** 고른 음성이 조용하면 같은 성별의 다른 음성을 먼저 써 본다. */
+    const spare = heard === 'silent' && voice ? pickVoice(line, voice) : null
+    if (spare && !signal.aborted) {
+      synth()!.cancel()
+      await pause(300, signal)
+      if (!signal.aborted) heard = await utter(line, spare, rate, signal, onSpot)
+    }
     if (heard === 'silent' && (voice || (await loadVoices()).length > 0)) {
       synth()!.cancel()
       await pause(300, signal)
@@ -207,13 +217,18 @@ export const pause = (ms: number, signal: AbortSignal) =>
 
 /** 파일로 만든 조용한 소리를 틀어 쉰다. 화면이 꺼져도 소리가 이어지고 있어야 기기가 앱을 멈추지 않는다. */
 export async function quiet(ms: number, signal: AbortSignal): Promise<void> {
+  if (signal.aborted) return
   const el = (track ??= new Audio())
+  /** 중단하면 그 자리에서 멈춘다. 늦게 멈추면 같은 요소로 이미 틀기 시작한 다음 녹음을 끊는다. */
+  const end = () => { el.loop = false; el.pause() }
+  signal.addEventListener('abort', end, { once: true })
   el.src = file('voice/silent.mp3')
   el.loop = true
   void el.play().catch(() => undefined)
   await pause(ms, signal)
-  el.loop = false
-  el.pause()
+  if (signal.aborted) return
+  signal.removeEventListener('abort', end)
+  end()
 }
 /** 한국어 뜻은 기기 음성으로 읽는다. 없거나 막히면 그냥 넘어간다. */
 export function sayKorean(text: string, signal: AbortSignal): Promise<void> {

@@ -11,7 +11,6 @@ const VOICES: readonly (readonly [Voice, string])[] = [['W', '여성'], ['M', '�
 const RATES = SPEEDS.map((s) => [s as number, s.toFixed(1)] as const)
 const useVoice = () => useLiveQuery(async () => ({ voice: (await db.settings.get('voice'))?.value === 'M' ? 'M' as const : 'W' as const, accent: (await db.settings.get('accent'))?.value === 'gb' ? 'gb' as const : 'us' as const, speed: Number((await db.settings.get('speed'))?.value ?? 1) }), []) ?? { voice: 'W' as const, accent: 'us' as const, speed: 1 }
 
-/** 앱 전체의 영어 목소리와 빠르기를 고른다. 실전 모의시험의 빠르기는 바뀌지 않는다. */
 /** 배역이 정해진 말은 목소리를 고를 수 없다. 한 사람만 말하면 그 목소리를 보여 준다. */
 function fixedVoice(lines: readonly Line[]): Voice | 'cast' | null {
   if (!lines.length || lines.some((l) => !l.who)) return null
@@ -19,6 +18,7 @@ function fixedVoice(lines: readonly Line[]): Voice | 'cast' | null {
   return own.size === 1 && (own.has('W') || own.has('M')) ? (own.has('W') ? 'W' : 'M') : 'cast'
 }
 
+/** 앱 전체의 영어 목소리와 빠르기를 고른다. 실전 모의시험의 빠르기는 바뀌지 않는다. */
 export function VoiceSettings({ id, fixed = null }: { id?: string; fixed?: Voice | 'cast' | null }) {
   const { voice, accent, speed } = useVoice()
   return (

@@ -149,4 +149,34 @@ test.describe('고른 목소리와 계속 반복', () => {
     await expect(page.getByText('목소리가 정해져 있어 바꿀 수 없다')).toBeVisible()
     await expect(page.getByRole('group', { name: '영어 발음' }).getByRole('button', { name: '영국' })).toBeEnabled()
   })
+  test('쉬는 사이에 다른 소리를 틀어도 녹음이 끊겨 기기 음성으로 바뀌지 않는다', async ({ page }) => {
+    await page.route(/\/voice(-gb)?\//, (route) => route.fulfill({ path: 'public/voice/silent.mp3', contentType: 'audio/mpeg' }))
+    await page.addInitScript(fakeSynth, { broken: false })
+    /** 조용한 소리를 트는 순간이 쉬는 사이의 시작이다. */
+    await page.addInitScript(() => {
+      const set = Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype, 'src')!
+      const log: string[] = []
+      Object.assign(window, { log })
+      Object.defineProperty(HTMLMediaElement.prototype, 'src', { ...set, set(v: string) { log.push(v); set.set!.call(this, v) } })
+    })
+    const said = () => page.evaluate(() => (window as unknown as { said: string[] }).said)
+    const resting = async () => {
+      const from = await page.evaluate(() => (window as unknown as { log: string[] }).log.length)
+      await page.waitForFunction((n) => { const own = (window as unknown as { log: string[] }).log; return own.length > n && own.at(-1)!.endsWith('silent.mp3') }, from)
+    }
+    await page.goto('#/words/talk')
+    const card = page.getByRole('complementary', { name: '고른 단어' }).or(page.locator('.inline'))
+    await page.locator('.entries button').first().click()
+    await card.filter({ visible: true }).getByRole('button', { name: '발음 계속 반복' }).click()
+    await resting()
+    await card.filter({ visible: true }).getByRole('button', { name: '예문 듣기' }).click()
+    await expect(card.filter({ visible: true }).getByRole('button', { name: '예문 듣기' })).toBeVisible({ timeout: 8000 })
+    await page.waitForTimeout(600)
+    expect(await said()).toEqual([])
+    await page.goto('#/listen')
+    await page.getByRole('button', { name: '듣기 시작' }).click()
+    for (let i = 0; i < 3; i++) { await resting(); await page.getByRole('button', { name: '다음', exact: true }).click() }
+    await page.waitForTimeout(600)
+    expect((await said()).filter((t) => /[a-z]/i.test(t))).toEqual([])
+  })
 })
