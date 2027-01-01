@@ -18,4 +18,5 @@ export function weekOf(day: string): string[] {
   const back = (new Date(`${day}T00:00:00Z`).getUTCDay() + 6) % 7
   return Array.from({ length: 7 }, (_, i) => addDays(day, i - back))
 }
-export const dateText = (at: number): string => new Date(at).toLocaleDateString('ko-KR', { month: 'long', day: 'numeric' })
+/** 올해가 아니면 연도를 붙인다. */
+export const dateText = (at: number, now = new Date()): string => new Date(at).toLocaleDateString('ko-KR', { ...(new Date(at).getFullYear() === now.getFullYear() ? {} : { year: 'numeric' }), month: 'long', day: 'numeric' })

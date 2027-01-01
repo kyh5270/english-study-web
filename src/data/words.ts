@@ -1,6 +1,7 @@
+import { wordPast, type WordPast } from '../domain/past'
 import type { Track } from '../domain/progress'
 import type { ReviewCard } from '../domain/srs'
-import { byUse, collectWords, fromSpeaking, fromTalk, fromTeps, fromWriting, isWordCard, movedWords, withEdits, withEntries, withHelp, wordId, wordKey, type Word } from '../domain/words'
+import { byUse, collectWords, fromSpeaking, fromTalk, fromTeps, fromWriting, isWordCard, movedWords, withEdits, withEntries, withHelp, withMine, wordId, wordKey, type Word } from '../domain/words'
 import { loadBands, loadExampleKo, loadIpa, loadPauses, loadSpeaking, loadTalk, loadTepsAll, loadWordEdits, loadWordEntries, loadWriting } from './content'
 import { db, goneId } from './db'
 
@@ -74,3 +75,19 @@ export const removeMyWord = (track: Track, id: string, now = Date.now()) => db.t
   await db.myWords.delete([track, id])
   await db.gone.put({ id: goneId.myWords({ track, id }), at: now })
 })
+
+export interface PastWord extends WordPast { word: Word }
+/** 한 번이라도 물어본 단어. 복습 카드처럼 기록도 단어 하나로 보므로, 여러 과목에 있는 단어는 어디서 했든 같은 결과다. */
+export async function loadPastWords(area: Track | 'all'): Promise<PastWord[]> {
+  const tracks = ['talk', 'writing', 'speaking', 'teps'] as const
+  const attempts = await db.attempts.where('[track+part]').anyOf(tracks.map((t) => [t, 'word'])).toArray()
+  if (!attempts.length) return []
+  const [edits, own, lists] = await Promise.all([loadWordEdits(), db.myWords.toArray(), Promise.all(tracks.map(loadWords))])
+  const books = tracks.map((track, i) => ({ track, words: new Map(withMine(lists[i]!, own.filter((m) => m.track === track)).map((w) => [w.id, w])) }))
+  const moved = movedWords(tracks.map((t) => edits[t]), new Set(books.flatMap((b) => [...b.words.keys()])))
+  const open = area === 'all' ? books : books.filter((b) => b.track === area)
+  return wordPast(attempts.map((a) => ({ ...a, unitId: moved.get(a.unitId) ?? a.unitId }))).flatMap((p) => {
+    const book = open.find((b) => b.track === p.track && b.words.has(p.key)) ?? open.find((b) => b.words.has(p.key))
+    return book ? [{ ...p, track: book.track, word: book.words.get(p.key)! }] : []
+  })
+}

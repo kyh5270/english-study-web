@@ -161,7 +161,7 @@ test('계획에서 다시 만난 작문 과제는 지난 글과 예시를 가리
 
 test('다른 창에서 고친 작문을 초안으로 덮어쓰지 않는다', async ({ page, context }) => {
   await page.goto('#/writing')
-  const href = await page.locator('a[href^="#/writing/"]').first().getAttribute('href')
+  const href = await page.locator('a.tile[href^="#/writing/"]').first().getAttribute('href')
   await page.goto(href!)
   await page.getByLabel('초안').fill('one two three four five six seven eight nine ten eleven')
   const other = await context.newPage()
@@ -192,6 +192,7 @@ test('가리고 맞히기를 켜 둔 채 날이 바뀌면 새로 센다', async 
   const fail = async () => { await page.getByRole('button', { name: '모르겠다' }).click(); await page.getByRole('button', { name: '다음', exact: true }).click() }
   await fail()
   await expect(page.locator('.cover .miss')).toHaveCount(1)
+  await expect.poll(() => rows(page, 'attempts'), '첫 답이 저장된 뒤에 새로 연다').toBe(1)
   await page.reload()
   for (let i = 0; i < 10; i++) await fail()
   await expect.poll(() => rows(page, 'attempts')).toBe(11)

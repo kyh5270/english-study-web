@@ -31,7 +31,7 @@ export function PastWriting({ tasks, ...props }: Props & { tasks: readonly Writi
         <div className="row"><Segments label="갈래" value={area} options={AREAS} onChange={setArea} /></div>
         <div className="row between"><p className="muted small">{list.length}개</p><Segments label="순서" value={order} options={[['new', '최근 것'], ['low', '조건 빠진 것']]} onChange={setOrder} /></div>
         {list.length === 0 && <p className="note">이 영역은 아직 쓰지 않았다.</p>}
-        <Rows name={`writing:${area}:${order}`} key={`${area}:${order}`} items={list}>{(p) => <a className="tile" href={`#/writing/again/${p.key}`}><span><strong>{p.task.title}</strong><span className="muted small">{NAME[p.task.category]}, {dateText(p.at)}{p.times > 1 && `, ${p.times}번 썼다`}</span></span>{p.met !== null && <span className="mark"><strong className="num">{p.met} / {p.task.requirements.length}</strong><span className="muted small">담은 조건</span></span>}</a>}</Rows>
+        <Rows name={`writing:${area}:${order}`} key={`${area}:${order}`} items={list}>{(p) => <a className="tile" href={`#/writing/again/${p.key}`}><span><strong>{p.task.title}</strong><span className="muted small">{NAME[p.task.category]}, {dateText(p.at)}{p.times > 1 && `, ${p.times}번 썼다`}</span></span>{p.met !== null && <span className="mark"><strong className="num">{p.met} / {p.task.requirements.length}</strong><span className="muted small">스스로 센 조건</span></span>}</a>}</Rows>
       </>}
     </div>
   )
@@ -51,10 +51,10 @@ export function PastText({ task, ...props }: Props & { task: WritingTask }) {
       <a className="btn main big" href={`#/writing/again/${task.id}/go`}>{writing ? '쓰던 글 이어 쓰기' : '예시 가리고 다시 쓰기'}</a>
       {text && (
         <section className="panel stack">
-          <div className="row between"><h2>지난번에 쓴 글</h2>{met !== null && <strong>조건 <span className="num">{met} / {task.requirements.length}</span></strong>}</div>
+          <div className="row between"><h2>지난번에 쓴 글</h2>{met !== null && <strong><span className="muted small">스스로 센 조건</span> <span className="num">{met} / {task.requirements.length}</span></strong>}</div>
           {texts.length > 1 ? <div className="chips" role="group" aria-label="쓴 날">{texts.map((t) => <button type="button" key={t.at} aria-pressed={t === text} onClick={() => setAt(t.at)}>{dayOf(t)}</button>)}</div> : <p className="muted small">{dayOf(text)}</p>}
           <Changes first={text.first} revised={text.revised} />
-          <p className="muted small">줄을 그은 말은 초안에서 뺀 것, 밑줄 친 말은 고치며 넣은 것이다.</p>
+          <p className="muted small">{text.first.trim() === text.revised.trim() ? '초안에서 고친 곳이 없다.' : '줄을 그은 말은 초안에서 뺀 것, 밑줄 친 말은 고치며 넣은 것이다.'}</p>
         </section>
       )}
     </div>

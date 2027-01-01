@@ -2,6 +2,8 @@ import 'fake-indexeddb/auto'
 import { expect, it } from 'vitest'
 import { db } from '../src/data/db'
 import { addToLast, dropNotes, loadLast, loadNotes, ofRun, saveLast, saveNote, saveRecording, type Said } from '../src/data/store'
+import { mergeIn } from '../src/data/sync'
+import { dateText } from '../src/domain/day'
 import { itemKey, lastTakes, meanMark, oldestFirst, pastOf, scoreOfWriting, takeOfTurn, talkPast, unitKey, unseen, wordPast, writtenOf } from '../src/domain/past'
 import type { Attempt } from '../src/domain/progress'
 
@@ -100,4 +102,26 @@ it('끝낸 글만 새것부터 모으고, 같은 글을 두 번 세지 않는다
   expect(writtenOf([d('w', 30), d('w@30', 30), d('w@10', 10), d('w2', 40), d('w@20', 20, false)], 'w').map((x) => x.at)).toEqual([30, 10])
   expect(scoreOfWriting([attempt('w', 0, 31, 0.5)], 'w', 30)).toBe(0.5)
   expect(scoreOfWriting([attempt('w', 0, 90_000, 0.5)], 'w', 30)).toBeNull()
+})
+it('3분을 넘긴 답에는 오래전에 버린 녹음을 붙이지 않는다', () => {
+  const at = 10_000_000
+  const [p] = talkPast([{ ...attempt('s', 1, at, 1), seconds: 180 }])
+  expect(takeOfTurn([{ at: 1000, question: 1 }], 1, p!.turns.get(1)!)).toBeUndefined()
+  expect(takeOfTurn([{ at: at - 200_000, question: 1 }], 1, p!.turns.get(1)!)?.at).toBe(at - 200_000)
+})
+it('올해가 아닌 날에는 연도를 붙인다', () => {
+  const now = new Date(2027, 5, 1)
+  expect(dateText(new Date(2027, 0, 2).getTime(), now)).toBe('1월 2일')
+  expect(dateText(new Date(2026, 11, 20).getTime(), now)).toBe('2026년 12월 20일')
+})
+it('다른 기기에서 같은 글을 새로 쓰기 시작해도 끝낸 글은 합친 뒤에 남는다', async () => {
+  const d = (taskId: string, at: number, done: boolean, revised: string) => ({ taskId, at, done, first: revised, revised })
+  await db.drafts.bulkPut([d('m', 20, true, 'finished'), d('m@20', 20, true, 'finished')])
+  const there = await mergeIn(null)
+  await db.drafts.clear()
+  await db.drafts.put(d('m', 30, false, 'writing'))
+  await mergeIn(there)
+  const all = await db.drafts.toArray()
+  expect(all.find((x) => x.taskId === 'm')?.revised).toBe('writing')
+  expect(writtenOf(all, 'm').map((x) => x.revised)).toEqual(['finished'])
 })

@@ -83,7 +83,10 @@ function Task({ first: initial, drafts, blank, back = '#/writing' }: { back?: st
   }
   const words = wordCount(stage === 'draft' ? draft.first : draft.revised)
   const finish = () => once(startedAt, async () => {
-    save({ ...draft, done: true })
+    /** 끝낸 글은 바로 따로 남긴다. 다른 기기에서 같은 과제를 새로 쓰기 시작해도 합칠 때 사라지지 않는다. */
+    const next = { ...draft, done: true, at: Date.now() }
+    setDraft(next)
+    await db.drafts.bulkPut([next, { ...next, taskId: `${task.id}@${next.at}` }])
     await saveAttempts([{ track: 'writing', part: task.category, unitId: task.id, question: 0, score: met.size / task.requirements.length, seconds: Math.min(3600, Math.round((Date.now() - startedAt) / 1000)), tag: '', mode: 'drill' }])
     setStage('done')
   })

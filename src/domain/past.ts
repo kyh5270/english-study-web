@@ -43,14 +43,15 @@ export function oldestFirst<T extends { at: number; item: { number: number; unit
   return picked.sort((a, b) => turn.get(a.item.unit.id)! - turn.get(b.item.unit.id)! || a.item.number - b.item.number)
 }
 
-export interface TurnPast { score: number; at: number; /** 이 답을 하기 시작한 때. 너무 오래 걸려 모르면 앞에 답한 때다. */ from: number }
+export interface TurnPast { score: number; at: number; /** 이 답을 하기 시작한 때. 3분을 넘겨 모르면 15분 앞으로 잡는다. */ from: number }
 export interface TalkPast { key: string; at: number; times: number; turns: Map<number, TurnPast> }
+const LONG = 15 * 60_000
 /** 회화는 문장마다 따로 저장하므로, 문장마다 마지막 채점을 모은다. */
 export function talkPast(attempts: readonly Attempt[]): TalkPast[] {
   const own = new Map<string, TalkPast & { count: Map<number, number> }>()
   for (const a of [...attempts].sort((x, y) => x.at - y.at)) {
     const p = own.get(a.unitId) ?? { key: a.unitId, at: 0, times: 0, turns: new Map<number, TurnPast>(), count: new Map<number, number>() }
-    p.turns.set(a.question, { score: a.score, at: a.at, from: a.seconds < 180 ? a.at - a.seconds * 1000 - 1000 : (p.turns.get(a.question)?.at ?? 0) })
+    p.turns.set(a.question, { score: a.score, at: a.at, from: a.seconds < 180 ? a.at - a.seconds * 1000 - 1000 : Math.max(p.turns.get(a.question)?.at ?? 0, a.at - LONG) })
     p.count.set(a.question, (p.count.get(a.question) ?? 0) + 1)
     own.set(a.unitId, { ...p, at: a.at, times: Math.max(...p.count.values()) })
   }

@@ -52,7 +52,7 @@ export function PastScene({ scene, attempts }: { scene: TalkScene; attempts: rea
       <Bar to="#/talk/again" title={scene.title} />
       <p className="muted">{scene.situation}</p>
       <a className="btn main big" href={`#/talk/again/${scene.id}/go`}>다시 말하기</a>
-      {stuck.length > 0 && <a className="btn" href={`#/talk/again/${scene.id}/stuck`}>막힌 {stuck.length}문장만 다시 말하기</a>}
+      {stuck.length > 0 && <a className="btn" href={`#/talk/again/${scene.id}/stuck`}>바로 안 나온 {stuck.length}문장만 다시 말하기</a>}
       {past && (
         <section className="panel stack">
           <div className="row between"><h2>지난번에 한 말</h2><p className="muted small">{dateText(past.at)}{timesText(past)}</p></div>

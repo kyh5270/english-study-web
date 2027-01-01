@@ -4,7 +4,7 @@ import { loadTalk } from '../data/content'
 import { addCards, attemptsOf, saveAttempts, saveRecording } from '../data/store'
 import type { TalkScene } from '../domain/content'
 import type { Attempt } from '../domain/progress'
-import { focusHere } from '../ui/hooks/focus'
+import { focusHere, goHere } from '../ui/hooks/focus'
 import { useOnce } from '../ui/hooks/once'
 import { useRecorder, type Take } from '../ui/hooks/recorder'
 import { Browse } from '../ui/Browse'
@@ -33,7 +33,7 @@ export default function Talk({ path }: { path: string[] }) {
   const last = lastDone(scenes, attempts)
   if (path[0] === 'again') {
     const old = scenes.find((s) => s.id === path[1])
-    if (old && path[2]) return <Scene key={path.join('/')} first={old} back={`#/talk/again/${old.id}`} only={path[2] === 'stuck' ? stuckTurns(old, attempts) : []} />
+    if (old && path[2]) return path[2] === 'stuck' ? <Stuck key={path.join('/')} scene={old} attempts={attempts} /> : <Scene key={path.join('/')} first={old} back={`#/talk/again/${old.id}`} />
     return old ? <PastScene scene={old} attempts={attempts} /> : <PastTalk scenes={scenes} attempts={attempts} />
   }
   const next = path[0] === 'next' ? scenes.filter((s) => s.category === path[1]).sort((a, b) => (last.get(a.id) ?? 0) - (last.get(b.id) ?? 0))[0] : undefined
@@ -55,10 +55,15 @@ function Live({ level }: { level: () => number }) {
   return <div ref={ref} style={{ height: 64 }}><Bars values={SILENCE} className="live" /></div>
 }
 
+/** 다시 할 문장은 들어올 때 정한다. 이미 다 바로 나왔으면 지난 답을 보여 준다. */
+function Stuck({ scene, attempts }: { scene: TalkScene; attempts: readonly Attempt[] }) {
+  const [only] = useState(() => stuckTurns(scene, attempts))
+  return only.length ? <Scene first={scene} back={`#/talk/again/${scene.id}`} only={only} /> : <PastScene scene={scene} attempts={attempts} />
+}
 /** 막힌 문장만 다시 할 때는 그 문장과 바로 앞의 상대 말만 거친다. 앞의 대화는 그대로 보여 준다. */
-const orderOf = (scene: TalkScene, only: readonly number[]) => scene.turns.map((_, i) => i).filter((i) => !only.length || only.includes(i) || (only.includes(i + 1) && scene.turns[i]!.who === 'partner'))
+const orderOf = (scene: TalkScene, only: readonly number[] | undefined) => scene.turns.map((_, i) => i).filter((i) => !only || only.includes(i) || (only.includes(i + 1) && scene.turns[i]!.who === 'partner'))
 
-function Scene({ first, back = '#/talk', only = [] }: { first: TalkScene; back?: string; only?: readonly number[] }) {
+function Scene({ first, back = '#/talk', only }: { first: TalkScene; back?: string; only?: readonly number[] }) {
   const [scene] = useState(first)
   const [order] = useState(() => orderOf(first, only))
   const [step, setStep] = useState(0)
@@ -93,8 +98,8 @@ function Scene({ first, back = '#/talk', only = [] }: { first: TalkScene; back?:
   const stuck = scores.filter((s) => s < 1).length
   if (!turn)
     return (
-      <Finish scores={scores} title="대화를 마쳤다" more={<a className="btn quiet" href={back === '#/talk' ? back : '#/talk/again'}>{back === '#/talk' ? '다른 상황 고르기' : '했던 상황'}</a>}>
-        <p>{stuck ? `바로 나오지 않은 ${stuck}문장을 복습함에 담았다.` : '모든 문장이 바로 나왔다.'} <span className="muted"><PlanLeft /></span></p>
+      <Finish scores={scores} title={only ? '고른 문장을 마쳤다' : '대화를 마쳤다'} more={<a className="btn quiet" href={back === '#/talk' ? back : '#/talk/again'}>{back === '#/talk' ? '다른 상황 고르기' : '했던 상황'}</a>}>
+        <p>{stuck ? `바로 나오지 않은 ${stuck}문장을 복습함에 담았다.` : only ? `다시 말한 ${scores.length}문장이 바로 나왔다.` : '모든 문장이 바로 나왔다.'} <span className="muted"><PlanLeft /></span></p>
         <section className="panel stack"><Phrases items={scene.expressions} source="talk" scope={scene.id} />
           <details><summary>나눈 대화 다시 보기</summary><ol className="stack">{scene.turns.map((t, i) => <li key={i} className={t.who === 'me' ? 'turn me' : 'turn'}><p className="en" lang="en">{t.who === 'me' ? t.sample : t.en}</p></li>)}</ol></details>
         </section>
@@ -109,7 +114,7 @@ function Scene({ first, back = '#/talk', only = [] }: { first: TalkScene; back?:
       <VoiceBar />
       <ol className="stack">
         {scene.turns.slice(0, at).map((t, i) => <li key={i} className={t.who === 'me' ? 'turn me' : 'turn'}><p className="en" lang="en">{t.who === 'me' ? t.sample : t.en}</p></li>)}
-          <li key={at} ref={step > 0 ? focusHere : undefined} tabIndex={-1} className={turn.who === 'me' ? 'turn now me stack' : 'turn now stack'}>
+          <li key={at} ref={only && at > 0 ? goHere : step > 0 ? focusHere : undefined} tabIndex={-1} className={turn.who === 'me' ? 'turn now me stack' : 'turn now stack'}>
             {turn.who === 'partner' ? (
               <ReadAlong key={at} line={{ other: true, text: turn.en }}>{(lit, button) => <>
                 <p className="en sheet" lang="en"><Slashed text={turn.en} lit={lit} /></p>
