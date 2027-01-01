@@ -146,9 +146,9 @@ export function deviceScore(unit: SpeakingUnit, question: number, words: readonl
   const key = unit.part === 'info' ? keyFacts(unit, question) : []
   if (unit.part === 'info' && question === 1) {
     const asked = unit.questions[1]!.question
-    const wrong = agrees(asked, sample, text)
+    const wrong = against(asked, sample, text)
     const proved = !wrong && (key.some((f) => !hasFact(f, asked) && hasFact(f, text)) || grounded(unit, asked, sample, text))
-    const why = wrong ? '잘못 아는 것을 물었는데 맞다고 답했다. 표를 다시 본다.' : proved ? '표에 적힌 말로 바로잡았다.' : '바로잡는 근거가 들리지 않았다. 표에서 하나를 붙이면 더 분명하다.'
+    const why = wrong ? '표와 반대로 답했다. 표를 다시 본다.' : proved ? '표에 적힌 말로 바로잡았다.' : '바로잡는 근거가 들리지 않았다. 표에서 하나를 붙이면 더 분명하다.'
     const items = [size, run, { label: '표의 사실', got: wrong ? 0 : proved ? 20 : 10, max: 20, why }]
     return { items, ...total(items), tip: proved ? next(size, run) : { text: wrong ? '묻는 말이 표와 같은지부터 본다.' : '아니라고 한 뒤 표에 적힌 것을 하나 붙인다.', line: sample } }
   }
@@ -170,19 +170,23 @@ export function deviceScore(unit: SpeakingUnit, question: number, words: readonl
 }
 const DENY = /^(no\b|not\b|actually|unfortunately|i['’]m (afraid|sorry)|sorry)/i
 const AGREE = /^((well|um|uh|oh|so),? )*(yes|yeah|yep|sure|of course|(that['’]s |that is |you['’]re |you are )?(right|correct|true))\b/i
-/** 아니라고 해야 할 질문에 맞다고 했는가. 부정으로 물은 질문에는 Yes가 맞을 수도 있어 따지지 않는다. */
-function agrees(asked: string, sample: string, text: string): boolean {
+/** 예시와 반대로 답했는가. 부정으로 물은 질문에는 Yes가 맞을 수도 있어 따지지 않는다. */
+function against(asked: string, sample: string, text: string): boolean {
   const claim = asked.split(',').slice(0, -1).join(',') || asked
-  return DENY.test(sample) && !/\bnot?\b|n['’]t\b/i.test(claim) && AGREE.test(text.trim())
+  const first = text.trim()
+  if (AGREE.test(sample)) return DENY.test(first)
+  return DENY.test(sample) && !/\bnot?\b|n['’]t\b/i.test(claim) && AGREE.test(first)
 }
-/** 질문에 없던 낱말로 바로잡았는가. 표나 예시에 있는 말만 센다. */
+/** 질문에 없던 낱말로 바로잡았는가. 표나 예시에 있는 말만 세고, don't 같은 줄임말과 어디에나 쓰는 말은 뺀다. */
 function grounded(unit: Extract<SpeakingUnit, { part: 'info' }>, asked: string, sample: string, text: string): boolean {
   const { details, rows, notes } = unit.table
-  const fair = said([...details, ...rows.flat(), ...notes, sample].join(' '))
-  const old = said(asked)
-  return said(text).some((w) => w.length >= 5 && fair.includes(w) && !old.includes(w) && !COMMON.has(w))
+  /** includes와 included를 같은 말로 본다. */
+  const stem = (w: string) => w.slice(0, 5)
+  const fair = said([...details, ...rows.flat(), ...notes, sample].join(' ')).map(stem)
+  const old = said(asked).map(stem)
+  return said(text.replace(/\S*['’]\S*/g, ' ')).some((w) => w.length >= 4 && fair.includes(stem(w)) && !old.includes(stem(w)) && !COMMON.has(w))
 }
-const COMMON: ReadonlySet<string> = new Set(['right', 'correct', 'sorry', 'afraid', 'actually', 'there', 'their', 'about', 'after', 'before', 'would', 'could', 'should', 'unfortunately', 'because', 'according', 'schedule'])
+const COMMON: ReadonlySet<string> = new Set(['cannot', 'have', 'has', 'need', 'will', 'your', 'you', 'that', 'this', 'they', 'them', 'there', 'with', 'from', 'just', 'only', 'does', 'must', 'been', 'were', 'when', 'what', 'then', 'than', 'also', 'here', 'true', 'some', 'want', 'like', 'know', 'think', 'into', 'over', 'right', 'correct', 'sorry', 'afraid', 'actually', 'their', 'about', 'after', 'before', 'would', 'could', 'should', 'unfortunately', 'because', 'according', 'schedule'])
 const next = (size: ScoreItem, run: ScoreItem): Tip =>
   size.got < 16 ? { text: '한 문장만 더 말한다. 방금 한 말의 까닭이나 예를 붙인다.', line: null }
   : run.got < 17 ? { text: '막히면 멈추지 말고 이 말로 시간을 번다.', line: 'Let me think about that for a second.' }

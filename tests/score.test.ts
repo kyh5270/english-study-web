@@ -72,7 +72,7 @@ describe('정보 활용의 공정함', () => {
     expect(info.filter(({ u, q }) => q !== 1 && !keyFacts(u, q).length).length).toBeLessThan(12)
   })
   it('확인 질문은 하나만 바로잡아도 깎지 않는다', () => {
-    for (const { u, q } of info.filter((x) => x.q === 1)) { const one = keyFacts(u, q).find((f) => !hasFact(f, u.questions[q]!.question)); if (one) expect(part(deviceScore(u, q, say(`No, it is not. It is ${one}.`)), '표의 사실').got, `${u.id} ${one}`).toBe(20) }
+    for (const { u, q } of info.filter((x) => x.q === 1)) { const one = keyFacts(u, q).find((f) => !hasFact(f, u.questions[q]!.question)); if (one) expect(part(deviceScore(u, q, say(`${/^Yes/.test(u.questions[q]!.sample) ? 'Yes, it is' : 'No, it is not'}. It is ${one}.`)), '표의 사실').got, `${u.id} ${one}`).toBe(20) }
   })
 })
 describe('확인 질문', () => {
@@ -82,7 +82,14 @@ describe('확인 질문', () => {
     expect(ask('info-b01-02', 'Yes, you have to pay a separate delivery fee, twenty dollars.')).toBe(0)
     expect(ask('info-b01-04', "Yes, that's right. Tickets are twenty-five dollars at the gate.")).toBe(0)
     expect(ask('info-b04-02', 'Yes, the costume fitting is in Studio B, Grant Arts Center.')).toBe(0)
-    expect(ask('info-b01-02', 'No.')).toBe(10)
+    expect(ask('info-m6', "No, that's not right.")).toBe(0)
+  })
+  it('근거 없이 한마디만 하면 반만 준다', () => {
+    const bare = ['No.', "No, that's not right.", "No, you don't.", "No, it isn't.", "No, they won't.", "No, you can't.", 'No, you cannot.', "No, it doesn't.", "I'm sorry, you don't have to."]
+    const confirm = all.filter((x) => x.u.part === 'info' && x.q === 1 && !/^Yes/.test(x.sample))
+    expect(confirm.flatMap(({ u, q }) => bare.filter((t) => part(deviceScore(u, q, say(t)), '표의 사실').got !== 10).map((t) => `${u.id} ${t}`))).toEqual([])
+    for (const { u, q, sample } of all.filter((x) => x.u.part === 'info' && x.q === 1)) expect(part(deviceScore(u, q, say(sample)), '표의 사실').got, u.id).toBe(20)
+    expect(ask('info-b03-01', "No, you don't. The battery test is free.")).toBe(20)
   })
 })
 describe('단어 수', () => {
