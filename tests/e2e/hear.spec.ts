@@ -9,28 +9,52 @@ import { expect, test } from './base'
 /** 음성 저장소를 옆에 내려받아 두었으면 그 파일을, 아니면 공개된 파일을 쓴다. 엔진과 모델은 언제나 진짜다. */
 const NEAR = '../english-study-voice/'
 const LIVE = 'https://kyh5270.github.io/english-study-voice/'
+const got = new Map<string, Promise<Buffer>>()
+const file = (path: string) => {
+  const from = async () => {
+    if (existsSync(NEAR + path)) return readFileSync(NEAR + path)
+    const answer = await fetch(LIVE + path)
+    if (!answer.ok) throw new Error(`${path} ${answer.status}`)
+    return Buffer.from(await answer.arrayBuffer())
+  }
+  const body = got.get(path) ?? from()
+  got.set(path, body)
+  return body
+}
 const serve = (page: Page) => page.route(/\/english-study-voice\//, async (route) => {
   const path = new URL(route.request().url()).pathname.replace('/english-study-voice/', '')
-  if (existsSync(NEAR + path)) await route.fulfill({ path: NEAR + path })
-  else await route.fulfill({ response: await route.fetch({ url: LIVE + path, timeout: 60_000 }) })
+  await route.fulfill({ body: await file(path), contentType: path.endsWith('.wasm') ? 'application/wasm' : path.endsWith('.mp3') ? 'audio/mpeg' : 'application/gzip' })
 })
 /** 앱이 읽는 순서대로 찾아야 훈련이 처음 내는 문항과 같다. */
 const FILES = ['read', 'picture', 'respond', 'info', 'bank', 'opinion']
 const unitOf = (part: string) => FILES.flatMap((f) => JSON.parse(readFileSync(`content/speaking/${f}.json`, 'utf8')) as SpeakingUnit[]).find((u) => u.part === part && u.mock === null)!
 /** 마이크 대신 예시 녹음을 내 답변으로 넣고 채점 화면을 연다. 가짜 마이크가 없는 사파리 엔진에서도 볼 수 있다. */
 async function answered(page: Page, unit: SpeakingUnit, text = sampleText(unit, 0)) {
+  /** 시험용 사파리는 비공개 창이라 저장소에 Blob을 담지 못한다. 바이트로 담고 꺼낼 때 Blob으로 바꾼다. */
+  await page.addInitScript(() => {
+    const own = Object.getOwnPropertyDescriptor(IDBRequest.prototype, 'result')!
+    const turn = (row: unknown) => { const r = row as { blob?: unknown } | undefined; if (r?.blob instanceof ArrayBuffer) r.blob = new Blob([r.blob], { type: 'audio/mpeg' }) }
+    Object.defineProperty(IDBRequest.prototype, 'result', { ...own, get(this: IDBRequest) {
+      const v: unknown = own.get!.call(this)
+      if (Array.isArray(v)) v.forEach(turn)
+      else if (v instanceof IDBCursorWithValue) turn(v.value)
+      else if (v && typeof v === 'object') turn(v)
+      return v
+    } })
+  })
   const sound = readFileSync(`public/${voicePath({ who: 'W', text }, 'us')}`).toString('base64')
+  await page.goto('about:blank')
   await page.goto('#/speaking')
   await expect(page.getByRole('heading', { name: '파트 훈련' })).toBeVisible()
   await page.evaluate(async ({ id, base64 }) => {
-    const blob = new Blob([Uint8Array.from(atob(base64), (c) => c.charCodeAt(0))], { type: 'audio/mpeg' })
+    const blob = Uint8Array.from(atob(base64), (c) => c.charCodeAt(0)).buffer
     const name = (await indexedDB.databases()).find((d) => d.name?.includes('study'))!.name!
     const db = await new Promise<IDBDatabase>((done) => { const r = indexedDB.open(name); r.onsuccess = () => done(r.result) })
     const put = db.transaction(['recordings', 'sessions'], 'readwrite')
     const at = Date.now()
     put.objectStore('recordings').put({ unitId: id, question: 0, blob, seconds: 20, peaks: [], at })
     put.objectStore('sessions').put({ id: `speaking-score:${id}`, data: { startedAt: at - 1000, scores: {} }, at })
-    await new Promise((done) => { put.oncomplete = done })
+    await new Promise((done, fail) => { put.oncomplete = done; put.onabort = () => fail(put.error) })
     db.close()
   }, { id: unit.id, base64: sound })
   await page.goto(`#/speaking/drill/${unit.part}`)

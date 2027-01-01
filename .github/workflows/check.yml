@@ -3,6 +3,9 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
+    inputs:
+      only: { description: '이름에 이 말이 든 화면 시험만 빠르게 돌린다. 비우면 전부 돌린다.', required: false, default: '' }
 permissions:
   contents: read
 jobs:
@@ -15,5 +18,9 @@ jobs:
         with: { node-version: 22, cache: npm }
       - run: npm ci
       - run: npx playwright install --with-deps chromium webkit firefox
-      - run: npm run check
+      - if: ${{ !inputs.only }}
+        run: npm run check
         env: { ALL_BROWSERS: '1' }
+      - if: ${{ inputs.only }}
+        run: npm run build && npx playwright test "$ONLY" --trace off
+        env: { ALL_BROWSERS: '1', ONLY: '${{ inputs.only }}' }
