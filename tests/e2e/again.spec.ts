@@ -1,5 +1,6 @@
 import { expect, test } from './base'
 import type { Page } from '@playwright/test'
+import { newCard } from '../../src/domain/srs'
 
 const rows = (page: Page, table: string) => page.evaluate((name) => new Promise<number>((done) => {
   const open = indexedDB.open('english-study')
@@ -92,21 +93,21 @@ test('복습에서 떠올린 카드는 어려웠어도 오늘 다시 나오지 �
 })
 
 test('짧은 복습은 8장에서 멈추고, 이어서 복습을 누르면 나머지가 나온다', async ({ page }) => {
-  for (const scene of ['daily-01', 'daily-02', 'daily-03']) {
-    await page.goto(`#/talk/${scene}`)
-    const save = page.getByRole('button', { name: '복습함에 담기' })
-    while (!(await save.isVisible())) {
-      const next = page.getByRole('button', { name: /^(내 차례|말했다, 예시 보기|막혔다|다음|대화 마치기)$/ }).or(save).first()
-      await next.waitFor()
-      if (!(await save.isVisible())) await next.click()
+  await page.goto('#/review')
+  await expect(page.getByRole('heading', { name: '지금 복습할 카드가 없다' })).toBeVisible()
+  const cards = Array.from({ length: 10 }, (_, i) => newCard({ id: `talk:test:${i}번`, source: 'talk', front: `뜻 ${i}`, back: `Card ${i}`, note: '' }, new Date(Date.now() - 60_000)))
+  await page.evaluate((list) => new Promise<void>((done) => {
+    const open = indexedDB.open('english-study')
+    open.onsuccess = () => {
+      const tx = open.result.transaction('cards', 'readwrite')
+      for (const card of list) tx.objectStore('cards').put(card)
+      tx.oncomplete = () => { open.result.close(); done() }
     }
-    await save.click()
-    await expect(page.getByRole('button', { name: '복습함에 있음' })).toBeVisible()
-  }
+  }), cards)
   await page.goto('#/review/short')
   for (let i = 0; i < 8; i++) { await page.getByRole('button', { name: '말해 본 뒤 답 보기' }).click(); await page.getByRole('button', { name: /맞음/ }).click() }
   await expect(page.getByRole('heading', { name: '8장을 복습했다' })).toBeVisible()
-  await page.getByRole('button', { name: /장 이어서 복습$/ }).click()
+  await page.getByRole('button', { name: '2장 이어서 복습' }).click()
   await expect(page.getByRole('button', { name: '말해 본 뒤 답 보기' })).toBeVisible()
 })
 

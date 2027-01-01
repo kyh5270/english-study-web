@@ -21,12 +21,16 @@ export default function Review({ path }: { path: string[] }) {
   const [scores, setScores] = useState<number[]>([])
   const done = scores.length
   const minute = useMinute()
-  const data = useLiveQuery(async () => ({
+  const [graded, setGraded] = useState('')
+  const loadedData = useLiveQuery(async () => ({
+    done,
     due: await dueCards().sortBy('due'),
     soon: (await dueCards(Date.now() + 600_000).count()) > 0,
     total: await db.cards.filter((c) => !isWordCard(c)).count(),
     next: await db.cards.orderBy('due').filter((c) => !isWordCard(c)).first(),
   }), [done, minute])
+  /** 채점한 카드는 목록을 다시 읽기 전에도 바로 뺀다. 남아 있으면 그사이에 누른 것이 사라진다. */
+  const data = loadedData && loadedData.done !== done ? { ...loadedData, due: loadedData.due.filter((c) => c.id !== graded) } : loadedData
   /** 다 마친 화면은 10분 뒤 카드가 돌아와도 스스로 바뀌지 않는다. */
   const [rest, setRest] = useState(false)
   const [limit, setLimit] = useState(path[0] === 'short' ? SHORT : Infinity)
@@ -44,6 +48,7 @@ export default function Review({ path }: { path: string[] }) {
     const seconds = Math.min(90, (Date.now() - shownAt.current) / 1000)
     shownAt.current = Date.now()
     await gradeCard(card, g, seconds)
+    setGraded(card.id)
     setOpenId(null)
     setRest((await dueCards().count()) === 0)
     setScores((s) => [...s, g === Rating.Again ? 0 : 1])
