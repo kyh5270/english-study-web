@@ -46,7 +46,7 @@ for (const broken of [false, true])
 
 test.describe('녹음된 음성', () => {
   test.use({ voice: true })
-  test('단어와 예문을 미리 만든 음성으로 읽고, 중간에 멈출 수 있다', async ({ page }) => {
+  test('단어와 예문을 미리 만든 음성으로 읽고, 중간에 멈출 수 있다', async ({ page, browserName }) => {
     const files: string[] = []
     page.on('response', (r) => { if (r.url().includes('/voice/')) files.push(`${r.status()}`) })
     await page.addInitScript(fakeSynth, { broken: false })
@@ -64,7 +64,9 @@ test.describe('녹음된 음성', () => {
     await card.getByRole('button', { name: '멈추기' }).click()
     await expect(card.getByRole('button', { name: '예문 듣기' })).toBeVisible()
     expect(files.length).toBeGreaterThanOrEqual(2)
-    expect(files.filter((f) => f !== '200' && f !== '206')).toEqual([])
+    /** 사파리 엔진은 소리 파일의 응답 번호를 0으로 알린다. 녹음이 나왔는지는 아래에서 기기 음성이 0번인 것으로 본다. */
+    const fine = browserName === 'webkit' ? ['200', '206', '0'] : ['200', '206']
+    expect(files.filter((f) => !fine.includes(f))).toEqual([])
     expect(await page.evaluate(() => (window as unknown as { said: string[] }).said)).toEqual([])
   })
   test('영국 발음을 고르면 영국 음성 파일을 찾고, 다시 열어도 유지한다', async ({ page }) => {
