@@ -1,6 +1,6 @@
 import { defineConfig } from '@playwright/test'
 
-/** 배포 전 검사에서는 사파리(WebKit)와 파이어폭스 엔진으로도 본다. 두 엔진은 GitHub에서 설치하며, 가짜 마이크가 없어 말하기 답변은 크로뮴에서만 본다. */
+/** 배포 전 검사에서는 사파리(WebKit)와 파이어폭스 엔진으로도 본다. 두 엔진은 GitHub에서 설치한다. 사파리는 가짜 마이크가 없어 말하기 답변을 크로뮴과 파이어폭스에서만 본다. */
 const ALL = process.env.ALL_BROWSERS === '1'
 const MORE = /past|screens|layout|listen|sync|tap|plan|hear|sound/
 const mic = { launchOptions: { args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'] } }
@@ -20,7 +20,7 @@ export default defineConfig({
     ...(ALL ? [
       { name: 'iphone-safari', testMatch: MORE, use: { browserName: 'webkit' as const, viewport: { width: 402, height: 660 }, isMobile: true, hasTouch: true } },
       { name: 'mac-safari', testMatch: MORE, use: { browserName: 'webkit' as const, viewport: { width: 1440, height: 900 } } },
-      { name: 'pc-firefox', testMatch: MORE, use: { browserName: 'firefox' as const, viewport: { width: 1440, height: 900 } } },
+      { name: 'pc-firefox', testMatch: MORE, use: { browserName: 'firefox' as const, viewport: { width: 1440, height: 900 }, launchOptions: { firefoxUserPrefs: { 'media.navigator.permission.disabled': true, 'media.navigator.streams.fake': true } } } },
     ] : []),
   ],
 })
