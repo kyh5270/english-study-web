@@ -7,16 +7,23 @@ export type EarFiles = Record<'asr' | 'vad' | 'wasm', ArrayBuffer>
 export const EAR_MB = 36
 
 const store = () => ('caches' in globalThis ? caches.open(STORE).catch(() => null) : Promise.resolve(null))
-/** 모델을 이미 받아 두었는가. */
-export const hasEar = async (): Promise<boolean> => Boolean(await (await store())?.match(HOME + EAR_FILES.asr[0]))
+/** 받아쓸 때 필요한 파일이 모두 기기에 있는가. */
+export async function hasEar(): Promise<boolean> {
+  const box = await store()
+  const has = async (f: EarFile) => Boolean(await box?.match(HOME + EAR_FILES[f][0]))
+  const [asr, vad, fast] = await Promise.all([has('asr'), has('vad'), has('fast')])
+  return asr && vad && fast
+}
+/** 깨진 파일을 버려 다음에 다시 받게 한다. */
+export const dropEar = async () => { if ('caches' in globalThis) await caches.delete(STORE).catch(() => false) }
 
-async function load(file: EarFile, signal: AbortSignal, onBytes: (n: number) => void): Promise<ArrayBuffer> {
+async function load(file: EarFile, signal: AbortSignal, onBytes: (n: number, fresh: boolean) => void): Promise<ArrayBuffer> {
   const [name, size] = EAR_FILES[file]
   const box = await store()
   const kept = await box?.match(HOME + name)
   const bytes = kept ? await kept.arrayBuffer() : null
   if (bytes?.byteLength === size) {
-    onBytes(size)
+    onBytes(size, false)
     return bytes
   }
   const res = await fetch(HOME + name, { signal, credentials: 'omit', referrerPolicy: 'no-referrer' })
@@ -28,18 +35,19 @@ async function load(file: EarFile, signal: AbortSignal, onBytes: (n: number) => 
     if (at + part.value.length > size) throw new Error(`${name} 길이`)
     out.set(part.value, at)
     at += part.value.length
-    onBytes(part.value.length)
+    onBytes(part.value.length, true)
   }
   if (at !== size) throw new Error(`${name} 길이`)
   /** 저장 공간이 모자라면 이번에만 쓰고 다음에 다시 받는다. */
   await box?.put(HOME + name, new Response(out)).catch(() => undefined)
   return out.buffer
 }
-/** 빠른 명령을 못 쓰는 기기에서는 기본 엔진으로 바꾼다. */
+/** 빠른 명령을 못 쓰는 기기에서는 기본 엔진으로 바꾼다. 실제로 내려받을 때만 진행을 알린다. */
 export async function loadEar(signal: AbortSignal, onProgress: (share: number) => void): Promise<EarFiles> {
   let got = 0
   const total = EAR_FILES.asr[1] + EAR_FILES.vad[1] + EAR_FILES.fast[1]
-  const count = (n: number) => { got += n; onProgress(Math.min(1, got / total)) }
+  const count = (n: number, fresh: boolean) => { got += n; if (fresh) onProgress(Math.min(1, got / total)) }
   const [asr, vad, fast] = await Promise.all([load('asr', signal, count), load('vad', signal, count), load('fast', signal, count)])
+  signal.throwIfAborted()
   return { asr, vad, wasm: WebAssembly.validate(fast) ? fast : await load('plain', signal, () => undefined) }
 }

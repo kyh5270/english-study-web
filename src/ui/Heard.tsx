@@ -25,7 +25,7 @@ function Body({ tape, script, onFix, state, ready, start, cancel }: Omit<Props, 
   if (state.at === 'load')
     return (
       <div className="heard stack tight">
-        <h3>받아쓰는 파일을 내려받는 중</h3>
+        <h3 ref={focusLost} tabIndex={-1}>받아쓰는 파일을 내려받는 중</h3>
         <Meter value={state.share} />
         <p className="num small">{EAR_MB}MB 중 {Math.round(state.share * EAR_MB)}MB</p>
         <p className="muted small">기다리는 동안 녹음을 먼저 들어 본다. 다 받으면 바로 글로 옮긴다.</p>
@@ -35,7 +35,7 @@ function Body({ tape, script, onFix, state, ready, start, cancel }: Omit<Props, 
   return (
     <div className="heard stack tight">
       {state.at === 'fail' && <p className="note bad" role="alert">{FAIL[state.why]}</p>}
-      <button type="button" className="btn main" disabled={state.at === 'hear'} onClick={() => void start()}>{state.at === 'hear' ? '글로 옮기는 중' : '내 답변 글로 보기'}</button>
+      <button type="button" ref={state.at === 'fail' || (state.at === 'idle' && state.back) ? focusLost : null} className="btn main" disabled={state.at === 'hear'} onClick={() => void start()}>{state.at === 'hear' ? '글로 옮기는 중' : '내 답변 글로 보기'}</button>
       {!ready && <p className="muted small">목소리는 이 기기 안에서만 처리한다. 처음 한 번 {EAR_MB}MB를 내려받고, 그다음부터는 인터넷 없이도 된다.</p>}
     </div>
   )
@@ -49,7 +49,7 @@ function Words({ words, tape, marked }: { words: readonly HeardWord[]; tape: Tap
     <p className="en said" lang="en">
       {words.map((w, i) => {
         const rest = restBefore(words, i)
-        return <span key={i}>{rest > 0 && <span className="rest" lang="ko">약 {Math.round(rest)}초 쉼</span>}{rest > 0 && ' '}<span className={i === now ? 'lit' : marked?.(i) ? 'off' : undefined} onClick={() => tape.deck.from(Math.max(0, w.start - 0.1))}>{w.text}</span> </span>
+        return <span key={i}>{rest > 0 && <span className="rest" lang="ko">약 {Math.round(rest)}초 쉼</span>}{rest > 0 && ' '}<span className={i === now ? 'lit' : marked?.(i) ? 'off' : undefined} onClick={() => void tape.deck.from(Math.max(0, w.start - 0.1)).catch(() => undefined)}>{w.text}</span> </span>
       })}
     </p>
   )

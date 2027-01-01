@@ -18,6 +18,12 @@ it('띄어쓰기, 문장 부호, 철자와 숫자 표기가 다른 것은 틀렸
   expect(found('Visit Clear View Optical — save thirty percent, until August tenth!', 'visit ClearView Optical, save 30% until August 10.')).toEqual([])
   expect(found('It was cancelled.', 'It was canceled.')).toEqual([])
 })
+it('줄임말과 숫자 표기는 값이 같을 때만 같은 말로 본다', () => {
+  for (const [script, heard] of [['If you are new', "If you're new"], ['Call at four fifteen.', 'Call at 4:15.'], ['Room two eighteen', 'Room 218'], ['It is twenty-five dollars.', "It's $25."], ['at nine o’clock sharp', 'at 9 sharp'], ['until twelve today', 'until 12:00 today'], ['about one thousand five hundred people', 'about 1,500 people'], ['one hundred and fifty seats', '150 seats'], ['May twenty-first', 'May 21st'], ['line oh five', 'line 05'], ['a hundred books', '100 books']] as const)
+    expect(found(script, heard), script).toEqual([])
+  for (const [script, heard, want, got] of [['in thirty minutes', 'in 13 minutes', 'thirty', '13'], ['at four fifteen today', 'at 4:50 today', 'four fifteen', '4:50'], ['Gate Twelve', 'Gate 20', 'Twelve', '20'], ['the first floor', 'the 4th floor', 'first', '4th'], ['fifteen years', '50 years', 'fifteen', '50'], ['I have two', 'I have 2 with', 'two', '2 with'], ['We meet soon', 'We met son', 'meet soon', 'met son'], ['for dessert', 'for desert', 'dessert', 'desert']] as const)
+    expect(found(script, heard), script).toEqual([[want, got]])
+})
 it('숫자가 아닌 말이 숫자로 들리면 집어낸다', () => {
   expect(found('We went for lunch.', 'We went 4 lunch.')).toEqual([['for', '4']])
 })

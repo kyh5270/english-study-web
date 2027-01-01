@@ -45,7 +45,7 @@ export function Playback({ blob, label, peaks, seconds, children }: { blob: Blob
   return (<>
     <div className="player">
       <audio ref={(el) => deck.attach(el)} src={url} onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onEnded={() => setAt(0)} onTimeUpdate={(e) => setAt(e.currentTarget.currentTime)} />
-      <button type="button" aria-label={`${label} ${playing ? '멈추기' : '재생'}`} onClick={() => deck.toggle()}>{playing ? <PauseIcon size={22} weight="fill" /> : <PlayIcon size={22} weight="fill" />}</button>
+      <button type="button" aria-label={`${label} ${playing ? '멈추기' : '재생'}`} onClick={() => void deck.toggle().catch(() => setPlaying(false))}>{playing ? <PauseIcon size={22} weight="fill" /> : <PlayIcon size={22} weight="fill" />}</button>
       <span className="track"><Bars values={bars} on={Math.round((at / seconds) * bars.length)} /><input type="range" min={0} max={seconds} step={0.1} value={Math.min(at, seconds)} aria-label={`${label} 재생 위치`} onChange={(e) => { const t = Number(e.target.value); deck.seek(t); setAt(t) }} /></span>
       <span className="num small">{clockText(playing || at > 0 ? at : seconds)}</span>
     </div>

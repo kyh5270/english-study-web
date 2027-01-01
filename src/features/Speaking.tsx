@@ -10,7 +10,6 @@ import { mockSteps, promptText, questionText, sampleText, unitSteps, type Step }
 import { FeedbackBox } from '../ui/FeedbackBox'
 import { useExamScreen } from '../ui/hooks/device'
 import { useSpeakingRun } from '../ui/hooks/exam'
-import { focusField } from '../ui/hooks/focus'
 import { useOnce } from '../ui/hooks/once'
 import { useRecorder, type Take } from '../ui/hooks/recorder'
 import { unlockAudio } from '../ui/hooks/speech'
@@ -215,23 +214,32 @@ function Answer({ step, take, score, numbered, onScore }: { step: Step; take: Ta
   const { unit, question } = step
   const [transcript, setTranscript] = useState('')
   const [fixing, setFixing] = useState(false)
+  const [offer, setOffer] = useState<string | null>(null)
+  const fixer = useRef<HTMLElement>(null)
+  /** 이미 적어 둔 글은 지우지 않고, 바꿀지 묻는다. */
+  const openFix = (said: string) => {
+    if (!transcript.trim() || transcript === said) setTranscript(said)
+    else setOffer(said)
+    setFixing(true)
+    fixer.current?.focus()
+  }
   const [openedAt] = useState(() => Date.now())
   const before = useLiveQuery(async () => (await db.recordings.where('unitId').equals(unit.id).toArray()).filter((r) => r.question === question).sort((a, b) => b.at - a.at).find((r) => r.at < openedAt - (step.seconds + 1) * 1000 && r.blob.size !== take?.blob.size), [unit.id, question])
   const text = questionText(unit, question)
   const fix = unit.part === 'read' ? null : (
-    <details open={fixing}>
-      <summary ref={fixing ? focusField : null}>말한 내용을 적고 고치기</summary>
-      <div className="stack"><label className="field">내가 한 말<textarea lang="en" value={transcript} onChange={(e) => setTranscript(e.target.value)} /></label><p className="muted small">{fixing ? '실제로 한 말과 다르게 적힌 곳만 고친다. 문법이 틀린 말은 그대로 둔다.' : '들리는 그대로 적는다. 위에서 내 답변을 글로 옮기면 여기에 채워진다.'}</p>
-        <FeedbackBox open={fixing} kind={`토익 스피킹 ${SPEAKING[unit.part].label}`} task={unit.part === 'info' ? `${JSON.stringify(unit.table)}\n질문: ${text}` : unit.part === 'picture' ? `사진 묘사. 장면: ${unit.points.join(' / ')}` : text} answer={transcript} criteria="질문에 맞는 내용, 문법, 어휘, 이어지는 흐름. 발음은 글로 판단하지 않는다." scope={`${unit.id}:${question}`} /></div>
+    <details open={fixing} onToggle={(e) => setFixing(e.currentTarget.open)}>
+      <summary ref={fixer}>말한 내용을 적고 고치기</summary>
+      <div className="stack">{offer !== null && <div className="note row between" role="status">먼저 적어 둔 글을 그대로 두었다.<button type="button" className="btn" onClick={() => { setTranscript(offer); setOffer(null) }}>글로 옮긴 말로 바꾸기</button></div>}<label className="field">내가 한 말<textarea lang="en" value={transcript} onChange={(e) => setTranscript(e.target.value)} /></label><p className="muted small">실제로 한 말과 다르게 적힌 곳만 고친다. 문법이 틀린 말은 그대로 둔다.</p>
+        <FeedbackBox open kind={`토익 스피킹 ${SPEAKING[unit.part].label}`} task={unit.part === 'info' ? `${JSON.stringify(unit.table)}\n질문: ${text}` : unit.part === 'picture' ? `사진 묘사. 장면: ${unit.points.join(' / ')}` : text} answer={transcript} criteria="질문에 맞는 내용, 문법, 어휘, 이어지는 흐름. 발음은 글로 판단하지 않는다." scope={`${unit.id}:${question}`} /></div>
     </details>
   )
   return (
     <li className="stack panel">
       <h2>{numbered ? `${step.number}번 ` : ''}{SPEAKING[unit.part].label}</h2>
       {question === 0 && (unit.part === 'info' || unit.part === 'picture') ? <Prompt unit={unit} question={question} /> : <p className="en" lang="en"><strong>{text}</strong></p>}
-      {take ? <Playback blob={take.blob} peaks={take.peaks} seconds={take.seconds} label={`${step.number}번 내 답변`}>{(tape) => <Heard blob={take.blob} tape={tape} script={unit.part === 'read' ? unit.text : null} onFix={(said) => { setTranscript(said); setFixing(true) }} />}</Playback> : <p className="muted">녹음이 없다.</p>}
+      {take ? <Playback blob={take.blob} peaks={take.peaks} seconds={take.seconds} label={`${step.number}번 내 답변`}>{(tape) => <Heard blob={take.blob} tape={tape} script={unit.part === 'read' ? unit.text : null} onFix={openFix} />}</Playback> : <p className="muted">녹음이 없다.</p>}
       {before && <div><p className="small muted">지난번 녹음 ({new Date(before.at).toLocaleDateString('ko-KR')})</p><Playback blob={before.blob} peaks={before.peaks} seconds={before.seconds} label="지난번 녹음" /></div>}
-      {fixing && fix}
+      {fix}
       <Choice label="내 답변은" value={score} options={unit.part === 'opinion' ? RUBRIC_LONG : RUBRIC} onChange={onScore} />
       {score !== undefined && (
         <div className="stack">
@@ -246,7 +254,6 @@ function Answer({ step, take, score, numbered, onScore }: { step: Step; take: Ta
           {question === SPEAKING[unit.part].answers.length - 1 && <Phrases items={unit.expressions} source="speaking" scope={unit.id} />}
         </div>
       )}
-      {!fixing && score !== undefined && fix}
     </li>
   )
 }
