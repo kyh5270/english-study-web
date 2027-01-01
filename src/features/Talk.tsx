@@ -94,6 +94,7 @@ function Scene({ first, back = '#/talk', only }: { first: TalkScene; back?: stri
     setShown(false)
     setStartedAt(Date.now())
     setStep(step + 1)
+    if (step + 1 >= order.length) window.scrollTo(0, 0)
   })
   const stuck = scores.filter((s) => s < 1).length
   if (!turn)

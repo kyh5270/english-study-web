@@ -123,7 +123,7 @@ export function WordStudy({ track, extra, most = Infinity, again }: { track: Tra
     return (
       <Finish scores={scores} title={scores.length ? '단어를 마쳤다' : '지금 할 단어가 없다'} more={<a className="btn quiet" href={back}>{again ? '했던 단어로' : '단어장으로'}</a>}>
         {scores.length > 0 && <p>{learnt > 0 && `새 단어 ${learnt}개를 배웠고, `}{scores.length}번 묻는 동안 {scores.filter(Boolean).length}번 맞혔다.</p>}
-        {again && <p>틀렸던 단어는 이어서 두 번 맞혀야 맞음으로 바뀐다.</p>}
+        {again && scores.length > 0 && <p>틀렸던 단어는 이어서 두 번 맞혀야 맞음으로 바뀐다.</p>}
         <p className="muted"><PlanLeft /></p>
       </Finish>
     )
