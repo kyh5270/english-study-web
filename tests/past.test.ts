@@ -64,6 +64,9 @@ it('채점을 저장한 뒤에 받은 점수와 AI 피드백도 그 답에 남�
   await db.recordings.update(id!, { mark })
   await addToLast('u', 0, { startedAt: 1, first: said('late', ai('나중')), second: said(''), secondId: null, fixes: [] }, 10)
   expect((await loadLast(['u:0'])).get('u:0')).toMatchObject({ at: 10, take: id, mark, ai: { at: 10, text: 'late' } })
+  await db.recordings.delete(id!)
+  await addToLast('u', 0, { startedAt: 1, first: said('late'), second: said(''), secondId: null, fixes: [] }, 10)
+  expect((await loadLast(['u:0'])).get('u:0')).toMatchObject({ take: null, mark, ai: { text: 'late' } })
 })
 it('v1.9.0에서 적어 둔 글을 이어 받고, 저장하면 함께 지운다', async () => {
   await db.sessions.clear()

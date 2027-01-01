@@ -52,7 +52,7 @@ export const ofRun = (r: { at: number; run?: number | undefined }, run: number) 
 /** 채점을 저장한 마지막 답. 점수, 녹음, AI 피드백이 서로 다른 때의 것으로 섞이지 않게 함께 적는다. 이 기기에만 있다. */
 export interface LastAnswer { at: number; take: number | null; mark: { total: number; max: number } | null; ai: { at: number; again: boolean; text: string; feedback: Feedback } | null }
 const LAST = 'speaking-last:'
-/** 저장한 뒤 그 화면에서 이어서 재거나 받은 것을 같은 답에 더한다. */
+/** 저장한 뒤 그 화면에서 이어서 재거나 받은 것을 같은 답에 더한다. 녹음을 지워도 이미 저장한 점수는 둔다. */
 export const addToLast = (unitId: string, question: number, note: AnswerNote, at: number) => db.transaction('rw', db.sessions, db.recordings, () => saveLast([{ unitId, question }], note.startedAt, at, note))
 /** 다시 말한 답의 점수가 있으면 그것을, 없으면 첫 답을 남긴다. 이번에 AI 피드백을 받지 않았으면 예전 것을 그 날짜와 함께 둔다. */
 export async function saveLast(list: readonly { unitId: string; question: number }[], run: number, at: number, late?: AnswerNote): Promise<void> {
@@ -68,7 +68,7 @@ export async function saveLast(list: readonly { unitId: string; question: number
     const again = Boolean(note?.second.ai && (pick === second || !note.first.ai))
     const said = again ? note?.second : note?.first
     const ai = said?.ai ? { at, again, text: said.text, feedback: said.ai } : (before.get(keys[i]!)?.ai ?? null)
-    return { id: LAST + keys[i]!, data: { at, take: pick?.id ?? null, mark: pick?.mark ?? null, ai } satisfies LastAnswer, at }
+    return { id: LAST + keys[i]!, data: { at, take: pick?.id ?? null, mark: (pick || !late ? pick?.mark : before.get(keys[i]!)?.mark) ?? null, ai } satisfies LastAnswer, at }
   }))
 }
 export async function loadLast(keys: readonly string[]): Promise<Map<string, LastAnswer>> {

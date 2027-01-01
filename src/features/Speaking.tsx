@@ -15,7 +15,7 @@ import { FeedbackBox } from '../ui/FeedbackBox'
 import { useExamScreen } from '../ui/hooks/device'
 import { useSpeakingRun } from '../ui/hooks/exam'
 import { focusLost, goHere, takeOver } from '../ui/hooks/focus'
-import { useNote } from '../ui/hooks/note'
+import { Closing, useNote } from '../ui/hooks/note'
 import { useOnce } from '../ui/hooks/once'
 import { useRecorder, type Take } from '../ui/hooks/recorder'
 import { useRetake, type Retake } from '../ui/hooks/retake'
@@ -209,7 +209,8 @@ const share = (steps: readonly Step[], startedAt: number, answers: number) => Ma
 
 function Score({ back, steps, takes, kept, partial, mock, title, left, startedAt, scores, onScores, onSaved, onRetry }: { back: string; steps: readonly Step[]; takes: ReadonlyMap<string, Take>; kept: ReadonlyMap<string, Kept>; partial: boolean; mock: number | undefined; title: string; left: number; startedAt: number; scores: Record<string, number>; onScores: (s: Record<string, number>) => void; onSaved: () => Promise<void>; onRetry: (() => void) | undefined }) {
   const answers = steps.filter((s) => s.kind === 'answer')
-  const [saved, setSaved] = useState<number | null>(null)
+  const [saved, setSaved] = useState(false)
+  const [closing] = useState(() => new Closing())
   const [talking, setTalking] = useState<string | null>(null)
   const key = (s: Step) => `${s.unit.id}:${s.question}`
   const once = useOnce()
@@ -217,13 +218,14 @@ function Score({ back, steps, takes, kept, partial, mock, title, left, startedAt
   const save = () => once('save', async () => {
     const each = share(steps, startedAt, answers.length)
     const now = new Date()
+    closing.close(now.getTime())
     await db.transaction('rw', db.attempts, db.cards, db.sessions, db.recordings, async () => {
       await saveAttempts(answers.map((s) => ({ track: 'speaking', part: s.unit.part, unitId: s.unit.id, question: s.question, score: (scores[key(s)] ?? 0) / SPEAKING[s.unit.part].max, seconds: Math.max(s.seconds, each), tag: '', mode: real ? 'mock' : 'drill', ...(real ? { mock } : {}) })), now)
       await saveLast(answers.map((s) => ({ unitId: s.unit.id, question: s.question })), startedAt, now.getTime())
       await addCards(answers.filter((s) => s.unit.part !== 'read' && s.unit.part !== 'picture' && (scores[key(s)] ?? 0) / SPEAKING[s.unit.part].max < 0.6).map((s) => ({ id: `speaking:${key(s)}`, source: 'speaking' as const, front: promptText(s.unit, s.question), back: sampleText(s.unit, s.question), note: '' })))
       await onSaved()
-    })
-    setSaved(now.getTime())
+    }).catch((e: unknown) => { closing.close(null); throw e })
+    setSaved(true)
   })
   const missing = answers.filter((s) => scores[key(s)] === undefined).length
   return (
@@ -233,9 +235,9 @@ function Score({ back, steps, takes, kept, partial, mock, title, left, startedAt
       {partial && <p className="note">중간에 끝낸 시험이다. 녹음한 {answers.length}문항만 채점하고, 모의시험 점수 대신 파트 연습으로 남긴다.</p>}
       {left > 0 && <p className="note">시험 중 화면을 {left}번 벗어났다. 이번 결과는 실전 기록으로 보기 어렵다.</p>}
       <ol className="stack wide">
-        {answers.map((s) => <Answer key={key(s)} step={s} take={takes.get(key(s))} score={scores[key(s)]} numbered={Boolean(mock)} startedAt={startedAt} kept={kept.get(key(s))} closed={saved} talking={talking === key(s)} busy={talking !== null} onTalk={(on) => setTalking(on ? key(s) : null)} onScore={(v) => { if (saved === null) onScores({ ...scores, [key(s)]: v }) }} />)}
+        {answers.map((s) => <Answer key={key(s)} step={s} take={takes.get(key(s))} score={scores[key(s)]} numbered={Boolean(mock)} startedAt={startedAt} kept={kept.get(key(s))} closing={closing} talking={talking === key(s)} busy={talking !== null} onTalk={(on) => setTalking(on ? key(s) : null)} onScore={(v) => { if (!saved) onScores({ ...scores, [key(s)]: v }) }} />)}
       </ol>
-      {saved !== null
+      {saved
         ? <div className="go-on"><p role="status">저장했다.</p>{onRetry && <button type="button" className="btn" onClick={onRetry}>바로 한 번 더</button>}<NextPlan /></div>
         : <div className="dock"><button type="button" className="btn main" disabled={missing > 0} onClick={() => void save()}>{missing ? `${missing}문항 더 채점하기` : '채점 저장'}</button></div>}
     </div>
@@ -244,7 +246,7 @@ function Score({ back, steps, takes, kept, partial, mock, title, left, startedAt
 
 type Turn = 'first' | 'second'
 const NONE: Said = { words: [], text: '', ai: null }
-function Answer({ step, take: recorded, startedAt, kept, closed, score, numbered, talking, busy, onTalk, onScore }: { step: Step; take: Take | undefined; startedAt: number; kept: Kept | undefined; closed: number | null; score: number | undefined; numbered: boolean; talking: boolean; busy: boolean; onTalk: (on: boolean) => void; onScore: (v: number) => void }) {
+function Answer({ step, take: recorded, startedAt, kept, closing, score, numbered, talking, busy, onTalk, onScore }: { step: Step; take: Take | undefined; startedAt: number; kept: Kept | undefined; closing: Closing; score: number | undefined; numbered: boolean; talking: boolean; busy: boolean; onTalk: (on: boolean) => void; onScore: (v: number) => void }) {
   const { unit, question } = step
   const key = `${unit.id}:${question}`
   const [erased, setErased] = useState(false)
@@ -253,7 +255,7 @@ function Answer({ step, take: recorded, startedAt, kept, closed, score, numbered
   const take = erased ? undefined : recorded
   const [second, setSecond] = useState<Retake | null>(kept?.second ?? null)
   /** 첫 답과 다시 말한 답은 받아쓴 글, 고친 글, AI 답을 따로 둔다. 바꿀 때마다 기기에 적어 두어 앱이 닫혀도 이어진다. */
-  const { note, latest: newest, change, edit, keep } = useNote(unit.id, question, kept?.note ?? { startedAt, first: NONE, second: NONE, secondId: null, fixes: [] }, closed)
+  const { note, latest: newest, change, edit, keep } = useNote(unit.id, question, kept?.note ?? { startedAt, first: NONE, second: NONE, secondId: null, fixes: [] }, closing)
   const [open, setOpen] = useState<Record<Turn, boolean>>({ first: Boolean(note.first.text || note.first.ai), second: Boolean(note.second.text || note.second.ai) })
   const firstFixer = useRef<HTMLElement>(null)
   const secondFixer = useRef<HTMLElement>(null)
