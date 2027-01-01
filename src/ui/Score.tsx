@@ -30,11 +30,11 @@ export function ScoreCard({ title, score, before, waits, children }: { title: st
   )
 }
 /** AI가 읽은 점수를 기기가 잰 점수와 더한다. */
-export function FullScore({ device, scores }: { device: DeviceScore | null; scores: NonNullable<Feedback['scores']> }) {
+export function FullScore({ device, scores, fresh }: { /** 방금 읽은 점수면 그 자리로 데려간다. */ fresh: boolean; device: DeviceScore | null; scores: NonNullable<Feedback['scores']> }) {
   const read = scores.content.points + scores.language.points
   return (
     <div className="rated stack">
-      <h3 ref={goHere} tabIndex={-1}>내 점수</h3>
+      <h3 ref={fresh ? goHere : null} tabIndex={-1}>내 점수</h3>
       <div>
         <Total got={read + (device?.total ?? 0)} max={40 + (device?.max ?? 0)} />
         <p className="small muted">{device ? `기기가 잰 ${device.total}점에 AI가 읽은 ${read}점을 더했다.` : 'AI가 읽은 점수만 있다.'} 공식 점수가 아니다.</p>

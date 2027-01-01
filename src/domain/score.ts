@@ -14,7 +14,7 @@ const ENOUGH: Record<number, number> = { 15: 24, 30: 50, 60: 110 }
 /** where가 있으면 답의 앞이나 끝에서만 찾는다. line은 어느 문제에나 쓸 수 있는 문장 틀이다. */
 interface Piece { name: string; test: RegExp; tip: string; line: string; where?: 'start' | 'end' }
 /** 짧은 답은 앞과 끝이 겹치므로, 끝맺는 말이 분명할 때만 마무리로 본다. */
-const CLOSE = /\b(overall|that's why|that is why|for (these|those|both) (two )?reasons|so,? (i|overall|in)|in short|therefore|in conclusion|all in all|in the end|to sum up)\b/i
+const CLOSE = /\b(overall|that's why|that is why|for (these|those|both) (two )?reasons|so,? (i (think|believe|agree|prefer|would)|overall|in)|in short|therefore|in conclusion|all in all|in the end|to sum up)\b/i
 const SHORT_TALK = 60
 const OPINION: readonly Piece[] = [
   { name: '입장', test: /\b(i (really |personally |strongly |also |would |still |do |don't |do not |partly |mostly )*(think|believe|agree|disagree|prefer|say|support|feel|choose|want|like|recommend|doubt)|i'd|in my (opinion|view)|from my point of view|as for me|for me|to me|personally|yes|no|my answer|if i had to)\b/i, tip: '첫 문장에서 내 입장을 먼저 말한다.', line: 'I think …, and I have two reasons.', where: 'start' },
@@ -82,11 +82,16 @@ export function facts(sample: string): string[] {
   end()
   return [...new Set(out.map((f) => f.replace(/ and$/i, '')))]
 }
+/** 글을 고치는 동안 글자마다 다시 재므로, 문항마다 한 번만 뽑는다. */
+const known = new Map<string, string[]>()
 /** 예시 답변에서 뽑은 것 가운데 표에 적힌 것만 꼭 말할 사실로 본다. 개수나 맞장구는 빼고 센다. */
 export function keyFacts(unit: Extract<SpeakingUnit, { part: 'info' }>, question: number): string[] {
   const { heading, details, columns, rows, notes } = unit.table
   const table = [heading, ...details, ...columns, ...rows.flat(), ...notes].join(' , ')
-  return facts(unit.questions[question]!.sample).filter((f) => hasFact(f, table))
+  const id = `${unit.id}:${question}`
+  const out = known.get(id) ?? facts(unit.questions[question]!.sample).filter((f) => hasFact(f, table))
+  known.set(id, out)
+  return out
 }
 
 function amount(count: number, seconds: number, need: number): ScoreItem {
@@ -139,32 +144,45 @@ export function deviceScore(unit: SpeakingUnit, question: number, words: readonl
   const size = amount(count, seconds, need)
   const run = flow(words, ratio(count, need))
   const key = unit.part === 'info' ? keyFacts(unit, question) : []
+  if (unit.part === 'info' && question === 1) {
+    const asked = unit.questions[1]!.question
+    const wrong = agrees(asked, sample, text)
+    const proved = !wrong && (key.some((f) => !hasFact(f, asked) && hasFact(f, text)) || grounded(unit, asked, sample, text))
+    const why = wrong ? '잘못 아는 것을 물었는데 맞다고 답했다. 표를 다시 본다.' : proved ? '표에 적힌 말로 바로잡았다.' : '바로잡는 근거가 들리지 않았다. 표에서 하나를 붙이면 더 분명하다.'
+    const items = [size, run, { label: '표의 사실', got: wrong ? 0 : proved ? 20 : 10, max: 20, why }]
+    return { items, ...total(items), tip: proved ? next(size, run) : { text: wrong ? '묻는 말이 표와 같은지부터 본다.' : '아니라고 한 뒤 표에 적힌 것을 하나 붙인다.', line: sample } }
+  }
   if (unit.part === 'info' && key.length) {
     const heard = key.filter((f) => hasFact(f, text))
     const gone = key.filter((f) => !heard.includes(f))
-    /** 확인 질문은 틀린 것 하나만 바로잡으면 되고, 나머지도 묻지 않은 말까지 다 할 필요는 없다. */
-    const enough = question === 1 ? 1 : Math.ceil(key.length * 0.8)
-    const checked = question === 1 && !heard.length && !grounded(unit, question, text)
-    const got = checked ? 10 : question === 1 ? 20 : Math.round(20 * ratio(heard.length, enough))
-    const why = checked ? '바로잡는 숫자나 이름이 들리지 않았다. 표에서 하나를 붙이면 더 분명하다.'
-      : !heard.length ? '표에 적힌 말로 바로잡았다.'
-      : got === 20 ? `필요한 숫자와 이름이 들렸다: ${heard.slice(0, 4).join(', ')}${heard.length > 4 ? ' 등' : ''}.`
-      : `들리지 않은 것: ${gone.slice(0, 4).join(', ')}${gone.length > 4 ? ` 말고도 ${gone.length - 4}개` : ''}.`
+    /** 묻지 않은 말까지 다 할 필요는 없다. */
+    const got = Math.round(20 * ratio(heard.length, Math.ceil(key.length * 0.8)))
+    const left = gone.length ? `들리지 않은 것: ${gone.slice(0, 4).join(', ')}${gone.length > 4 ? ` 말고도 ${gone.length - 4}개` : ''}.` : ''
+    const why = [got === 20 ? `필요한 숫자와 이름이 들렸다: ${heard.slice(0, 4).join(', ')}${heard.length > 4 ? ' 등' : ''}.` : '', left].filter(Boolean).join(' ')
     const items = [size, run, { label: '표의 사실', got, max: 20, why }]
-    return { items, ...total(items), tip: got < 20 ? { text: checked ? '아니라고 한 뒤 표에 적힌 것을 하나 붙인다.' : '답에 꼭 들어갈 숫자와 이름부터 말한다.', line: sentences(sample).find((x) => x.includes(gone[0]!)) ?? null } : next(size, run) }
+    const long = count > said(sample).length * 2
+    return { items, ...total(items), tip: long ? { text: '표를 다 읊지 말고 물은 것만 답한다.', line: sample } : gone.length ? { text: '답에 꼭 들어갈 숫자와 이름부터 말한다.', line: sentences(sample).find((x) => x.includes(gone[0]!)) ?? null } : next(size, run) }
   }
   const pieces = unit.part === 'opinion' ? OPINION : unit.part === 'picture' ? PICTURE : unit.part === 'respond' && room >= 30 ? LONG : SHORT
   const { item, missing } = shape(pieces, text)
   const items = [size, run, item]
   return { items, ...total(items), tip: missing[0] ? { text: missing[0].tip, line: missing[0].line } : next(size, run) }
 }
-/** 질문에 없던 표의 낱말로 바로잡았는가 */
-function grounded(unit: Extract<SpeakingUnit, { part: 'info' }>, question: number, text: string): boolean {
-  const { details, rows, notes } = unit.table
-  const table = said([...details, ...rows.flat(), ...notes].join(' '))
-  const asked = said(unit.questions[question]!.question)
-  return said(text).some((w) => w.length >= 5 && table.includes(w) && !asked.includes(w))
+const DENY = /^(no\b|not\b|actually|unfortunately|i['’]m (afraid|sorry)|sorry)/i
+const AGREE = /^((well|um|uh|oh|so),? )*(yes|yeah|yep|sure|of course|(that['’]s |that is |you['’]re |you are )?(right|correct|true))\b/i
+/** 아니라고 해야 할 질문에 맞다고 했는가. 부정으로 물은 질문에는 Yes가 맞을 수도 있어 따지지 않는다. */
+function agrees(asked: string, sample: string, text: string): boolean {
+  const claim = asked.split(',').slice(0, -1).join(',') || asked
+  return DENY.test(sample) && !/\bnot?\b|n['’]t\b/i.test(claim) && AGREE.test(text.trim())
 }
+/** 질문에 없던 낱말로 바로잡았는가. 표나 예시에 있는 말만 센다. */
+function grounded(unit: Extract<SpeakingUnit, { part: 'info' }>, asked: string, sample: string, text: string): boolean {
+  const { details, rows, notes } = unit.table
+  const fair = said([...details, ...rows.flat(), ...notes, sample].join(' '))
+  const old = said(asked)
+  return said(text).some((w) => w.length >= 5 && fair.includes(w) && !old.includes(w) && !COMMON.has(w))
+}
+const COMMON: ReadonlySet<string> = new Set(['right', 'correct', 'sorry', 'afraid', 'actually', 'there', 'their', 'about', 'after', 'before', 'would', 'could', 'should', 'unfortunately', 'because', 'according', 'schedule'])
 const next = (size: ScoreItem, run: ScoreItem): Tip =>
   size.got < 16 ? { text: '한 문장만 더 말한다. 방금 한 말의 까닭이나 예를 붙인다.', line: null }
   : run.got < 17 ? { text: '막히면 멈추지 말고 이 말로 시간을 번다.', line: 'Let me think about that for a second.' }
@@ -179,7 +197,9 @@ export function hasFact(fact: string, text: string): boolean {
   const got = clocks(text).replace(/(\d)([A-Z])\b/g, '$1 $2').split(/[\s–—-]+/).filter(Boolean)
   const number = numeric(want[0])
   const cut = (i: number, n: number) => number && ((numeric(got[i - 1]) && !/[,.;:?!]$/.test(got[i - 1]!) && wordy(got[i - 1]!, got[i]!)) || (numeric(got[i + n]) && !/[,.;:?!]$/.test(got[i + n - 1]!) && wordy(got[i + n - 1]!, got[i + n]!)))
-  return got.some((_, i) => [1, 2, 3, 4, 5, 6].some((n) => i + n <= got.length && same(want, got.slice(i, i + n)) && !cut(i, n)))
+  /** 숫자는 말로 적으면 길어지지만 이름은 길이가 거의 같다. */
+  const sizes = want.some((w) => digits([w]) !== null) ? [1, 2, 3, 4, 5, 6] : [want.length - 1, want.length, want.length + 1].filter((n) => n > 0)
+  return got.some((_, i) => sizes.some((n) => i + n <= got.length && same(want, got.slice(i, i + n)) && !cut(i, n)))
 }
 /** 말로 적은 숫자끼리 붙어 있을 때만 한 숫자로 이어진 것으로 본다. */
 const wordy = (a: string, b: string) => !/\d/.test(a + b)
@@ -194,19 +214,21 @@ const letters = (ws: readonly string[]) => said(ws.join(' ')).join('')
 const same = (a: readonly string[], b: readonly string[]) => {
   if (letters(a) === letters(b)) return true
   const [x, y] = [said(a.join(' ')), said(b.join(' '))]
-  if (digits(a) === null && x.length === y.length && x.every((w, i) => w === y[i] || (w.length >= 5 && near(w, y[i]!)))) return true
+  if (digits(a) === null && x.length === y.length && x.every((w, i) => w === y[i] || (w.length >= (x.length > 1 ? 3 : 5) && near(w, y[i]!)))) return true
   const n = digits(a)
   return n !== null && n.replace(/\D/g, '') === digits(b)?.replace(/\D/g, '')
 }
 /** 고쳐 준 말을 이번 답에서 썼는가. 바뀐 낱말이 모두 들리고 나머지도 거의 같아야 쓴 것으로 본다. 틀린 말을 그대로 했으면 쓴 것이 아니다. */
 export function used(original: string, better: string, text: string): boolean {
-  const [was, want, got] = [said(original), said(better), said(text)]
+  const plain = (t: string) => said(t).flatMap((w) => (/^dollars?$/.test(w) ? [] : [digits([w]) ?? w]))
+  const [was, want, got] = [plain(original), plain(better), plain(text)]
   if (!want.length) return false
-  const all = ` ${got.join(' ')} `
-  const holds = (ws: readonly string[]) => ws.length > 0 && all.includes(` ${ws.join(' ')} `)
-  const fixed = ` ${want.join(' ')} `.includes(` ${was.join(' ')} `)
-  if (!fixed && holds(was)) return false
+  const line = (ws: readonly string[]) => ` ${ws.join(' ')} `
+  const holds = (ws: readonly string[]) => ws.length > 0 && line(got).includes(line(ws))
+  /** 군말을 지우라는 교정은 고친 말이 틀린 말 안에 들어 있어, 틀린 말부터 확인한다. */
+  if (line(was).includes(line(want)) && holds(was)) return false
   if (holds(want)) return true
+  if (holds(was)) return false
   const changed = want.filter((w) => !was.includes(w))
   return changed.length > 0 && got.some((_, i) => {
     const near = got.slice(i, i + want.length + 4)

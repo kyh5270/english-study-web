@@ -35,7 +35,7 @@ export async function saveFixes(scope: string, fixes: Feedback['corrections']): 
   })
 }
 /** 채점하다 앱이 닫혀도 받아쓴 글, 고친 글, AI 답이 남게 한 문항씩 적어 둔다. 이 기기에만 있고 채점을 저장하면 지운다. */
-export interface Said { words: HeardWord[]; text: string; ai: Feedback | null }
+export interface Said { words: HeardWord[]; text: string; ai: Feedback | null; /** 먼저 적은 글이 들린 말과 달라 어느 쪽을 쓸지 묻는 중이다. */ ask?: boolean }
 export interface AnswerNote { startedAt: number; first: Said; second: Said; secondId: number | null; fixes: Feedback['corrections'] }
 const noteId = (key: string) => `speaking-note:${key}`
 export const saveNote = (key: string, note: AnswerNote) => db.sessions.put({ id: noteId(key), data: note, at: Date.now() })

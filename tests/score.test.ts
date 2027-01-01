@@ -72,7 +72,17 @@ describe('정보 활용의 공정함', () => {
     expect(info.filter(({ u, q }) => q !== 1 && !keyFacts(u, q).length).length).toBeLessThan(12)
   })
   it('확인 질문은 하나만 바로잡아도 깎지 않는다', () => {
-    for (const { u, q } of info.filter((x) => x.q === 1)) { const [one] = keyFacts(u, q); if (one) expect(part(deviceScore(u, q, say(`No, it is not. It is ${one}.`)), '표의 사실').got, `${u.id} ${one}`).toBe(20) }
+    for (const { u, q } of info.filter((x) => x.q === 1)) { const one = keyFacts(u, q).find((f) => !hasFact(f, u.questions[q]!.question)); if (one) expect(part(deviceScore(u, q, say(`No, it is not. It is ${one}.`)), '표의 사실').got, `${u.id} ${one}`).toBe(20) }
+  })
+})
+describe('확인 질문', () => {
+  const ask = (id: string, text: string) => { const { u } = all.find((x) => x.u.id === id)!; return part(deviceScore(u, 1, say(text)), '표의 사실').got }
+  it('맞게 바로잡으면 다 주고, 틀린 것에 맞다고 하면 주지 않는다', () => {
+    expect(ask('info-b01-02', "No, you don't have to. The delivery fee is included in the total price.")).toBe(20)
+    expect(ask('info-b01-02', 'Yes, you have to pay a separate delivery fee, twenty dollars.')).toBe(0)
+    expect(ask('info-b01-04', "Yes, that's right. Tickets are twenty-five dollars at the gate.")).toBe(0)
+    expect(ask('info-b04-02', 'Yes, the costume fitting is in Studio B, Grant Arts Center.')).toBe(0)
+    expect(ask('info-b01-02', 'No.')).toBe(10)
   })
 })
 describe('단어 수', () => {
@@ -87,6 +97,8 @@ describe('고친 말을 썼는지', () => {
     expect(used('My friend teached me', 'My friend taught me', 'Then my friend teached me easy chords.')).toBe(false)
     expect(used('discuss about it', 'discuss it', 'We discuss about it every day.')).toBe(false)
     expect(used('discuss about it', 'discuss it', 'We discuss it every day.')).toBe(true)
+    expect(used('go', 'went', 'I went there and I go again every year')).toBe(true)
+    expect(used('30 dollars for', 'for thirty dollars', 'I got it for $30.')).toBe(true)
     expect(used('on last year', 'last year', 'I went there on last year.')).toBe(false)
     expect(used('more cheaper', 'cheaper', 'It is more cheaper.')).toBe(false)
     expect(used('I go there', 'I went there with my friend', 'I went there yesterday with my friend')).toBe(true)

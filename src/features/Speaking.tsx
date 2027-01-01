@@ -75,6 +75,7 @@ function Drill({ first }: { first: SpeakingUnit }) {
 interface Kept { note: AnswerNote; second: Retake | null }
 interface Pending { startedAt: number; scores: Record<string, number>; partial?: boolean }
 const keysOf = (steps: readonly Step[]) => [...new Set(steps.map((s) => `${s.unit.id}:${s.question}`))]
+const wrote = (n: AnswerNote | undefined) => Boolean(n && (n.first.text.trim() || n.first.ai))
 interface ExamProps { steps: readonly Step[]; title: string; mock?: number; onRetry?: () => void }
 function Exam({ steps: initial, title, mock, onRetry }: ExamProps) {
   const [steps] = useState(initial)
@@ -93,6 +94,7 @@ function Exam({ steps: initial, title, mock, onRetry }: ExamProps) {
     setStartedAt(Date.now())
     setPartial(false)
     setKept(new Map())
+    void dropNotes(keysOf(steps)).catch(() => undefined)
     await Promise.all([recorder.open(), loadPhotos([...new Set(steps.flatMap((s) => (s.unit.part === 'picture' ? [s.unit.scene] : [])))])])
     setPhase('run')
   }
@@ -102,9 +104,9 @@ function Exam({ steps: initial, title, mock, onRetry }: ExamProps) {
     const since = (await db.recordings.where('unitId').anyOf(units).toArray()).filter((r) => r.at >= p.startedAt)
     const found = since.filter((r) => !r.again)
     /** 중간에 그만둔 뒤 녹음을 모두 지웠으면 채점할 것이 없다. */
-    if (p.partial && !found.length && !Object.keys(p.scores).length) return void (await db.sessions.delete(id))
-    setTakes(new Map(found.map((r) => [`${r.unitId}:${r.question}`, { blob: r.blob, seconds: r.seconds, peaks: r.peaks ?? [] }])))
     const notes = await loadNotes(keysOf(steps), p.startedAt)
+    if (p.partial && !found.length && !Object.keys(p.scores).length && ![...notes.values()].some(wrote)) return void (await db.sessions.delete(id))
+    setTakes(new Map(found.map((r) => [`${r.unitId}:${r.question}`, { blob: r.blob, seconds: r.seconds, peaks: r.peaks ?? [] }])))
     setKept(new Map([...notes].map(([k, note]) => {
       const r = note.secondId === null ? undefined : since.find((x) => x.id === note.secondId)
       return [k, r ? { note, second: { blob: r.blob, seconds: r.seconds, peaks: r.peaks ?? [], id: r.id, saved: true } } : { note: { ...note, second: NONE, secondId: null }, second: null }]
@@ -115,7 +117,7 @@ function Exam({ steps: initial, title, mock, onRetry }: ExamProps) {
     setPhase('score')
   }
   if (phase === 'run') return <Run steps={steps} title={title} mock={mock} recorder={recorder} left={left} onTake={() => void keep({}, true)} onDone={(t) => { void keep({}, false); setTakes(t); setPhase('score') }} />
-  if (phase === 'score') return <Score steps={partial ? steps.filter((s) => takes.has(`${s.unit.id}:${s.question}`) || scores[`${s.unit.id}:${s.question}`] !== undefined) : steps} takes={takes} partial={partial} mock={mock} title={title} left={left} startedAt={startedAt} scores={scores} onScores={(s) => { setScores(s); void keep(s) }} kept={kept} onSaved={async () => { await dropNotes(keysOf(steps)); await db.sessions.delete(id) }} onRetry={onRetry} />
+  if (phase === 'score') return <Score steps={partial ? steps.filter((s) => takes.has(`${s.unit.id}:${s.question}`) || scores[`${s.unit.id}:${s.question}`] !== undefined || wrote(kept.get(`${s.unit.id}:${s.question}`)?.note)) : steps} takes={takes} partial={partial} mock={mock} title={title} left={left} startedAt={startedAt} scores={scores} onScores={(s) => { setScores(s); void keep(s) }} kept={kept} onSaved={async () => { await dropNotes(keysOf(steps)); await db.sessions.delete(id) }} onRetry={onRetry} />
   const minutes = Math.ceil(steps.reduce((s, x) => s + x.seconds, 0) / 60)
   return (
     <div className="stack reader">
@@ -223,7 +225,7 @@ function Score({ steps, takes, kept, partial, mock, title, left, startedAt, scor
       {partial && <p className="note">중간에 끝낸 시험이다. 녹음한 {answers.length}문항만 채점하고, 모의시험 점수 대신 파트 연습으로 남긴다.</p>}
       {left > 0 && <p className="note">시험 중 화면을 {left}번 벗어났다. 이번 결과는 실전 기록으로 보기 어렵다.</p>}
       <ol className="stack wide">
-        {answers.map((s) => <Answer key={key(s)} step={s} take={takes.get(key(s))} score={scores[key(s)]} numbered={Boolean(mock)} startedAt={startedAt} kept={kept.get(key(s))} talking={talking === key(s)} busy={talking !== null} onTalk={(on) => setTalking(on ? key(s) : null)} onScore={(v) => { if (!saved) onScores({ ...scores, [key(s)]: v }) }} />)}
+        {answers.map((s) => <Answer key={key(s)} step={s} take={takes.get(key(s))} score={scores[key(s)]} numbered={Boolean(mock)} startedAt={startedAt} kept={kept.get(key(s))} closed={saved} talking={talking === key(s)} busy={talking !== null} onTalk={(on) => setTalking(on ? key(s) : null)} onScore={(v) => { if (!saved) onScores({ ...scores, [key(s)]: v }) }} />)}
       </ol>
       {saved
         ? <div className="go-on"><p role="status">저장했다.</p>{onRetry && <button type="button" className="btn" onClick={onRetry}>바로 한 번 더</button>}<NextPlan /></div>
@@ -234,7 +236,7 @@ function Score({ steps, takes, kept, partial, mock, title, left, startedAt, scor
 
 type Turn = 'first' | 'second'
 const NONE: Said = { words: [], text: '', ai: null }
-function Answer({ step, take: recorded, startedAt, kept, score, numbered, talking, busy, onTalk, onScore }: { step: Step; take: Take | undefined; startedAt: number; kept: Kept | undefined; score: number | undefined; numbered: boolean; talking: boolean; busy: boolean; onTalk: (on: boolean) => void; onScore: (v: number) => void }) {
+function Answer({ step, take: recorded, startedAt, kept, closed, score, numbered, talking, busy, onTalk, onScore }: { step: Step; take: Take | undefined; startedAt: number; kept: Kept | undefined; closed: boolean; score: number | undefined; numbered: boolean; talking: boolean; busy: boolean; onTalk: (on: boolean) => void; onScore: (v: number) => void }) {
   const { unit, question } = step
   const key = `${unit.id}:${question}`
   const [erased, setErased] = useState(false)
@@ -243,9 +245,8 @@ function Answer({ step, take: recorded, startedAt, kept, score, numbered, talkin
   const take = erased ? undefined : recorded
   const [second, setSecond] = useState<Retake | null>(kept?.second ?? null)
   /** 첫 답과 다시 말한 답은 받아쓴 글, 고친 글, AI 답을 따로 둔다. 바꿀 때마다 기기에 적어 두어 앱이 닫혀도 이어진다. */
-  const { note, latest: newest, change, edit } = useNote(key, kept?.note ?? { startedAt, first: NONE, second: NONE, secondId: null, fixes: [] })
+  const { note, latest: newest, change, edit } = useNote(key, kept?.note ?? { startedAt, first: NONE, second: NONE, secondId: null, fixes: [] }, closed)
   const [open, setOpen] = useState<Record<Turn, boolean>>({ first: Boolean(note.first.text || note.first.ai), second: Boolean(note.second.text || note.second.ai) })
-  const [offer, setOffer] = useState<{ turn: Turn; said: string } | null>(null)
   const firstFixer = useRef<HTMLElement>(null)
   const secondFixer = useRef<HTMLElement>(null)
   const pressed = useRef<HTMLButtonElement>(null)
@@ -256,14 +257,14 @@ function Answer({ step, take: recorded, startedAt, kept, score, numbered, talkin
       setOpen((o) => ({ ...o, [turn]: true }))
       const { text } = newest()[turn]
       if (!text.trim()) edit(turn, { text: said })
-      else if (!keep && text !== said) setOffer({ turn, said })
+      else if (!keep && text !== said) edit(turn, { ask: true })
     })
     focusFix(turn)
   }
   const before = useLiveQuery(async () => (await db.recordings.where('unitId').equals(unit.id).toArray()).filter((r) => r.question === question && r.at < startedAt).sort((a, b) => b.at - a.at)[0], [unit.id, question, startedAt])
   const text = questionText(unit, question)
   const read = unit.part === 'read'
-  const marked = ({ words, text: mine }: Said): DeviceScore | null => (words.length ? deviceScore(unit, question, words, mine.trim() ? mine : undefined) : null)
+  const marked = ({ words, text: mine, ask }: Said): DeviceScore | null => (words.length ? deviceScore(unit, question, words, mine.trim() && !ask ? mine : undefined) : null)
   const first = marked(note.first)
   const latest = marked(note.second)
   /** 다음번에 견줄 점수를 지금 글대로 적어 둔다. */
@@ -273,7 +274,12 @@ function Answer({ step, take: recorded, startedAt, kept, score, numbered, talkin
     const { total, max } = mark
     void (turn === 'first' ? markTake(unit.id, question, startedAt, { total, max }) : markRecording(newest().secondId ?? undefined, { total, max })).catch(() => undefined)
   }
-  const heard = (turn: Turn) => (words: HeardWord[]) => { edit(turn, { words }); keepMark(turn) }
+  const heard = (turn: Turn) => (words: HeardWord[]) => {
+    const mine = newest()[turn].text
+    edit(turn, { words, ask: words.length > 0 && Boolean(mine.trim()) && mine !== heardText(words) })
+    keepMark(turn)
+  }
+  const settle = (turn: Turn, patch: Partial<Said>) => { flushSync(() => edit(turn, { ...patch, ask: false })); keepMark(turn); focusFix(turn) }
   const again = (label: string, main: boolean) => <button type="button" className={main ? 'btn main' : 'btn'} disabled={busy} onClick={(e) => { pressed.current = e.currentTarget; setDropped(false); onTalk(true) }}>{label}</button>
   const stopAgain = () => { flushSync(() => onTalk(false)); pressed.current?.focus({ preventScroll: true }); pressed.current?.scrollIntoView({ block: 'nearest' }) }
   const card = (turn: Turn, mark: DeviceScore) => {
@@ -288,9 +294,9 @@ function Answer({ step, take: recorded, startedAt, kept, score, numbered, talkin
   const fix = (turn: Turn) => read ? null : (
     <details open={open[turn]} onToggle={(e) => { const now = e.currentTarget.open; setOpen((o) => ({ ...o, [turn]: now })) }}>
       <summary ref={turn === 'first' ? firstFixer : secondFixer}>{turn === 'second' ? '다시 말한 내용을 고치고 피드백 받기' : '말한 내용을 적고 피드백 받기'}</summary>
-      <div className="stack">{offer?.turn === turn && <div className="note row between" role="status">먼저 적어 둔 글을 그대로 두었다.<button type="button" className="btn" onClick={() => { flushSync(() => { edit(turn, { text: offer.said }); setOffer(null) }); keepMark(turn); focusFix(turn) }}>글로 옮긴 말로 바꾸기</button></div>}<label className="field">내가 한 말<textarea lang="en" value={note[turn].text} onChange={(e) => edit(turn, { text: e.target.value })} onBlur={() => keepMark(turn)} /></label><p className="muted small">실제로 한 말 그대로 적는다. 문법이 틀린 말도 고치지 않는다.</p>
+      <div className="stack">{note[turn].ask && <div className="note stack tight" role="status"><p>먼저 적어 둔 글을 그대로 두었다. 점수는 들린 말로 매겼다.</p><div className="row"><button type="button" className="btn" onClick={() => settle(turn, { text: heardText(note[turn].words) })}>글로 옮긴 말로 바꾸기</button><button type="button" className="btn" onClick={() => settle(turn, {})}>내가 적은 글로 매기기</button></div></div>}<label className="field">내가 한 말<textarea lang="en" value={note[turn].text} onChange={(e) => edit(turn, { text: e.target.value, ask: false })} onBlur={() => keepMark(turn)} /></label><p className="muted small">실제로 한 말 그대로 적는다. 문법이 틀린 말도 고치지 않는다.</p>
         <FeedbackBox open kind={`토익 스피킹 ${SPEAKING[unit.part].label}`} task={unit.part === 'info' ? `${JSON.stringify(unit.table)}\n질문: ${text}` : unit.part === 'picture' ? `사진 묘사. 장면: ${unit.points.join(' / ')}` : text} answer={note[turn].text} criteria="질문에 맞는 내용, 문법, 어휘, 이어지는 흐름. 발음은 글로 판단하지 않는다." scope={key}
-          speaking={{ seconds: step.seconds, device: turn === 'first' ? first : latest, result: note[turn].ai, onRead: (ai) => change((n) => ({ ...n, [turn]: { ...n[turn], ai }, fixes: ai ? ai.corrections : n.fixes })), after: <div className="row">{again('고친 말로 다시 말하기', true)}</div> }} /></div>
+          speaking={{ seconds: step.seconds, device: turn === 'first' ? first : latest, result: note[turn].ai, onRead: (ai) => change((n) => ({ ...n, [turn]: { ...n[turn], ai }, fixes: ai.corrections })), after: <div className="row">{again('고친 말로 다시 말하기', true)}</div> }} /></div>
     </details>
   )
   return (
@@ -300,7 +306,7 @@ function Answer({ step, take: recorded, startedAt, kept, score, numbered, talkin
       {take ? <Mine title={<h3>내 답변</h3>} name={`${step.number}번 내 답변`} onErase={async () => { await removeTake(unit.id, question, startedAt); edit('first', { words: [] }); setErased(true) }}><Playback blob={take.blob} peaks={take.peaks} seconds={take.seconds} label={`${step.number}번 내 답변`}>{(tape) => <Heard blob={take.blob} tape={tape} script={read ? unit.text : null} onFix={(said) => openFix('first', said)} onWords={heard('first')} known={note.first.words} />}</Playback></Mine> : <p ref={erased ? focusLost : null} tabIndex={-1} className="muted">{erased ? '녹음을 지웠다. 기억나는 대로 채점한다.' : '녹음이 없다.'}</p>}
       {take && first && card('first', first)}
       {fix('first')}
-      {talking && <Again step={step} fixes={note.fixes} onStop={stopAgain} onDone={(t) => { setSecond(t); setOffer(null); setOpen((o) => ({ ...o, second: false })); change((n) => ({ ...n, second: NONE, secondId: t.id ?? null })); onTalk(false) }} />}
+      {talking && <Again step={step} fixes={note.fixes} onStop={stopAgain} onDone={(t) => { setSecond(t); setOpen((o) => ({ ...o, second: false })); change((n) => ({ ...n, second: NONE, secondId: t.id ?? null })); onTalk(false) }} />}
       {second && !talking && <Mine title={<h3 ref={second === kept?.second ? null : goHere} tabIndex={-1}>다시 말한 답</h3>} name="다시 말한 답" onErase={async () => { await removeRecording(second.id); setSecond(null); setDropped(true); change((n) => ({ ...n, second: NONE, secondId: null })) }}>
         {!second.saved && <p className="note">저장 공간이 모자라 이 녹음은 남지 않는다. 이 화면에서는 들을 수 있다.</p>}
         <Playback blob={second.blob} peaks={second.peaks} seconds={second.seconds} label="다시 말한 답">{(tape) => <Heard key={second.id} blob={second.blob} tape={tape} script={read ? unit.text : null} onFix={(said) => openFix('second', said)} onWords={heard('second')} known={note.second.words} />}</Playback>

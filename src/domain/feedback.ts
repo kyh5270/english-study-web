@@ -3,7 +3,7 @@ import { z } from 'zod'
 /** 요청문에 적힌 본보기 "..."는 답이 아니다. */
 const words = z.string().trim().min(1).refine((t) => !/^(\.{2,}|…)$/.test(t), '본보기가 그대로 남아 있다')
 /** 점수를 "15"나 "15/20"으로 적는 AI도 있다. */
-const point = z.object({ points: z.preprocess((v) => (typeof v === 'string' ? Number(/^\s*(\d+(?:\.\d+)?)\s*(?:\/\s*20|점)?/.exec(v)?.[1]) : v), z.number().min(0).max(20).transform(Math.round)), why: words })
+const point = z.preprocess((v) => (typeof v === 'number' || typeof v === 'string' ? { points: v, why: 'AI가 까닭을 적지 않았다.' } : v), z.object({ points: z.preprocess((v) => (typeof v === 'string' ? Number(/^\s*(\d+(?:\.\d+)?)\s*(?:\/\s*20|점)?/.exec(v)?.[1]) : v), z.number().min(0).max(20).transform(Math.round)), why: words }))
 const correction = z.object({ original: words, better: words, why: words })
 export const feedbackSchema = z.object({
   summary: words,
@@ -67,7 +67,8 @@ function objects(raw: string): unknown[] {
       else if (!quoted && raw[i] === '}' && --depth === 0) end = i
     }
     if (end < 0) continue
-    try { out.push(JSON.parse(raw.slice(start, end + 1))); start = end } catch { continue }
+    /** 글 안의 줄바꿈과 끝에 남은 쉼표는 고쳐 읽는다. */
+    try { out.push(JSON.parse(raw.slice(start, end + 1).replace(/[\n\r\t\u00a0]+/g, ' ').replace(/,(\s*[}\]])/g, '$1'))); start = end } catch { continue }
   }
   return out
 }
