@@ -40,7 +40,7 @@ export function digits(words: readonly string[]): string | null {
     const unit = UNIT.get(w)
     const scale = SCALE.get(w)
     const value = VALUE.get(w)
-    if (written) { flush(); units.add(money ?? '').add(/^(%|am|pm)$/i.test(tail ?? '') ? tail!.toLowerCase() : ''); now = Number(written.replace(/:00$/, '').replace(money ? /[,:.](?!00$)|\.00$/g : /[,:]/g, '')); if (/^0\d/.test(written)) out += '0' }
+    if (written) { flush(); units.add(money ?? '').add(/^(%|am|pm)$/i.test(tail ?? '') ? tail!.toLowerCase() : ''); now = Number(written.replace(/:00$/, '').replace(money ? /\.00$|[,:]|\.(?=\d\d$)/g : /[,:]/g, '')); if (/^0\d/.test(written)) out += '0' }
     else if (scale) { const low: number = (now ?? 1) % 1000; now = scale === 100 ? (now ?? 1) - low + low * 100 : (now ?? 1) * scale }
     else if (value !== undefined) {
       const room: number = now === null || now === 0 ? 0 : now % 1000 === 0 ? 1000 : now % 100 === 0 ? 100 : now % 10 === 0 && now % 100 >= 20 ? 10 : 0

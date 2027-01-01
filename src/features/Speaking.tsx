@@ -89,7 +89,7 @@ function Exam({ steps: initial, title, mock, onRetry }: ExamProps) {
     const units = [...new Set(steps.map((s) => s.unit.id))]
     const found = (await db.recordings.where('unitId').anyOf(units).toArray()).filter((r) => r.at >= p.startedAt)
     /** 중간에 그만둔 뒤 녹음을 모두 지웠으면 채점할 것이 없다. */
-    if (p.partial && !found.length) return void (await db.sessions.delete(id))
+    if (p.partial && !found.length && !Object.keys(p.scores).length) return void (await db.sessions.delete(id))
     setTakes(new Map(found.map((r) => [`${r.unitId}:${r.question}`, { blob: r.blob, seconds: r.seconds, peaks: r.peaks ?? [] }])))
     setScores(p.scores)
     setPartial(p.partial ?? false)
@@ -97,7 +97,7 @@ function Exam({ steps: initial, title, mock, onRetry }: ExamProps) {
     setPhase('score')
   }
   if (phase === 'run') return <Run steps={steps} title={title} mock={mock} recorder={recorder} left={left} onTake={() => void keep({}, true)} onDone={(t) => { void keep({}, false); setTakes(t); setPhase('score') }} />
-  if (phase === 'score') return <Score steps={partial ? steps.filter((s) => takes.has(`${s.unit.id}:${s.question}`)) : steps} takes={takes} partial={partial} mock={mock} title={title} left={left} startedAt={startedAt} scores={scores} onScores={(s) => { setScores(s); void keep(s) }} onSaved={() => db.sessions.delete(id)} onRetry={onRetry} />
+  if (phase === 'score') return <Score steps={partial ? steps.filter((s) => takes.has(`${s.unit.id}:${s.question}`) || scores[`${s.unit.id}:${s.question}`] !== undefined) : steps} takes={takes} partial={partial} mock={mock} title={title} left={left} startedAt={startedAt} scores={scores} onScores={(s) => { setScores(s); void keep(s) }} onSaved={() => db.sessions.delete(id)} onRetry={onRetry} />
   const minutes = Math.ceil(steps.reduce((s, x) => s + x.seconds, 0) / 60)
   return (
     <div className="stack reader">
@@ -216,6 +216,7 @@ function Score({ steps, takes, partial, mock, title, left, startedAt, scores, on
 function Answer({ step, take: recorded, startedAt, score, numbered, onScore }: { step: Step; take: Take | undefined; startedAt: number; score: number | undefined; numbered: boolean; onScore: (v: number) => void }) {
   const { unit, question } = step
   const [erased, setErased] = useState(false)
+  const [cleared, setCleared] = useState(false)
   const take = erased ? undefined : recorded
   const [transcript, setTranscript] = useState('')
   const [fixing, setFixing] = useState(false)
@@ -243,7 +244,7 @@ function Answer({ step, take: recorded, startedAt, score, numbered, onScore }: {
       <h2>{numbered ? `${step.number}번 ` : ''}{SPEAKING[unit.part].label}</h2>
       {question === 0 && (unit.part === 'info' || unit.part === 'picture') ? <Prompt unit={unit} question={question} /> : <p className="en" lang="en"><strong>{text}</strong></p>}
       {take ? <Mine title={<h3>내 답변</h3>} name={`${step.number}번 내 답변`} onErase={async () => { await removeTake(unit.id, question, startedAt); setErased(true) }}><Playback blob={take.blob} peaks={take.peaks} seconds={take.seconds} label={`${step.number}번 내 답변`}>{(tape) => <Heard blob={take.blob} tape={tape} script={unit.part === 'read' ? unit.text : null} onFix={openFix} />}</Playback></Mine> : <p ref={erased ? focusLost : null} tabIndex={-1} className="muted">{erased ? '녹음을 지웠다. 기억나는 대로 채점한다.' : '녹음이 없다.'}</p>}
-      {before && <Mine title={<p className="small muted">지난번 녹음 ({new Date(before.at).toLocaleDateString('ko-KR')})</p>} name="지난번 녹음" onErase={() => removeRecording(before.id)}><Playback blob={before.blob} peaks={before.peaks} seconds={before.seconds} label="지난번 녹음" /></Mine>}
+      {cleared ? <p ref={focusLost} tabIndex={-1} className="small muted">지난번 녹음을 지웠다.</p> : before && <Mine title={<p className="small muted">지난번 녹음 ({new Date(before.at).toLocaleDateString('ko-KR')})</p>} name="지난번 녹음" onErase={async () => { await removeRecording(before.id); setCleared(true) }}><Playback blob={before.blob} peaks={before.peaks} seconds={before.seconds} label="지난번 녹음" /></Mine>}
       {fix}
       <Choice label="내 답변은" value={score} options={unit.part === 'opinion' ? RUBRIC_LONG : RUBRIC} onChange={onScore} />
       {score !== undefined && (

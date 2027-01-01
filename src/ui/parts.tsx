@@ -59,7 +59,7 @@ export function Mine({ title, name, onErase, children }: { title: ReactNode; nam
   return (
     <div className="stack tight">
       <div className="row between">{title}{!asking && <button type="button" className="btn quiet" aria-label={`${name} 지우기`} onClick={() => setAsking(true)}><TrashIcon size={18} weight="bold" aria-hidden="true" />지우기</button>}</div>
-      {asking && <div className="note stack tight" role="alert"><p>이 녹음을 지운다. 백업에도 없어 되돌릴 수 없다. 학습 기록과 점수는 남는다.</p><div className="row"><button type="button" className="btn" onClick={() => { setAsking(false); void onErase() }}>지우기</button><button type="button" ref={focusHere} className="btn quiet" onClick={() => setAsking(false)}>취소</button></div></div>}
+      {asking && <div className="note stack tight" role="alert"><p>이 녹음을 지운다. 백업에도 없어 되돌릴 수 없다. 이미 저장한 점수와 학습 기록은 남는다.</p><div className="row"><button type="button" className="btn" onClick={() => { setAsking(false); void onErase() }}>지우기</button><button type="button" ref={focusHere} className="btn quiet" onClick={() => setAsking(false)}>취소</button></div></div>}
       {children}
     </div>
   )
