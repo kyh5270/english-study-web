@@ -1,6 +1,7 @@
 import { use, useRef, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { loadTalk } from '../data/content'
+import { simpler } from '../data/cards'
 import { addCards, attemptsOf, saveAttempts, saveRecording } from '../data/store'
 import type { TalkScene } from '../domain/content'
 import type { Attempt } from '../domain/progress'
@@ -88,7 +89,7 @@ function Scene({ first, back = '#/talk', only }: { first: TalkScene; back?: stri
   const rate = (score: number) => once(at, async () => {
     if (turn?.who !== 'me') return
     await saveAttempts([{ track: 'talk', part: scene.category, unitId: scene.id, question: at, score, seconds: Math.min(180, Math.round((Date.now() - startedAt) / 1000)), tag: '', mode: 'drill' }])
-    if (score < 1) await addCards([{ id: `talk:${scene.id}:${at}`, source: 'talk', front: `${scene.title}\n${turn.cue}`, back: turn.sample, note: `더 쉽게: ${turn.simpler}` }], true)
+    if (score < 1) await addCards([{ id: `talk:${scene.id}:${at}`, source: 'talk', front: `${scene.title}\n${turn.cue}`, back: turn.sample, note: simpler(turn.simpler) }], true)
     setScores([...scores, score])
     setTake(null)
     setShown(false)

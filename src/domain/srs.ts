@@ -21,7 +21,7 @@ export function review(card: ReviewCard, grade: Grade, now: Date): ReviewCard {
   return { ...card, state, due: state.due.getTime() }
 }
 const again = fsrs({ request_retention: 0.9, enable_fuzz: false, maximum_interval: 365, learning_steps: ['10m'], relearning_steps: ['10m'] })
-const later = fsrs({ request_retention: 0.9, enable_fuzz: false, maximum_interval: 365, enable_short_term: false })
+const later = fsrs({ request_retention: 0.9, enable_fuzz: false, maximum_interval: 365, learning_steps: [], relearning_steps: [] })
 /** 복습함은 모른 것만 오늘 다시 묻는다. 떠올린 카드는 어려웠어도 내일 이후로 보내 오늘 몫이 끝나게 한다. */
 export function recall(card: ReviewCard, grade: Grade, now: Date): ReviewCard {
   const { card: state } = (grade === Rating.Again ? again : later).next({ ...card.state, learning_steps: 0 }, now, grade)

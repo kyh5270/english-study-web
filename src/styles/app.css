@@ -581,6 +581,8 @@ mark { background: var(--f-soft); color: var(--f-text); font-weight: 750; border
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 @media (max-width: 359px) {
+  .grades { gap: 4px; }
+  .grades .btn { padding-inline: 2px; font-size: 0.9rem; letter-spacing: -0.02em; white-space: nowrap; }
   .brand small { display: none; }
   .brand { font-size: 1.05rem; }
   .side .tools a { width: 40px; }

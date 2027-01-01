@@ -64,6 +64,31 @@ test('모의시험을 중간에 그만둬도 녹음한 답을 채점하고, 모�
   await expect(page.getByRole('heading', { name: '모의시험' })).toHaveCount(0)
 })
 
+test('복습에서 떠올린 카드는 어려웠어도 오늘 다시 나오지 않고, 모른 카드는 10분 뒤에 눌러야 이어진다', async ({ page }) => {
+  await page.clock.install({ time: new Date('2027-01-04T09:00:00') })
+  const answer = async (grade: RegExp) => { await page.getByRole('button', { name: '말해 본 뒤 답 보기' }).click(); await page.getByRole('button', { name: grade }).click() }
+  await page.goto('#/talk/daily-01')
+  await page.getByRole('button', { name: '내 차례' }).click()
+  await page.getByRole('button', { name: '말했다, 예시 보기' }).click()
+  await page.getByRole('button', { name: '막혔다' }).click()
+  await expect.poll(() => rows(page, 'cards')).toBe(1)
+  await page.goto('#/review')
+  await answer(/모름/)
+  const done = page.getByRole('heading', { name: '1장을 복습했다' })
+  await expect(done).toBeVisible()
+  await expect(page.getByText('모른 카드는 10분 뒤에 한 번 더 묻는다.')).toBeVisible()
+  await page.clock.fastForward('11:00')
+  const more = page.getByRole('button', { name: '1장 이어서 복습' })
+  await expect(more).toBeVisible()
+  await expect(done).toBeVisible()
+  await more.click()
+  await answer(/어려움/)
+  await expect(page.getByRole('heading', { name: '2장을 복습했다' })).toBeVisible()
+  await page.clock.fastForward('12:00:00')
+  await page.reload()
+  await expect(page.getByRole('heading', { name: '지금 복습할 카드가 없다' })).toBeVisible()
+})
+
 test('정보 활용 복습 카드에는 표가 함께 나온다', async ({ page }) => {
   await page.addInitScript(() => { navigator.mediaDevices.getUserMedia = () => Promise.reject(new DOMException('x', 'NotAllowedError')) })
   await page.goto('#/speaking/drill/info')
