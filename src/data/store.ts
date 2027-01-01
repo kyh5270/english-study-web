@@ -88,6 +88,9 @@ export const setSetting = (key: Setting['key'], value: unknown) => db.settings.p
 export const changeSetting = <T>(key: Setting['key'], change: (saved: Partial<T> | undefined) => T) => db.transaction('rw', db.settings, async () => {
   await setSetting(key, change((await db.settings.get(key))?.value as Partial<T> | undefined))
 })
+export const removeRecording = async (id: number | undefined): Promise<void> => { if (id !== undefined) await db.recordings.delete(id) }
+/** 이번 훈련에서 한 문항에 답한 녹음을 지운다. 예전 훈련의 녹음은 남는다. */
+export const removeTake = (unitId: string, question: number, since: number): Promise<number> => db.recordings.where('unitId').equals(unitId).filter((r) => r.question === question && r.at >= since).delete()
 export async function removeOldRecordings(days: number, now = Date.now()): Promise<number> {
   return db.recordings.where('at').below(now - days * 86_400_000).delete()
 }

@@ -2,13 +2,14 @@ import { useState, type CSSProperties } from 'react'
 import { SlidersHorizontalIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../data/db'
-import { removeOldRecordings } from '../data/store'
+import { removeOldRecordings, removeRecording } from '../data/store'
 import { dayKey, yearDays } from '../domain/day'
 import { SPEAKING } from '../domain/exam-spec'
 import { minutesByDay, partStats, rawRate, weakFirst, type Attempt } from '../domain/progress'
 import { isKnown, isWordCard } from '../domain/words'
 import { Loading, Meter } from '../ui/kit'
-import { Playback, Segments } from '../ui/parts'
+import { focusLost } from '../ui/hooks/focus'
+import { Mine, Playback, Segments } from '../ui/parts'
 import { VoiceStrip } from '../ui/VoiceStrip'
 import { FirstMock } from './Today'
 
@@ -114,12 +115,12 @@ export default function Records() {
           <section className="panel stack">
             <h2>내 녹음</h2>
             <VoiceStrip voices={voices} today={today} />
-            {recordings.slice(0, few).map((r) => <div key={r.id} className="stack tight"><p><strong>{recordingName(r.unitId)}</strong> <span className="small muted">{dateText(r.at)}</span></p><Playback blob={r.blob} peaks={r.peaks} seconds={r.seconds} label={`${recordingName(r.unitId)} 녹음`} /></div>)}
+            {recordings.slice(0, few).map((r) => <Mine key={r.id} name={`${recordingName(r.unitId)} 녹음`} title={<p><strong>{recordingName(r.unitId)}</strong> <span className="small muted">{dateText(r.at)}</span></p>} onErase={async () => { await removeRecording(r.id); setMessage('녹음을 지웠다.') }}><Playback blob={r.blob} peaks={r.peaks} seconds={r.seconds} label={`${recordingName(r.unitId)} 녹음`} /></Mine>)}
             {recordings.length > few && <button type="button" className="btn quiet" onClick={() => setFew(few + 10)}>{recordings.length - few}개 더 보기</button>}
             <p className="muted small">녹음은 이 기기에만 저장된다.{recordings.length > 0 && ` 지금 ${recordings.length}개, ${size.toFixed(1)}MB다.`}</p>
             {old > 0 && !asking && <button type="button" className="btn" onClick={() => setAsking(true)}>30일 지난 녹음 {old}개 지우기</button>}
             {asking && <div className="note stack tight" role="alert"><p>녹음 {old}개를 지운다. 백업에도 없어 되돌릴 수 없다.</p><div className="row"><button type="button" className="btn" onClick={() => { setAsking(false); void removeOldRecordings(OLD).then((n) => setMessage(`녹음 ${n}개를 지웠다.`)) }}>지우기</button><button type="button" className="btn quiet" onClick={() => setAsking(false)}>취소</button></div></div>}
-            {message && <p role="status">{message}</p>}
+            {message && <p key={recordings.length} ref={focusLost} tabIndex={-1} role="status">{message}</p>}
           </section>
         </div>
       </div>

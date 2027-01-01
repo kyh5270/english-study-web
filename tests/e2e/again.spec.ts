@@ -122,6 +122,14 @@ test('오래된 녹음은 한 번 더 묻고 지운다', async ({ page }) => {
   await page.getByRole('button', { name: '지우기', exact: true }).click()
   await expect(page.getByText('녹음 1개를 지웠다.')).toBeVisible()
   expect(await rows(page, 'recordings')).toBe(1)
+  const one = page.getByRole('button', { name: /녹음 지우기$/ })
+  await one.click()
+  await page.getByRole('button', { name: '취소' }).click()
+  expect(await rows(page, 'recordings')).toBe(1)
+  await one.click()
+  await page.getByRole('button', { name: '지우기', exact: true }).click()
+  await expect(page.getByText('녹음을 지웠다.')).toBeVisible()
+  expect(await rows(page, 'recordings')).toBe(0)
 })
 
 test('오래된 브라우저에 없는 묶기 기능 없이도 달력이 열린다', async ({ page }) => {

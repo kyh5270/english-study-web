@@ -1,6 +1,6 @@
 import { focusHere } from './hooks/focus'
 import { useState, type ReactNode } from 'react'
-import { BookmarkSimpleIcon, CheckCircleIcon, PauseIcon, PlayIcon, SpeakerHighIcon, StopIcon } from '@phosphor-icons/react'
+import { BookmarkSimpleIcon, CheckCircleIcon, PauseIcon, PlayIcon, SpeakerHighIcon, StopIcon, TrashIcon } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../data/db'
 import { addCards } from '../data/store'
@@ -51,6 +51,18 @@ export function Playback({ blob, label, peaks, seconds, children }: { blob: Blob
     </div>
     {children?.({ at, playing, deck })}
   </>)
+}
+
+/** 내 녹음 하나의 제목 줄과 지우기. 지우면 되돌릴 수 없어 한 번 더 묻는다. */
+export function Mine({ title, name, onErase, children }: { title: ReactNode; name: string; onErase: () => Promise<unknown>; children: ReactNode }) {
+  const [asking, setAsking] = useState(false)
+  return (
+    <div className="stack tight">
+      <div className="row between">{title}{!asking && <button type="button" className="btn quiet" aria-label={`${name} 지우기`} onClick={() => setAsking(true)}><TrashIcon size={18} weight="bold" aria-hidden="true" />지우기</button>}</div>
+      {asking && <div className="note stack tight" role="alert"><p>이 녹음을 지운다. 백업에도 없어 되돌릴 수 없다. 학습 기록과 점수는 남는다.</p><div className="row"><button type="button" className="btn" onClick={() => { setAsking(false); void onErase() }}>지우기</button><button type="button" ref={focusHere} className="btn quiet" onClick={() => setAsking(false)}>취소</button></div></div>}
+      {children}
+    </div>
+  )
 }
 
 export function Clock({ ms, total, small = false }: { ms: number; total: number; small?: boolean }) {
