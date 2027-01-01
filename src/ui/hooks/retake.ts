@@ -8,7 +8,7 @@ import { useCountdown, useOnMount } from './timing'
 export interface Retake extends Take { id: number | undefined; saved: boolean }
 class Lock { busy = false; gone = false; take() { if (this.busy) return false; this.busy = true; return true } free() { this.busy = false } leave() { this.gone = true } back() { this.gone = false } }
 /** 채점 화면에서 같은 문항에 한 번 더 답한다. 시험과 같은 시간만큼 녹음한다. */
-export function useRetake(unitId: string, question: number, seconds: number, onDone: (take: Retake) => void) {
+export function useRetake(unitId: string, question: number, seconds: number, run: number, onDone: (take: Retake) => void) {
   const recorder = useRecorder()
   const [lock] = useState(() => new Lock())
   const [deadline, setDeadline] = useState<number | null>(null)
@@ -36,7 +36,7 @@ export function useRetake(unitId: string, question: number, seconds: number, onD
     lock.free()
     if (lock.gone) return
     if (!take) { setEmpty(true); return }
-    const saved = await saveRecording({ unitId, question, ...take, again: true }).then((id) => ({ id, saved: true }), () => ({ id: undefined, saved: false }))
+    const saved = await saveRecording({ unitId, question, ...take, again: true, run }).then((id) => ({ id, saved: true }), () => ({ id: undefined, saved: false }))
     onDone({ ...take, ...saved })
   }
   const remaining = useCountdown(deadline, seconds * 1000, () => void finish())

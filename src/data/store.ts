@@ -37,21 +37,43 @@ export async function saveFixes(scope: string, fixes: Feedback['corrections']): 
 /** 채점하다 앱이 닫혀도 받아쓴 글, 고친 글, AI 답이 남게 한 문항씩 적어 둔다. 이 기기에만 있고 채점을 저장하면 지운다. */
 export interface Said { words: HeardWord[]; text: string; ai: Feedback | null; /** 먼저 적은 글이 들린 말과 달라 어느 쪽을 쓸지 묻는 중이다. */ ask?: boolean }
 export interface AnswerNote { startedAt: number; first: Said; second: Said; secondId: number | null; fixes: Feedback['corrections'] }
-const noteId = (key: string) => `speaking-note:${key}`
-export const saveNote = (key: string, note: AnswerNote) => db.sessions.put({ id: noteId(key), data: note, at: Date.now() })
-/** 받은 AI 답은 채점을 저장한 뒤에도 문항마다 마지막 것을 남겨, 다시 풀기 전에 읽어 볼 수 있게 한다. */
-export interface Reply { at: number; ai: Feedback }
-const replyId = (key: string) => `speaking-ai:${key}`
-export const saveReply = (key: string, ai: Feedback, at = Date.now()) => db.sessions.put({ id: replyId(key), data: { at, ai } satisfies Reply, at })
-export async function loadReplies(keys: readonly string[]): Promise<Map<string, Reply>> {
-  const found = await db.sessions.bulkGet(keys.map(replyId))
-  return new Map(found.flatMap((s, i) => (s ? [[keys[i]!, s.data as Reply] as const] : [])))
+const noteId = (key: string, run: number) => `speaking-note:${key}:${run}`
+export const saveNote = (key: string, note: AnswerNote) => db.sessions.put({ id: noteId(key, note.startedAt), data: note, at: Date.now() })
+/** v1.9.0은 시도를 나누지 않고 적었다. 그때 적은 것도 같은 시도이면 이어 준다. */
+async function noteRows(keys: readonly string[], run: number) {
+  const own = await db.sessions.bulkGet(keys.map((k) => noteId(k, run)))
+  const old = await db.sessions.bulkGet(keys.map((k) => `speaking-note:${k}`))
+  return keys.flatMap((key, i) => { const row = own[i] ?? old[i]; const note = row?.data as AnswerNote | undefined; return row && note?.startedAt === run ? [{ key, id: row.id, note }] : [] })
 }
-export const dropNotes = (keys: readonly string[]): Promise<void> => db.sessions.bulkDelete(keys.map(noteId))
-export async function loadNotes(keys: readonly string[], startedAt: number): Promise<Map<string, AnswerNote>> {
-  const found = await db.sessions.bulkGet(keys.map(noteId))
-  return new Map(found.flatMap((s, i) => { const note = s?.data as AnswerNote | undefined; return note?.startedAt === startedAt ? [[keys[i]!, note] as const] : [] }))
+export const dropNotes = async (keys: readonly string[], run: number): Promise<void> => db.sessions.bulkDelete((await noteRows(keys, run)).map((r) => r.id))
+export const loadNotes = async (keys: readonly string[], run: number): Promise<Map<string, AnswerNote>> => new Map((await noteRows(keys, run)).map((r) => [r.key, r.note]))
+
+export const ofRun = (r: { at: number; run?: number | undefined }, run: number) => (r.run === undefined ? r.at >= run : r.run === run)
+/** 채점을 저장한 마지막 답. 점수, 녹음, AI 피드백이 서로 다른 때의 것으로 섞이지 않게 함께 적는다. 이 기기에만 있다. */
+export interface LastAnswer { at: number; take: number | null; mark: { total: number; max: number } | null; ai: { at: number; again: boolean; text: string; feedback: Feedback } | null }
+const LAST = 'speaking-last:'
+/** 다시 말한 답의 점수가 있으면 그것을, 없으면 첫 답을 남긴다. 이번에 AI 피드백을 받지 않았으면 예전 것을 그 날짜와 함께 둔다. */
+export async function saveLast(list: readonly { unitId: string; question: number }[], run: number, at: number): Promise<void> {
+  const keys = list.map((l) => `${l.unitId}:${l.question}`)
+  const notes = await loadNotes(keys, run)
+  const before = await loadLast(keys)
+  const takes = (await db.recordings.where('unitId').anyOf([...new Set(list.map((l) => l.unitId))]).toArray()).filter((r) => ofRun(r, run))
+  await db.sessions.bulkPut(list.map(({ unitId, question }, i) => {
+    const note = notes.get(keys[i]!)
+    const first = takes.filter((r) => r.unitId === unitId && r.question === question && !r.again).at(-1)
+    const second = note?.secondId == null ? undefined : takes.find((r) => r.id === note.secondId)
+    const pick = second && (second.mark || !first?.mark) ? second : first
+    const again = Boolean(note?.second.ai && (pick === second || !note.first.ai))
+    const said = again ? note?.second : note?.first
+    const ai = said?.ai ? { at, again, text: said.text, feedback: said.ai } : (before.get(keys[i]!)?.ai ?? null)
+    return { id: LAST + keys[i]!, data: { at, take: pick?.id ?? null, mark: pick?.mark ?? null, ai } satisfies LastAnswer, at }
+  }))
 }
+export async function loadLast(keys: readonly string[]): Promise<Map<string, LastAnswer>> {
+  const found = await db.sessions.bulkGet(keys.map((k) => LAST + k))
+  return new Map(found.flatMap((s, i) => (s ? [[keys[i]!, s.data as LastAnswer] as const] : [])))
+}
+export const allLast = async (): Promise<Map<string, LastAnswer>> => new Map((await db.sessions.where('id').startsWith(LAST).toArray()).map((s) => [s.id.slice(LAST.length), s.data as LastAnswer]))
 export async function addUnits(units: readonly TepsUnit[]): Promise<number> {
   return db.transaction('rw', db.extra, async () => {
     const found = await db.extra.bulkGet(units.map((u) => u.id))
@@ -85,7 +107,7 @@ export async function gradeWord(track: Track, word: Word, grade: Grade, seconds:
 }
 /** 단어는 단어 화면에서만 복습하므로 복습함에서는 뺀다. */
 export const dueCards = (now = Date.now()) => db.cards.where('due').belowOrEqual(now).filter((c) => !isWordCard(c))
-export async function saveRecording(input: { unitId: string; question: number; seconds: number; blob: Blob; peaks: number[]; again?: true }, now = new Date()): Promise<number | undefined> {
+export async function saveRecording(input: { unitId: string; question: number; seconds: number; blob: Blob; peaks: number[]; again?: true; run?: number }, now = new Date()): Promise<number | undefined> {
   const { peaks } = input
   const day = dayKey(now)
   return db.transaction('rw', db.recordings, db.voices, async () => {
@@ -119,7 +141,7 @@ export const changeSetting = <T>(key: Setting['key'], change: (saved: Partial<T>
   await setSetting(key, change((await db.settings.get(key))?.value as Partial<T> | undefined))
 })
 export const removeRecording = async (id: number | undefined): Promise<void> => { if (id !== undefined) await db.recordings.delete(id) }
-const takeOf = (unitId: string, question: number, since: number) => db.recordings.where('unitId').equals(unitId).filter((r) => r.question === question && r.at >= since && !r.again)
+const takeOf = (unitId: string, question: number, since: number) => db.recordings.where('unitId').equals(unitId).filter((r) => r.question === question && ofRun(r, since) && !r.again)
 /** 다음에 같은 문항을 풀 때 견주도록 기기가 매긴 점수를 녹음 옆에 적어 둔다. */
 export const markTake = (unitId: string, question: number, since: number, mark: { total: number; max: number }): Promise<number> => takeOf(unitId, question, since).modify({ mark })
 export const markRecording = async (id: number | undefined, mark: { total: number; max: number }): Promise<void> => { if (id !== undefined) await db.recordings.update(id, { mark }) }

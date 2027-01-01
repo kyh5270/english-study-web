@@ -15,20 +15,30 @@ export function pastOf(attempts: readonly Attempt[], keyOf: (a: Attempt) => stri
 export const unitKey = (a: Attempt) => a.unitId
 export const itemKey = (a: Attempt) => `${a.unitId}:${a.question}`
 
-interface Taken { at: number; question: number; mark?: { total: number; max: number }; again?: true }
-/** 마지막에 푼 답의 녹음을 문항마다 하나씩 고른다. 채점하면서 다시 말한 답이 있으면 그것을 쓴다. */
-export function lastTakes<T extends Taken>(takes: readonly T[], past: Pick<Past, 'at' | 'before'>): Map<number, T> {
+interface Taken { at: number; question: number; mark?: { total: number; max: number }; again?: true; run?: number }
+/** 시도를 나눠 적기 전(v1.9.0까지)에 남긴 녹음에서 마지막에 저장한 답을 고른다. 저장한 뒤에 새로 답한 것은 섞지 않는다. */
+export function lastTakes<T extends Taken>(all: readonly T[], past: Pick<Past, 'at' | 'before'>): Map<number, T> {
+  const takes = all.filter((t) => t.run === undefined)
+  const end = Math.min(Infinity, ...takes.filter((t) => !t.again && t.at > past.at).map((t) => t.at))
   const out = new Map<number, T>()
   for (const t of takes) {
-    if (t.at <= past.before || (!t.again && t.at > past.at)) continue
+    if (t.at <= past.before || t.at >= end) continue
     const old = out.get(t.question)
-    if (!old || t.at > old.at) out.set(t.question, t)
+    if (!old || Boolean(t.mark) > Boolean(old.mark) || (Boolean(t.mark) === Boolean(old.mark) && t.at > old.at)) out.set(t.question, t)
   }
   return out
 }
 /** 문항을 모두 기기가 쟀을 때만 평균을 낸다. 일부만 잰 점수를 전체 점수처럼 보이지 않는다. */
-export function meanMark(takes: ReadonlyMap<number, Taken>, questions: number): { total: number; max: number } | null {
-  const marks = [...takes.values()].flatMap((t) => (t.mark ? [t.mark] : []))
-  if (!marks.length || marks.length < questions) return null
-  return { total: Math.round(marks.reduce((s, m) => s + m.total, 0) / marks.length), max: marks[0]!.max }
+export function meanMark(marks: readonly ({ total: number; max: number } | undefined)[]): { total: number; max: number } | null {
+  const known = marks.filter((m) => m !== undefined)
+  return known.length && known.length === marks.length ? { total: Math.round(known.reduce((s, m) => s + m.total, 0) / known.length), max: known[0]!.max } : null
+}
+/** 모의시험에서 시간이 모자라 보지도 못한 문항 */
+export const unseen = (a: Attempt) => a.mode === 'mock' && a.seconds === 0 && a.score === 0
+/** 틀린 지 오래된 것부터 고르되, 같은 지문의 문항은 붙여서 원래 순서로 낸다. */
+export function oldestFirst<T extends { at: number; item: { number: number; unit: { id: string } } }>(list: readonly T[], count: number): T[] {
+  const picked = [...list].sort((a, b) => a.at - b.at || a.item.number - b.item.number).slice(0, count)
+  const turn = new Map<string, number>()
+  for (const p of picked) if (!turn.has(p.item.unit.id)) turn.set(p.item.unit.id, turn.size)
+  return picked.sort((a, b) => turn.get(a.item.unit.id)! - turn.get(b.item.unit.id)! || a.item.number - b.item.number)
 }

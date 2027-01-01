@@ -13,7 +13,7 @@ class Life { signal: AbortSignal = AbortSignal.abort(); busy = false; set(signal
 
 const SPOKEN = new Set(['respond', 'info'])
 /** 말하기 시험의 단계 진행, 녹음, 저장을 맡는다. */
-export function useSpeakingRun(steps: readonly Step[], recorder: ReturnType<typeof useRecorder>, onTake: () => void, onDone: (takes: Map<string, Take>) => void) {
+export function useSpeakingRun(steps: readonly Step[], recorder: ReturnType<typeof useRecorder>, run: number, onTake: () => void, onDone: (takes: Map<string, Take>) => void) {
   const [life] = useState(() => new Life())
   const [position, setPosition] = useState<Position>({ index: 0, stage: 'starting', deadline: null, heard: true })
   const [takes, setTakes] = useState<Map<string, Take>>(new Map())
@@ -51,7 +51,7 @@ export function useSpeakingRun(steps: readonly Step[], recorder: ReturnType<type
         all = new Map(takes).set(`${step.unit.id}:${step.question}`, take)
         setTakes(all)
         try {
-          await saveRecording({ unitId: step.unit.id, question: step.question, ...take })
+          await saveRecording({ unitId: step.unit.id, question: step.question, ...take, run })
           onTake()
         } catch {
           setUnsaved(true)

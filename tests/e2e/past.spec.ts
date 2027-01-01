@@ -71,13 +71,13 @@ test('토스에서 했던 문제의 지난 답을 보고 다시 푼다', async (
   const ai = { summary: '까닭이 분명하다.', corrections: [{ original: 'I go', better: 'I went', why: '지난 일이다.' }], upgraded: 'I went there.', next: '연습', scores: { content: { points: 15, why: '답했다.' }, language: { points: 11, why: '시제' } } }
   await seed(page, {
     attempts: [0, 1, 2].map((q) => said('respond-01', 'respond', q, 1000, 1)).concat(said('opinion-01', 'opinion', 0, 2000, 0.4), said('opinion-01', 'opinion', 0, 1500, 0.2)),
-    sessions: [{ id: 'speaking-ai:opinion-01:0', data: { at: 2000, ai }, at: 2000 }],
+    sessions: [{ id: 'speaking-last:opinion-01:0', data: { at: 2000, take: null, mark: { total: 52, max: 100 }, ai: { at: 2000, again: false, text: 'I go there.', feedback: ai } }, at: 2000 }],
   })
   await page.getByRole('link', { name: '했던 문제 다시 풀기' }).click()
   await expect(page.locator('.past li')).toHaveCount(2)
   await expect(page.locator('.past li').first()).toContainText('2번 풀었다')
   await page.getByRole('button', { name: '점수 낮은 것' }).click()
-  await expect(page.locator('.past li').first()).toContainText('40%')
+  await expect(page.locator('.past li').first()).toContainText('52 / 100')
   await page.getByRole('button', { name: '사진' }).click()
   await expect(page.getByText('이 파트는 아직 풀지 않았다.')).toBeVisible()
   await page.getByRole('button', { name: '의견' }).click()
@@ -87,6 +87,11 @@ test('토스에서 했던 문제의 지난 답을 보고 다시 푼다', async (
   await page.getByText('AI 피드백 보기').click()
   await expect(page.getByText('I went there.')).toBeVisible()
   await clean(page)
+  await page.getByRole('link', { name: '나가기' }).click()
+  /** 고르던 자리로 돌아온다. */
+  await expect(page.getByRole('button', { name: '의견' })).toHaveAttribute('aria-pressed', 'true')
+  await page.locator('.past a').first().click()
+  await expect(page.getByText('지난번에 한 답')).toBeVisible()
   const title = await page.getByRole('heading', { level: 1 }).textContent()
   await page.getByRole('link', { name: '다시 풀기' }).click()
   await expect(page.getByRole('button', { name: '시작' })).toBeVisible()

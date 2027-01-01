@@ -7,6 +7,7 @@ import { addCards, attemptsOf, saveAttempts } from '../data/store'
 import type { TepsPart, TepsUnit } from '../domain/content'
 import { paceSeconds, sectionOf, TEPS_PART, TEPS_PARTS_LIST, TEPS_SECTIONS, TEPS_STAGES, type TepsSectionId } from '../domain/exam-spec'
 import { eul } from '../domain/particle'
+import { oldestFirst } from '../domain/past'
 import { partStats, rawRate, type Attempt } from '../domain/progress'
 import { drillItems, freshMock, listeningLines, readMock, sectionItems, type MockState, type TepsItem } from '../domain/teps'
 import { TOPICS, type Topic } from '../domain/weak'
@@ -142,7 +143,7 @@ function AgainRound({ only, area, attempts, extra, onMore }: { only?: string; ar
   const all = use(loadTepsAll())
   const past = pastItems([...extra, ...all.listening, ...all.language, ...all.reading], attempts, area)
   const wrong = past.filter((p) => p.rate < 1)
-  const [items] = useState(() => (only === undefined ? wrong.slice(-MANY).reverse() : past.filter((p) => p.key === only)).map((p) => p.item))
+  const [items] = useState(() => (only === undefined ? oldestFirst(wrong, MANY) : past.filter((p) => p.key === only)).map((p) => p.item))
   const list = <a className="btn quiet" href="#/teps/again">했던 문제</a>
   if (!items.length) return <div className="stack reader"><Bar to="#/teps/again" title="다시 풀기" /><p className="note">다시 풀 문제가 없다.</p><div className="row">{list}</div></div>
   return <Solve items={items} title="다시 풀기" back="#/teps/again" more={<>{only === undefined && wrong.length > 0 && <button type="button" className="btn" onClick={() => { window.scrollTo(0, 0); onMore() }}>남은 틀린 문제 {wrong.length}개 풀기</button>}{list}</>} />
