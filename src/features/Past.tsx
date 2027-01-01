@@ -28,15 +28,15 @@ function kept(past: Past, unit: SpeakingUnit, takes: readonly Recording[], last:
   })
 }
 /** 한 문제를 보고 돌아왔을 때 고르던 자리를 지킨다. */
-const seen: { part: SpeakingPart | 'all'; order: 'new' | 'low'; area: TepsArea; only: 'all' | 'wrong'; shown: number } = { part: 'all', order: 'new', area: 'all', only: 'all', shown: 0 }
+const seen: { part: SpeakingPart | 'all'; order: 'new' | 'low'; area: TepsArea; only: 'all' | 'wrong'; speaking: number; teps: number } = { part: 'all', order: 'new', area: 'all', only: 'all', speaking: PAGE, teps: PAGE }
 const remember = (next: Partial<typeof seen>) => { Object.assign(seen, next) }
 
-function Rows<T extends { key: string }>({ items, children }: { items: readonly T[]; children: (item: T) => ReactNode }) {
-  const [shown, setShown] = useState(seen.shown || PAGE)
+function Rows<T extends { key: string }>({ track, items, children }: { track: 'speaking' | 'teps'; items: readonly T[]; children: (item: T) => ReactNode }) {
+  const [shown, setShown] = useState(seen[track])
   return (
     <>
       <ul className="tiles past">{items.slice(0, shown).map((i) => <li key={i.key}>{children(i)}</li>)}</ul>
-      {items.length > shown && <button type="button" className="btn" style={{ justifySelf: 'center' }} onClick={() => { setShown(shown + PAGE); remember({ shown: shown + PAGE }) }}>{items.length - shown}개 더 보기</button>}
+      {items.length > shown && <button type="button" className="btn" style={{ justifySelf: 'center' }} onClick={() => { setShown(shown + PAGE); remember({ [track]: shown + PAGE }) }}>{items.length - shown}개 더 보기</button>}
     </>
   )
 }
@@ -47,12 +47,14 @@ export function PastSpeaking({ attempts }: { attempts: readonly Attempt[] }) {
   const units = new Map(use(loadSpeaking()).map((u) => [u.id, u]))
   const [part, setPart] = useState(seen.part)
   const [order, setOrder] = useState(seen.order)
-  const data = useLiveQuery(async () => ({ takes: Map.groupBy(await db.recordings.toArray(), (t) => t.unitId), last: await allLast() }), [])
+  const data = useLiveQuery(async () => ({ takes: await db.recordings.toArray(), last: await allLast() }), [])
   if (!data) return <Loading />
+  const takes = new Map<string, Recording[]>()
+  for (const t of data.takes) { const list = takes.get(t.unitId); if (list) list.push(t); else takes.set(t.unitId, [t]) }
   const all = pastOf(attempts, unitKey).flatMap((p) => {
     const unit = units.get(p.key)
     if (!unit) return []
-    const mark = meanMark(kept(p, unit, data.takes.get(p.key) ?? [], data.last).map((k) => k.mark))
+    const mark = meanMark(kept(p, unit, takes.get(p.key) ?? [], data.last).map((k) => k.mark))
     return [{ ...p, unit, mark, level: mark ? mark.total / mark.max : p.rate }]
   })
   const list = all.filter((p) => part === 'all' || p.unit.part === part)
@@ -62,10 +64,10 @@ export function PastSpeaking({ attempts }: { attempts: readonly Attempt[] }) {
       <Bar to="#/speaking" title="했던 문제" />
       {all.length === 0 ? <Nothing href="#/speaking" /> : <>
         <p className="muted">눌러서 지난 답을 보고 다시 푼다.</p>
-        <div className="row"><Segments label="파트" value={part} options={PARTS} onChange={(v) => { remember({ part: v, shown: 0 }); setPart(v) }} /></div>
-        <div className="row between"><p className="muted small">{list.length}문제</p><Segments label="순서" value={order} options={[['new', '최근 것'], ['low', '점수 낮은 것']]} onChange={(v) => { remember({ order: v, shown: 0 }); setOrder(v) }} /></div>
+        <div className="row"><Segments label="파트" value={part} options={PARTS} onChange={(v) => { remember({ part: v, speaking: PAGE }); setPart(v) }} /></div>
+        <div className="row between"><p className="muted small">{list.length}문제</p><Segments label="순서" value={order} options={[['new', '최근 것'], ['low', '점수 낮은 것']]} onChange={(v) => { remember({ order: v, speaking: PAGE }); setOrder(v) }} /></div>
         {list.length === 0 && <p className="note">이 파트는 아직 풀지 않았다.</p>}
-        <Rows key={`${part}:${order}`} items={list}>{(p) => <a className="tile" href={`#/speaking/again/${p.key}`}><span><strong>{p.unit.title}</strong><span className="muted small">{SPEAKING[p.unit.part].label}, {dateText(p.at)}{timesText(p)}</span></span><span className="mark"><strong className="num">{p.mark ? `${p.mark.total} / ${p.mark.max}` : percent(p.rate)}</strong><span className="muted small">{p.mark ? '기기가 잰 점수' : '스스로 채점'}</span></span></a>}</Rows>
+        <Rows track="speaking" key={`${part}:${order}`} items={list}>{(p) => <a className="tile" href={`#/speaking/again/${p.key}`}><span><strong>{p.unit.title}</strong><span className="muted small">{SPEAKING[p.unit.part].label}, {dateText(p.at)}{timesText(p)}</span></span><span className="mark"><strong className="num">{p.mark ? `${p.mark.total} / ${p.mark.max}` : percent(p.rate)}</strong><span className="muted small">{p.mark ? '기기가 잰 점수' : '스스로 채점'}</span></span></a>}</Rows>
       </>}
     </div>
   )
@@ -83,7 +85,7 @@ export function PastOne({ unit, attempts }: { unit: SpeakingUnit; attempts: read
       <Bar to="#/speaking/again" title={unit.title} />
       <p className="muted">{SPEAKING[unit.part].label}{answers.length > 1 && `, ${answers.length}문항`}</p>
       <a className="btn main big" href={`#/speaking/again/${unit.id}/go`}>다시 풀기</a>
-      {data.waiting && <div className="note stack tight"><p>녹음하고 채점을 마치지 않은 답이 있다.</p><div className="row"><a className="btn" href={`#/speaking/again/${unit.id}/go`}>이어서 채점</a></div></div>}
+      {data.waiting && <div className="note stack tight"><p>답하고 채점을 마치지 않은 답이 있다.</p><div className="row"><a className="btn" href={`#/speaking/again/${unit.id}/go`}>이어서 채점</a></div></div>}
       {unit.part === 'picture' && <Scene id={unit.scene} />}
       {past && (
         <section className="panel stack">
@@ -103,7 +105,7 @@ export function PastOne({ unit, attempts }: { unit: SpeakingUnit; attempts: read
                   <details>
                     <summary>{answers.length > 1 && `${q + 1}번째 답 `}AI 피드백 보기</summary>
                     <div className="stack">
-                      <p className="muted small">{dateText(reply.at)}{reply.again ? '에 다시 말한 답' : '에 한 답'}에 받았다.{reply.at !== past.at && ' 지난번 답에는 받지 않아 예전 것을 보여 준다.'}{reply.feedback.scores && ` 내용 ${reply.feedback.scores.content.points} / 20, 문법과 표현 ${reply.feedback.scores.language.points} / 20`}</p>
+                      <p className="muted small">{dateText(reply.at)}{reply.again ? '에 다시 말한 답' : '에 한 답'}에 받았다.{reply.at !== past.at &&  ' 이 기기에 있는 마지막 피드백이다.'}{reply.feedback.scores && ` 내용 ${reply.feedback.scores.content.points} / 20, 문법과 표현 ${reply.feedback.scores.language.points} / 20`}</p>
                       {reply.text && <><h3>내가 한 말</h3><p className="en pre" lang="en">{reply.text}</p></>}
                       <p>{reply.feedback.summary}</p>
                       {reply.feedback.corrections.length > 0 && <ul className="stack">{reply.feedback.corrections.map((c, i) => <li key={i}><p className="en" lang="en"><del>{c.original}</del> <ins>{c.better}</ins></p><p className="muted small">{c.why}</p></li>)}</ul>}
@@ -137,7 +139,7 @@ export function PastTeps({ attempts, extra }: { attempts: readonly Attempt[]; ex
   const all = use(loadTepsAll())
   const [area, setArea] = useState(seen.area)
   const [only, setOnly] = useState(seen.only)
-  const every = pastItems([...extra, ...all.listening, ...all.language, ...all.reading], attempts, 'all')
+  const every = pastItems([...all.listening, ...all.language, ...all.reading, ...extra], attempts, 'all')
   const items = every.filter((p) => area === 'all' || p.part.startsWith(area))
   const wrong = items.filter((p) => p.rate < 1)
   const list = only === 'wrong' ? wrong : items
@@ -146,11 +148,11 @@ export function PastTeps({ attempts, extra }: { attempts: readonly Attempt[]; ex
       <Bar to="#/teps" title="했던 문제" />
       {every.length === 0 ? <Nothing href="#/teps" /> : <>
         <p className="muted">눌러서 그 문제만 다시 푼다.</p>
-        <div className="row"><Segments label="영역" value={area} options={AREAS} onChange={(v) => { remember({ area: v, shown: 0 }); setArea(v) }} /></div>
+        <div className="row"><Segments label="영역" value={area} options={AREAS} onChange={(v) => { remember({ area: v, teps: PAGE }); setArea(v) }} /></div>
         {wrong.length > 0 && <a className="door-card" href={`#/teps/again/wrong/${area}`}><strong>틀린 문제만 다시 풀기</strong><span>{wrong.length}문제{wrong.length > 10 && ', 한 번에 10문제씩'}</span></a>}
-        <div className="row between"><p className="muted small">{items.length}문제, {items.length - wrong.length}개 맞음</p><Segments label="보기" value={only} options={[['all', '모두'], ['wrong', '틀린 것']]} onChange={(v) => { remember({ only: v, shown: 0 }); setOnly(v) }} /></div>
+        <div className="row between"><p className="muted small">{items.length}문제, {items.length - wrong.length}개 맞음</p><Segments label="보기" value={only} options={[['all', '모두'], ['wrong', '틀린 것']]} onChange={(v) => { remember({ only: v, teps: PAGE }); setOnly(v) }} /></div>
         {list.length === 0 && <p className="note">{items.length ? '틀린 문제가 없다.' : '이 영역은 아직 풀지 않았다.'}</p>}
-        <Rows key={`${area}:${only}`} items={list}>{(p) => <a className="tile" href={`#/teps/again/one/${encodeURIComponent(p.key)}`}><span><strong>{p.item.unit.questions[p.item.question]!.tag || TEPS_PART[p.item.unit.part].label}</strong>{opening(p.item) && <span className="en clip" lang="en">{opening(p.item)}</span>}<span className="muted small">{TEPS_PART[p.item.unit.part].label}, {dateText(p.at)}{timesText(p)}</span></span><strong className={p.rate < 1 ? 'missed' : 'muted'}>{p.rate < 1 ? '틀림' : '맞음'}</strong></a>}</Rows>
+        <Rows track="teps" key={`${area}:${only}`} items={list}>{(p) => <a className="tile" href={`#/teps/again/one/${encodeURIComponent(p.key)}`}><span><strong>{p.item.unit.questions[p.item.question]!.tag || TEPS_PART[p.item.unit.part].label}</strong>{opening(p.item) ? <span className="en clip" lang="en">{opening(p.item)}</span> : <span>청해 {p.item.number}번</span>}<span className="muted small">{TEPS_PART[p.item.unit.part].label}, {dateText(p.at)}{timesText(p)}</span></span><strong className={p.rate < 1 ? 'missed' : 'muted'}>{p.rate < 1 ? '틀림' : '맞음'}</strong></a>}</Rows>
       </>}
     </div>
   )

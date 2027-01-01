@@ -21,10 +21,10 @@ export function lastTakes<T extends Taken>(all: readonly T[], past: Pick<Past, '
   const takes = all.filter((t) => t.run === undefined)
   const end = Math.min(Infinity, ...takes.filter((t) => !t.again && t.at > past.at).map((t) => t.at))
   const out = new Map<number, T>()
-  for (const t of takes) {
-    if (t.at <= past.before || t.at >= end) continue
+  /** 답을 새로 녹음하면 그 앞의 것은 버린 시도다. 그 답과 이어서 다시 말한 답 가운데 점수를 잰 마지막 것을 쓴다. */
+  for (const t of takes.filter((x) => x.at > past.before && x.at < end).sort((a, b) => a.at - b.at)) {
     const old = out.get(t.question)
-    if (!old || Boolean(t.mark) > Boolean(old.mark) || (Boolean(t.mark) === Boolean(old.mark) && t.at > old.at)) out.set(t.question, t)
+    if (!old || !t.again || t.mark || !old.mark) out.set(t.question, t)
   }
   return out
 }

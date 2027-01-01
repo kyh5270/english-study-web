@@ -43,19 +43,21 @@ export const saveNote = (key: string, note: AnswerNote) => db.sessions.put({ id:
 async function noteRows(keys: readonly string[], run: number) {
   const own = await db.sessions.bulkGet(keys.map((k) => noteId(k, run)))
   const old = await db.sessions.bulkGet(keys.map((k) => `speaking-note:${k}`))
-  return keys.flatMap((key, i) => { const row = own[i] ?? old[i]; const note = row?.data as AnswerNote | undefined; return row && note?.startedAt === run ? [{ key, id: row.id, note }] : [] })
+  return keys.flatMap((key, i) => { const row = own[i] ?? old[i]; const note = row?.data as AnswerNote | undefined; return row && note?.startedAt === run ? [{ key, note, ids: [row.id, ...((old[i]?.data as AnswerNote | undefined)?.startedAt === run ? [old[i]!.id] : [])] }] : [] })
 }
-export const dropNotes = async (keys: readonly string[], run: number): Promise<void> => db.sessions.bulkDelete((await noteRows(keys, run)).map((r) => r.id))
+export const dropNotes = async (keys: readonly string[], run: number): Promise<void> => db.sessions.bulkDelete((await noteRows(keys, run)).flatMap((r) => r.ids))
 export const loadNotes = async (keys: readonly string[], run: number): Promise<Map<string, AnswerNote>> => new Map((await noteRows(keys, run)).map((r) => [r.key, r.note]))
 
 export const ofRun = (r: { at: number; run?: number | undefined }, run: number) => (r.run === undefined ? r.at >= run : r.run === run)
 /** 채점을 저장한 마지막 답. 점수, 녹음, AI 피드백이 서로 다른 때의 것으로 섞이지 않게 함께 적는다. 이 기기에만 있다. */
 export interface LastAnswer { at: number; take: number | null; mark: { total: number; max: number } | null; ai: { at: number; again: boolean; text: string; feedback: Feedback } | null }
 const LAST = 'speaking-last:'
+/** 저장한 뒤 그 화면에서 이어서 재거나 받은 것을 같은 답에 더한다. */
+export const addToLast = (unitId: string, question: number, note: AnswerNote, at: number) => db.transaction('rw', db.sessions, db.recordings, () => saveLast([{ unitId, question }], note.startedAt, at, note))
 /** 다시 말한 답의 점수가 있으면 그것을, 없으면 첫 답을 남긴다. 이번에 AI 피드백을 받지 않았으면 예전 것을 그 날짜와 함께 둔다. */
-export async function saveLast(list: readonly { unitId: string; question: number }[], run: number, at: number): Promise<void> {
+export async function saveLast(list: readonly { unitId: string; question: number }[], run: number, at: number, late?: AnswerNote): Promise<void> {
   const keys = list.map((l) => `${l.unitId}:${l.question}`)
-  const notes = await loadNotes(keys, run)
+  const notes = late ? new Map(keys.map((k) => [k, late])) : await loadNotes(keys, run)
   const before = await loadLast(keys)
   const takes = (await db.recordings.where('unitId').anyOf([...new Set(list.map((l) => l.unitId))]).toArray()).filter((r) => ofRun(r, run))
   await db.sessions.bulkPut(list.map(({ unitId, question }, i) => {
