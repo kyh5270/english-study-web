@@ -9,7 +9,7 @@ test('채점과 정답 화면도 접근성 기준을 지킨다', async ({ page }
   if (await lift.isVisible()) await lift.click()
   await page.getByRole('group', { name: '보기' }).getByRole('button').first().click()
   await page.getByRole('button', { name: '정답 확인' }).click()
-  await expect(page.getByRole('button', { name: '다음' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '다음', exact: true })).toBeVisible()
   const check = async () => expect((await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag22aa']).analyze()).violations.map((v) => `${v.id}: ${v.nodes[0]?.html}`)).toEqual([])
   await check()
   await page.goto('#/speaking/drill/info')

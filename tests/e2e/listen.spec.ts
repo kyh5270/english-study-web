@@ -29,7 +29,7 @@ test('랜덤 듣기는 멈출 때까지 다음 말로 넘어가고, 고른 영�
   await loop.click()
   await page.waitForTimeout(6000)
   await expect(now).toHaveText(first)
-  await page.getByRole('button', { name: '다음' }).click()
+  await page.getByRole('button', { name: '다음', exact: true }).click()
   await expect(loop).toHaveAttribute('aria-pressed', 'false')
   await expect(now).not.toHaveText(first)
   await page.reload({ waitUntil: 'domcontentloaded' })

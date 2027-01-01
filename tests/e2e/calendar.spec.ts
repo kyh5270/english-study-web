@@ -5,7 +5,7 @@ test('공부한 것은 달력에 저절로 남고, 따로 한 것은 직접 표�
   await page.goto('#/teps/drill/G1')
   await page.getByRole('group', { name: '보기' }).getByRole('button').first().click()
   await page.getByRole('button', { name: '정답 확인' }).click()
-  await expect(page.getByRole('button', { name: '다음' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '다음', exact: true })).toBeVisible()
   await page.goto('#/calendar')
   const day = page.getByRole('region', { name: '고른 날' })
   await expect(day.getByText('자동 기록')).toHaveCount(1)

@@ -7,8 +7,8 @@ const solve = async (page: Page, count: number) => {
     await page.getByRole('group', { name: '보기' }).getByRole('button').first().click()
     await page.getByRole('button', { name: '정답 확인' }).click()
     await expect(page.getByRole('heading', { name: /^(맞았다|정답은 [A-D])$/ })).toBeInViewport({ ratio: 1 })
-    await expect(page.getByRole('button', { name: '다음' })).toBeInViewport({ ratio: 1 })
-    await page.getByRole('button', { name: '다음' }).click()
+    await expect(page.getByRole('button', { name: '다음', exact: true })).toBeInViewport({ ratio: 1 })
+    await page.getByRole('button', { name: '다음', exact: true }).click()
   }
 }
 
@@ -55,7 +55,7 @@ for (const height of [660, 874]) {
     await page.getByRole('button', { name: '보기 올리기' }).click()
     await options.getByRole('button').first().click()
     await page.getByRole('button', { name: '정답 확인' }).click()
-    await expect(page.getByRole('button', { name: '다음' })).toBeInViewport({ ratio: 1 })
+    await expect(page.getByRole('button', { name: '다음', exact: true })).toBeInViewport({ ratio: 1 })
   })
 }
 

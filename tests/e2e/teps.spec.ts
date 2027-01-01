@@ -35,7 +35,7 @@ test('모의시험을 중단해도 답과 남은 시간이 이어지고, 시간�
   await page.clock.runFor(1000)
   await page.getByRole('group', { name: '보기' }).getByRole('button').nth(1).click()
   await page.clock.fastForward(10 * 60_000)
-  await page.getByRole('button', { name: '다음' }).click()
+  await page.getByRole('button', { name: '다음', exact: true }).click()
   await page.getByRole('link', { name: '저장하고 나가기' }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'TEPS' })).toBeVisible()
   await page.clock.fastForward(60 * 60_000)

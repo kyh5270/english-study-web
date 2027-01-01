@@ -214,12 +214,11 @@ const near = (a: string, b: string) => {
   while (i < a.length && a[i] === b[i]) i++
   return [[1, 1], [1, 0], [0, 1]].some(([m, n]) => a.slice(i + m!) === b.slice(i + n!)) || (a.length === b.length && a.slice(i + 2) === b.slice(i + 2) && a[i] === b[i + 1] && a[i + 1] === b[i])
 }
-const letters = (ws: readonly string[]) => said(ws.join(' ')).join('')
 const same = (a: readonly string[], b: readonly string[]) => {
-  if (letters(a) === letters(b)) return true
-  const [x, y] = [said(a.join(' ')), said(b.join(' '))]
-  if (digits(a) === null && x.length === y.length && x.every((w, i) => w === y[i] || (w.length >= (x.length > 1 ? 3 : 5) && near(w, y[i]!)))) return true
+  const [x, y] = [a.flatMap(said), b.flatMap(said)]
+  if (x.join('') === y.join('')) return true
   const n = digits(a)
+  if (n === null && x.length === y.length && x.every((w, i) => w === y[i] || (w.length >= (x.length > 1 ? 3 : 5) && near(w, y[i]!)))) return true
   return n !== null && n.replace(/\D/g, '') === digits(b)?.replace(/\D/g, '')
 }
 /** 고쳐 준 말을 이번 답에서 썼는가. 바뀐 낱말이 모두 들리고 나머지도 거의 같아야 쓴 것으로 본다. 틀린 말을 그대로 했으면 쓴 것이 아니다. */

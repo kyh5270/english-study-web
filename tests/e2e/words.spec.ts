@@ -18,7 +18,7 @@ test('새 단어를 배우고 맞히면 단어장에 복습 날짜가 남고, �
     } else {
       await page.getByRole('group', { name: '보기' }).getByRole('button', { name: meaning.get(term)! }).first().click()
       await expect(page.getByText('맞았다')).toBeVisible()
-      await page.getByRole('button', { name: '다음' }).click()
+      await page.getByRole('button', { name: '다음', exact: true }).click()
     }
   }
   await expect(page.getByText('새 단어 6개를 배웠고, 6번 묻는 동안 6번 맞혔다.')).toBeVisible()

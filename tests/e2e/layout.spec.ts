@@ -53,7 +53,7 @@ for (const [name, width, height] of SIZES) {
         for (const o of await page.locator('.option').all()) expect(await o.evaluate((el) => el.scrollHeight - el.clientHeight)).toBeLessThanOrEqual(0)
         await page.getByRole('group', { name: '보기' }).getByRole('button').nth(i).click()
         await page.getByRole('button', { name: '정답 확인' }).click()
-        const next = page.getByRole('button', { name: '다음' })
+        const next = page.getByRole('button', { name: '다음', exact: true })
         await expect(next).toBeInViewport({ ratio: 1 })
         await expect.poll(() => atEnd(page), { message: `${part} ${i}` }).toEqual([])
         await next.click()
@@ -66,7 +66,7 @@ for (const [name, width, height] of SIZES) {
     await page.setViewportSize({ width, height })
     await page.emulateMedia({ reducedMotion: 'reduce' })
     await page.goto('#/listen')
-    const next = page.getByRole('button', { name: '다음' })
+    const next = page.getByRole('button', { name: '다음', exact: true })
     for (let i = 0; i < 25; i++) {
       await next.click()
       expect(await covered(page), await page.locator('.listening').innerText()).toEqual([])

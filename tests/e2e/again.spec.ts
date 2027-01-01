@@ -91,7 +91,7 @@ test.describe('청해', () => {
       await options.getByRole('button').first().click()
       await page.getByRole('button', { name: '정답 확인' }).click()
       await expect(options.locator('.en').first()).not.toHaveText('보기 A')
-      await page.getByRole('button', { name: '다음' }).click()
+      await page.getByRole('button', { name: '다음', exact: true }).click()
     }
     const right = await page.locator('.marks .hit').count()
     test.skip(right === 3, '세 문항이 모두 A라 틀린 것이 없다')

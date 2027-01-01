@@ -24,3 +24,5 @@ jobs:
       - if: ${{ inputs.only }}
         run: npm run build && npx playwright test "$ONLY" --trace off
         env: { ALL_BROWSERS: '1', ONLY: '${{ inputs.only }}' }
+      - if: failure()
+        run: find test-results -name error-context.md -exec sed -n 1,260p {} \;
